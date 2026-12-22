@@ -1,0 +1,114 @@
+inventory: a7ef9803f57e2185d683fa7c2a30a5b17945d2e4d993a330ea3ca8b60ad4f597
+checksums: c7c84d3b741aaf0a0c05c3f0918dc1028dac0470c048ac9c077018694422d6a9
+sources:
+  owasp_asvs: {attribution: "OWASP ASVS", license: "CC BY-SA 4.0"}
+  owasp_cheatsheets: {attribution: "OWASP Cheat Sheet Series", license: "CC BY-SA 4.0"}
+  dair: {attribution: "DAIR.AI Prompt Engineering Guide", license: "MIT"}
+  system-design-primer: {attribution: "Donne Martin, System Design Primer", license: "CC BY 4.0"}
+  scikit-learn: {attribution: "scikit-learn contributors", license: "BSD-3-Clause"}
+  course: {attribution: "Hugging Face Course", license: "Apache-2.0"}
+  pytorch: {attribution: "PyTorch contributors", license: "BSD-3-Clause and NOTICE"}
+documents:
+  - path: knowledge_base/raw/cybersecurity/owasp_cheatsheets/cheatsheets/Authorization_Cheat_Sheet.md
+    acquired: "2026-12-18T14:28:17+07:00"
+    sections:
+      - ["least_privilege", 17, 19, 19]
+      - ["deny", 30, 32, 32]
+      - ["per_request", 39, 41, 41]
+  - path: knowledge_base/raw/cybersecurity/owasp_cheatsheets/cheatsheets/Input_Validation_Cheat_Sheet.md
+    acquired: "2026-12-18T14:28:17+07:00"
+    sections:
+      - ["syntax", 10, 12, 12]
+  - path: knowledge_base/raw/cybersecurity/owasp_cheatsheets/cheatsheets/Logging_Cheat_Sheet.md
+    acquired: "2026-12-18T14:28:17+07:00"
+    sections:
+      - ["mask", 182, 188, 194]
+  - path: knowledge_base/raw/cybersecurity/owasp_asvs/5.0/en/0x23-V14-Data-Protection.md
+    acquired: "2026-12-18T14:28:18+07:00"
+    sections:
+      - ["14.1.1", 11, 19, 19]
+      - ["14.1.2", 11, 20, 20]
+  - path: knowledge_base/raw/cybersecurity/owasp_asvs/5.0/en/0x25-V16-Security-Logging-and-Error-Handling.md
+    acquired: "2026-12-18T14:28:19+07:00"
+    sections:
+      - ["16.2.1", 19, 31, 31]
+      - ["16.2.2", 19, 32, 32]
+      - ["16.5.1", 64, 70, 70]
+  - path: knowledge_base/raw/prompt_engineering/dair/pages/introduction/elements.en.mdx
+    acquired: "2026-12-18T14:28:20+07:00"
+    sections:
+      - ["elements", 1, 8, 16]
+  - path: knowledge_base/raw/prompt_engineering/dair/pages/introduction/settings.en.mdx
+    acquired: "2026-12-18T14:28:20+07:00"
+    sections:
+      - ["top_p", 1, 16, 18]
+      - ["stop", 1, 20, 22]
+  - path: knowledge_base/raw/prompt_engineering/dair/pages/techniques/prompt_chaining.en.mdx
+    acquired: "2026-12-18T14:28:21+07:00"
+    sections:
+      - ["chaining", 7, 15, 17]
+  - path: knowledge_base/raw/prompt_engineering/dair/pages/techniques/rag.en.mdx
+    acquired: "2026-12-18T14:28:21+07:00"
+    sections:
+      - ["rag", 1, 12, 14]
+  - path: knowledge_base/raw/software_engineering/system-design-primer/README.md
+    acquired: "2026-12-18T14:28:21+07:00"
+    sections:
+      - ["scale", 412, 416, 419]
+      - ["latency", 426, 428, 432]
+      - ["cap", 440, 450, 454]
+  - path: knowledge_base/raw/machine_learning/course/chapters/vi/chapter1/5.mdx
+    acquired: "2026-12-18T14:28:24+07:00"
+    sections:
+      - ["encoder", 1, 10, 14]
+  - path: knowledge_base/raw/machine_learning/course/chapters/vi/chapter1/6.mdx
+    acquired: "2026-12-18T14:28:24+07:00"
+    sections:
+      - ["decoder", 1, 10, 14]
+  - path: knowledge_base/raw/machine_learning/course/chapters/vi/chapter1/7.mdx
+    acquired: "2026-12-18T14:28:24+07:00"
+    sections:
+      - ["seq2seq", 1, 10, 10]
+  - path: knowledge_base/raw/machine_learning/course/chapters/vi/chapter2/4.mdx
+    acquired: "2026-12-18T14:28:25+07:00"
+    sections:
+      - ["subword", 91, 95, 97]
+  - path: knowledge_base/raw/machine_learning/course/chapters/vi/chapter2/5.mdx
+    acquired: "2026-12-18T14:28:24+07:00"
+    sections:
+      - ["mask_pad", 263, 265, 265]
+      - ["truncate", 319, 321, 324]
+  - path: knowledge_base/raw/machine_learning/scikit-learn/doc/common_pitfalls.rst
+    acquired: "2026-12-18T14:28:25+07:00"
+    sections:
+      - ["leak", 101, 104, 113]
+  - path: knowledge_base/raw/machine_learning/scikit-learn/doc/modules/compose.rst
+    acquired: "2026-12-18T14:28:25+07:00"
+    sections:
+      - ["pipeline", 29, 34, 48]
+  - path: knowledge_base/raw/machine_learning/scikit-learn/doc/modules/cross_validation.rst
+    acquired: "2026-12-18T14:28:25+07:00"
+    sections:
+      - ["fold", 5, 91, 100]
+  - path: knowledge_base/raw/machine_learning/scikit-learn/doc/modules/preprocessing.rst
+    acquired: "2026-12-18T14:28:30+07:00"
+    sections:
+      - ["standard", 23, 26, 29]
+  - path: knowledge_base/raw/machine_learning/pytorch/docs/source/amp.md
+    acquired: "2026-12-18T14:28:30+07:00"
+    sections:
+      - ["amp", 123, 125, 136]
+  - path: knowledge_base/raw/machine_learning/pytorch/docs/source/notes/cuda.md
+    acquired: "2026-12-18T14:28:30+07:00"
+    sections:
+      - ["async", 344, 346, 349]
+      - ["timing", 344, 363, 366]
+      - ["vram", 543, 545, 555]
+  - path: knowledge_base/raw/machine_learning/pytorch/docs/source/notes/numerical_accuracy.md
+    acquired: "2026-12-18T14:28:30+07:00"
+    sections:
+      - ["batch", 21, 23, 33]
+  - path: knowledge_base/raw/machine_learning/pytorch/docs/source/notes/randomness.md
+    acquired: "2026-12-18T14:28:30+07:00"
+    sections:
+      - ["seed", 3, 5, 14]

@@ -1,0 +1,52 @@
+{
+  "name": "OpenOrca-Viet",
+  "repository_id": "vilm/OpenOrca-Viet",
+  "source_url": "https://huggingface.co/datasets/vilm/OpenOrca-Viet",
+  "revision": "91f1597f80c59f42ac868fb03dec9518c3008c3f",
+  "download_date": "2026-12-18",
+  "access": "public",
+  "status": "DOWNLOADED",
+  "license": "Apache-2.0",
+  "license_status": "Theo dataset card, chưa phê duyệt huấn luyện",
+  "restrictions": "Giữ license, thông báo và ghi thay đổi. Rà riêng quyền vi-FLAN và điều kiện đầu ra teacher.",
+  "category": "B → C",
+  "intended_use": "Seed bổ sung cho độ phủ tiếng Việt sau rà soát.",
+  "quality_issues": "Bản dịch vi-FLAN có thể lệch nghĩa. Nhãn từ nhiều teacher và nhiều nguồn.",
+  "languages": [
+    "vi"
+  ],
+  "language_evidence": "Theo card hoặc mô tả của nhà phát hành, chưa kiểm kê từng dòng",
+  "format": "JSONL",
+  "data_bytes": 293117579,
+  "configs": {
+    "default": {
+      "splits": {
+        "train": 121178
+      },
+      "columns": [
+        "instruction",
+        "input",
+        "output"
+      ]
+    }
+  },
+  "count_evidence": "DuckDB JSONL và Hub Viewer",
+  "original_splits_only": true,
+  "local_path": "data/raw/openorca_vi",
+  "files": [
+    {
+      "file": "OpenOrca-Viet.jsonl",
+      "bytes": 293117579,
+      "sha256": "a7948628e08e7255e5f9587bcf0e775b9d55672c2dd2fe40e8cfb78bb217afaa",
+      "url": "https://huggingface.co/datasets/vilm/OpenOrca-Viet/resolve/91f1597f80c59f42ac868fb03dec9518c3008c3f/OpenOrca-Viet.jsonl",
+      "verified_by": "Hub LFS SHA-256"
+    },
+    {
+      "file": "README.md",
+      "bytes": 1284,
+      "sha256": "efa65d0a4d0a9213dd19f32715a1928f9338808d75fc5e905ab2b146b153ed5d",
+      "url": "https://huggingface.co/datasets/vilm/OpenOrca-Viet/resolve/91f1597f80c59f42ac868fb03dec9518c3008c3f/README.md",
+      "verified_by": "Hub Git blob SHA-1"
+    }
+  ]
+}

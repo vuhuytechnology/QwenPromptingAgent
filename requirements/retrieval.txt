@@ -1,0 +1,6 @@
+-r base.txt
+sentence-transformers>=5.1,<5.3
+sentencepiece>=0.2,<0.3
+chromadb>=1.0,<1.5
+# Backend thay thế, chỉ cân nhắc nếu có wheel phù hợp
+# faiss-cpu>=1.10,<2

@@ -1,0 +1,17 @@
+status: design
+model: configs/model/qwen.yaml
+decoding: configs/inference/baseline.yaml
+rubric: configs/evaluation/rubric.yaml
+experiments:
+  E00: original
+  E01: prompt_engineering
+  E02: sft_qlora
+  E03: retrieval
+  E04: sft_qlora_retrieval
+  E05: domain_adapters
+  E06: dpo
+downstream_model_revision: null
+test_revision: null
+retrieval_snapshot: null
+primary_seed: 42
+replication_seeds: [43, 44]

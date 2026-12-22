@@ -1,0 +1,14 @@
+experiment_id: E00
+development_file: experiments/E00_original_model/development.json
+inference_config: configs/inference/baseline.yaml
+system_prompt: >-
+  Rewrite the user's request as a clearer prompt in the same language.
+  Preserve the intent and all constraints. If essential information is missing,
+  ask a clarification question. Output only the revised prompt or the question.
+  Do not perform the requested task.
+precision: bfloat16
+device: cuda:0
+repetition_penalty: 1.1
+warmup_requests: 3
+repetitions: 5
+prefill_lengths: [128, 512, 768, 1024]

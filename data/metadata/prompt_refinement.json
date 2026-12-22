@@ -1,0 +1,51 @@
+{
+  "name": "Prompt Refinement",
+  "repository_id": "Kamran-56/prompt-refinement-dataset",
+  "source_url": "https://huggingface.co/datasets/Kamran-56/prompt-refinement-dataset",
+  "revision": "eee6f97d95befce812ff0ef646981f8340c6f891",
+  "download_date": "2026-12-18",
+  "access": "public",
+  "status": "DOWNLOADED",
+  "license": "MIT",
+  "license_status": "Theo dataset card, chưa phê duyệt huấn luyện",
+  "restrictions": "Giữ thông báo bản quyền và MIT nếu sử dụng lại. Rà quyền nội dung và sai lệch card.",
+  "category": "A",
+  "intended_use": "Đánh giá cặp prompt gốc và prompt viết lại trước SFT.",
+  "quality_issues": "Card ghi 4.349, thực đếm 1.561. Có thể thêm persona, điều kiện hoặc mục tiêu không có trong input.",
+  "languages": [
+    "en"
+  ],
+  "language_evidence": "Theo card hoặc mô tả của nhà phát hành, chưa kiểm kê từng dòng",
+  "format": "CSV",
+  "data_bytes": 2603017,
+  "configs": {
+    "default": {
+      "splits": {
+        "train": 1561
+      },
+      "columns": [
+        "input",
+        "output"
+      ]
+    }
+  },
+  "count_evidence": "DuckDB CSV, Import-Csv và Hub Viewer",
+  "original_splits_only": true,
+  "local_path": "data/raw/prompt_refinement",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 4073,
+      "sha256": "a747391cc00871544f6681dc8c76e9ee6df5aca0c760534e8411aad131535af5",
+      "url": "https://huggingface.co/datasets/Kamran-56/prompt-refinement-dataset/resolve/eee6f97d95befce812ff0ef646981f8340c6f891/README.md",
+      "verified_by": "Hub Git blob SHA-1"
+    },
+    {
+      "file": "prompt-refinement-dataset.csv",
+      "bytes": 2603017,
+      "sha256": "2e34f90b2f71faa0e886281a320823c151285241100d14a79abf416e16a7167f",
+      "url": "https://huggingface.co/datasets/Kamran-56/prompt-refinement-dataset/resolve/eee6f97d95befce812ff0ef646981f8340c6f891/prompt-refinement-dataset.csv",
+      "verified_by": "Hub Git blob SHA-1"
+    }
+  ]
+}

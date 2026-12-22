@@ -1,0 +1,16 @@
+status: proposed
+encoder: intfloat/multilingual-e5-small
+revision: 614241f622f53c4eeff9890bdc4f31cfecc418b3
+query_prefix: "query: "
+document_prefix: "passage: "
+pooling: mean
+normalized: true
+similarity: cosine
+backend_candidate: chromadb
+chunk_tokens_e5: 192
+overlap_tokens_e5: 32
+top_k: 3
+context_budget_qwen: 320
+fallback: no_context
+corpus_revision: null
+exclude_domains: [marketing]

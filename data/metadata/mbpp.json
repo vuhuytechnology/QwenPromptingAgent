@@ -1,0 +1,124 @@
+{
+  "name": "Google MBPP",
+  "repository_id": "google-research-datasets/mbpp",
+  "source_url": "https://huggingface.co/datasets/google-research-datasets/mbpp",
+  "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+  "download_date": "2026-12-18",
+  "access": "public",
+  "status": "DOWNLOADED",
+  "license": "CC-BY-4.0",
+  "license_status": "Theo dataset card, chưa phê duyệt huấn luyện",
+  "restrictions": "Ghi công, dẫn license, đánh dấu thay đổi. Giữ mọi split ngoài SFT, few-shot và RAG.",
+  "category": "D",
+  "intended_use": "Benchmark downstream Python, chỉ dùng test đã chọn trước.",
+  "quality_issues": "full và sanitized có thể trùng task_id, test coverage hữu hạn. Mã và test không đáng tin.",
+  "languages": [
+    "en",
+    "Python"
+  ],
+  "language_evidence": "Theo card hoặc mô tả của nhà phát hành, chưa kiểm kê từng dòng",
+  "format": "Parquet",
+  "data_bytes": 351491,
+  "configs": {
+    "full": {
+      "splits": {
+        "train": 374,
+        "validation": 90,
+        "test": 500,
+        "prompt": 10
+      },
+      "columns": [
+        "task_id",
+        "text",
+        "code",
+        "test_list",
+        "test_setup_code",
+        "challenge_test_list"
+      ]
+    },
+    "sanitized": {
+      "splits": {
+        "train": 120,
+        "validation": 43,
+        "test": 257,
+        "prompt": 7
+      },
+      "columns": [
+        "source_file",
+        "task_id",
+        "prompt",
+        "code",
+        "test_imports",
+        "test_list"
+      ]
+    }
+  },
+  "count_evidence": "Parquet footer từng split và card",
+  "original_splits_only": true,
+  "local_path": "data/raw/mbpp",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 9058,
+      "sha256": "6377d5c76ba46b9e650daa6d5eb592e671c9b15586e39f23f50ed9bf2ac54cf6",
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/README.md",
+      "verified_by": "Hub Git blob SHA-1"
+    },
+    {
+      "file": "full/prompt-00000-of-00001.parquet",
+      "bytes": 7878,
+      "sha256": "a053e4bb85ceb77430ae80592addb4ca4dc6ba087592f9e04537800ee88b7431",
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/full/prompt-00000-of-00001.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    },
+    {
+      "file": "full/test-00000-of-00001.parquet",
+      "bytes": 115824,
+      "sha256": "566fd53060ffba5766dace1d1e2f4c38906781526de222b0dfbdbc325b696c77",
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/full/test-00000-of-00001.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    },
+    {
+      "file": "full/train-00000-of-00001.parquet",
+      "bytes": 87223,
+      "sha256": "09d125ca31edacb7800be8c67c45abff618faf0214ff551291817d06bdb914ae",
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/full/train-00000-of-00001.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    },
+    {
+      "file": "full/validation-00000-of-00001.parquet",
+      "bytes": 25144,
+      "sha256": "3f0ec060987432d99fe8fb409d31e6c67445b208a01741c5583517c80a10fe80",
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/full/validation-00000-of-00001.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    },
+    {
+      "file": "sanitized/prompt-00000-of-00001.parquet",
+      "bytes": 6717,
+      "sha256": "73c623309b7b5d65fd5661204b35f779f8e66301aa9832d1ad4b8fc3b21151fd",
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/sanitized/prompt-00000-of-00001.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    },
+    {
+      "file": "sanitized/test-00000-of-00001.parquet",
+      "bytes": 60864,
+      "sha256": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850",
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/sanitized/test-00000-of-00001.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    },
+    {
+      "file": "sanitized/train-00000-of-00001.parquet",
+      "bytes": 33854,
+      "sha256": "d95f8ad6d2fff08fe4826122d6e3e31f75716825d0c5c340d297aca5e9e0de0e",
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/sanitized/train-00000-of-00001.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    },
+    {
+      "file": "sanitized/validation-00000-of-00001.parquet",
+      "bytes": 13987,
+      "sha256": "27e065fcab3c863959933328a7fdbf404e1bcb5464b1be6fe0dcd9530e420204",
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/sanitized/validation-00000-of-00001.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    }
+  ]
+}

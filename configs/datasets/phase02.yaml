@@ -1,0 +1,30 @@
+version: p2-rc1
+created_at: "2026-12-20T10:39:19+07:00"
+author: OpenAI Codex
+guideline: docs/08_dataset_strategy.md
+source: DomainPrompt/local-bilingual-drafts
+scope: LicenseRef-InternalReviewOnly
+approved_for_training: false
+approved_for_evaluation: false
+group_assignment: fixed
+domains:
+  G: general
+  C: cybersecurity
+  S: software_engineering
+  M: machine_learning
+  O: marketing
+expected_groups:
+  train: 32
+  validation: 4
+  test: 4
+  ood: 4
+encoder_revision: 614241f622f53c4eeff9890bdc4f31cfecc418b3
+qwen_tokenizer_sha256: c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+audit:
+  cpu_threads: 4
+  seed: 42
+  lexical_jaccard: 0.40
+  # Chỉ xếp hàng kiểm tra. Chưa hiệu chuẩn bằng người chấm độc lập.
+  cosine: 0.90
+  margin: 0.015
+  controls: 6

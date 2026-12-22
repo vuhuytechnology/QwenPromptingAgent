@@ -1,0 +1,13 @@
+experiment: E02
+question: RQ2
+scope: internal_validation
+run: configs/training/e02_fast.yaml
+decoding: configs/inference/baseline.yaml
+pilot: configs/experiments/e00_pilot.yaml
+precision: bfloat16
+seed: 42
+buckets: [128, 256, 384, 512, 640, 768]
+warmup_per_mode: 3
+repetitions: 2
+input_quantiles: [0.2, 0.9]
+modes: [generate, eager, graph]

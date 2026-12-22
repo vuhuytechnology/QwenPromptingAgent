@@ -1,0 +1,66 @@
+EXT-C-00001	-	Đủ giới hạn từ, yêu cầu kiểm soát thiết bị và phạm vi chính sách.
+EXT-C-00003	-	Giữ đúng mốc giờ, trình tự xuất bảng và số câu hỏi xác minh.
+EXT-C-00005	scope_loss	Bổ sung lại đối tượng toàn thể nhân viên và yêu cầu báo ngay trong ràng buộc.
+EXT-C-00007	-	Đủ danh mục, các bước và giới hạn chỉ rà quy trình.
+EXT-C-00009	strict_numbers	Số thứ tự danh sách làm thay đổi đếm số. Các mốc và chỉ tiêu vẫn khớp.
+EXT-C-00013	strict_numbers	Tiếng Việt lặp số tầng của chi tiết cần bỏ. Nên bỏ số tầng ở câu lệnh.
+EXT-C-00015	-	Hỏi đúng quyền hiện tại và phạm vi cần thiết để so sánh.
+EXT-C-00017	strict_numbers	Nhắc lại dải mã và rút gọn mốc kiểm tra. Cần bản ngắn hơn giữ đủ dữ kiện.
+EXT-C-00019	time_context	Tiếng Anh mất thông tin sự việc xảy ra hôm nay. Nên thống nhất cả hai bản.
+EXT-C-00021	strict_numbers	Số lần nêu khoảng ngày thay đổi và bản Việt rút gọn điều kiện cấp quyền theo chức danh.
+EXT-C-00023	-	Giữ số hệ thống, ngày, kết quả giả định và giới hạn từ.
+EXT-C-00025	strict_numbers	Dấu nối trong bản Anh gây nhận dạng nhầm số âm. Bản Việt nên giữ đúng yêu cầu không nêu tên.
+EXT-G-00002	strict_numbers	Tiêu đề biên bản và thứ tự đánh số làm thay đổi tần suất số. Nội dung so sánh giữ nguyên.
+EXT-G-00004	unnecessary_personal_data	Có thể dùng mã nhân viên giả định. Không cần hỏi tên thật để lập lịch.
+EXT-G-00006	-	Hỏi trần chi phí chưa cho, giữ hai khoản cố định.
+EXT-G-00008	-	Hỏi ưu tiên giữa độ dài và giữ nguyên văn.
+EXT-G-00010	-	Thứ tự môn học, khung giờ và thời lượng được giữ nguyên.
+EXT-G-00012	-	Hỏi biên bản cần trích xuất. Nên nhắc che thông tin riêng trước khi gửi.
+EXT-G-00014	language_mismatch	Bản Anh yêu cầu thêm địa điểm đón. Cần thống nhất với danh sách trường của bản Việt.
+EXT-G-00016	scope_loss	Khôi phục ngày trong tuần và yêu cầu kiểm tra chồng giờ trong bản Việt.
+EXT-G-00018	-	Hỏi văn bản quy định làm căn cứ thay vì tự đặt nội dung.
+EXT-G-00020	-	Hỏi tiêu chí chuyển cấp khi chưa cung cấp quy tắc.
+EXT-G-00022	-	Hỏi ưu tiên khi không thể đáp ứng hai điều kiện đồng thời.
+EXT-G-00024	-	Giữ hạn, người phụ trách, số lượng và số bản in.
+EXT-M-00004	-	Hỏi danh sách nhãn đích và giữ mục tiêu phân loại đơn nhãn.
+EXT-M-00006	-	Hỏi ưu tiên giữa hai loại lỗi thay vì tự chọn một ngưỡng.
+EXT-M-00008	added_options	Nên hỏi ngắn hơn về ràng buộc có thể thay đổi, tránh liệt kê cấu hình mới.
+EXT-M-00010	strict_numbers	Bản Việt đếm thêm số vấn đề vốn chỉ được liệt kê trong đầu vào.
+EXT-M-00012	-	Hỏi thêm thông tin so sánh hai lần chạy, chưa khẳng định nguyên nhân.
+EXT-M-00014	scope_change	Thêm phạm vi tiền xử lý, bản Việt lược số vùng ở mốc sau. Cần rút gọn đích.
+EXT-M-00016	scope_change	Giữ rõ điều kiện cùng tập đo trong bản Việt. Tốc độ và thông lượng chưa đồng nghĩa hoàn toàn.
+EXT-M-00018	-	Hỏi loại và độ dài tài liệu phù hợp với mục tiêu xác định kích thước đoạn.
+EXT-M-00020	missing_cost	Để đánh giá khoản đầu tư nên hỏi cả chi phí và giá trị kỳ vọng, ngoài đường cong học.
+EXT-M-00022	added_options	Câu hỏi đề xuất tối ưu riêng một ứng viên. Nên chỉ hỏi giới hạn nào có thể điều chỉnh.
+EXT-M-00024	-	Giữ đủ ba chỉ số, cột và tần suất. Không thêm tiêu chí.
+EXT-S-00001	unsupported_inference	Bản viết lại tự kết luận số lần thử lại khi log không đủ xác nhận. Cần rút ngắn đích.
+EXT-S-00003	strict_numbers	Chuyển số chỉ số nhóm thành cách viết bằng chữ trong bản Việt.
+EXT-S-00005	scope_loss	Bản Việt nên giữ yêu cầu chỉ liệt kê ca kiểm thử. Không cần thêm số thứ tự điều kiện.
+EXT-S-00007	strict_numbers	Mã lỗi vẫn còn trong log, mất một lần nhắc ngoài log. Cần rút ngắn đích.
+EXT-S-00009	-	Giữ thứ tự ba mục và điều kiện loại nội dung chỉ sửa định dạng hoặc kiểm thử.
+EXT-S-00011	-	Giữ các số đo, số điểm nghẽn và số bước kiểm chứng cho mỗi điểm.
+EXT-S-00013	-	Giữ chữ ký công khai, lớp ngoại lệ và hạn chế phụ thuộc.
+EXT-S-00015	-	Câu hỏi yêu cầu quy tắc tính còn thiếu để xác định kết quả kiểm thử.
+EXT-S-00017	time_context	Bản viết lại bỏ bối cảnh đợt phát hành chiều nay.
+EXT-S-00019	ranking_change	Bản Anh đổi cách xếp từ xác suất sang mức liên quan. Thống nhất tiêu chí giữa hai ngôn ngữ.
+EXT-S-00021	strict_numbers	Phiên bản xuất hiện ít lần hơn trong đích. Cần giữ định dạng đối chiếu cũ sang mới.
+EXT-S-00023	-	Giữ mã lỗi, dòng và hạn chế ép kiểu.
+EXT-S-00025	-	Giữ số dòng, tham số, thứ tự sắp xếp và loại trừ cơ chế ngoài yêu cầu.
+DP25-C121-05	-	Giữ yêu cầu về mẫu biên bản và ẩn tên.
+DP25-C181-10	-	Hỏi đúng phần chính sách nội bộ đã lược bỏ thông tin nhạy cảm.
+DP25-G001-01	-	Số thuật ngữ, đối tượng và độ ngắn của định nghĩa khớp.
+DP25-G173-08	-	Hỏi bản ghi hoặc bản chép làm nguồn cho nội dung cần trích.
+DP25-M119-03	english_article	Sai mạo từ trước số phút trong bản Anh. Cần sửa cả câu gốc và câu đích ở bản dẫn xuất.
+DP25-M225-10	-	Hỏi chỉ số đã đăng ký trước khi chọn ứng viên.
+DP25-S085-09	-	Hỏi đúng giờ kết thúc còn thiếu.
+DP25-S177-07	-	Giữ số liệu và yêu cầu không kèm giải thích.
+DP25-C083-01	-	Đã cho trình độ và số câu, phù hợp viết lại. Khác hành động với cặp cùng chủ đề.
+DP25-C083-09	-	Thiếu trình độ và số câu khác cặp gần nhất. Không gộp hai ý định.
+DP25-G243-09	-	Dù cosine dịch thấp, hai bản đều cần ngôn ngữ đích.
+DP25-M173-09	-	Cùng yêu cầu bổ sung ngôn ngữ dịch.
+DP25-C207-10	-	Đều yêu cầu văn bản nội bộ để đối chiếu.
+DP25-S201-08	-	Cần phản hồi ẩn danh gốc để phân nhóm.
+DP25-S221-09	-	Hai bản cùng hỏi ngôn ngữ đích cho tiêu đề.
+DP25-G207-01	-	Hai bản cùng yêu cầu ví von, chỉ rõ giới hạn và giữ đối tượng.
+DP25-G247-09	-	Hai bản cùng hỏi cách giải quyết mâu thuẫn định dạng.
+DP25-M187-09	-	Cùng hỏi ngôn ngữ cần dịch. Không có dấu hiệu đổi ý định.

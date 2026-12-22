@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ca đánh giá độc lập",
+  "description": "Tách tham chiếu và tiêu chí chấm khỏi đầu vào model. group_id gom cả bản dịch và paraphrase.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "subdomain": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z]{2,3}(-[a-zA-Z0-9]{2,8})*$"
+    },
+    "difficulty": {
+      "enum": [
+        "easy",
+        "medium",
+        "hard",
+        "unknown"
+      ]
+    },
+    "original_prompt": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "source_revision": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "split": {
+      "enum": [
+        "validation",
+        "test",
+        "ood"
+      ]
+    },
+    "reference_intent": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "hard_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "expected_action": {
+      "enum": [
+        "rewrite",
+        "clarify"
+      ]
+    },
+    "reference_prompt": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "relevant_document_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "downstream_criterion": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "rubric_version": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "id",
+    "domain",
+    "subdomain",
+    "language",
+    "difficulty",
+    "original_prompt",
+    "source",
+    "source_revision",
+    "license",
+    "created_at",
+    "group_id",
+    "split",
+    "reference_intent",
+    "hard_constraints",
+    "expected_action",
+    "reference_prompt",
+    "relevant_document_ids",
+    "downstream_criterion",
+    "rubric_version"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "domain": {
+        "const": "marketing"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "split": {
+        "const": "ood"
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "split": {
+        "enum": [
+          "validation",
+          "test"
+        ]
+      }
+    }
+  }
+}

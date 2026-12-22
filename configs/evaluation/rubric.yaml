@@ -1,0 +1,16 @@
+status: proposed
+version: v0
+scale: [1, 5]
+weights_percent:
+  intent: 25
+  relevance: 10
+  correctness: 20
+  clarity: 10
+  completeness: 15
+  constraints: 20
+critical_minimum: 3
+primary_endpoint: paired_downstream_success_delta
+confidence_level: 0.95
+bootstrap_clusters: 10000
+holdout_domain: marketing
+languages: [vi, en]

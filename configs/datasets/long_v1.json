@@ -1,0 +1,67 @@
+{
+  "revision": "long-v1",
+  "seed": 42,
+  "unit": "bilingual_pair",
+  "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "original_manifest_sha256": "746642ad6df4a8f3e39ed6c1b0623c93c51ffb5bda3356845b56e64a14b09f27",
+  "owners": {
+    "codex": [
+      "general",
+      "software_engineering"
+    ],
+    "gemini_neon": [
+      "cybersecurity",
+      "machine_learning"
+    ]
+  },
+  "bands": {
+    "short": [
+      10,
+      63
+    ],
+    "medium": [
+      64,
+      127
+    ],
+    "long": [
+      128,
+      255
+    ],
+    "extended": [
+      256,
+      640
+    ]
+  },
+  "quotas": {
+    "general": {
+      "reuse": 1125,
+      "short": 0,
+      "medium": 1125,
+      "long": 938,
+      "extended": 562
+    },
+    "software_engineering": {
+      "reuse": 1054,
+      "short": 71,
+      "medium": 1125,
+      "long": 937,
+      "extended": 563
+    },
+    "cybersecurity": {
+      "reuse": 1125,
+      "short": 0,
+      "medium": 1125,
+      "long": 938,
+      "extended": 562
+    },
+    "machine_learning": {
+      "reuse": 1125,
+      "short": 0,
+      "medium": 1125,
+      "long": 937,
+      "extended": 563
+    }
+  },
+  "approved_for_training": false,
+  "approved_for_evaluation": false
+}

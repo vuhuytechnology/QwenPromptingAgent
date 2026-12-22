@@ -1,0 +1,63 @@
+{
+  "city": {
+    "name": "nvkelso/natural-earth-vector",
+    "revision": "ca96624a56bd078437bca8184e78163e5039ad19",
+    "license": "Natural Earth public domain",
+    "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "source": {
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_populated_places.geojson",
+      "file": "city_source.txt",
+      "sha256": "a86028b083182b68c7620fc6e1a8a47ee547cb9cd2fb62ccbb78bea786440899"
+    },
+    "license_file": {
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/README.md",
+      "file": "city_license_file.txt",
+      "sha256": "28b7c031e45c88d7ce20b7782373aaac378f459e9460001dadc8cfd824c3173b"
+    }
+  },
+  "control": {
+    "name": "usnistgov/oscal-content",
+    "revision": "f0de6d8d8c059d374f15e0ae07508d82e370fc1d",
+    "license": "CC0-1.0",
+    "license_file": {
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/LICENSE.md",
+      "file": "control_license_file.txt",
+      "sha256": "9f0ddd1ed71f691bb483965a7c46e1315ab6cc28dac0426d4c3d27108aafde13"
+    },
+    "source": {
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json",
+      "file": "control_source.txt",
+      "sha256": "64ca6b4161de51ab6af098a7d101d326f14c95e1abf721396cd8a049e8115eeb"
+    }
+  },
+  "python": {
+    "name": "python/cpython",
+    "revision": "2340a037f7450e70fccfe411e6531afb4d57a312",
+    "license": "PSF-2.0",
+    "license_file": {
+      "url": "https://raw.githubusercontent.com/python/cpython/2340a037f7450e70fccfe411e6531afb4d57a312/LICENSE",
+      "file": "python_license_file.txt",
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+    },
+    "source": {
+      "url": "https://raw.githubusercontent.com/python/cpython/2340a037f7450e70fccfe411e6531afb4d57a312/Python/stdlib_module_names.h",
+      "file": "python_source.txt",
+      "sha256": "f58f81abfc73c526744bbbde8fd110c6f97daa9b66737516b6b6ab1686bc6feb"
+    }
+  },
+  "sklearn": {
+    "name": "scikit-learn/scikit-learn",
+    "revision": "e7c796bbf0d8111fe0d21c821e8124dad3aff606",
+    "license": "BSD-3-Clause",
+    "license_file": {
+      "url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/e7c796bbf0d8111fe0d21c821e8124dad3aff606/COPYING",
+      "file": "sklearn_license_file.txt",
+      "sha256": "50d6a9d340f19ab355609917993114daf5f47e3161067bcf34955bbd05cd9cb0"
+    },
+    "source": {
+      "url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/e7c796bbf0d8111fe0d21c821e8124dad3aff606/doc/api_reference.py",
+      "file": "sklearn_source.txt",
+      "sha256": "d1bbbe8277684f96aee16c7ee844817c077512c5771629228f4c6fadbe6233b6"
+    }
+  }
+}

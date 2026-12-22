@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kết quả một lần chạy",
+  "description": "Chỉ tạo sau khi đo. null biểu thị đại lượng không áp dụng, không được thay bằng số 0.",
+  "type": "object",
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "experiment_id": {
+      "type": "string",
+      "pattern": "^E0[0-6]$"
+    },
+    "research_questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^RQ([1-9]|10)$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "model_revision": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "dataset_revision": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "corpus_revision": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "code_revision": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "environment_revision": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "hardware": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "rubric_version": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "downstream_revision": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "n": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "train_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "latency_ms": {
+      "type": "object",
+      "properties": {
+        "p50": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p95": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "p50",
+        "p95"
+      ],
+      "additionalProperties": false
+    },
+    "peak_vram_mib": {
+      "type": "number",
+      "minimum": 0
+    },
+    "metrics": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "estimate": {
+            "type": "number"
+          },
+          "lower": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "upper": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "estimate",
+          "lower",
+          "upper",
+          "confidence",
+          "unit"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "run_id",
+    "experiment_id",
+    "research_questions",
+    "model_id",
+    "model_revision",
+    "dataset_revision",
+    "corpus_revision",
+    "config_sha256",
+    "code_revision",
+    "environment_revision",
+    "seed",
+    "hardware",
+    "rubric_version",
+    "downstream_revision",
+    "n",
+    "train_seconds",
+    "latency_ms",
+    "peak_vram_mib",
+    "metrics",
+    "created_at"
+  ],
+  "additionalProperties": false
+}

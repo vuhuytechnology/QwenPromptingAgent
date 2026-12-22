@@ -1,0 +1,6 @@
+# Bổ sung cho môi trường Phase 1, Windows x64, CPython 3.11.
+jsonschema==4.26.0
+rfc3339-validator==0.1.4
+pyarrow==22.0.0
+openpyxl==3.1.5
+pytest==9.2.0

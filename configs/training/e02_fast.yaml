@@ -1,0 +1,11 @@
+run_id: E02_fast_20261222T093756+0700
+parent: E02_long_20261222T091429+0700
+# [maximum rows, maximum padded input tokens, gradient checkpointing]
+candidates:
+  - [4, 2560, true]
+  - [8, 4096, true]
+  - [16, 6144, true]
+  - [8, 1024, false]
+head_chunk: 256
+validation_batch: [16, 6144, true]
+max_peak_mib: 6800

@@ -1,0 +1,32 @@
+DP25-C194-09	Hỏi tiêu đề đã chọn cho bài 70 từ về nhật ký gián đoạn. Đề chưa có tiêu đề.
+DP25-C170-01	Giữ hai cặp hỏi đáp, chủ đề USB và người hướng dẫn. Không trả lời hộ.
+DP25-G003-09	Hỏi đúng tiêu đề còn thiếu cho bài Majuro 100 từ.
+DP25-G073-01	Giữ giới hạn 80 từ và đối tượng giáo viên, không giải thích thay.
+DP25-M234-09	Hỏi tựa đề bài 120 từ về đặc trưng trễ.
+DP25-M227-01	Hai cặp hỏi đáp về hồ sơ mô hình cho người mới còn đủ.
+DP25-S193-09	Hỏi tiêu đề chưa nêu cho bài khóa ngoại dài 120 từ.
+DP25-S174-01	Giữ đúng năm cặp hỏi đáp và người mới học thiết kế đáp ứng.
+LP2X-C-02720	Hỏi ngày kiểm kê chưa nêu. Các ngày đầu và cuối là thời hạn ngoại lệ.
+LP2X-C-02665	Giữ hai chiều so sánh với H25 và điều cấm xếp hạng cá nhân. Bối cảnh an toàn thông tin yếu.
+LP2-G-00626	Hỏi thời lượng để tính tốc độ. Số lượt dùng chưa cho biết số giờ.
+LP2-G-00551	Giữ ngưỡng 620 g và lượng cần giảm tối thiểu từng thùng. Không khẳng định có thùng vượt.
+LP2X-M-02824	Hỏi số mẫu dương từng nhóm vì chỉ có mẫu số và khoảng ngày.
+LP2-M-00042	Đề Việt không nói rõ thứ tự AUC, ECE, Brier nhưng nhãn dựa vào thứ tự này từ đề Anh.
+LP1-S-01071	Đúng câu hỏi về hạn SLA theo mức ưu tiên. Tuổi phiếu chưa đủ.
+LP2-S-00684	Giữ số bản cộng thêm cho mỗi mã, ổ gốc và so sánh tổng MiB.
+LP2X-C-01752	Hỏi chuẩn tỷ lệ hoàn trả còn thiếu. Tín hiệu an toàn thông tin yếu.
+LP2X-C-00869	Giữ phép so sánh số bị bác với số chưa nộp và mảng JSON. Cần xem lại miền.
+LP2-G-00834	Hỏi trọng số đã duyệt theo thứ tự mốc, tránh tự gán trọng số bằng nhau.
+LP2-G-00748	Mất yêu cầu nêu mã khi chuyển sang diễn đạt đỉnh giữa. Cần khôi phục trong cả hai nhãn.
+LP2X-M-01840	Hỏi hai đơn giá FP và FN cần để tính chi phí từng lát.
+LP2X-M-01472	Giữ thứ tự tăng, cộng dồn theo ngày cuối phân biệt và kiểu mảng JSON.
+LP2-S-00971	Hỏi điểm sàn trước khi chọn cấu hình nhanh nhất.
+LP1-S-01665	Giữ trần RAM 207 MiB, p95 thấp nhất, mọi trường hợp hòa và bảng Markdown.
+LP2X-C-00637	Hỏi chuẩn bàn giao. Đính chính giới hạn đến H43 chưa cung cấp ngưỡng. Tín hiệu an toàn thông tin yếu.
+LP2X-C-00131	Số chỗ và số buổi là hai đại lượng khác nhau. Giữ mốc V73 và giới hạn 58 khi sửa.
+LP1-G-02509	Hỏi giờ đóng cửa còn thiếu, đính chính phòng A76 không giải quyết thiếu sót này.
+LP2-G-00039	Giữ sửa ô W35 từ 18 thành 23 trước khi lọc tăng nghiêm ngặt, giữ yêu cầu báo rỗng.
+LP2X-M-00672	Hỏi chi phí FP, FN. Mốc cuối H21 đã rõ nên không cần hỏi lại.
+LP2X-M-00068	Giữ giới hạn tới V86, tối đa 5 FN thành TP và giữ nguyên FP, đầu ra phân cách tab.
+LP2-S-00467	Hỏi phần MiB phụ trội mỗi đơn vị. Số 9 là chênh lệch số bản W39.
+LP2-S-00091	Giữ đổi đúng hai ô K95 và W66 trước khi chuyển H31, báo thay đổi theo ổ.

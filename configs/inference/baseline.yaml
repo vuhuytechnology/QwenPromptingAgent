@@ -1,0 +1,11 @@
+status: proposed
+model_config: configs/model/qwen.yaml
+seed: 42
+do_sample: false
+num_beams: 1
+max_input_tokens: 768
+max_new_tokens: 256
+total_token_budget: 1024
+batch_size: 1
+over_budget: flag_and_review
+add_generation_prompt: true

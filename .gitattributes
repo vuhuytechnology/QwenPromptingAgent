@@ -1,0 +1,20 @@
+* text=auto
+*.md text eol=lf
+*.txt text eol=lf
+*.toml text eol=lf
+*.lock text eol=lf
+*.in text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.tsv text eol=lf
+data/metadata/**/distribution.csv text eol=lf
+SHA256SUMS text eol=lf
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.pdf binary
+*.parquet binary
+data/raw/** -text
+knowledge_base/raw/** -text
+models/base/** -text
+models/embeddings/** -text

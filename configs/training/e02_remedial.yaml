@@ -1,0 +1,15 @@
+run_id: E02_v2_20261222T113845+0700
+parent_step: 1484
+seed: 42
+effective_batch: 8
+max_rows: 4
+max_padded_tokens: 2560
+head_chunk: 256
+optimizer: AdamW
+weight_decay: 0.0
+learning_rate: 0.00009
+warmup_steps: 4
+max_grad_norm: 1.0
+epochs: 1
+validation_every: 12
+selection: minimum_validation_token_loss_including_parent

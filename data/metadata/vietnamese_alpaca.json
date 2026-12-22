@@ -1,0 +1,52 @@
+{
+  "name": "Vietnamese Alpaca",
+  "repository_id": "bkai-foundation-models/vi-alpaca",
+  "source_url": "https://huggingface.co/datasets/bkai-foundation-models/vi-alpaca",
+  "revision": "77fd8f9466d6354ea4ce48a7bd722cee1bf6f5c5",
+  "download_date": "2026-12-18",
+  "access": "public",
+  "status": "DOWNLOADED",
+  "license": null,
+  "license_status": "LICENSE_REVIEW_REQUIRED",
+  "restrictions": "Không thấy license trên card, API và danh sách tệp. Cần xác nhận quyền từ chủ nguồn và điều khoản teacher trước khi dùng.",
+  "category": "B → C",
+  "intended_use": "Ứng viên seed tiếng Việt từ instruction và input.",
+  "quality_issues": "Nhãn do GPT tạo có thể lỗi giọng điệu, lặp ý hoặc thiên lệch.",
+  "languages": [
+    "vi"
+  ],
+  "language_evidence": "Theo card hoặc mô tả của nhà phát hành, chưa kiểm kê từng dòng",
+  "format": "Parquet",
+  "data_bytes": 26279260,
+  "configs": {
+    "default": {
+      "splits": {
+        "train": 50006
+      },
+      "columns": [
+        "instruction",
+        "input",
+        "output"
+      ]
+    }
+  },
+  "count_evidence": "Parquet footer và card",
+  "original_splits_only": true,
+  "local_path": "data/raw/vietnamese_alpaca",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 1744,
+      "sha256": "914a39e5115b60803bc0f6ba82c50ae9166d2d514c8d6a3344b1f12b91b8ffdc",
+      "url": "https://huggingface.co/datasets/bkai-foundation-models/vi-alpaca/resolve/77fd8f9466d6354ea4ce48a7bd722cee1bf6f5c5/README.md",
+      "verified_by": "Hub Git blob SHA-1"
+    },
+    {
+      "file": "data/train-00000-of-00001-b0855b79e84114ca.parquet",
+      "bytes": 26279260,
+      "sha256": "329f8bbab53602f7153c4480fbf6bd607f07498546644b33e97e6a37d35f71e8",
+      "url": "https://huggingface.co/datasets/bkai-foundation-models/vi-alpaca/resolve/77fd8f9466d6354ea4ce48a7bd722cee1bf6f5c5/data/train-00000-of-00001-b0855b79e84114ca.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "e01-frame-v2/framed_few",
+  "status": "pilot_only",
+  "use": "development",
+  "official_selection": null,
+  "source": "experiments/E01_prompt_engineering/E01_pilot_frame_20261221T133019939809+0700/selection.json",
+  "selection_sha256": "be26158b44469c1e0085d3fdaf199bcf0c1ccc5bad10c2c4b1491879debd3746",
+  "run": "E01_pilot_frame_20261221T133019939809+0700",
+  "template_sha256": "93ee1fefd0ba27099c548776a0b626140a64cc45c08eafd6da566498adceb998",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "system": "prompts/system/e01_v1.yaml#base",
+  "user_frame": "prompts/system/e01_frame_v2.yaml",
+  "user_frame_applies_to": "all_user_turns",
+  "assistant_turns": "unchanged",
+  "demo_order": [
+    "P2G03",
+    "P2S02"
+  ],
+  "languages": [
+    "vi",
+    "en"
+  ],
+  "train_manifest_sha256": "b6b92c704e15682569408169d485edb9bb09ea8b5ae78b0aff9fb39af08b5ff8",
+  "pilot_sha256": "00cff4934e04f44c9f9a61df12de4c7851f96e6a39c7a563a334f4c7ef104aec",
+  "config_files": {
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "configs/inference/baseline.yaml": "22b0ef04fbc97ae53069a0b7e82652f9b1997fff3f308b7508f69de0439558c2",
+    "configs/model/qwen.yaml": "17e4dd96d3c6a617325fd2e9e67cfd61ad8054880ad3838236555a7685191eac",
+    "configs/experiments/e01.yaml": "c9162d1ccd31fd078c45db90d6d7a57dd02fb20412dcfef41cf86b48baba3d63",
+    "prompts/system/e01_v1.yaml": "049a80b0f3d84e8e4ef8d48caf5ef7be82a9f06aa85bf9e3c041a48acbad62c0",
+    "experiments/E01_prompt_engineering/criteria.json": "a776e44f9f535eeb61097d5ae1fd428b5041bfc2a151b819481ef1f950824a21",
+    "experiments/E01_prompt_engineering/PROTOCOL.md": "71c7c6acae56e2630dedef5f0f9cf0c083e6af40d5bf24193378a37fac25f0f8",
+    "configs/evaluation/rubric.yaml": "1089cbfbf38454baa2a03a84b3290c2cfe86450c909c1a200ffbfab7556e476a",
+    "experiments/E01_prompt_engineering/demo_review.json": "a43e00c7aef601cc19ae88fef29a725e98c1b03e06acd14b9d25eb8e7fd653e3",
+    "prompts/system/e01_frame_v2.yaml": "1f622ccc5cc9c99be336130e623f66f371005da184df93428ebde40baac42e27",
+    "experiments/E01_prompt_engineering/FRAME_PROTOCOL.md": "94c3a0d335796d5a64985b404bf65e1b4eba09d26d5e8e0589f6c1bd3e496797"
+  },
+  "code": {
+    "scripts/inference/e01.py": "a07b547eed6b40b0c3382e8413d6eaced636ad77cd83915dd0fbeaafcce521b9",
+    "scripts/inference/e00.py": "9e38d0e09ce85b301ba0060c7895d2fec51ab95f5c577ce2e0355a71f7cdad17",
+    "src/domainprompt/prompting/e01.py": "83d5597b6d85302404c4c2c9be8f4ec480d9f7595cd21c3565ae7f015d41954a",
+    "scripts/inference/e01_frame.py": "a07477f94cebc517375c8abb6466d0abe5c0a85dc9b6bbddf15f6585588353a7"
+  },
+  "selection_rule": "experiments/E01_prompt_engineering/PROTOCOL.md",
+  "budget": {
+    "input": 768,
+    "output": 256,
+    "total": 1024
+  },
+  "precision": "bfloat16",
+  "seed": 42,
+  "approved_for_training": false
+}

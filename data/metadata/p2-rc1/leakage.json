@@ -1,0 +1,449 @@
+{
+  "comparisons": {
+    "E00": 704,
+    "MBPP": 123288,
+    "PR": 128480,
+    "across": 1728,
+    "within": 2056
+  },
+  "controls": [
+    {
+      "cosine": 0.805569,
+      "group_id": "P2C08"
+    },
+    {
+      "cosine": 0.828116,
+      "group_id": "P2C02"
+    },
+    {
+      "cosine": 0.828465,
+      "group_id": "P2G06"
+    },
+    {
+      "cosine": 0.832463,
+      "group_id": "P2M07"
+    },
+    {
+      "cosine": 0.837408,
+      "group_id": "P2G07"
+    },
+    {
+      "cosine": 0.844527,
+      "group_id": "P2S05"
+    }
+  ],
+  "cross_split_group_ids": 0,
+  "encoder_files": {
+    "config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+    "model.safetensors": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+    "special_tokens_map.json": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+    "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+    "tokenizer_config.json": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+  },
+  "encoder_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "exact_matches": 0,
+  "maximum": {
+    "E00": {
+      "cosine": 0.893779,
+      "jaccard": 0.166667
+    },
+    "MBPP": {
+      "cosine": 0.8973,
+      "jaccard": 0.210145
+    },
+    "PR": {
+      "cosine": 0.879874,
+      "jaccard": 0.252336
+    },
+    "across": {
+      "cosine": 0.901692,
+      "jaccard": 0.193548
+    },
+    "within": {
+      "cosine": 0.903952,
+      "jaccard": 0.171717
+    }
+  },
+  "nearest_across": {
+    "P2C01": {
+      "cosine": 0.874442,
+      "other": "P2S09"
+    },
+    "P2C02": {
+      "cosine": 0.844899,
+      "other": "P2C10"
+    },
+    "P2C03": {
+      "cosine": 0.870429,
+      "other": "P2G09"
+    },
+    "P2C04": {
+      "cosine": 0.862265,
+      "other": "P2M09"
+    },
+    "P2C05": {
+      "cosine": 0.866987,
+      "other": "P2S09"
+    },
+    "P2C06": {
+      "cosine": 0.848288,
+      "other": "P2M09"
+    },
+    "P2C07": {
+      "cosine": 0.865762,
+      "other": "P2M09"
+    },
+    "P2C08": {
+      "cosine": 0.846243,
+      "other": "P2M10"
+    },
+    "P2C09": {
+      "cosine": 0.859434,
+      "other": "P2G01"
+    },
+    "P2C10": {
+      "cosine": 0.857838,
+      "other": "P2S04"
+    },
+    "P2G01": {
+      "cosine": 0.891829,
+      "other": "P2G09"
+    },
+    "P2G02": {
+      "cosine": 0.868134,
+      "other": "P2O04"
+    },
+    "P2G03": {
+      "cosine": 0.841049,
+      "other": "P2S09"
+    },
+    "P2G04": {
+      "cosine": 0.870799,
+      "other": "P2M09"
+    },
+    "P2G05": {
+      "cosine": 0.8728,
+      "other": "P2M09"
+    },
+    "P2G06": {
+      "cosine": 0.870971,
+      "other": "P2G09"
+    },
+    "P2G07": {
+      "cosine": 0.856463,
+      "other": "P2O03"
+    },
+    "P2G08": {
+      "cosine": 0.839502,
+      "other": "P2M10"
+    },
+    "P2G09": {
+      "cosine": 0.891829,
+      "other": "P2G01"
+    },
+    "P2G10": {
+      "cosine": 0.867015,
+      "other": "P2G04"
+    },
+    "P2M01": {
+      "cosine": 0.859118,
+      "other": "P2M10"
+    },
+    "P2M02": {
+      "cosine": 0.879569,
+      "other": "P2M09"
+    },
+    "P2M03": {
+      "cosine": 0.863714,
+      "other": "P2M09"
+    },
+    "P2M04": {
+      "cosine": 0.883706,
+      "other": "P2M09"
+    },
+    "P2M05": {
+      "cosine": 0.859403,
+      "other": "P2S09"
+    },
+    "P2M06": {
+      "cosine": 0.874863,
+      "other": "P2M09"
+    },
+    "P2M07": {
+      "cosine": 0.870735,
+      "other": "P2S09"
+    },
+    "P2M08": {
+      "cosine": 0.901692,
+      "other": "P2M09"
+    },
+    "P2M09": {
+      "cosine": 0.901692,
+      "other": "P2M08"
+    },
+    "P2M10": {
+      "cosine": 0.859118,
+      "other": "P2M01"
+    },
+    "P2O01": {
+      "cosine": 0.86751,
+      "other": "P2S09"
+    },
+    "P2O02": {
+      "cosine": 0.857367,
+      "other": "P2C04"
+    },
+    "P2O03": {
+      "cosine": 0.87335,
+      "other": "P2S09"
+    },
+    "P2O04": {
+      "cosine": 0.868134,
+      "other": "P2G02"
+    },
+    "P2S01": {
+      "cosine": 0.879494,
+      "other": "P2S10"
+    },
+    "P2S02": {
+      "cosine": 0.865563,
+      "other": "P2S10"
+    },
+    "P2S03": {
+      "cosine": 0.869111,
+      "other": "P2M09"
+    },
+    "P2S04": {
+      "cosine": 0.878916,
+      "other": "P2S10"
+    },
+    "P2S05": {
+      "cosine": 0.884812,
+      "other": "P2M09"
+    },
+    "P2S06": {
+      "cosine": 0.868381,
+      "other": "P2S10"
+    },
+    "P2S07": {
+      "cosine": 0.851643,
+      "other": "P2S09"
+    },
+    "P2S08": {
+      "cosine": 0.855651,
+      "other": "P2S10"
+    },
+    "P2S09": {
+      "cosine": 0.877221,
+      "other": "P2G01"
+    },
+    "P2S10": {
+      "cosine": 0.879494,
+      "other": "P2S01"
+    }
+  },
+  "other_controls": [
+    {
+      "cosine": 0.854098,
+      "left": "P2C04",
+      "right": "P2S04"
+    },
+    {
+      "cosine": 0.853919,
+      "left": "P2S03",
+      "right": "P2M03"
+    },
+    {
+      "cosine": 0.852941,
+      "left": "P2C05",
+      "right": "P2S01"
+    },
+    {
+      "cosine": 0.843947,
+      "left": "P2M01",
+      "right": "P2M08"
+    },
+    {
+      "cosine": 0.837763,
+      "left": "P2M03",
+      "right": "P2M08"
+    },
+    {
+      "cosine": 0.837363,
+      "left": "P2S03",
+      "right": "P2M08"
+    }
+  ],
+  "reference_counts": {
+    "E00": 8,
+    "mbpp": {
+      "full": 974,
+      "sanitized": 427
+    },
+    "mbpp_task_ids": 974,
+    "prompt_refinement": {
+      "audit_only": 1460,
+      "potential_marketing": 30,
+      "potential_pii_or_url": 71
+    }
+  },
+  "review": [
+    {
+      "bucket": "within",
+      "cosine": 0.903952,
+      "jaccard": 0.087379,
+      "left": "P2C04",
+      "reviewer": null,
+      "right": "P2S04"
+    },
+    {
+      "bucket": "across",
+      "cosine": 0.901692,
+      "jaccard": 0.039683,
+      "left": "P2M08",
+      "reviewer": null,
+      "right": "P2M09"
+    },
+    {
+      "bucket": "within",
+      "cosine": 0.900316,
+      "jaccard": 0.168,
+      "left": "P2M01",
+      "reviewer": null,
+      "right": "P2M08"
+    },
+    {
+      "bucket": "MBPP",
+      "cosine": 0.8973,
+      "jaccard": 0.083333,
+      "left": "P2S09",
+      "reviewer": null,
+      "right": "MBPP-330"
+    },
+    {
+      "bucket": "MBPP",
+      "cosine": 0.895467,
+      "jaccard": 0.125,
+      "left": "P2S07",
+      "reviewer": null,
+      "right": "MBPP-600"
+    },
+    {
+      "bucket": "MBPP",
+      "cosine": 0.89502,
+      "jaccard": 0.054054,
+      "left": "P2S09",
+      "reviewer": null,
+      "right": "MBPP-7"
+    },
+    {
+      "bucket": "E00",
+      "cosine": 0.893779,
+      "jaccard": 0.166667,
+      "left": "P2G01",
+      "reviewer": null,
+      "right": "E00-V1"
+    },
+    {
+      "bucket": "across",
+      "cosine": 0.891829,
+      "jaccard": 0.073171,
+      "left": "P2G01",
+      "reviewer": null,
+      "right": "P2G09"
+    },
+    {
+      "bucket": "MBPP",
+      "cosine": 0.889712,
+      "jaccard": 0.112069,
+      "left": "P2S07",
+      "reviewer": null,
+      "right": "MBPP-855"
+    },
+    {
+      "bucket": "within",
+      "cosine": 0.889141,
+      "jaccard": 0.101124,
+      "left": "P2O02",
+      "reviewer": null,
+      "right": "P2O04"
+    },
+    {
+      "bucket": "within",
+      "cosine": 0.888118,
+      "jaccard": 0.087912,
+      "left": "P2G02",
+      "reviewer": null,
+      "right": "P2S04"
+    },
+    {
+      "bucket": "MBPP",
+      "cosine": 0.888088,
+      "jaccard": 0.108696,
+      "left": "P2S07",
+      "reviewer": null,
+      "right": "MBPP-790"
+    },
+    {
+      "bucket": "MBPP",
+      "cosine": 0.887791,
+      "jaccard": 0.080247,
+      "left": "P2S07",
+      "reviewer": null,
+      "right": "MBPP-711"
+    },
+    {
+      "bucket": "within",
+      "cosine": 0.885915,
+      "jaccard": 0.053763,
+      "left": "P2G04",
+      "reviewer": null,
+      "right": "P2M04"
+    },
+    {
+      "bucket": "MBPP",
+      "cosine": 0.885345,
+      "jaccard": 0.1,
+      "left": "P2S07",
+      "reviewer": null,
+      "right": "MBPP-387"
+    },
+    {
+      "bucket": "E00",
+      "cosine": 0.885303,
+      "jaccard": 0.065476,
+      "left": "P2M08",
+      "reviewer": null,
+      "right": "E00-V4"
+    },
+    {
+      "bucket": "within",
+      "cosine": 0.885219,
+      "jaccard": 0.072165,
+      "left": "P2M02",
+      "reviewer": null,
+      "right": "P2M06"
+    },
+    {
+      "bucket": "MBPP",
+      "cosine": 0.885048,
+      "jaccard": 0.099237,
+      "left": "P2S07",
+      "reviewer": null,
+      "right": "MBPP-804"
+    }
+  ],
+  "screen": {
+    "controls": 6,
+    "cosine": 0.9,
+    "cpu_threads": 4,
+    "lexical_jaccard": 0.4,
+    "margin": 0.015,
+    "seed": 42
+  },
+  "train_pairs_above_threshold": 7,
+  "training_pairs": 32,
+  "truncated": {
+    "PR": 49
+  }
+}

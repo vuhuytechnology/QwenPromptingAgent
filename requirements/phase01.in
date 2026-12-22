@@ -1,0 +1,9 @@
+# Phần của base cần thiết cho E00, Windows x64 và Python 3.11.
+# Cài wheel CUDA 12.8 từ PyTorch trước, xem docs/17_setup_guide.md.
+torch==2.8.0+cu128
+transformers==4.57.6
+huggingface-hub>=0.34,<1
+safetensors>=0.5.3,<0.8
+numpy>=1.26.4,<2.3
+PyYAML>=6.0.2,<7
+psutil>=6,<8

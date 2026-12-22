@@ -1,0 +1,54 @@
+{
+  "name": "Python Code Instructions",
+  "repository_id": "iamtarun/python_code_instructions_18k_alpaca",
+  "source_url": "https://huggingface.co/datasets/iamtarun/python_code_instructions_18k_alpaca",
+  "revision": "7cae181e29701a8663a07a3ea43c8e105b663ba1",
+  "download_date": "2026-12-18",
+  "access": "public",
+  "status": "DOWNLOADED",
+  "license": null,
+  "license_status": "LICENSE_REVIEW_REQUIRED",
+  "restrictions": "Không thấy license. Rà quyền iamtarun và sahil2801/code_instructions_120k, không suy diễn quyền từ tên Alpaca.",
+  "category": "B → C",
+  "intended_use": "Tìm yêu cầu kỹ thuật phần mềm khi được phép.",
+  "quality_issues": "Cột prompt có thể chứa đáp án. Kiểm nhiễm MBPP và nguồn mã kế thừa.",
+  "languages": [
+    "en",
+    "Python"
+  ],
+  "language_evidence": "Mô tả Python và tiếng Anh của card, chưa kiểm kê từng dòng",
+  "format": "Parquet",
+  "data_bytes": 11357076,
+  "configs": {
+    "default": {
+      "splits": {
+        "train": 18612
+      },
+      "columns": [
+        "instruction",
+        "input",
+        "output",
+        "prompt"
+      ]
+    }
+  },
+  "count_evidence": "Parquet footer và card",
+  "original_splits_only": true,
+  "local_path": "data/raw/python_instructions",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 905,
+      "sha256": "67b0c539cf751e23fb918f750e4fd6cc0de198ed925e3c399c954fa059de90d3",
+      "url": "https://huggingface.co/datasets/iamtarun/python_code_instructions_18k_alpaca/resolve/7cae181e29701a8663a07a3ea43c8e105b663ba1/README.md",
+      "verified_by": "Hub Git blob SHA-1"
+    },
+    {
+      "file": "data/train-00000-of-00001-8b6e212f3e1ece96.parquet",
+      "bytes": 11357076,
+      "sha256": "bbc6fa528fcc17a845e863da8652bc02c2523373cd8cc0b9af1ffb374e9ae378",
+      "url": "https://huggingface.co/datasets/iamtarun/python_code_instructions_18k_alpaca/resolve/7cae181e29701a8663a07a3ea43c8e105b663ba1/data/train-00000-of-00001-8b6e212f3e1ece96.parquet",
+      "verified_by": "Hub LFS SHA-256"
+    }
+  ]
+}

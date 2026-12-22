@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tài liệu truy xuất",
+  "description": "Một bản gốc ở một revision. Ghi điều kiện sử dụng trước khi đưa vào index.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z]{2,3}(-[a-zA-Z0-9]{2,8})*$"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_revision": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "attribution": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "local_path": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "format": {
+      "enum": [
+        "md",
+        "mdx",
+        "rst",
+        "txt",
+        "html",
+        "pdf"
+      ]
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "retrieval_approved": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "domain",
+    "language",
+    "source",
+    "source_revision",
+    "license",
+    "attribution",
+    "local_path",
+    "format",
+    "sha256",
+    "retrieved_at",
+    "retrieval_approved"
+  ],
+  "additionalProperties": false
+}

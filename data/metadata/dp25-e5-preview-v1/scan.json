@@ -1,0 +1,88 @@
+{
+  "adapter": null,
+  "approved_for_evaluation": false,
+  "approved_for_training": false,
+  "assignment_sha256": "7638695860e59a1b5cf438866e26a74758a4d19b4c547d30625e33ce964af59d",
+  "counts": {
+    "across_sources": 0,
+    "between_owners": 20480,
+    "e5": 39605,
+    "lexical": 7410,
+    "same_family": 2,
+    "same_template": 40715
+  },
+  "cuda": "12.8",
+  "development_rows": 24,
+  "development_sha256": {
+    "development.json": "e681c07e352b37c728c70cbba229d568786bd0fe61929c3ae1f7bcb434ba122a",
+    "pilot_validation.json": "00cff4934e04f44c9f9a61df12de4c7851f96e6a39c7a563a334f4c7ef104aec"
+  },
+  "driver": "621.47",
+  "edges": 40717,
+  "encoder": {
+    "batch": 128,
+    "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "dtype": "float32",
+    "id": "multilingual-e5-small",
+    "max_tokens": 355,
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "seed": 42,
+    "sha256": {
+      "config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+      "model.safetensors": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+      "special_tokens_map.json": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+      "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "tokenizer_config.json": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+    }
+  },
+  "files": {
+    "edges.jsonl": "9d4ffd30a8c68229c7ffc3f51f1dfd80708b0e91c372e4faa9b7f51c56a607e5",
+    "scores.jsonl": "66ced665d3d8f1eb8e69b054389f9b1b88a85268a67935f254288d020f20b2ef"
+  },
+  "finished": "2026-12-21T14:28:09.262415+07:00",
+  "groups_scored": 10095,
+  "id": "dp25-e5-v1",
+  "index": null,
+  "input_groups": 10100,
+  "inputs": {
+    "requirements/phase01-win-py311.lock": "f7694bdc042ea289c392e6be7774dac9059f26080505989b7186ea4cbd003b5a",
+    "requirements/phase02-win-py311.lock": "a58e4effdd774fff239fe2f0ba46b6f1b91631253dc2a1cf096e6e08ee2af502",
+    "scripts/data/assign_e5.py": "a7dce8c06efdb4335d6498eca18f9349c86e95ba454914d7aebe003e0ab4ff85",
+    "scripts/data/check_partner.py": "5330ab871e9bcb236232577d52bcc6eb29f1d7f3c415655c4b4f9994b38c18a0",
+    "scripts/data/screen_e5.py": "73d4d283f8881e3e319a7a829b14939d93d99ee352a718e4b46d5e61b231586b",
+    "src/domainprompt/data/e5_review.py": "477144da7010a51fe5cf29e656384b59ff9ed06586085c97e86ede1407fa07dc",
+    "src/domainprompt/data/expansion.py": "ce05e1dbccd91e6b38965b35a3af55d0a209ee4078a618d875cdc1fba7a38c9e",
+    "src/domainprompt/data/expansion_audit.py": "596b3d5948f106d60b30943167660b10b688429ba857b5ea1c278a5d38ab567f",
+    "src/domainprompt/data/leakage.py": "d63b46e58abf033a05146fe11cfdeb8733cb787d110950e1471c0cd93d0e60c8",
+    "src/domainprompt/data/phase2.py": "16a14a6e5eab1134a7aaaed922f9954a59904aa3e87f42887e9b0a08e90c17e2"
+  },
+  "normalized_duplicates": 0,
+  "os": "Windows-10-10.0.26200-SP0",
+  "parent_manifest": "1401a50bfac3432dccbcda19a17fa5c95b38db363da6f4975b9427dd4ded0e7a",
+  "parent_revision": "dp25-v1",
+  "pilot_flags": 1287,
+  "python": "3.11.15",
+  "qwen_partner_in_budget": {
+    "chat_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "max_input": 317,
+    "max_target_with_end": 242,
+    "max_total": 559,
+    "model": "Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "rows": 179,
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+  },
+  "rq": "RQ2 preparation",
+  "seconds": 39.444229,
+  "started": "2026-12-21T14:27:29.818186+07:00",
+  "task": "DP-011",
+  "thresholds": {
+    "e5": 0.97,
+    "lexical": 0.85,
+    "pilot": 0.885,
+    "pilot_lexical": 0.4
+  },
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.6",
+  "withheld": 5
+}

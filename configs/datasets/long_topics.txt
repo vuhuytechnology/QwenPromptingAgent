@@ -1,0 +1,156 @@
+[schedule|G|ca,bắt đầu,kết thúc,phòng|slot,start,end,room]
+lịch học đàn ở nhà văn hóa|music lessons at the community center
+lịch tập của câu lạc bộ kịch|drama club rehearsals
+các buổi hướng dẫn tra cứu ở thư viện|library search tutorials
+lịch thu âm truyện đọc|audiobook recording sessions
+lịch dạy cờ vua thiếu nhi|children's chess lessons
+các buổi sinh hoạt nhóm đọc sách|reading group meetings
+lịch tập huấn tình nguyện viên|volunteer training sessions
+lịch phỏng vấn ban điều hành câu lạc bộ|club committee interviews
+các buổi chấm đồ án tại trường|school project assessments
+lịch họp các tổ dân cư|neighborhood committee meetings
+lịch mượn phòng làm gốm|pottery room bookings
+buổi tổng duyệt thuyết trình|presentation rehearsals
+[stock|G|hạng mục,cần,có,đã giữ cho việc khác|item,required,on hand,reserved elsewhere]
+đồ dùng cho trại hè|summer camp supplies
+vật tư cho buổi dọn công viên|supplies for a park cleanup
+dụng cụ lớp làm bánh|baking class equipment
+thiết bị cho buổi chiếu phim ngoài trời|outdoor screening equipment
+dụng cụ cho câu lạc bộ vẽ|art club materials
+vật dụng cho khu sinh hoạt chung|common room supplies
+đồ dùng cho hội thi thủ công|craft competition materials
+thiết bị hỗ trợ hội thảo|workshop equipment
+kiện đồ phục vụ chuyến đi thực địa|field trip supplies
+bộ đồ nghề cho lớp sửa xe đạp|bike repair class equipment
+vật tư trang trí sân khấu|stage decoration supplies
+đồ dùng cho ngày hội thể thao|sports day supplies
+[moves|G|phiên,phòng cũ,phòng mới,giờ bắt đầu|session,old room,new room,start time]
+ngày hội khoa học ở trường|the school science fair
+hội diễn âm nhạc địa phương|the local music festival
+hội thảo viết truyện ngắn|a short story workshop
+lớp ngoại ngữ cuối tuần|weekend language classes
+ngày chia sẻ kinh nghiệm học bổng|a scholarship advice day
+buổi tập huấn sơ đồ tư duy|mind mapping training
+hội nghị câu lạc bộ sinh viên|the student club conference
+ngày trải nghiệm nghề nghiệp|a career exploration day
+diễn đàn về không gian xanh|the green spaces forum
+cuộc thi hùng biện|the public speaking contest
+lớp học nấu ăn cộng đồng|community cooking classes
+buổi trao đổi sách|the book exchange
+[loans|G|mã mượn,nhóm mượn,số ngày đã mượn,hạn tính bằng ngày|loan ID,borrower group,days elapsed,loan period in days]
+sách thiếu nhi ở thư viện phường|children's books at the local library
+nhạc cụ của trường|school musical instruments
+bàn ghế tại nhà sinh hoạt|community hall furniture
+lều trại của câu lạc bộ|club tents
+máy chiếu dùng chung|shared projectors
+đạo cụ sân khấu|stage props
+máy ảnh của nhóm nhiếp ảnh|photography group cameras
+bộ dụng cụ trồng cây|gardening kits
+đồng phục đội tình nguyện|volunteer uniforms
+thiết bị phiên dịch|interpreting equipment
+bộ trò chơi bàn|board games
+thiết bị ghi âm|recording devices
+[travel|G|tuyến,thời gian (phút),số lần đổi xe,giá vé (nghìn đồng)|route,duration (min),transfers,fare (thousand VND)]
+chuyến đi bảo tàng lịch sử|a trip to the history museum
+lộ trình tới lớp nhạc|the journey to music class
+chuyến đi vườn thực vật|the trip to the botanical garden
+đường đến buổi gặp mặt cựu sinh viên|the journey to an alumni reunion
+chuyến đi thư viện tỉnh|the trip to the provincial library
+hành trình đến ngày hội việc làm|the journey to a job fair
+chuyến tham quan làng gốm|a pottery village visit
+chuyến đi tham quan đài thiên văn|the trip to the observatory
+lộ trình đến khu cắm trại|the journey to the campsite
+đường tới trung tâm lưu trữ|the journey to the archives
+chuyến đi xem triển lãm ảnh|a photography exhibition visit
+chuyến đi xem đua thuyền|a trip to the regatta
+[survey|G|lớp,số phiếu phát,số phiếu thu,số phiếu thu bị lỗi|class,distributed,returned,invalid returns]
+khảo sát giờ mở cửa thư viện|a survey of library opening hours
+phiếu góp ý thực đơn bán trú|feedback on the school lunch menu
+lấy ý kiến về hoạt động ngoại khóa|an extracurricular activity poll
+khảo sát nhu cầu xe đưa đón|a school transport survey
+phiếu đăng ký câu lạc bộ sách|book club registration forms
+đánh giá buổi tham quan|field trip feedback forms
+lấy ý kiến về lịch ôn thi|a revision schedule poll
+khảo sát nhu cầu học nhóm|a study group survey
+bình chọn chủ đề hội trại|a camp theme ballot
+phiếu đánh giá lớp kỹ năng|skills class evaluations
+phiếu góp ý về khu tự học|study area feedback forms
+khảo sát phương tiện đến trường|a school commute survey
+[queue|S|hàng đợi,tác vụ mới,tác vụ xong,tồn đầu kỳ|queue,new jobs,completed jobs,initial backlog]
+hệ thống tạo ảnh thu nhỏ|the thumbnail generator
+dịch vụ gửi thông báo học vụ|the course notification service
+tác vụ đồng bộ lịch|calendar synchronization
+tiến trình nhập tệp CSV|the CSV importer
+luồng chuyển đổi âm thanh|the audio conversion pipeline
+dịch vụ tạo tệp PDF|the PDF generation service
+tác vụ tạo phụ đề|subtitle generation
+bộ xử lý báo cáo tuần|the weekly report processor
+dịch vụ kết xuất bản đồ|the map renderer
+tiến trình cập nhật danh mục sách|the library catalog updater
+hệ thống tạo bản xem trước|the preview generator
+luồng xuất hóa đơn|the invoice export pipeline
+[perf|S|bản dựng,p95 (ms),RAM (MiB),yêu cầu mỗi giây|build,p95 (ms),RAM (MiB),requests per second]
+API tra cứu học phần|the course lookup API
+dịch vụ tìm kiếm địa điểm|the place search service
+bộ kết xuất trang đọc sách|the reading page renderer
+API lưu bản nháp|the draft saving API
+dịch vụ tách văn bản|the text segmentation service
+bộ tạo báo cáo tồn kho|the inventory report generator
+dịch vụ tính lịch tàu|the train timetable service
+API kiểm tra định dạng tệp|the file format validation API
+bộ tổng hợp sự kiện|the event aggregator
+dịch vụ tra cứu từ điển|the dictionary lookup service
+API chọn chỗ ngồi|the seat selection API
+dịch vụ xem lịch phòng|the room availability service
+[tests|S|bộ test,đạt,trượt,bỏ qua|suite,passed,failed,skipped]
+ứng dụng ghi chú ngoại tuyến|the offline notes app
+công cụ đọc văn bản trên di động|the mobile text reader
+trình soạn thảo Markdown|the Markdown editor
+thư viện tính toán múi giờ|the time zone library
+dịch vụ phân trang kết quả|the pagination service
+ứng dụng học từ vựng|the vocabulary app
+thư viện vẽ biểu đồ|the charting library
+trình chuyển đổi bảng tính|the spreadsheet converter
+công cụ đóng gói giao diện|the frontend bundler
+trình đồng bộ dữ liệu cục bộ|the local data synchronizer
+hệ thống xếp lịch trực|the shift scheduler
+công cụ so sánh tài liệu|the document comparison tool
+[schema|S|trường,kiểu cũ,kiểu mới,bắt buộc trong bản mới|field,old type,new type,required in new version]
+phản hồi JSON của dịch vụ đặt phòng|the room booking JSON response
+hợp đồng dữ liệu cho lịch học|the course schedule data contract
+payload lưu tùy chọn hiển thị|the display preferences payload
+phản hồi API lấy thông tin sách|the book details API response
+bản ghi sự kiện đổi trạng thái|the status change event record
+định dạng tệp xuất danh mục|the catalog export format
+sự kiện cập nhật bài viết|the article update event
+payload lọc danh sách tác vụ|the task filter payload
+phản hồi dịch vụ thông báo|the notification service response
+hợp đồng đồng bộ ghi chú|the note synchronization contract
+dữ liệu xuất từ trình dựng báo cáo|the report builder export
+bản mô tả tệp đính kèm|the attachment descriptor
+[trace|S|bước,bắt đầu (ms),kết thúc (ms),luồng|step,start (ms),end (ms),thread]
+lần khởi động nguội của ứng dụng lịch|a calendar app cold start
+quá trình nạp trang kết quả|the results page load
+lần build gói tài liệu|the documentation package build
+luồng xử lý đơn đặt chỗ|the reservation pipeline
+tiến trình dựng hình xem trước|the preview rendering process
+lần xuất dữ liệu ra bảng tính|the spreadsheet export
+tác vụ nén dữ liệu ngoại tuyến|the offline compression job
+quá trình khởi tạo bộ đệm|cache initialization
+lần xuất bản tin nội bộ|the bulletin publishing job
+lần biên dịch tài nguyên giao diện|the UI asset compilation run
+phiên chuyển đổi định dạng video|the video transcoding session
+tác vụ kiểm tra liên kết tài liệu|the documentation link checker
+[issues|S|phiếu,ưu tiên,tuổi (ngày),trạng thái|ticket,priority,age (days),status]
+lỗi hiển thị trên màn hình nhỏ|small-screen layout issues
+phản hồi về chế độ tối|dark mode feedback
+lỗi nhập ngày tháng|date input defects
+vấn đề điều hướng bàn phím|keyboard navigation issues
+lỗi định dạng khi in|print formatting defects
+sự cố đồng bộ trên thiết bị cũ|sync issues on older devices
+lỗi bảng điều khiển thống kê|analytics dashboard defects
+lỗi phân trang trong ứng dụng|in-app pagination issues
+vấn đề tích hợp trình đọc màn hình|screen reader integration issues
+lỗi chuyển đổi đơn vị đo|unit conversion bugs
+lỗi sắp xếp danh sách|list sorting bugs
+vấn đề trong quy trình nhập dữ liệu|data import issues

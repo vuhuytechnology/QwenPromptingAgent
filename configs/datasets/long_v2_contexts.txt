@@ -1,0 +1,210 @@
+[flow|G|việc,phút,cần xong trước (- là không),đội|job,minutes,requires (- means none),team]
+dựng sân khấu rối bóng|setting up a shadow theater
+lắp sa bàn đường tàu|building a model railway
+đóng tập san của lớp|binding the class journal
+chuẩn bị triển lãm ảnh|mounting a photo exhibit
+lắp trạm quan sát chim|assembling a birding station
+lên sóng chương trình phát thanh|going live on community radio
+đón đoàn giao lưu văn hóa|receiving a cultural exchange group
+bố trí sàn thi đấu cờ|preparing a chess hall
+dựng gian trải nghiệm làm giấy|setting up a papermaking booth
+ráp sân chơi bằng bìa|building a cardboard playground
+đóng gói sách gửi vùng xa|packing books for remote libraries
+tổ chức buổi đọc thơ|staging a poetry reading
+bày đường đua xe mô hình|laying out a model car track
+khai mạc trại sáng tác|opening an artists' retreat
+sắp xếp không gian học chung|organizing a shared study room
+chuyển kho nhạc cụ|relocating an instrument store
+dựng hoạt cảnh lịch sử|staging a historical reenactment
+lắp triển lãm kính vạn hoa|setting up a kaleidoscope exhibit
+mở cửa xưởng sửa đồ cộng đồng|opening a community repair workshop
+chuẩn bị ngày hội trao đổi hạt giống|preparing a seed swap
+[flow|S|bước,giây,phụ thuộc (- là không),worker|step,seconds,requires (- means none),worker]
+đóng gói ứng dụng desktop|desktop app packaging
+quy trình tạo bộ font|font bundle pipeline
+xuất phim hoạt hình ngắn|animated short export
+kiểm tra bản vá giao diện|UI patch validation
+lập báo cáo tồn kho ngoại tuyến|offline inventory reporting
+biên dịch dự án đa nền tảng|cross-platform compilation
+đồng bộ lịch nhiều múi giờ|multi-zone calendar sync
+trích xuất phụ đề|subtitle extraction
+tạo ảnh xem trước bản đồ|map preview rendering
+xuất tài liệu API|API documentation export
+đổi cấu trúc thư mục dự án|project directory migration
+kiểm tra dữ liệu nhập từ bảng tính|spreadsheet import validation
+kết xuất báo cáo PDF|PDF report generation
+kiểm tra gói bản địa hóa|locale bundle checks
+tạo mục lục sách điện tử|ebook contents generation
+lắp ghép ảnh toàn cảnh|panorama stitching
+chuyển dữ liệu nhật ký sang định dạng mới|log format migration
+xây lại kho tài liệu trợ giúp|help center rebuild
+đóng gói tài nguyên âm thanh|audio asset bundling
+kiểm thử nâng phiên bản thư viện|library upgrade testing
+[pack|G|mẫu,số chiếc,khối lượng mỗi chiếc (g),thùng|design,count,mass each (g),box]
+bộ khuôn in thiệp|postcard printing blocks
+mô hình gốm|ceramic miniatures
+nhạc cụ gõ|percussion instruments
+sách ảnh địa phương|local photo books
+túi hạt giống|seed packets
+đèn lồng giấy|paper lanterns
+dụng cụ khắc dấu|stamp carving tools
+gạch ghép chữ|letter tiles
+tập tranh tô màu|coloring books
+phụ kiện cho sân khấu|stage accessories
+mô hình thiên văn|astronomy models
+bộ ghép hình gỗ|wooden puzzles
+trống tay cho lớp nhạc|classroom hand drums
+tranh cuộn|scroll paintings
+hộp bút màu|crayon kits
+đồ dùng cho lớp dệt|weaving class supplies
+mẫu đá trưng bày|display rocks
+quân cờ thủ công|handmade chess pieces
+bình mực thư pháp|calligraphy ink bottles
+khung thêu|embroidery hoops
+[pack|S|gói,bản sao,MiB mỗi bản,ổ|package,copies,MiB each,drive]
+gói ngôn ngữ ngoại tuyến|offline language bundles
+bản đồ đường đi bộ|walking map tiles
+tài nguyên giao diện tối|dark theme assets
+bản dựng ứng dụng lịch|calendar application builds
+kho ảnh sản phẩm giả lập|mock catalog images
+tệp ghi âm hướng dẫn|spoken tutorial files
+bản sao tài liệu dự án|project document replicas
+bộ dữ liệu kiểm thử giao diện|UI fixture bundles
+thư viện ảnh vector|vector image libraries
+gói ký hiệu toán|math glyph packages
+video quay màn hình mẫu|sample screen recordings
+từ điển phát âm|pronunciation dictionaries
+mẫu dự án đồ họa|graphics project templates
+tệp thiết kế mạch|circuit design files
+bản xuất lịch sử chỉnh sửa|edit history exports
+bộ cài trình soạn thảo|editor installers
+mẫu dựng hình|rendering samples
+nhật ký hiệu năng ứng dụng|application performance logs
+bản xem trước tài liệu|document previews
+dữ liệu luyện gõ phím|typing practice data
+[choice|G|phương án,điểm,phút chuẩn bị,nhóm|option,score,setup minutes,group]
+trò chơi cho ngày hội đọc|reading day games
+chủ đề sinh hoạt lớp|class meeting themes
+trạm thực hành ánh sáng|light experiment stations
+góc đọc yên tĩnh|quiet reading corners
+tiết mục hòa tấu|ensemble pieces
+điểm dừng cho chuyến ký họa|sketch walk stops
+sơ đồ chỗ ngồi|seating plans
+hoạt động tìm hiểu nghề|career exploration activities
+ý tưởng trang trí hành lang|hallway decorations
+mẫu thiệp mời họp mặt|reunion invitation designs
+khu trưng bày tranh nổi|tactile art exhibits
+chương trình giao lưu sách|book exchange programs
+nội dung câu lạc bộ tranh biện|debate club topics
+khu trò chơi dân gian|traditional game zones
+phương án thu âm truyện|story recording plans
+bài tập kể chuyện|storytelling activities
+hoạt động ngoài trời|outdoor activities
+kịch bản giới thiệu bảo tàng|museum introduction scripts
+góc khám phá địa chất|geology discovery corners
+mẫu diều thủ công|handmade kite designs
+[choice|S|cấu hình,điểm,thời gian (ms),họ|configuration,score,duration (ms),family]
+thuật toán đặt nhãn bản đồ|map label placement
+bộ lọc nhiễu âm|audio noise filters
+làm mượt cuộn trang|scroll smoothing
+giảm kích thước ảnh xem trước|preview downsampling
+chiến lược chia trang PDF|PDF pagination strategies
+định dạng lưu sổ tay|notebook storage formats
+chiến lược vẽ biểu đồ|chart rendering strategies
+cấu hình lấy mẫu màu|color sampling settings
+bố trí tự động sơ đồ|automatic diagram layout
+đồng bộ hóa phụ đề|subtitle synchronization
+thuật toán nội suy nét vẽ|brush stroke interpolation
+phân tích cú pháp tài liệu|document parsing
+thu nhỏ ảnh chân dung|portrait resizing
+cơ chế nén âm thanh|audio compression methods
+bộ gợi ý sửa chính tả|spelling suggestions
+định dạng xuất mô hình hình học|geometry export formats
+hỗ trợ đọc văn bản|text reading assistance
+kết xuất công thức|formula rendering
+khử răng cưa phông chữ|font antialiasing
+cấu hình bộ đệm xem phim|video buffering configurations
+[balance|G|quầy,phiếu đầu buổi,phát thêm,đã dùng|booth,opening tickets,added,redeemed]
+vé đổi cây giống|sapling vouchers
+phiếu mượn trò chơi|board game loan tickets
+vé xem trình diễn nhạc cụ|instrument demonstration tickets
+phiếu nhận học liệu|study material vouchers
+vé thăm vườn kính|greenhouse passes
+thẻ vào phòng tập|practice room passes
+phiếu dự lớp gấp sách|book folding class tickets
+vé đi tàu mô hình|model railway tickets
+phiếu in ảnh lấy ngay|instant photo vouchers
+vé vào khu đọc truyện|story corner passes
+phiếu đổi dụng cụ cắm trại|camp equipment vouchers
+vé tham quan nhà cổ|historic house tickets
+phiếu dùng phòng thu|studio session passes
+vé học làm nến|candle workshop tickets
+phiếu mượn máy ảnh|camera loan tickets
+thẻ trải nghiệm in lụa|screen printing passes
+vé vào xưởng điêu khắc|sculpture studio tickets
+phiếu đổi sách giáo khoa|textbook vouchers
+vé đi bộ tìm hiểu di sản|heritage walk passes
+vé dự buổi tập mở|open rehearsal passes
+[balance|S|phân vùng,khối trống ban đầu,khối giải phóng,khối cấp phát|partition,initial free blocks,freed,allocated]
+bộ nhớ tạm của trình vẽ|drawing app scratch space
+phân vùng dựng video|video rendering partitions
+bộ đệm phát âm thanh|audio playback cache
+kho tệp thiết kế|design file storage
+bộ nhớ lưu trang đã đọc|offline reading cache
+phân vùng dành cho máy ảo|virtual machine partitions
+bộ nhớ ảnh thu nhỏ|thumbnail storage
+ổ tạm của công cụ biên dịch|compiler scratch drives
+nhật ký chỉnh sửa nhiều lớp|layer edit history
+bộ nhớ lưu đoạn hội thoại mẫu|sample dialogue store
+kho kết quả truy vấn|query result storage
+tệp dự án kiến trúc|architecture project files
+kho ảnh quét tài liệu|scanned document storage
+lịch sử phiên làm việc|session history storage
+bộ nhớ kế hoạch hành trình|itinerary cache
+phân vùng ghi dữ liệu cảm biến|sensor data partitions
+kho dữ liệu trò chơi chữ|word game storage
+bộ đệm truyện tranh|comic reader cache
+kho bản xem trước video|video preview storage
+phân vùng đóng gói nội dung|content packaging partitions
+[series|G|điểm,tuần đầu,tuần giữa,tuần cuối|site,first week,middle week,last week]
+lượt đến thư viện lưu động|mobile library visits
+số giờ tình nguyện|volunteer hours
+số món đồ được sửa|items repaired
+lượt tham gia nhóm đi bộ|walking group attendance
+số lượt đọc sách nói|audiobook plays
+chậu cây được trồng|pots planted
+trang sách đã số hóa|pages digitized
+số câu chuyện đã thu âm|stories recorded
+lượt khách xem tranh|art gallery visits
+lượt mượn nhạc cụ|instrument loans
+số bài dự thi thơ|poetry entries
+giờ dùng phòng tự học|study room hours
+lượt đạp xe tập thể|group cycling trips
+số bộ học cụ hoàn thiện|learning kits completed
+lượt đăng ký lớp ngoại ngữ|language course registrations
+số buổi trao đổi sách|book exchange sessions
+số bản nhạc được chép|sheet music copies
+lượt dùng kính thiên văn|telescope uses
+lượt ghé phòng truyền thống|heritage room visits
+đồ dùng được tái sử dụng|items reused
+[series|S|mô-đun,lỗi bản đầu,lỗi bản giữa,lỗi bản cuối|module,first release errors,middle release errors,last release errors]
+trình chỉnh sửa bảng tính|spreadsheet editor
+giao diện đọc mã vạch|barcode reader UI
+khôi phục phiên làm việc|session restoration
+ứng dụng quản lý thư viện|library management app
+dịch vụ tra cứu địa điểm|place lookup service
+tiện ích kiểm tra chính tả|spellcheck extension
+tính năng đổi đơn vị|unit conversion module
+trình đọc tài liệu dài|long document reader
+tiện ích xuất sơ đồ|diagram export tool
+trình giả lập thiết bị|device emulator
+công cụ vẽ đồ thị hàm số|function plotting tool
+phần mềm mô phỏng đàn phím|keyboard simulator
+ứng dụng đọc phụ đề|subtitle reader
+hệ thống lưu ghi chú|note storage service
+giao diện nhập lịch học|class schedule input
+đồng bộ tệp đa thiết bị|cross-device file sync
+bộ chuyển đổi định dạng sách|ebook converter
+chế độ trình chiếu|presentation mode
+công cụ xem khác biệt tệp|file comparison tool
+thanh công cụ trợ năng|accessibility toolbar

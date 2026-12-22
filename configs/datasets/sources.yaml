@@ -1,0 +1,31 @@
+status: inventory_only
+immutable: true
+allow_remote_code: false
+sources:
+  - id: Kamran-56/prompt-refinement-dataset
+    revision: eee6f97d95befce812ff0ef646981f8340c6f891
+    path: data/raw/prompt_refinement
+    role: prompt_pair_candidate
+    approved_for_training: false
+  - id: bkai-foundation-models/vi-alpaca
+    revision: 77fd8f9466d6354ea4ce48a7bd722cee1bf6f5c5
+    path: data/raw/vietnamese_alpaca
+    role: instruction_seed
+    approved_for_training: false
+  - id: iamtarun/python_code_instructions_18k_alpaca
+    revision: 7cae181e29701a8663a07a3ea43c8e105b663ba1
+    path: data/raw/python_instructions
+    role: instruction_seed
+    approved_for_training: false
+  - id: google-research-datasets/mbpp
+    revision: 4bb6404fdc6cacfda99d4ac4205087b89d32030c
+    path: data/raw/mbpp
+    role: evaluation_only
+    approved_for_training: false
+  - id: vilm/OpenOrca-Viet
+    revision: 91f1597f80c59f42ac868fb03dec9518c3008c3f
+    path: data/raw/openorca_vi
+    role: instruction_seed
+    approved_for_training: false
+split_revision: null
+holdout_domain: marketing

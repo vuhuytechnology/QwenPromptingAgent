@@ -1,0 +1,162 @@
+[C]
+thư viện sách nói|audiobook library
+xưởng chế tác thủ công|craft studio
+nhà hát thiếu nhi|children's theater
+ban quản lý vườn thực vật|botanical garden office
+cổng sinh hoạt sinh viên|student activities portal
+đội quản lý xe buýt trường|school bus office
+phòng lưu trữ ảnh đô thị|city photo archive
+quầy tiếp nhận hồ sơ học nghề|vocational enrollment desk
+hợp tác xã trồng hoa|flower cooperative
+hội đồng tổ chức giải điền kinh|athletics tournament committee
+ban biên tập tạp chí khoa học|science journal editorial office
+đội điều phối tình nguyện viên|volunteer coordination team
+khu bảo tồn chim di cư|migratory bird reserve
+trung tâm phục chế tài liệu|document restoration center
+tổ điều hành trại hè|summer camp team
+nhóm hỗ trợ đào tạo từ xa|distance learning support team
+phòng mượn thiết bị quay phim|film equipment lending desk
+đội quản lý sân tập|practice ground management team
+nhóm thiết kế học liệu|course material design team
+cửa hàng vật liệu mỹ thuật|art supplies store
+ban quản lý bến tàu|ferry terminal office
+khu ký túc xá|residence hall
+câu lạc bộ chèo thuyền|rowing club
+phòng triển lãm lưu động|touring exhibition office
+xưởng thiết kế nội thất|interior design workshop
+ban quản trị quỹ sách|book fund committee
+nhóm dịch thuật phụ đề|subtitle translation team
+đơn vị cho thuê phòng họp|meeting room rental office
+ban tổ chức liên hoan phim|film festival team
+cổng đăng ký lớp nhạc|music lesson registration service
+viện khảo sát địa chất|geological survey institute
+trung tâm cấp thẻ thư viện|library card office
+phòng thực hành robot|robotics lab
+hệ thống đặt sân thể thao|sports facility reservation service
+phòng quản lý khóa bồi dưỡng|continuing education office
+đội vận hành hội nghị trực tuyến|online conference operations team
+nhà xuất bản sách kỹ thuật|technical publishing house
+trung tâm dữ liệu khí tượng|weather data center
+ban tổ chức thi sáng tác|creative writing contest committee
+tổ in ấn giáo trình|course printing unit
+phòng hướng nghiệp|career guidance office
+hệ thống điều phối phiên dịch|interpreter assignment service
+kho mẫu vật bảo tàng|museum specimen collection
+xưởng sửa nhạc cụ|musical instrument repair shop
+chương trình đổi đồ dùng học tập|school supply exchange program
+đội sản xuất phim tài liệu|documentary production crew
+bộ phận cấp phát đồng phục|uniform distribution team
+nhà văn hóa ven biển|coastal community center
+đài phát thanh địa phương|community radio station
+bộ phận hành chính khu nghiên cứu|research campus office
+đội phục vụ hội chợ khoa học|science fair support team
+phòng quản lý hợp đồng dịch thuật|translation contract office
+trung tâm hướng dẫn du lịch|visitor information center
+ban phụ trách phòng đọc|reading room committee
+hệ thống chia sẻ xe đạp|bike sharing service
+khu thực hành nhiếp ảnh|photography training studio
+văn phòng chuyển phát nội bộ|internal mailroom
+đội sắp xếp lịch biểu diễn|performance scheduling team
+bộ phận mua sắm thiết bị nghe nhìn|audiovisual procurement team
+kho tư liệu kiến trúc cổ|historic architecture archive
+cổng nhận bài tập nhóm|team assignment portal
+đội quản lý hội trường|auditorium staff
+phòng thống kê thể thao|sports statistics office
+trung tâm bảo trì máy in|printer maintenance center
+nhóm hỗ trợ sinh viên trao đổi|exchange student support team
+đơn vị phát hành vé tham quan|visitor ticketing service
+cổng đề xuất đề tài|research proposal portal
+trung tâm đào tạo thủ thư|librarian training center
+tổ phụ trách công tác phí|travel expense team
+kênh góp ý chất lượng dịch vụ|service feedback channel
+hệ thống điều phối tủ đồ|locker allocation service
+văn phòng bảo tồn di sản|heritage conservation office
+trạm quan sát thiên văn|astronomical observatory
+phòng phát triển chương trình học|curriculum development office
+hợp tác xã sản xuất gốm|ceramics cooperative
+bộ phận đặt lịch kiểm kê|inventory scheduling team
+ban điều phối dịch vụ xe điện|electric shuttle office
+nhóm thiết kế bản đồ|cartography team
+trung tâm đào tạo nghề mộc|carpentry school
+ban phụ trách khu trưng bày sách|book exhibition office
+[M]
+nhận diện ảnh bị nhòe|detecting blurry photos
+phát hiện trang sách bị xoay|detecting rotated book pages
+nhận diện câu hỏi cần làm rõ|identifying questions needing clarification
+phân loại phản hồi có ý kiến trái chiều|classifying mixed feedback
+phát hiện âm thanh có tạp âm|identifying noisy audio
+nhận diện dòng tiêu đề|heading detection
+phát hiện phiên đọc bị gián đoạn|detecting interrupted reading sessions
+nhận diện dấu câu bị thiếu|missing punctuation detection
+phân loại bình luận có đề xuất cụ thể|identifying comments with concrete suggestions
+nhận diện giấy tờ quét thiếu góc|detecting cropped document corners
+dự báo chuyến xe đến trễ|predicting late shuttle arrivals
+xác định đoạn văn có trích dẫn|identifying passages containing citations
+phát hiện mục lục thiếu trang|detecting gaps in book contents
+nhận diện ảnh cần cân bằng sáng|identifying photos requiring exposure correction
+phát hiện bản ghi trùng|duplicate record detection
+phát hiện phụ đề chạy lệch tiếng|detecting out-of-sync subtitles
+phân loại tệp tài liệu có bảng|classifying documents containing tables
+nhận diện đoạn nhạc không lời|identifying instrumental passages
+nhận diện lỗi căn lề tài liệu|detecting document margin errors
+phát hiện chú thích sai hình|detecting mismatched image captions
+nhận diện ảnh chứa biểu đồ|chart image detection
+phát hiện mốc thời gian không hợp lệ|detecting invalid timestamps
+phân biệt tranh màu nước với tranh khác|recognizing watercolor paintings
+phát hiện đoạn dịch còn sót ngôn ngữ nguồn|detecting untranslated fragments
+dự báo nhu cầu mượn sách vượt số bản|predicting book demand above inventory
+nhận diện câu hỏi trắc nghiệm nhiều đáp án|detecting multiple-answer quiz items
+phát hiện bất nhất đơn vị đo|detecting inconsistent units
+phân loại bài viết có hướng dẫn từng bước|identifying step-by-step articles
+nhận diện yêu cầu hoàn tác|recognizing undo requests
+phát hiện bản ghi âm bị ngắt cuối|detecting truncated recordings
+nhận diện đoạn văn chuyển chủ đề|topic change detection
+phát hiện lỗi dấu tiếng Việt|detecting Vietnamese diacritic errors
+phân loại phiếu cần hướng dẫn thêm|identifying tickets needing extra guidance
+dự báo phiên làm việc vượt thời lượng|predicting session overruns
+phát hiện sách được trả sai kệ|detecting misshelved books
+nhận diện tiếng vỗ tay trong bản ghi|applause detection in recordings
+nhận diện ảnh phong cảnh có sương mù|detecting fog in landscapes
+phân biệt tài liệu viết tay với bản in|recognizing handwritten documents
+nhận diện câu chứa nhiều ý định|detecting multi-intent sentences
+phát hiện lỗi font chữ|detecting font rendering errors
+phát hiện số trang không liên tục|detecting discontinuous page numbering
+nhận diện cụm từ viết tắt|recognizing abbreviations
+phân loại bài tập cần minh họa|identifying exercises requiring illustrations
+dự báo máy in cần bổ sung giấy|predicting printer paper shortages
+phát hiện lỗi nối từ khi xuống dòng|detecting broken line-end hyphenation
+phát hiện bản ghi âm có nhiều người nói|detecting multiple speakers
+xác định câu trả lời thiếu dẫn chứng|identifying answers missing evidence
+nhận diện báo cáo có số liệu mâu thuẫn|detecting inconsistent figures in reports
+phát hiện lỗi ánh xạ cột|detecting column mapping errors
+nhận diện đoạn văn chứa định nghĩa|identifying definitions in text
+phân loại đề bài thiếu điều kiện|classifying incomplete problem statements
+phát hiện khung hình đứng yên bất thường|detecting frozen video frames
+xác định bản dịch thiếu câu|detecting omitted sentences in translations
+nhận diện câu yêu cầu đổi lịch|recognizing rescheduling requests
+phát hiện nội dung nhắc lại trong tóm tắt|detecting repetition in summaries
+nhận diện đoạn ghi âm có tiếng vang|echo detection in audio
+dự báo lượt mượn thiết bị bị hủy|predicting equipment reservation cancellations
+nhận diện bài có công thức toán|detecting mathematical formulas
+phát hiện tài liệu bị ngược thứ tự trang|detecting reversed page order
+nhận diện mẫu có giá trị ngoại lệ|identifying samples containing outliers
+phát hiện câu nêu điều kiện ngoại lệ|recognizing exception clauses
+phát hiện ảnh vật thể bị che khuất|detecting occluded objects
+nhận diện nhãn dán bị bong|detecting peeling labels
+phân biệt âm thanh trong nhà với ngoài trời|recognizing indoor audio
+phát hiện phiên bản chú giải lỗi thời|detecting outdated annotations
+nhận diện ảnh có phản chiếu|detecting reflections in images
+xác định bài đọc có từ mới chưa giải thích|identifying unexplained terms in reading passages
+phát hiện sự kiện trùng lịch|detecting event overlaps
+phân loại văn bản có quan hệ nhân quả|detecting causal statements
+nhận diện thư yêu cầu tài liệu bổ sung|recognizing requests for supporting documents
+phát hiện xung đột trong hướng dẫn|detecting conflicting instructions
+phân loại hàng dữ liệu có ô thiếu|detecting rows with missing cells
+nhận diện bảng có tiêu đề nhiều tầng|detecting multilevel table headers
+dự báo lô xuất dữ liệu chậm tiến độ|predicting delayed data exports
+xác định bài thực hành cần trợ giúp|identifying exercises requiring support
+phát hiện điểm ngắt câu bất thường|detecting unusual sentence boundaries
+nhận diện đoạn mô tả có phép so sánh|identifying comparisons in descriptions
+phát hiện ảnh không đủ độ tương phản|detecting low-contrast photos
+nhận diện câu có phủ định kép|recognizing double negatives
+phát hiện bảng kết quả sai tổng|detecting incorrect table totals

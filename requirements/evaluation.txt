@@ -1,0 +1,6 @@
+-r base.txt
+scikit-learn>=1.5,<1.8
+evaluate>=0.4.3,<0.5
+rouge-score==0.1.2
+bert-score==0.3.13
+scipy>=1.13,<1.17

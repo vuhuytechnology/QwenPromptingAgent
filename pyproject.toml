@@ -1,0 +1,25 @@
+[project]
+name = "domainprompt"
+version = "0.0.0"
+description = "Nghiên cứu tối ưu prompt theo miền cho tiếng Việt và tiếng Anh"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+extend-exclude = [".tools", "data", "knowledge_base", "models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers"
+markers = ["gpu: cần GPU cục bộ", "integration: kiểm tra nhiều thành phần"]

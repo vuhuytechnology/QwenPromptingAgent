@@ -1,0 +1,163 @@
+{
+  "approved_for_evaluation": false,
+  "approved_for_training": false,
+  "audit_runtime": {
+    "device": "cpu",
+    "os": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "jsonschema": "4.26.0",
+      "numpy": "2.2.6",
+      "openpyxl": "3.1.5",
+      "pyarrow": "22.0.0",
+      "rfc3339-validator": "0.1.4",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.6"
+    },
+    "precision": "float32",
+    "python": "3.11.15",
+    "seed": 42
+  },
+  "author": "OpenAI Codex",
+  "built_at": "2026-12-20T10:44:28.591014+07:00",
+  "groups": {
+    "ood": 4,
+    "test": 4,
+    "train": 32,
+    "validation": 4
+  },
+  "human_verified": false,
+  "inputs": {
+    "configs/datasets/phase02.yaml": "ae703601081ad73b08d1396001317d7c61f4f28b96a1cc4cb4048d676ca422a6",
+    "configs/datasets/sources.yaml": "4f5a5087629b19ba8d07701d2677b8ad800cc866bcb591cb6d58b06ea4a1f21b",
+    "configs/evaluation/rubric.yaml": "1089cbfbf38454baa2a03a84b3290c2cfe86450c909c1a200ffbfab7556e476a",
+    "configs/inference/baseline.yaml": "22b0ef04fbc97ae53069a0b7e82652f9b1997fff3f308b7508f69de0439558c2",
+    "configs/model/qwen.yaml": "17e4dd96d3c6a617325fd2e9e67cfd61ad8054880ad3838236555a7685191eac",
+    "data/interim/p2-rc1/ood.jsonl": "a22862b6479ff3bbbf6fc79390b75a67e949638f726838a9afb433c7555a647f",
+    "data/interim/p2-rc1/test.jsonl": "a9e14bb1a368dfe7665280686998e0ca3a305f056e6a202061d2adba3d970124",
+    "data/interim/p2-rc1/train.jsonl": "b330a61ed50198f7e9a3458cc6674812f12868a6edffeff35133095978868574",
+    "data/interim/p2-rc1/validation.jsonl": "db5d5098c9f5382419f6e174fdc00949141df24b9521ff6bcf5db052bec40d91",
+    "data/metadata/SHA256SUMS": "de6a18d863a822720b193aeade0222d4f9691c7f6f39307704214b603e83c570",
+    "data/metadata/mbpp.json": "de44d2b76e60db38681851d2981e8ed37a0a21cdb997cf37693b0738e73888dd",
+    "data/metadata/openorca_vi.json": "280a7964d2cb8a8ca4c89dfef157127c8e08fd2437dd25c172559885eaa1cdcc",
+    "data/metadata/prompt_refinement.json": "e72c5acc71f7473f0ab68364c5ee9048a0dc4c84ae41086d5a506e71817fc967",
+    "data/metadata/python_instructions.json": "7105da6f97069afb472b2656d2c91bb9f37b3b0302d75d3610d3a9ffda23f166",
+    "data/metadata/vietnamese_alpaca.json": "e58c9d1e3e263e293bf075452f0ad5496058e9009770fc0d0927d9639f2bdce9",
+    "data/schemas/evaluation_dataset.schema.json": "96bfd5d205ccf7335dea9ef4145c29b06b25bc4b9fba57f8b03ac90a0d591b88",
+    "data/schemas/optimized_prompt.schema.json": "aadc8e6f6aa23a2080896c88221496436c4ed556a2d322353adcba0be04bcfa7",
+    "data/schemas/raw_prompt.schema.json": "6149dc02f41918a97aaa4d38271640890b2cc0a677dbd33e843bcc7d1b5cc253",
+    "docs/08_dataset_strategy.md": "b810a5292de056e1de811ffb147e0d52bad14bc0a99fad0d0b386a8a5f42fa07",
+    "experiments/E00_original_model/development.json": "e681c07e352b37c728c70cbba229d568786bd0fe61929c3ae1f7bcb434ba122a",
+    "models/metadata/e5.json": "765ceacdcbf1ad9b6a3adffd52310ebb6a0030c549d90705d7386ebb26d0219a",
+    "requirements/phase01-win-py311.lock": "f7694bdc042ea289c392e6be7774dac9059f26080505989b7186ea4cbd003b5a",
+    "requirements/phase02-win-py311.lock": "a58e4effdd774fff239fe2f0ba46b6f1b91631253dc2a1cf096e6e08ee2af502",
+    "scripts/data/phase2.py": "ac8e883a83b94129df2b95624d5d328e66897b1a1b347178557a52936ef46270",
+    "src/domainprompt/data/leakage.py": "d63b46e58abf033a05146fe11cfdeb8733cb787d110950e1471c0cd93d0e60c8",
+    "src/domainprompt/data/phase2.py": "16a14a6e5eab1134a7aaaed922f9954a59904aa3e87f42887e9b0a08e90c17e2"
+  },
+  "max_tokens": {
+    "input": 34,
+    "target": 48
+  },
+  "n": 88,
+  "outputs": {
+    "data/benchmarks/ood/p2-rc1/evaluation_dataset.jsonl": "ebd28438f6998975bddb3cc67a38120f417f59fd9734ad9d673e6c1bd84e0071",
+    "data/benchmarks/ood/p2-rc1/lineage.jsonl": "762da203ce03eb29b2b3ea49677b77e374538209550be1d3de767e4224f518e7",
+    "data/benchmarks/ood/p2-rc1/raw_prompt.jsonl": "1ddb78bf7616ac1278170ff5946d5ca55c4e992fd5ee674ec4e052f3a15ee4e8",
+    "data/metadata/p2-rc1/distribution.csv": "0eac2fccc53f5c520fe2eba5254fbb92ca67568a75c0a5f46c2da96edc4367dc",
+    "data/metadata/p2-rc1/leakage.json": "b7b0a1ecb12102f0dd39ef51bdba77d2379307f984124ffeda362e993b31c60f",
+    "data/splits/test/p2-rc1/evaluation_dataset.jsonl": "7a201565196b6921254a0a1e03443702212a65d7f712d22455363c5fcf28cc69",
+    "data/splits/test/p2-rc1/lineage.jsonl": "f14014e963a12ddf978eb478e511d2c0ab09bda5319e3110da454502c51b9feb",
+    "data/splits/test/p2-rc1/raw_prompt.jsonl": "27824d89fda578e1ffe4db4817d3c5477546765139f5d6ae25f39c33f4c514ca",
+    "data/splits/train/p2-rc1/lineage.jsonl": "ca8e39ce63a5803f3d3d130d6a5f87dd453a1912cde0080d73f6b8e8300f73c4",
+    "data/splits/train/p2-rc1/optimized_prompt.jsonl": "ff15ced508421f8db4fbbdde409432436fb7bf026d22d4461561649765114070",
+    "data/splits/train/p2-rc1/raw_prompt.jsonl": "55f1af79e6984cd80393f3fc7787f21f44d905da4e4611c1f54ca45f1cdd842b",
+    "data/splits/validation/p2-rc1/evaluation_dataset.jsonl": "56164ac22195a5f76a4cb55df89afff70c9dec51c4d9a958948dcf0f6f863641",
+    "data/splits/validation/p2-rc1/lineage.jsonl": "d698c78ab6c66df8134d6838b156b001948e1fa81a871be873a3bc2dd2c181fe",
+    "data/splits/validation/p2-rc1/raw_prompt.jsonl": "993aae2b784d8782302496d0e26db383c3136fb02d4a97cb482ec134f2d2e6e2"
+  },
+  "qwen_tokenizer": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "qwen_tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "raw_files_verified": 17,
+  "reviewer": null,
+  "rubric": "v0",
+  "scope": "LicenseRef-InternalReviewOnly",
+  "sources": [
+    {
+      "id": "Kamran-56/prompt-refinement-dataset",
+      "license": "MIT",
+      "reason": "unresolved_input_provenance",
+      "reviewer": null,
+      "revision": "eee6f97d95befce812ff0ef646981f8340c6f891",
+      "selected": 0,
+      "upstream": {
+        "default": {
+          "train": 1561
+        }
+      }
+    },
+    {
+      "id": "bkai-foundation-models/vi-alpaca",
+      "license": null,
+      "reason": "license_review_required",
+      "reviewer": null,
+      "revision": "77fd8f9466d6354ea4ce48a7bd722cee1bf6f5c5",
+      "selected": 0,
+      "upstream": {
+        "default": {
+          "train": 50006
+        }
+      }
+    },
+    {
+      "id": "iamtarun/python_code_instructions_18k_alpaca",
+      "license": null,
+      "reason": "license_review_required",
+      "reviewer": null,
+      "revision": "7cae181e29701a8663a07a3ea43c8e105b663ba1",
+      "selected": 0,
+      "upstream": {
+        "default": {
+          "train": 18612
+        }
+      }
+    },
+    {
+      "id": "google-research-datasets/mbpp",
+      "license": "CC-BY-4.0",
+      "reason": "evaluation_reserve_only",
+      "reviewer": null,
+      "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "selected": 0,
+      "upstream": {
+        "full": {
+          "prompt": 10,
+          "test": 500,
+          "train": 374,
+          "validation": 90
+        },
+        "sanitized": {
+          "prompt": 7,
+          "test": 257,
+          "train": 120,
+          "validation": 43
+        }
+      }
+    },
+    {
+      "id": "vilm/OpenOrca-Viet",
+      "license": "Apache-2.0",
+      "reason": "pending_upstream_and_teacher_review",
+      "reviewer": null,
+      "revision": "91f1597f80c59f42ac868fb03dec9518c3008c3f",
+      "selected": 0,
+      "upstream": {
+        "default": {
+          "train": 121178
+        }
+      }
+    }
+  ],
+  "status": "pending_independent_review",
+  "version": "p2-rc1"
+}
