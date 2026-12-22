@@ -1,0 +1,60 @@
+{
+  "run_id": "E01_pilot_20261221T132008285547+0700",
+  "started_at": "2026-12-21T13:20:08+07:00",
+  "status": "PLANNED",
+  "config_files": {
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "configs/inference/baseline.yaml": "22b0ef04fbc97ae53069a0b7e82652f9b1997fff3f308b7508f69de0439558c2",
+    "configs/model/qwen.yaml": "17e4dd96d3c6a617325fd2e9e67cfd61ad8054880ad3838236555a7685191eac",
+    "configs/experiments/e01.yaml": "c9162d1ccd31fd078c45db90d6d7a57dd02fb20412dcfef41cf86b48baba3d63",
+    "prompts/system/e01_v1.yaml": "049a80b0f3d84e8e4ef8d48caf5ef7be82a9f06aa85bf9e3c041a48acbad62c0",
+    "experiments/E01_prompt_engineering/criteria.json": "a776e44f9f535eeb61097d5ae1fd428b5041bfc2a151b819481ef1f950824a21",
+    "experiments/E01_prompt_engineering/PROTOCOL.md": "71c7c6acae56e2630dedef5f0f9cf0c083e6af40d5bf24193378a37fac25f0f8",
+    "configs/evaluation/rubric.yaml": "1089cbfbf38454baa2a03a84b3290c2cfe86450c909c1a200ffbfab7556e476a"
+  },
+  "code": {
+    "scripts/inference/e01.py": "a07b547eed6b40b0c3382e8413d6eaced636ad77cd83915dd0fbeaafcce521b9",
+    "scripts/inference/e00.py": "9e38d0e09ce85b301ba0060c7895d2fec51ab95f5c577ce2e0355a71f7cdad17",
+    "src/domainprompt/prompting/e01.py": "83d5597b6d85302404c4c2c9be8f4ec480d9f7595cd21c3565ae7f015d41954a"
+  },
+  "code_sha256": "ebf10ddd3171cb681380e20cc7d6a5d9f2f61f08c57f6b22b93855d3dfcb41cd",
+  "model": {
+    "status": "proposed",
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "chat_template": "tokenizer_default",
+    "trust_remote_code": false,
+    "weights_format": "safetensors",
+    "architecture_context_tokens": 32768
+  },
+  "lock_sha256": "f7694bdc042ea289c392e6be7774dac9059f26080505989b7186ea4cbd003b5a",
+  "seed": 42,
+  "data_sha256": "00cff4934e04f44c9f9a61df12de4c7851f96e6a39c7a563a334f4c7ef104aec",
+  "dataset": "e01-pilot-v1",
+  "active": [
+    "E00",
+    "zero",
+    "constraint",
+    "role",
+    "structured"
+  ],
+  "blocked": {
+    "one": "pending_train_review",
+    "few": "pending_train_review"
+  },
+  "groups": 8,
+  "adapter": null,
+  "downstream": null,
+  "corpus": null,
+  "index": null,
+  "encoder": null,
+  "precision": "bfloat16",
+  "template_hashes": {
+    "E00": "21dfc95ea4a0dde0e28dec1aaa48263347b5661de4da4490fa946caf06b8d2aa",
+    "zero": "dfca59150b49782ad922bee9bc319bee5456f6b8f1f44d88e15306bcc1d4279e",
+    "constraint": "e3963acd9eded80afae6822437c72095eceb25f07b7b2c55b24b77c81e561b6f",
+    "role": "779f5447537862e8184988bce73301258a801493bb77bc8dd969b6607819d814",
+    "structured": "aeed0c324494082346f316b6856880e78506449b2e6925e8fd25a345965fa5be"
+  }
+}

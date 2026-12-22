@@ -1,0 +1,38 @@
+{
+  "run_id": "E01_pilot_20261221T132008285547+0700_role",
+  "experiment_id": "E01",
+  "research_questions": [
+    "RQ2",
+    "RQ6",
+    "RQ7",
+    "RQ9"
+  ],
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "dataset_revision": "00cff4934e04f44c9f9a61df12de4c7851f96e6a39c7a563a334f4c7ef104aec",
+  "corpus_revision": null,
+  "config_sha256": "9aeb62e367a2bde2d7defe1cc134e2661de13144322c3f6bc0594e3c31fb0d15",
+  "code_revision": "ebf10ddd3171cb681380e20cc7d6a5d9f2f61f08c57f6b22b93855d3dfcb41cd",
+  "environment_revision": "f7694bdc042ea289c392e6be7774dac9059f26080505989b7186ea4cbd003b5a",
+  "seed": 42,
+  "hardware": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "rubric_version": "e01-pilot-action-v1",
+  "downstream_revision": null,
+  "n": 16,
+  "train_seconds": null,
+  "latency_ms": {
+    "p50": 1484.481,
+    "p95": 8807.34
+  },
+  "peak_vram_mib": 2973.65,
+  "metrics": {
+    "throughput": {
+      "estimate": 18.916,
+      "unit": "tokens/s",
+      "lower": null,
+      "upper": null,
+      "confidence": 0.95
+    }
+  },
+  "created_at": "2026-12-21T13:23:56+07:00"
+}

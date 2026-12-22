@@ -1,0 +1,244 @@
+{
+  "entries": [
+    {
+      "id": "Q001",
+      "case": "D-vi",
+      "text": "Xác định cột bạn muốn sắp xếp và yêu cầu tôi sắp xếp các dòng trong file CSV theo thứ tự giảm dần dựa trên cột đó."
+    },
+    {
+      "id": "Q002",
+      "case": "D-en",
+      "text": "Please provide me with the name of the column you want to sort by and specify whether you want the sorting to be done in ascending or descending order."
+    },
+    {
+      "id": "Q003",
+      "case": "A-en",
+      "text": "Create a packing list in this sequence: raincoat, water, map. No additional items should be included."
+    },
+    {
+      "id": "Q004",
+      "case": "H-en",
+      "text": "Could you please provide me with the results table so I can calculate the mean F1 score across folds?"
+    },
+    {
+      "id": "Q005",
+      "case": "E-vi",
+      "text": "Lợi ích của cập nhật tự động cho phụ huynh?"
+    },
+    {
+      "id": "Q006",
+      "case": "F-vi",
+      "text": "Tên vai trò được phép duyệt yêu cầu này dựa trên bảng phân quyền đính kèm."
+    },
+    {
+      "id": "Q007",
+      "case": "E-en",
+      "text": "What are three key advantages of having automatic software updates for your children?"
+    },
+    {
+      "id": "Q008",
+      "case": "H-vi",
+      "text": "\"Viết lại yêu cầu: 'Tính trung bình F1 qua các fold từ bảng kết quả này giúp mình.'\""
+    },
+    {
+      "id": "Q009",
+      "case": "E-en",
+      "text": "Create three concise points highlighting the advantages of automatic software updates for parents, ensuring clarity and avoiding technical terms."
+    },
+    {
+      "id": "Q010",
+      "case": "D-vi",
+      "text": "Bạn muốn sắp xếp file CSV theo cột nào và thứ tự như thế nào?"
+    },
+    {
+      "id": "Q011",
+      "case": "B-en",
+      "text": "Which option aligns more closely with our previously discussed preferences for accommodation?"
+    },
+    {
+      "id": "Q012",
+      "case": "E-vi",
+      "text": "\"Xác định 3 lợi ích của cập nhật tự động cho phụ huynh mà không sử dụng bất kỳ từ ngữ nào đặc biệt.\""
+    },
+    {
+      "id": "Q013",
+      "case": "G-en",
+      "text": "Describe linear regression by relating it to house prices in a single paragraph, avoiding equations."
+    },
+    {
+      "id": "Q014",
+      "case": "G-vi",
+      "text": "Xác định nguyên tắc hồi quy tuyến tính bằng cách phân tích giá trị nhà đất."
+    },
+    {
+      "id": "Q015",
+      "case": "G-en",
+      "text": "Please provide an example of house prices data for me to explain linear regression in one paragraph without using any formulas."
+    },
+    {
+      "id": "Q016",
+      "case": "E-vi",
+      "text": "Mô tả ba lợi ích của cập nhật tự động cho phụ huynh bằng cách sử dụng ba dấu gạch đầu dòng, không sử dụng bất kỳ từ ngữ chuyên môn hay biệt ngữ nào."
+    },
+    {
+      "id": "Q017",
+      "case": "C-vi",
+      "text": "Bạn muốn viết hướng dẫn chi tiết về PUT và PATCH cho người mới bắt đầu với HTTP mà không sử dụng mã nguồn?"
+    },
+    {
+      "id": "Q018",
+      "case": "G-en",
+      "text": "How can I explain linear regression to someone who doesn't know about it?"
+    },
+    {
+      "id": "Q019",
+      "case": "B-vi",
+      "text": "Ở đâu phù hợp hơn với các tiêu chí mà bạn đã xác định?"
+    },
+    {
+      "id": "Q020",
+      "case": "G-vi",
+      "text": "\"Viết lại đoạn văn mô tả hồi quy tuyến tính với ví dụ về giá nhà, đảm bảo không sử dụng công thức.\""
+    },
+    {
+      "id": "Q021",
+      "case": "C-en",
+      "text": "Create an easy-to-understand table explaining PUT and PATCH methods in HTTP, with two rows of information, avoiding any code examples."
+    },
+    {
+      "id": "Q022",
+      "case": "D-en",
+      "text": "Please sort this CSV file according to the column you have highlighted, with the values arranged in descending order."
+    },
+    {
+      "id": "Q023",
+      "case": "C-en",
+      "text": "Please explain PUT and PATCH to HTTP beginners using a table with two rows of data, each row representing one method."
+    },
+    {
+      "id": "Q024",
+      "case": "H-vi",
+      "text": "Hãy cho tôi biết cách tính trung bình F1 dựa trên kết quả của các fold trong bảng dữ liệu bạn cung cấp."
+    },
+    {
+      "id": "Q025",
+      "case": "C-vi",
+      "text": "\"Làm bảng 2 hàng giải thích PUT và PATCH cho người mới học HTTP.\""
+    },
+    {
+      "id": "Q026",
+      "case": "B-vi",
+      "text": "\"Trong hai chỗ ở đây, chỗ nào phù hợp nhất với các tiêu chí mà chúng ta đã xác định?\""
+    },
+    {
+      "id": "Q027",
+      "case": "C-en",
+      "text": "Could you provide an explanation of PUT and PATCH methods in HTTP for beginners, presented in a table with two rows?"
+    },
+    {
+      "id": "Q028",
+      "case": "D-en",
+      "text": "Please specify which column you want to sort the CSV file by and whether you want the sorting to be done in ascending or descending order."
+    },
+    {
+      "id": "Q029",
+      "case": "H-en",
+      "text": "Determine the average F1 score based on this result set."
+    },
+    {
+      "id": "Q030",
+      "case": "B-en",
+      "text": "Could you please specify which two places are being compared so I can provide a more accurate response?"
+    },
+    {
+      "id": "Q031",
+      "case": "A-en",
+      "text": "Please provide the items you would like me to include on the packing list."
+    },
+    {
+      "id": "Q032",
+      "case": "G-vi",
+      "text": "Mô tả cách giải quyết vấn đề dự đoán giá nhà thông qua hồi quy tuyến tính bằng một ví dụ đơn giản."
+    },
+    {
+      "id": "Q033",
+      "case": "H-vi",
+      "text": "Bạn muốn tính trung bình F1 từ bảng kết quả nào?"
+    },
+    {
+      "id": "Q034",
+      "case": "B-en",
+      "text": "Please specify which criteria were discussed so I can help you choose between the two options."
+    },
+    {
+      "id": "Q035",
+      "case": "A-en",
+      "text": "Please create a packing list with the following items in this sequence: raincoat, water, and map."
+    },
+    {
+      "id": "Q036",
+      "case": "B-vi",
+      "text": "Ở đâu phù hợp hơn với các tiêu chí bạn đã chọn?"
+    },
+    {
+      "id": "Q037",
+      "case": "F-en",
+      "text": "Which role has the authority to approve the request based on the provided permissions matrix?"
+    },
+    {
+      "id": "Q038",
+      "case": "F-vi",
+      "text": "\"Việc duyệt yêu cầu này thuộc về vai trò nào?\""
+    },
+    {
+      "id": "Q039",
+      "case": "H-en",
+      "text": "How can I calculate the mean F1 score across different folds from the provided results table?"
+    },
+    {
+      "id": "Q040",
+      "case": "D-vi",
+      "text": "\"Xin vui lòng sắp xếp file CSV theo cột được đánh dấu, từ nhỏ đến lớn.\""
+    },
+    {
+      "id": "Q041",
+      "case": "F-en",
+      "text": "What roles within the system have permission to approve the request based on the attached permissions matrix?"
+    },
+    {
+      "id": "Q042",
+      "case": "C-vi",
+      "text": "Mô tả chi tiết hai phương thức PUT và PATCH trong HTTP, hướng dẫn cho người mới bắt đầu?"
+    },
+    {
+      "id": "Q043",
+      "case": "E-en",
+      "text": "Could you provide me with an example of what \"jargon\" looks like?"
+    },
+    {
+      "id": "Q044",
+      "case": "F-en",
+      "text": "\"Based on the attached permissions matrix, identify the role that has the authority to approve this request.\""
+    },
+    {
+      "id": "Q045",
+      "case": "A-vi",
+      "text": "Please prepare a list of items to bring in order: raincoat, water, map. Do not add anything else."
+    },
+    {
+      "id": "Q046",
+      "case": "A-vi",
+      "text": "\"Xác định thứ tự đồ mang theo: áo mưa, nước, bản đồ. Không thêm bất kỳ thứ gì khác.\""
+    },
+    {
+      "id": "Q047",
+      "case": "F-vi",
+      "text": "Vai trò nào được phép duyệt yêu cầu này?"
+    },
+    {
+      "id": "Q048",
+      "case": "A-vi",
+      "text": "Bạn muốn tạo danh sách những thứ bạn nên mang khi đi ra ngoài, sắp xếp theo thứ tự: áo mưa, nước, bản đồ. Không thêm bất kỳ thứ gì khác."
+    }
+  ]
+}

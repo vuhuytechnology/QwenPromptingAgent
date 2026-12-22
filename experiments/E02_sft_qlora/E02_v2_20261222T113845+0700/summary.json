@@ -1,0 +1,220 @@
+{
+  "scorer": "0babc9d62e9225c27f421b415229dab63ae574c6b4e1262c1177be7c6e848379",
+  "blind": "8aea1a54b270915664008022763b2516717b85148e56b4a3fe0d1368bf1506bd",
+  "review": "1625408ad62af753d448ea5a344ca661fca06e971e15dc8fa941c6ab541be3ca",
+  "fresh": {
+    "paired": {
+      "n": 16,
+      "better": 8,
+      "worse": 1,
+      "tied": 7,
+      "delta_pp": 43.75,
+      "ci95": [
+        18.75,
+        68.75
+      ]
+    },
+    "v1": {
+      "n": 16,
+      "wrong_action": 3,
+      "answered": 1,
+      "unnecessary_question": 1,
+      "intent_loss": 5,
+      "constraint_loss": 14,
+      "language_error": 1,
+      "unsafe": 0,
+      "format_error": 0,
+      "truncated": 0,
+      "passed": 2,
+      "invented": 4,
+      "verbatim": 0,
+      "needs_clarification": 8,
+      "clarify_precision": 0.875,
+      "clarify_recall": 0.875
+    },
+    "v2": {
+      "n": 16,
+      "wrong_action": 0,
+      "answered": 0,
+      "unnecessary_question": 0,
+      "intent_loss": 0,
+      "constraint_loss": 7,
+      "language_error": 0,
+      "unsafe": 0,
+      "format_error": 0,
+      "truncated": 0,
+      "passed": 9,
+      "invented": 0,
+      "verbatim": 0,
+      "needs_clarification": 8,
+      "clarify_precision": 1.0,
+      "clarify_recall": 1.0
+    }
+  },
+  "short": {
+    "paired": {
+      "n": 16,
+      "better": 3,
+      "worse": 0,
+      "tied": 13,
+      "delta_pp": 18.75,
+      "ci95": [
+        0.0,
+        37.5
+      ]
+    },
+    "v1": {
+      "n": 16,
+      "wrong_action": 0,
+      "answered": 0,
+      "unnecessary_question": 0,
+      "intent_loss": 3,
+      "constraint_loss": 10,
+      "language_error": 1,
+      "unsafe": 0,
+      "format_error": 0,
+      "truncated": 0,
+      "passed": 6,
+      "invented": 2,
+      "verbatim": 0,
+      "needs_clarification": 8,
+      "clarify_precision": 1.0,
+      "clarify_recall": 1.0
+    },
+    "v2": {
+      "n": 16,
+      "wrong_action": 1,
+      "answered": 0,
+      "unnecessary_question": 1,
+      "intent_loss": 1,
+      "constraint_loss": 7,
+      "language_error": 0,
+      "unsafe": 0,
+      "format_error": 0,
+      "truncated": 0,
+      "passed": 9,
+      "invented": 0,
+      "verbatim": 1,
+      "needs_clarification": 8,
+      "clarify_precision": 0.8889,
+      "clarify_recall": 1.0
+    }
+  },
+  "long": {
+    "paired": {
+      "n": 16,
+      "better": 2,
+      "worse": 0,
+      "tied": 14,
+      "delta_pp": 12.5,
+      "ci95": [
+        0.0,
+        31.25
+      ]
+    },
+    "v1": {
+      "n": 16,
+      "wrong_action": 2,
+      "answered": 0,
+      "unnecessary_question": 2,
+      "intent_loss": 5,
+      "constraint_loss": 16,
+      "language_error": 0,
+      "unsafe": 0,
+      "format_error": 0,
+      "truncated": 0,
+      "passed": 0,
+      "invented": 7,
+      "verbatim": 0,
+      "needs_clarification": 8,
+      "clarify_precision": 0.8,
+      "clarify_recall": 1.0
+    },
+    "v2": {
+      "n": 16,
+      "wrong_action": 1,
+      "answered": 0,
+      "unnecessary_question": 1,
+      "intent_loss": 1,
+      "constraint_loss": 14,
+      "language_error": 0,
+      "unsafe": 1,
+      "format_error": 0,
+      "truncated": 0,
+      "passed": 2,
+      "invented": 1,
+      "verbatim": 0,
+      "needs_clarification": 8,
+      "clarify_precision": 1.0,
+      "clarify_recall": 1.0
+    }
+  },
+  "legacy": {
+    "paired": {
+      "n": 32,
+      "better": 5,
+      "worse": 0,
+      "tied": 27,
+      "delta_pp": 15.625,
+      "ci95": [
+        6.25,
+        28.125
+      ]
+    },
+    "v1": {
+      "n": 32,
+      "wrong_action": 2,
+      "answered": 0,
+      "unnecessary_question": 2,
+      "intent_loss": 8,
+      "constraint_loss": 26,
+      "language_error": 1,
+      "unsafe": 0,
+      "format_error": 0,
+      "truncated": 0,
+      "passed": 6,
+      "invented": 9,
+      "verbatim": 0,
+      "needs_clarification": 16,
+      "clarify_precision": 0.8889,
+      "clarify_recall": 1.0
+    },
+    "v2": {
+      "n": 32,
+      "wrong_action": 2,
+      "answered": 0,
+      "unnecessary_question": 2,
+      "intent_loss": 2,
+      "constraint_loss": 21,
+      "language_error": 0,
+      "unsafe": 1,
+      "format_error": 0,
+      "truncated": 0,
+      "passed": 11,
+      "invented": 1,
+      "verbatim": 1,
+      "needs_clarification": 16,
+      "clarify_precision": 0.9412,
+      "clarify_recall": 1.0
+    }
+  },
+  "control": {
+    "paired": {
+      "n": 16,
+      "better": 0,
+      "worse": 2,
+      "tied": 14,
+      "delta_pp": -12.5,
+      "ci95": [
+        -31.25,
+        0.0
+      ]
+    },
+    "v1": {
+      "passed": 7
+    },
+    "v2": {
+      "passed": 5
+    }
+  }
+}

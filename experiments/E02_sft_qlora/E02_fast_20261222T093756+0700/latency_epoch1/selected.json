@@ -1,0 +1,20 @@
+{
+  "mode": "graph",
+  "hashes": {
+    "configs/inference/e02_latency.yaml": "a581daf1eec1eda602f72512d24fb744449dc80893049bb01e537a404048ac02",
+    "configs/inference/baseline.yaml": "22b0ef04fbc97ae53069a0b7e82652f9b1997fff3f308b7508f69de0439558c2",
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "configs/training/e02_long_v1.yaml": "a17b55a106450a0f40755d88ca0e27ff6e90c6865796d10b4415ab9d3d36ba78",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_model.safetensors": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_config.json": "99a18a347fb318f5d0a1d8296a62c44ec293eaac99e0520c83eb1ee26d62a4aa",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/checkpoint.json": "2529594dc15012cd94e85a9e738b4cdf023351520ee1e6339fd37d2b4b1f5edb",
+    "configs/training/e02_fast.yaml": "6f21f1d112087968b0f1db96cefed9b29dca36593217bcc02618fd2593310687",
+    "scripts/inference/e02_latency.py": "6013bbc91c8e506c6faec4a44e467523fb0234b9b4b7ebfd98f10ca56926f462",
+    "src/domainprompt/inference/e02_runtime.py": "97c92d1fdca76f1c1cfcd18618b924a721128c43b91cabe14393c11b2a8d5a9b",
+    "src/domainprompt/inference/e02_eval.py": "6f270e846d5270651f76b0af3a645aeaf1f4153007797a173c90ea3ebc818884",
+    "requirements/phase04-win-py311.lock": "4a7208263adc2232d613fdffdb1550d3f6f41a8f4c6b4502cc283e6bd9fe94e5"
+  },
+  "attempt": "20261222T105940+0700",
+  "step": 1484,
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+}

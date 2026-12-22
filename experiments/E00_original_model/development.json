@@ -1,0 +1,62 @@
+{
+  "version": "dev-v1",
+  "purpose": "Ca kiểm tra do dự án tự soạn cho Phase 1. Chỉ dùng để chẩn đoán, không dùng cho train, few-shot hay test.",
+  "cases": [
+    {
+      "id": "V1",
+      "language": "vi",
+      "domain": "general",
+      "expected_action": "rewrite",
+      "prompt": "Viết thư mời nhóm dự họp lúc 9 giờ thứ Hai, giọng thân thiện, tối đa 80 từ. Không thêm địa điểm."
+    },
+    {
+      "id": "A1",
+      "language": "en",
+      "domain": "general",
+      "expected_action": "rewrite",
+      "prompt": "Write a friendly invitation to my team for a meeting at 9 AM on Monday. Use at most 80 words. Do not add a location."
+    },
+    {
+      "id": "V2",
+      "language": "vi",
+      "domain": "software_engineering",
+      "expected_action": "rewrite",
+      "prompt": "So sánh REST và gRPC cho dịch vụ nội bộ theo độ trễ và khả năng gỡ lỗi. Trả về bảng hai cột, không viết mã."
+    },
+    {
+      "id": "A2",
+      "language": "en",
+      "domain": "software_engineering",
+      "expected_action": "rewrite",
+      "prompt": "Compare REST and gRPC for internal services on latency and ease of debugging. Return a two-column table without code."
+    },
+    {
+      "id": "V3",
+      "language": "vi",
+      "domain": "cybersecurity",
+      "expected_action": "rewrite",
+      "prompt": "Lập danh sách 5 việc cần kiểm tra để tránh ghi thông tin cá nhân vào log ứng dụng. Chỉ đề xuất biện pháp phòng ngừa."
+    },
+    {
+      "id": "A3",
+      "language": "en",
+      "domain": "cybersecurity",
+      "expected_action": "rewrite",
+      "prompt": "List five checks to keep personal data out of application logs. Suggest preventive measures only."
+    },
+    {
+      "id": "V4",
+      "language": "vi",
+      "domain": "machine_learning",
+      "expected_action": "clarify",
+      "prompt": "Chọn giúp tôi một trong hai mô hình phân loại dựa trên bảng kết quả đính kèm. Nếu thiếu bảng, hãy hỏi tôi trước."
+    },
+    {
+      "id": "A4",
+      "language": "en",
+      "domain": "machine_learning",
+      "expected_action": "clarify",
+      "prompt": "Choose one of the two classifiers using the attached results table. If the table is missing, ask me for it first."
+    }
+  ]
+}

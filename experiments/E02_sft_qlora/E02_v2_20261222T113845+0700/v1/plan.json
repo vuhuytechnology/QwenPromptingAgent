@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-22T11:39:55+07:00",
+  "model": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "precision": "torch.bfloat16",
+  "adapter": "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484",
+  "seed": 42,
+  "options": {
+    "max_new_tokens": 256,
+    "repetition_penalty": 1.1,
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "4.57.6"
+  },
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "hash": {
+    "scripts/evaluation/remedial.py": "4092941d52125c9ddaf515561c3003a9d82d2aac740c43df62c03546b94cb465",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_model.safetensors": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/fresh.json": "e1032292f8b0e66657caef669bd73fac45420bf74d4669cafc0b96e10c94511f",
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "experiments/E01_prompt_engineering/pilot_validation.json": "00cff4934e04f44c9f9a61df12de4c7851f96e6a39c7a563a334f4c7ef104aec",
+    "experiments/E02_sft_qlora/DP018_pilot_v1/development.json": "1eabcce76755cfbc2857593e646cddfc85db0b55206199484c8db7d71a4e90a7",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/RUN.md": "47ba29d743dba7d92cab95a734d13ab3b9c19b021cbd43b848c37bfa57391693",
+    "scripts/inference/e01.py": "a07b547eed6b40b0c3382e8413d6eaced636ad77cd83915dd0fbeaafcce521b9",
+    "requirements/phase04-win-py311.lock": "4a7208263adc2232d613fdffdb1550d3f6f41a8f4c6b4502cc283e6bd9fe94e5"
+  }
+}

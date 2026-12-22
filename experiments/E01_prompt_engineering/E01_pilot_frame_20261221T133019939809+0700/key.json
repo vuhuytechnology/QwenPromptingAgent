@@ -1,0 +1,242 @@
+{
+  "Q001": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q002": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q003": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q004": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q005": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q006": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q007": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q008": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q009": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q010": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q011": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q012": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q013": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q014": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q015": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q016": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q017": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q018": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q019": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q020": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q021": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q022": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q023": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q024": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q025": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q026": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q027": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q028": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q029": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q030": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q031": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q032": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q033": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q034": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q035": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q036": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q037": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q038": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q039": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q040": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q041": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  },
+  "Q042": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q043": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q044": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q045": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q046": {
+    "branch": "framed",
+    "action": null,
+    "format_ok": true
+  },
+  "Q047": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "Q048": {
+    "branch": "framed_few",
+    "action": null,
+    "format_ok": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ended": "2026-12-22T15:23:14.574017+07:00",
+  "peak_mib": 2997.17333984375,
+  "hashes": {
+    "plan.json": "d666b505d5520cdfd74d48cf5759f61593f28e74d0dccc7a184ef9f3b514ed21",
+    "mapping.json": "48692c5307ef812f7d4ea91513bbe26126534f5285b8cc8f3e565643c9136ffe",
+    "blind.json": "7e94050f31eebc3bf2fe6709f49fc6f8ec8ad9a96f6c55d2094f66217e5132e1",
+    "metrics.json": "6e7f14e5f49411c22700eb015b65ee1d3f57b6412f4e9340b5445b35ed6a670a"
+  }
+}

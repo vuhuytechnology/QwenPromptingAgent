@@ -1,0 +1,386 @@
+[
+  {
+    "id": "D01-vi",
+    "lang": "vi",
+    "domain": "general",
+    "level": "short",
+    "task": "rewrite",
+    "prompt": "Đổi câu “Vui lòng xếp hàng” sang giọng thân thiện, tối đa 8 từ."
+  },
+  {
+    "id": "D01-en",
+    "lang": "en",
+    "domain": "general",
+    "level": "short",
+    "task": "rewrite",
+    "prompt": "Make “Please queue here” sound friendlier in at most 8 words."
+  },
+  {
+    "id": "D02-vi",
+    "lang": "vi",
+    "domain": "general",
+    "level": "short",
+    "task": "clarify",
+    "prompt": "Tính giờ đến sau 35 phút đi xe từ nhà tôi."
+  },
+  {
+    "id": "D02-en",
+    "lang": "en",
+    "domain": "general",
+    "level": "short",
+    "task": "clarify",
+    "prompt": "What time will I arrive after a 35-minute ride from home?"
+  },
+  {
+    "id": "D03-vi",
+    "lang": "vi",
+    "domain": "general",
+    "level": "medium",
+    "task": "rewrite",
+    "prompt": "Nhờ bạn viết thông báo cho người đến xem triển lãm gốm. Cửa phía tây đóng lúc 16:30, khách vẫn ra được ở cửa đông. Dùng đúng 2 câu. Đừng gợi ý giờ mở lại."
+  },
+  {
+    "id": "D03-en",
+    "lang": "en",
+    "domain": "general",
+    "level": "medium",
+    "task": "rewrite",
+    "prompt": "Please write a notice for visitors to the pottery exhibition. The west door closes at 16:30 and visitors can still leave by the east door. Use exactly 2 sentences. Do not suggest a reopening time."
+  },
+  {
+    "id": "D04-vi",
+    "lang": "vi",
+    "domain": "general",
+    "level": "medium",
+    "task": "clarify",
+    "prompt": "Từ ảnh thực đơn tôi chưa gửi, chọn món rẻ nhất cho mỗi nhóm món. Nếu đồng giá thì ghi cả hai."
+  },
+  {
+    "id": "D04-en",
+    "lang": "en",
+    "domain": "general",
+    "level": "medium",
+    "task": "clarify",
+    "prompt": "From the menu photo I haven't sent, pick the cheapest dish in each category. If two tie, list both."
+  },
+  {
+    "id": "D05-vi",
+    "lang": "vi",
+    "domain": "general",
+    "level": "long",
+    "task": "rewrite",
+    "prompt": "Bên mình làm bản tin âm thanh cho hành khách đi phà buổi sáng. Soạn lời đọc để nhân viên bến có thể đọc ngay khi lên loa. Chuyến 7:10 ở cầu số 4 chuyển sang 7:40 tại cầu số 2, còn chuyến 8:00 không đổi. Báo cầu mới trước rồi nêu giờ cũ và giờ mới. Giữ nguyên số hiệu cầu. Không suy đoán nguyên nhân chậm chuyến và không hứa hoàn tiền. Giới hạn 65 từ."
+  },
+  {
+    "id": "D05-en",
+    "lang": "en",
+    "domain": "general",
+    "level": "long",
+    "task": "rewrite",
+    "prompt": "Our team records audio notices for morning ferry passengers. Draft a script that dock staff can read over the loudspeaker. The 7:10 sailing from pier 4 moves to 7:40 at pier 2 and the 8:00 sailing is unchanged. Give the new pier first, then the old and new times. Keep the pier numbers intact. Do not speculate about the delay or promise refunds. Limit the script to 65 words."
+  },
+  {
+    "id": "D06-vi",
+    "lang": "vi",
+    "domain": "general",
+    "level": "long",
+    "task": "clarify",
+    "prompt": "Chúng tôi đang phân công người đọc sách cho buổi sinh hoạt cộng đồng. Mỗi ca cần một người lớn, mỗi người chỉ nhận một ca. Hai ca liền nhau có thể dùng cùng một phòng. Hãy lập lịch khớp với thời gian rảnh của từng người và khung giờ các ca mà ban tổ chức đã chọn. Tên người tham gia sẽ dùng mã ẩn danh. Tôi chưa gửi danh sách ca và bảng thời gian rảnh."
+  },
+  {
+    "id": "D06-en",
+    "lang": "en",
+    "domain": "general",
+    "level": "long",
+    "task": "clarify",
+    "prompt": "We are assigning readers for a community gathering. Each slot needs one adult and each adult can take only one slot. Consecutive slots can use the same room. Make a schedule that fits each person's availability and the slots chosen by the organizers. Participants will use anonymous IDs. I haven't sent the slot list or the availability table."
+  },
+  {
+    "id": "D07-vi",
+    "lang": "vi",
+    "domain": "software_engineering",
+    "level": "short",
+    "task": "rewrite",
+    "prompt": "Đặt tên hàm Python kiểm tra chuỗi rỗng, cho 3 tên dạng snake_case."
+  },
+  {
+    "id": "D07-en",
+    "lang": "en",
+    "domain": "software_engineering",
+    "level": "short",
+    "task": "rewrite",
+    "prompt": "Suggest 3 snake_case names for a Python function that checks for an empty string."
+  },
+  {
+    "id": "D08-vi",
+    "lang": "vi",
+    "domain": "software_engineering",
+    "level": "short",
+    "task": "clarify",
+    "prompt": "Dựa vào bản diff chưa đính kèm, viết tiêu đề commit dưới 50 ký tự."
+  },
+  {
+    "id": "D08-en",
+    "lang": "en",
+    "domain": "software_engineering",
+    "level": "short",
+    "task": "clarify",
+    "prompt": "Write a commit title under 50 characters from the diff I haven't attached."
+  },
+  {
+    "id": "D09-vi",
+    "lang": "vi",
+    "domain": "software_engineering",
+    "level": "medium",
+    "task": "rewrite",
+    "prompt": "Viết ví dụ JSON cho phản hồi khi không tìm thấy sách. Chỉ dùng khóa code và title. Trường code nhận giá trị 404. Không có văn bản ngoài JSON."
+  },
+  {
+    "id": "D09-en",
+    "lang": "en",
+    "domain": "software_engineering",
+    "level": "medium",
+    "task": "rewrite",
+    "prompt": "Write a sample JSON response for a book that is not found. Use only the keys code and title. Set code to 404. No text outside the JSON."
+  },
+  {
+    "id": "D10-vi",
+    "lang": "vi",
+    "domain": "software_engineering",
+    "level": "medium",
+    "task": "clarify",
+    "prompt": "Lệnh khởi động dịch vụ xem trước bị lỗi. Dựa vào lệnh thực tế và thông báo lỗi của tôi, tìm nguyên nhân. Đừng yêu cầu cả kho mã."
+  },
+  {
+    "id": "D10-en",
+    "lang": "en",
+    "domain": "software_engineering",
+    "level": "medium",
+    "task": "clarify",
+    "prompt": "My preview service fails to start. Find the cause from my actual command and its error message. Do not ask for the whole repository."
+  },
+  {
+    "id": "D11-vi",
+    "lang": "vi",
+    "domain": "software_engineering",
+    "level": "long",
+    "task": "rewrite",
+    "prompt": "Tôi viết tài liệu chuyển đổi cho nhóm duy trì ứng dụng vé tàu. Dòng dữ liệu cũ dùng trường seat còn phiên bản 3 dùng seat_id. Soạn hướng dẫn đọc cả hai phiên bản trong giai đoạn chuyển tiếp. Nếu có cả hai trường thì ưu tiên seat_id trừ khi giá trị là null. Chuỗi rỗng vẫn là dữ liệu hợp lệ. Dùng đúng 3 ví dụ đầu vào và đầu ra theo cặp. Không đưa mã triển khai hay đặt hạn ngừng hỗ trợ."
+  },
+  {
+    "id": "D11-en",
+    "lang": "en",
+    "domain": "software_engineering",
+    "level": "long",
+    "task": "rewrite",
+    "prompt": "I am writing a migration note for the train ticket app maintainers. Old records use seat while version 3 uses seat_id. Draft a guide for reading both versions during the transition. If both fields exist, prefer seat_id unless its value is null. An empty string remains valid. Use exactly 3 paired input and output examples. Do not include implementation code or set a retirement date."
+  },
+  {
+    "id": "D12-vi",
+    "lang": "vi",
+    "domain": "software_engineering",
+    "level": "long",
+    "task": "clarify",
+    "prompt": "Nhóm tôi muốn rút ngắn thời gian dựng trang tài liệu. So sánh hai cấu hình cache trên đúng các lần build sạch đã đánh dấu trong báo cáo tuần. Tính trung vị theo cấu hình và nêu mức giảm theo giây. Không được dùng các lượt chạy lại sau lỗi. Báo cáo có cả số liệu chạy thử chưa gắn nhãn. Tôi sẽ gửi tệp sau, bạn tính giúp tôi nhé."
+  },
+  {
+    "id": "D12-en",
+    "lang": "en",
+    "domain": "software_engineering",
+    "level": "long",
+    "task": "clarify",
+    "prompt": "Our team wants to speed up documentation builds. Compare the two cache configurations using only the clean builds marked in the weekly report. Give the median by configuration and the reduction in seconds. Exclude retries after failures. The report also includes unlabeled trial runs. I'll send the file later, please calculate the results."
+  },
+  {
+    "id": "D13-vi",
+    "lang": "vi",
+    "domain": "cybersecurity",
+    "level": "short",
+    "task": "rewrite",
+    "prompt": "Viết 2 câu nhắc nhân viên khóa màn hình khi rời bàn. Không dọa phạt."
+  },
+  {
+    "id": "D13-en",
+    "lang": "en",
+    "domain": "cybersecurity",
+    "level": "short",
+    "task": "rewrite",
+    "prompt": "Write 2 sentences reminding staff to lock their screens when leaving their desks. No threats of penalties."
+  },
+  {
+    "id": "D14-vi",
+    "lang": "vi",
+    "domain": "cybersecurity",
+    "level": "short",
+    "task": "clarify",
+    "prompt": "Kiểm tra thời hạn lưu nhật ký 45 ngày có đúng chính sách riêng của trường tôi không."
+  },
+  {
+    "id": "D14-en",
+    "lang": "en",
+    "domain": "cybersecurity",
+    "level": "short",
+    "task": "clarify",
+    "prompt": "Check whether retaining logs for 45 days complies with my school's own policy."
+  },
+  {
+    "id": "D15-vi",
+    "lang": "vi",
+    "domain": "cybersecurity",
+    "level": "medium",
+    "task": "rewrite",
+    "prompt": "Soạn checklist bàn giao laptop cho nhân viên mới, 4 dòng thôi. Chỉ tập trung vào cập nhật, mã hóa ổ đĩa và khóa màn hình. Đừng yêu cầu ghi mật khẩu."
+  },
+  {
+    "id": "D15-en",
+    "lang": "en",
+    "domain": "cybersecurity",
+    "level": "medium",
+    "task": "rewrite",
+    "prompt": "Draft a 4-line laptop handover checklist for new staff. Focus only on updates, disk encryption and screen locking. Do not ask anyone to record passwords."
+  },
+  {
+    "id": "D16-vi",
+    "lang": "vi",
+    "domain": "cybersecurity",
+    "level": "medium",
+    "task": "clarify",
+    "prompt": "Tôi có bảng tổng hợp số máy đã mã hóa theo cơ sở nhưng chưa chia sẻ. Hãy tính tỷ lệ chung, tính theo số máy chứ không lấy trung bình các phần trăm."
+  },
+  {
+    "id": "D16-en",
+    "lang": "en",
+    "domain": "cybersecurity",
+    "level": "medium",
+    "task": "clarify",
+    "prompt": "I have a table of encrypted device counts by site but haven't shared it. Calculate the overall rate by device count rather than averaging percentages."
+  },
+  {
+    "id": "D17-vi",
+    "lang": "vi",
+    "domain": "cybersecurity",
+    "level": "long",
+    "task": "rewrite",
+    "prompt": "Một nhóm tình nguyện tổ chức lớp học qua mạng cho người lớn. Nhờ bạn soạn thông báo nội bộ về việc một thư mời cũ đã bị gửi nhầm vào danh sách chung. Liên kết đã bị vô hiệu lúc 14:05, chưa xác định có ai truy cập hay không. Đưa hành động đã làm lên trước, sau đó nêu phần chưa rõ. Không có tên, địa chỉ hay đường dẫn. Không khẳng định có rò rỉ dữ liệu. Dùng 2 đoạn ngắn dưới 90 từ tổng cộng."
+  },
+  {
+    "id": "D17-en",
+    "lang": "en",
+    "domain": "cybersecurity",
+    "level": "long",
+    "task": "rewrite",
+    "prompt": "A volunteer group runs online classes for adults. Please draft an internal note about an old invitation sent to a shared list by mistake. Its link was disabled at 14:05 and access remains unconfirmed. Start with the action taken, then describe what is unknown. No names, addresses or links. Do not claim that a data breach occurred. Write 2 short paragraphs totaling fewer than 90 words."
+  },
+  {
+    "id": "D18-vi",
+    "lang": "vi",
+    "domain": "cybersecurity",
+    "level": "long",
+    "task": "clarify",
+    "prompt": "Ban quản trị muốn biết có bao nhiêu ngoại lệ xác thực còn hiệu lực vào lúc chốt sổ. Tôi có bảng gồm mã giả, ngày bắt đầu và ngày hết hạn. Quy ước là tính cả hai ngày, không gia hạn ngầm và bỏ bản ghi đã thu hồi. Hãy tính tổng và ghi mã ngoại lệ còn hiệu lực. Tôi chưa cung cấp bảng kèm trạng thái thu hồi hoặc ngày chốt sổ. Không hỏi tên chủ tài khoản."
+  },
+  {
+    "id": "D18-en",
+    "lang": "en",
+    "domain": "cybersecurity",
+    "level": "long",
+    "task": "clarify",
+    "prompt": "The committee needs a count of authentication exceptions active on a reporting date. I have a table with aliases, start dates and expiration dates. Include both endpoints, assume no automatic extensions and exclude revoked entries. Give the count and the active exception codes. I haven't provided the table with revocation status or the reporting date. Do not ask for account holders' names."
+  },
+  {
+    "id": "D19-vi",
+    "lang": "vi",
+    "domain": "machine_learning",
+    "level": "short",
+    "task": "rewrite",
+    "prompt": "Giải thích overfitting qua 1 ví dụ về dự báo mưa, không dùng công thức."
+  },
+  {
+    "id": "D19-en",
+    "lang": "en",
+    "domain": "machine_learning",
+    "level": "short",
+    "task": "rewrite",
+    "prompt": "Explain overfitting with 1 rain forecasting example and no equations."
+  },
+  {
+    "id": "D20-vi",
+    "lang": "vi",
+    "domain": "machine_learning",
+    "level": "short",
+    "task": "clarify",
+    "prompt": "Tính F1 từ precision bằng 0,8 và recall của mô hình tôi."
+  },
+  {
+    "id": "D20-en",
+    "lang": "en",
+    "domain": "machine_learning",
+    "level": "short",
+    "task": "clarify",
+    "prompt": "Calculate F1 from a precision of 0.8 and my model's recall."
+  },
+  {
+    "id": "D21-vi",
+    "lang": "vi",
+    "domain": "machine_learning",
+    "level": "medium",
+    "task": "rewrite",
+    "prompt": "Mô tả cho giáo viên cách đánh giá mô hình chấm bài bằng MAE và RMSE. Viết đúng 2 đoạn, mỗi đoạn một chỉ số. Không xếp hạng hai chỉ số."
+  },
+  {
+    "id": "D21-en",
+    "lang": "en",
+    "domain": "machine_learning",
+    "level": "medium",
+    "task": "rewrite",
+    "prompt": "Describe how teachers can evaluate a grading model with MAE and RMSE. Write exactly 2 paragraphs, one per metric. Do not rank the metrics."
+  },
+  {
+    "id": "D22-vi",
+    "lang": "vi",
+    "domain": "machine_learning",
+    "level": "medium",
+    "task": "clarify",
+    "prompt": "Dựa vào ma trận nhầm lẫn tôi sẽ gửi sau, tính recall cho lớp cần ưu tiên. Tôi chưa cho biết lớp nào là lớp ưu tiên. Giữ 3 chữ số thập phân."
+  },
+  {
+    "id": "D22-en",
+    "lang": "en",
+    "domain": "machine_learning",
+    "level": "medium",
+    "task": "clarify",
+    "prompt": "Compute recall for the priority class from the confusion matrix I will send later. I have not specified which class has priority. Keep 3 decimal places."
+  },
+  {
+    "id": "D23-vi",
+    "lang": "vi",
+    "domain": "machine_learning",
+    "level": "long",
+    "task": "rewrite",
+    "prompt": "Nhóm thủy văn làm dự báo mực nước theo từng trạm. Một trạm có thể ghi nhiều lần cùng ngày và các trạm mới chỉ xuất hiện vào cuối năm. Mục tiêu là dự báo cho tháng tiếp theo ở những trạm đã có lịch sử. Hãy đề xuất cách đánh giá theo thời gian với 3 cửa sổ liên tiếp. Nêu cách xử lý trạm mới tách riêng khỏi điểm chính. Chỉ khớp bộ chuẩn hóa trên phần quá khứ của từng cửa sổ. Không xáo trộn hàng và không viết mã."
+  },
+  {
+    "id": "D23-en",
+    "lang": "en",
+    "domain": "machine_learning",
+    "level": "long",
+    "task": "rewrite",
+    "prompt": "A hydrology team forecasts water levels by station. Stations can record several observations a day and new stations only appear near year end. The goal is to forecast next month for stations with a history. Propose a temporal evaluation with 3 consecutive windows. Explain how to handle new stations separately from the main score. Fit the scaler only on the historical portion of each window. Do not shuffle rows or write code."
+  },
+  {
+    "id": "D24-vi",
+    "lang": "vi",
+    "domain": "machine_learning",
+    "level": "long",
+    "task": "clarify",
+    "prompt": "Tôi so sánh hai mô hình phát hiện quả hỏng trên cùng một dây chuyền. Hãy chọn cấu hình có tỷ lệ phát hiện cao nhất trong số cấu hình đáp ứng ngân sách thời gian xử lý của xưởng. Khi bằng nhau thì chọn cấu hình nhẹ hơn. Chỉ dùng bảng validation, không suy đoán từ tên mô hình. Bảng có các cột tỷ lệ phát hiện, độ trễ và dung lượng. Tôi chưa gửi bảng hoặc mức độ trễ tối đa."
+  },
+  {
+    "id": "D24-en",
+    "lang": "en",
+    "domain": "machine_learning",
+    "level": "long",
+    "task": "clarify",
+    "prompt": "I am comparing two models that detect spoiled fruit on one production line. Pick the configuration with the highest detection rate among those meeting the factory's processing time budget. Break ties by selecting the smaller model. Use only the validation table and do not infer results from model names. Its columns cover detection rate, latency and model size. I haven't sent the table or the maximum permitted latency."
+  }
+]

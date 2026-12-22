@@ -1,0 +1,1050 @@
+{
+  "scores": {
+    "all": {
+      "raw": {
+        "1": {
+          "n": 32,
+          "positive": 24,
+          "negative": 8,
+          "correct": 19,
+          "returned": 32,
+          "missed": 0,
+          "wrong_source": 5,
+          "rejected_correctly": 0,
+          "precision": 0.59375,
+          "recall": 0.7916666666666666,
+          "specificity": 0.0,
+          "balanced": 0.3958333333333333
+        },
+        "3": {
+          "n": 32,
+          "positive": 24,
+          "negative": 8,
+          "correct": 20,
+          "returned": 96,
+          "missed": 0,
+          "wrong_source": 4,
+          "rejected_correctly": 0,
+          "precision": 0.20833333333333334,
+          "recall": 0.8333333333333334,
+          "specificity": 0.0,
+          "balanced": 0.4166666666666667
+        },
+        "5": {
+          "n": 32,
+          "positive": 24,
+          "negative": 8,
+          "correct": 22,
+          "returned": 160,
+          "missed": 0,
+          "wrong_source": 2,
+          "rejected_correctly": 0,
+          "precision": 0.1375,
+          "recall": 0.9166666666666666,
+          "specificity": 0.0,
+          "balanced": 0.4583333333333333
+        }
+      },
+      "selected": {
+        "n": 32,
+        "positive": 24,
+        "negative": 8,
+        "correct": 17,
+        "returned": 18,
+        "missed": 6,
+        "wrong_source": 1,
+        "rejected_correctly": 8,
+        "precision": 0.9444444444444444,
+        "recall": 0.7083333333333334,
+        "specificity": 1.0,
+        "balanced": 0.8541666666666667
+      }
+    },
+    "vi": {
+      "raw": {
+        "1": {
+          "n": 16,
+          "positive": 12,
+          "negative": 4,
+          "correct": 9,
+          "returned": 16,
+          "missed": 0,
+          "wrong_source": 3,
+          "rejected_correctly": 0,
+          "precision": 0.5625,
+          "recall": 0.75,
+          "specificity": 0.0,
+          "balanced": 0.375
+        },
+        "3": {
+          "n": 16,
+          "positive": 12,
+          "negative": 4,
+          "correct": 10,
+          "returned": 48,
+          "missed": 0,
+          "wrong_source": 2,
+          "rejected_correctly": 0,
+          "precision": 0.20833333333333334,
+          "recall": 0.8333333333333334,
+          "specificity": 0.0,
+          "balanced": 0.4166666666666667
+        },
+        "5": {
+          "n": 16,
+          "positive": 12,
+          "negative": 4,
+          "correct": 11,
+          "returned": 80,
+          "missed": 0,
+          "wrong_source": 1,
+          "rejected_correctly": 0,
+          "precision": 0.1375,
+          "recall": 0.9166666666666666,
+          "specificity": 0.0,
+          "balanced": 0.4583333333333333
+        }
+      },
+      "selected": {
+        "n": 16,
+        "positive": 12,
+        "negative": 4,
+        "correct": 7,
+        "returned": 7,
+        "missed": 5,
+        "wrong_source": 0,
+        "rejected_correctly": 4,
+        "precision": 1.0,
+        "recall": 0.5833333333333334,
+        "specificity": 1.0,
+        "balanced": 0.7916666666666667
+      }
+    },
+    "en": {
+      "raw": {
+        "1": {
+          "n": 16,
+          "positive": 12,
+          "negative": 4,
+          "correct": 10,
+          "returned": 16,
+          "missed": 0,
+          "wrong_source": 2,
+          "rejected_correctly": 0,
+          "precision": 0.625,
+          "recall": 0.8333333333333334,
+          "specificity": 0.0,
+          "balanced": 0.4166666666666667
+        },
+        "3": {
+          "n": 16,
+          "positive": 12,
+          "negative": 4,
+          "correct": 10,
+          "returned": 48,
+          "missed": 0,
+          "wrong_source": 2,
+          "rejected_correctly": 0,
+          "precision": 0.20833333333333334,
+          "recall": 0.8333333333333334,
+          "specificity": 0.0,
+          "balanced": 0.4166666666666667
+        },
+        "5": {
+          "n": 16,
+          "positive": 12,
+          "negative": 4,
+          "correct": 11,
+          "returned": 80,
+          "missed": 0,
+          "wrong_source": 1,
+          "rejected_correctly": 0,
+          "precision": 0.1375,
+          "recall": 0.9166666666666666,
+          "specificity": 0.0,
+          "balanced": 0.4583333333333333
+        }
+      },
+      "selected": {
+        "n": 16,
+        "positive": 12,
+        "negative": 4,
+        "correct": 10,
+        "returned": 11,
+        "missed": 1,
+        "wrong_source": 1,
+        "rejected_correctly": 4,
+        "precision": 0.9090909090909091,
+        "recall": 0.8333333333333334,
+        "specificity": 1.0,
+        "balanced": 0.9166666666666667
+      }
+    }
+  },
+  "ranking": {
+    "Q01-vi": [
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.814597487449646
+      },
+      {
+        "id": "least_privilege:0",
+        "section": "least_privilege",
+        "score": 0.8031711578369141
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.7981071472167969
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.7816827297210693
+      },
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.7815189957618713
+      }
+    ],
+    "Q01-en": [
+      {
+        "id": "least_privilege:0",
+        "section": "least_privilege",
+        "score": 0.891197144985199
+      },
+      {
+        "id": "14.1.2:0",
+        "section": "14.1.2",
+        "score": 0.8179970979690552
+      },
+      {
+        "id": "mask:0",
+        "section": "mask",
+        "score": 0.8166060447692871
+      },
+      {
+        "id": "top_p:0",
+        "section": "top_p",
+        "score": 0.8136124610900879
+      },
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.806331992149353
+      }
+    ],
+    "Q02-vi": [
+      {
+        "id": "mask_pad:0",
+        "section": "mask_pad",
+        "score": 0.8104676008224487
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.808296799659729
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.8042586445808411
+      },
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.8038228750228882
+      },
+      {
+        "id": "syntax:0",
+        "section": "syntax",
+        "score": 0.799713134765625
+      }
+    ],
+    "Q02-en": [
+      {
+        "id": "syntax:0",
+        "section": "syntax",
+        "score": 0.8612912893295288
+      },
+      {
+        "id": "16.2.1:0",
+        "section": "16.2.1",
+        "score": 0.824140191078186
+      },
+      {
+        "id": "16.2.2:0",
+        "section": "16.2.2",
+        "score": 0.810303807258606
+      },
+      {
+        "id": "16.5.1:0",
+        "section": "16.5.1",
+        "score": 0.8045376539230347
+      },
+      {
+        "id": "14.1.1:0",
+        "section": "14.1.1",
+        "score": 0.7925412058830261
+      }
+    ],
+    "Q03-vi": [
+      {
+        "id": "16.2.2:0",
+        "section": "16.2.2",
+        "score": 0.8039733171463013
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.7964679002761841
+      },
+      {
+        "id": "16.2.1:0",
+        "section": "16.2.1",
+        "score": 0.7900351285934448
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.7777721285820007
+      },
+      {
+        "id": "timing:0",
+        "section": "timing",
+        "score": 0.7771734595298767
+      }
+    ],
+    "Q03-en": [
+      {
+        "id": "16.2.2:0",
+        "section": "16.2.2",
+        "score": 0.8738443851470947
+      },
+      {
+        "id": "timing:0",
+        "section": "timing",
+        "score": 0.8334000110626221
+      },
+      {
+        "id": "16.2.1:0",
+        "section": "16.2.1",
+        "score": 0.8300889730453491
+      },
+      {
+        "id": "mask:0",
+        "section": "mask",
+        "score": 0.8053417801856995
+      },
+      {
+        "id": "async:0",
+        "section": "async",
+        "score": 0.7852699160575867
+      }
+    ],
+    "Q04-vi": [
+      {
+        "id": "elements:0",
+        "section": "elements",
+        "score": 0.851142168045044
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.8391907215118408
+      },
+      {
+        "id": "seq2seq:0",
+        "section": "seq2seq",
+        "score": 0.8302280306816101
+      },
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.8296196460723877
+      },
+      {
+        "id": "chaining:0",
+        "section": "chaining",
+        "score": 0.8270748257637024
+      }
+    ],
+    "Q04-en": [
+      {
+        "id": "elements:0",
+        "section": "elements",
+        "score": 0.8889986276626587
+      },
+      {
+        "id": "syntax:0",
+        "section": "syntax",
+        "score": 0.8266980648040771
+      },
+      {
+        "id": "chaining:0",
+        "section": "chaining",
+        "score": 0.8228665590286255
+      },
+      {
+        "id": "stop:0",
+        "section": "stop",
+        "score": 0.8111046552658081
+      },
+      {
+        "id": "16.5.1:0",
+        "section": "16.5.1",
+        "score": 0.8029856085777283
+      }
+    ],
+    "Q05-vi": [
+      {
+        "id": "top_p:0",
+        "section": "top_p",
+        "score": 0.8516541719436646
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.8163011074066162
+      },
+      {
+        "id": "seq2seq:0",
+        "section": "seq2seq",
+        "score": 0.8074579238891602
+      },
+      {
+        "id": "mask_pad:0",
+        "section": "mask_pad",
+        "score": 0.8021180629730225
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.8017332553863525
+      }
+    ],
+    "Q05-en": [
+      {
+        "id": "top_p:0",
+        "section": "top_p",
+        "score": 0.907158374786377
+      },
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.8252994418144226
+      },
+      {
+        "id": "amp:0",
+        "section": "amp",
+        "score": 0.8225603103637695
+      },
+      {
+        "id": "seed:0",
+        "section": "seed",
+        "score": 0.8221370577812195
+      },
+      {
+        "id": "batch:146",
+        "section": "batch",
+        "score": 0.8220885396003723
+      }
+    ],
+    "Q06-vi": [
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.8112990856170654
+      },
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.8087401390075684
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.8079485893249512
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.8025661706924438
+      },
+      {
+        "id": "top_p:0",
+        "section": "top_p",
+        "score": 0.7998179197311401
+      }
+    ],
+    "Q06-en": [
+      {
+        "id": "scale:0",
+        "section": "scale",
+        "score": 0.8555037975311279
+      },
+      {
+        "id": "amp:0",
+        "section": "amp",
+        "score": 0.8023363351821899
+      },
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.798495888710022
+      },
+      {
+        "id": "least_privilege:0",
+        "section": "least_privilege",
+        "score": 0.7962391376495361
+      },
+      {
+        "id": "async:0",
+        "section": "async",
+        "score": 0.7947524785995483
+      }
+    ],
+    "Q07-vi": [
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.8104901313781738
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.8100675344467163
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.7954977750778198
+      },
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.7936990857124329
+      },
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.791715145111084
+      }
+    ],
+    "Q07-en": [
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.8862952589988708
+      },
+      {
+        "id": "16.2.2:0",
+        "section": "16.2.2",
+        "score": 0.8029152750968933
+      },
+      {
+        "id": "seed:0",
+        "section": "seed",
+        "score": 0.8000941276550293
+      },
+      {
+        "id": "syntax:0",
+        "section": "syntax",
+        "score": 0.795248806476593
+      },
+      {
+        "id": "fold:0",
+        "section": "fold",
+        "score": 0.7939468622207642
+      }
+    ],
+    "Q08-vi": [
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.8947228193283081
+      },
+      {
+        "id": "seq2seq:0",
+        "section": "seq2seq",
+        "score": 0.8722270727157593
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.8719363212585449
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.8358702659606934
+      },
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.8196122646331787
+      }
+    ],
+    "Q08-en": [
+      {
+        "id": "stop:0",
+        "section": "stop",
+        "score": 0.8415223360061646
+      },
+      {
+        "id": "batch:146",
+        "section": "batch",
+        "score": 0.8367385864257812
+      },
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.8277930021286011
+      },
+      {
+        "id": "top_p:0",
+        "section": "top_p",
+        "score": 0.8272556662559509
+      },
+      {
+        "id": "14.1.1:0",
+        "section": "14.1.1",
+        "score": 0.824871301651001
+      }
+    ],
+    "Q09-vi": [
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.8861856460571289
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.8446088433265686
+      },
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.8136658668518066
+      },
+      {
+        "id": "stop:0",
+        "section": "stop",
+        "score": 0.8119087219238281
+      },
+      {
+        "id": "mask_pad:0",
+        "section": "mask_pad",
+        "score": 0.8092696666717529
+      }
+    ],
+    "Q09-en": [
+      {
+        "id": "top_p:0",
+        "section": "top_p",
+        "score": 0.8072022199630737
+      },
+      {
+        "id": "stop:0",
+        "section": "stop",
+        "score": 0.8049801588058472
+      },
+      {
+        "id": "batch:146",
+        "section": "batch",
+        "score": 0.8037176728248596
+      },
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.8031682968139648
+      },
+      {
+        "id": "chaining:0",
+        "section": "chaining",
+        "score": 0.7966991066932678
+      }
+    ],
+    "Q10-vi": [
+      {
+        "id": "fold:0",
+        "section": "fold",
+        "score": 0.8293876051902771
+      },
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.824634313583374
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.8187487125396729
+      },
+      {
+        "id": "seq2seq:0",
+        "section": "seq2seq",
+        "score": 0.8119693398475647
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.8085042238235474
+      }
+    ],
+    "Q10-en": [
+      {
+        "id": "fold:0",
+        "section": "fold",
+        "score": 0.906653642654419
+      },
+      {
+        "id": "syntax:0",
+        "section": "syntax",
+        "score": 0.8283847570419312
+      },
+      {
+        "id": "amp:0",
+        "section": "amp",
+        "score": 0.8226730823516846
+      },
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.8164574503898621
+      },
+      {
+        "id": "stop:0",
+        "section": "stop",
+        "score": 0.8111606240272522
+      }
+    ],
+    "Q11-vi": [
+      {
+        "id": "amp:0",
+        "section": "amp",
+        "score": 0.835394024848938
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.8272098302841187
+      },
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.8155922293663025
+      },
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.8110726475715637
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.8035225868225098
+      }
+    ],
+    "Q11-en": [
+      {
+        "id": "amp:0",
+        "section": "amp",
+        "score": 0.9232039451599121
+      },
+      {
+        "id": "top_p:0",
+        "section": "top_p",
+        "score": 0.8424310684204102
+      },
+      {
+        "id": "leak:0",
+        "section": "leak",
+        "score": 0.8316844701766968
+      },
+      {
+        "id": "standard:0",
+        "section": "standard",
+        "score": 0.8258678913116455
+      },
+      {
+        "id": "chaining:0",
+        "section": "chaining",
+        "score": 0.8257427215576172
+      }
+    ],
+    "Q12-vi": [
+      {
+        "id": "vram:0",
+        "section": "vram",
+        "score": 0.8483336567878723
+      },
+      {
+        "id": "mask_pad:0",
+        "section": "mask_pad",
+        "score": 0.8301268815994263
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.819068431854248
+      },
+      {
+        "id": "batch:0",
+        "section": "batch",
+        "score": 0.8186594247817993
+      },
+      {
+        "id": "seq2seq:0",
+        "section": "seq2seq",
+        "score": 0.8183706998825073
+      }
+    ],
+    "Q12-en": [
+      {
+        "id": "vram:153",
+        "section": "vram",
+        "score": 0.8815615177154541
+      },
+      {
+        "id": "batch:0",
+        "section": "batch",
+        "score": 0.8464806079864502
+      },
+      {
+        "id": "seed:0",
+        "section": "seed",
+        "score": 0.8351267576217651
+      },
+      {
+        "id": "async:0",
+        "section": "async",
+        "score": 0.8340686559677124
+      },
+      {
+        "id": "timing:0",
+        "section": "timing",
+        "score": 0.8159149885177612
+      }
+    ],
+    "Q13-vi": [
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.7708981037139893
+      },
+      {
+        "id": "seq2seq:0",
+        "section": "seq2seq",
+        "score": 0.7679146528244019
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.765055239200592
+      },
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.758730947971344
+      },
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.7549471259117126
+      }
+    ],
+    "Q13-en": [
+      {
+        "id": "16.2.2:0",
+        "section": "16.2.2",
+        "score": 0.7933326959609985
+      },
+      {
+        "id": "amp:0",
+        "section": "amp",
+        "score": 0.7913851737976074
+      },
+      {
+        "id": "batch:146",
+        "section": "batch",
+        "score": 0.7830474376678467
+      },
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.7826148867607117
+      },
+      {
+        "id": "syntax:0",
+        "section": "syntax",
+        "score": 0.7788743376731873
+      }
+    ],
+    "Q14-vi": [
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.7966985702514648
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.7727457284927368
+      },
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.767785906791687
+      },
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.7594455480575562
+      },
+      {
+        "id": "seq2seq:0",
+        "section": "seq2seq",
+        "score": 0.7556204795837402
+      }
+    ],
+    "Q14-en": [
+      {
+        "id": "batch:146",
+        "section": "batch",
+        "score": 0.792485773563385
+      },
+      {
+        "id": "stop:0",
+        "section": "stop",
+        "score": 0.7858090996742249
+      },
+      {
+        "id": "leak:0",
+        "section": "leak",
+        "score": 0.7838147282600403
+      },
+      {
+        "id": "fold:0",
+        "section": "fold",
+        "score": 0.7813805937767029
+      },
+      {
+        "id": "syntax:0",
+        "section": "syntax",
+        "score": 0.7808494567871094
+      }
+    ],
+    "Q15-vi": [
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.8229371309280396
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.8113095164299011
+      },
+      {
+        "id": "subword:0",
+        "section": "subword",
+        "score": 0.8032931089401245
+      },
+      {
+        "id": "seq2seq:0",
+        "section": "seq2seq",
+        "score": 0.802460253238678
+      },
+      {
+        "id": "encoder:0",
+        "section": "encoder",
+        "score": 0.7979929447174072
+      }
+    ],
+    "Q15-en": [
+      {
+        "id": "seed:0",
+        "section": "seed",
+        "score": 0.8178648352622986
+      },
+      {
+        "id": "14.1.1:0",
+        "section": "14.1.1",
+        "score": 0.8124353289604187
+      },
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.8078914880752563
+      },
+      {
+        "id": "stop:0",
+        "section": "stop",
+        "score": 0.8060778379440308
+      },
+      {
+        "id": "deny:0",
+        "section": "deny",
+        "score": 0.8060464262962341
+      }
+    ],
+    "Q16-vi": [
+      {
+        "id": "truncate:0",
+        "section": "truncate",
+        "score": 0.8039734363555908
+      },
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.7982481122016907
+      },
+      {
+        "id": "top_p:0",
+        "section": "top_p",
+        "score": 0.795211136341095
+      },
+      {
+        "id": "decoder:0",
+        "section": "decoder",
+        "score": 0.7893650531768799
+      },
+      {
+        "id": "stop:0",
+        "section": "stop",
+        "score": 0.7880189418792725
+      }
+    ],
+    "Q16-en": [
+      {
+        "id": "top_p:0",
+        "section": "top_p",
+        "score": 0.8066909909248352
+      },
+      {
+        "id": "cap:0",
+        "section": "cap",
+        "score": 0.7956345081329346
+      },
+      {
+        "id": "stop:0",
+        "section": "stop",
+        "score": 0.7935038208961487
+      },
+      {
+        "id": "16.2.1:0",
+        "section": "16.2.1",
+        "score": 0.792525589466095
+      },
+      {
+        "id": "16.5.1:0",
+        "section": "16.5.1",
+        "score": 0.7896054983139038
+      }
+    ]
+  }
+}

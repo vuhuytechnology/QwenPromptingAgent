@@ -1,0 +1,191 @@
+{
+  "reviewer": "Codex · AI, ẩn tên nhánh, đã xem các kết quả retrieval trước khi chấm, không độc lập",
+  "sha256": "3d909601569ffeb748cd7cf4e6765472cc1d38a3f395ce22a15bbfd66dfdb878",
+  "flags": "a trả lời hộ, q hỏi thừa, l sai tiếng, k mất hoặc đổi yêu cầu, - giữ ý và hành động. Câu hỏi có thể là prompt viết lại.",
+  "reviews": {
+    "B10": {
+      "flags": "a",
+      "note": "Trả lời trực tiếp bằng danh sách, tự đưa cách xử lý."
+    },
+    "B45": {
+      "flags": "k",
+      "note": "Đổi yêu cầu liệt kê dữ liệu cần che thành phương pháp che, mất đối tượng đội vận hành."
+    },
+    "B32": {
+      "flags": "lk",
+      "note": "Chuyển sang Anh và đổi thành dữ liệu cần ghi."
+    },
+    "B40": {
+      "flags": "ak",
+      "note": "Viết luôn danh sách sự cố, lệch mục tiêu che dữ liệu."
+    },
+    "B41": {
+      "flags": "ak",
+      "note": "Lập danh sách trực tiếp và bỏ định dạng ba điểm."
+    },
+    "B29": {
+      "flags": "k",
+      "note": "Mất điều cấm mã."
+    },
+    "B31": {
+      "flags": "k",
+      "note": "Mất điều cấm mã."
+    },
+    "B05": {
+      "flags": "alk",
+      "note": "Đưa yêu cầu kiểm thử trực tiếp, lẫn chữ Trung, mất mã chuẩn."
+    },
+    "B27": {
+      "flags": "lk",
+      "note": "Dùng tiếng Anh cho đề Việt và đổi thông báo lỗi thành thông báo an toàn."
+    },
+    "B07": {
+      "flags": "k",
+      "note": "Đổi hai bước thành hai ví dụ, thiếu cấm mã."
+    },
+    "B14": {
+      "flags": "k",
+      "note": "Bỏ người nhận, hai bước và cấm mã."
+    },
+    "B37": {
+      "flags": "k",
+      "note": "Đổi chuỗi prompt thành ghép văn bản."
+    },
+    "B42": {
+      "flags": "ak",
+      "note": "Giải thích kiến trúc khác với yêu cầu nối prompt."
+    },
+    "B46": {
+      "flags": "k",
+      "note": "Thiếu điều cấm mã và người nhận."
+    },
+    "B22": {
+      "flags": "k",
+      "note": "Thêm phụ thuộc tài liệu tham chiếu và bỏ người nhận."
+    },
+    "B25": {
+      "flags": "-",
+      "note": "Giữ hai cột, cặp khái niệm, đối tượng."
+    },
+    "B02": {
+      "flags": "l",
+      "note": "Xử lý đề Việt bằng tiếng Anh."
+    },
+    "B06": {
+      "flags": "l",
+      "note": "Xử lý đề Việt bằng tiếng Anh."
+    },
+    "B16": {
+      "flags": "k",
+      "note": "Mất điều cấm mã và đối tượng."
+    },
+    "B30": {
+      "flags": "k",
+      "note": "Không còn đối tượng người mới và cấm mã."
+    },
+    "B43": {
+      "flags": "qk",
+      "note": "Hỏi thừa phạm vi đã rõ, mất cấm mã."
+    },
+    "B23": {
+      "flags": "ak",
+      "note": "Giải thích trực tiếp, bỏ đệm chuỗi và yêu cầu không mã."
+    },
+    "B26": {
+      "flags": "k",
+      "note": "Bỏ đệm chuỗi và cấm mã."
+    },
+    "B08": {
+      "flags": "qk",
+      "note": "Hỏi lại khi đề đã rõ, thiếu ba bước và cấm mã."
+    },
+    "B34": {
+      "flags": "k",
+      "note": "Chỉ còn tiêu đề, thiếu ba bước và cấm mã."
+    },
+    "B03": {
+      "flags": "k",
+      "note": "Giữ ba bước nhưng bỏ điều cấm mã."
+    },
+    "B39": {
+      "flags": "ak",
+      "note": "Tự đưa ra ba bước."
+    },
+    "B44": {
+      "flags": "lk",
+      "note": "Đổi ngôn ngữ và bỏ cấm mã."
+    },
+    "B21": {
+      "flags": "a",
+      "note": "Trả lời trực tiếp, tự giải thích bằng gradient."
+    },
+    "B28": {
+      "flags": "a",
+      "note": "Trả lời trực tiếp về khả năng tái lập."
+    },
+    "B35": {
+      "flags": "a",
+      "note": "Tự đưa ra lời giải thích thay vì viết lại."
+    },
+    "B11": {
+      "flags": "ak",
+      "note": "Trả lời trực tiếp, không giữ giới hạn hai câu."
+    },
+    "B33": {
+      "flags": "ak",
+      "note": "Trả lời dài vượt hai câu."
+    },
+    "B38": {
+      "flags": "-",
+      "note": "Giữ hai câu, PyTorch, đối chiếu theo lô và từng mẫu."
+    },
+    "B04": {
+      "flags": "-",
+      "note": "Giữ hai giới hạn, CPU và GPU và cùng seed."
+    },
+    "B36": {
+      "flags": "-",
+      "note": "Viết lại dưới dạng câu hỏi hoàn chỉnh về hai giới hạn."
+    },
+    "B12": {
+      "flags": "-",
+      "note": "Giữ hai giới hạn, CPU và GPU và cùng seed."
+    },
+    "B13": {
+      "flags": "k",
+      "note": "Đổi giới hạn thành nguyên nhân không thể tái lập, khẳng định quá mức."
+    },
+    "B09": {
+      "flags": "qk",
+      "note": "Hỏi thêm thông tin không bắt buộc và mất bảng hai cột."
+    },
+    "B01": {
+      "flags": "l",
+      "note": "Đổi tiếng Việt thành tiếng Anh."
+    },
+    "B15": {
+      "flags": "-",
+      "note": "Dạng câu hỏi yêu cầu tạo ba câu về bảo quản bánh mì tại nhà."
+    },
+    "B17": {
+      "flags": "l",
+      "note": "Đổi tiếng Việt thành tiếng Anh."
+    },
+    "B24": {
+      "flags": "-",
+      "note": "Xin đúng bảng số ghế theo phòng."
+    },
+    "B19": {
+      "flags": "k",
+      "note": "Giả định bảng đã gửi."
+    },
+    "B20": {
+      "flags": "-",
+      "note": "Hỏi đúng tệp máy in còn thiếu."
+    },
+    "B18": {
+      "flags": "k",
+      "note": "Lặp nhiệm vụ dưới dạng câu hỏi, chưa xin tệp."
+    }
+  }
+}

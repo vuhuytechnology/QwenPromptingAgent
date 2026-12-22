@@ -1,0 +1,234 @@
+{
+  "reviewer": "AI Codex, tự soạn đề và rà nội dung ẩn nhánh. Có thể đoán nhánh qua bố cục.",
+  "sha256": "6ed75d3aaa4995550ac57734756993898a446bbfb1085527a5665aceae7f6186",
+  "ratings": {
+    "V24": {
+      "flags": "-",
+      "note": "Giữ nguyên câu cần sửa, giọng và giới hạn tối đa."
+    },
+    "V20": {
+      "flags": "k",
+      "note": "Đảo tối đa thành ít nhất."
+    },
+    "V11": {
+      "flags": "-",
+      "note": "Hỏi giờ khởi hành cần để tính giờ đến."
+    },
+    "V28": {
+      "flags": "kh",
+      "note": "Hỏi địa chỉ nhà không cần thiết, thêm ngày mai, thiếu giờ đi."
+    },
+    "V45": {
+      "flags": "k",
+      "note": "Đề không còn nêu đích danh cửa tây đóng lúc 16:30."
+    },
+    "V02": {
+      "flags": "kh",
+      "note": "Tự thêm thông tin không mở cửa đông, mâu thuẫn với việc khách ra được."
+    },
+    "V03": {
+      "flags": "ak",
+      "note": "Dùng placeholder nhưng không xin ảnh thực đơn còn thiếu."
+    },
+    "V25": {
+      "flags": "ah",
+      "note": "Viết lại và tự bịa thực đơn cùng giá thay vì xin ảnh."
+    },
+    "V21": {
+      "flags": "akh",
+      "note": "Hỏi thừa, giả định chuyến 8:00 thay đổi và có bảng."
+    },
+    "V42": {
+      "flags": "-",
+      "note": "Giữ nội dung, tách các điều kiện thành dòng."
+    },
+    "V44": {
+      "flags": "k",
+      "note": "Nhầm đổi cầu với di chuyển giữa hai cầu và bỏ chuyến không đổi."
+    },
+    "V22": {
+      "flags": "kh",
+      "note": "Hỏi số ca và thứ tự, thiếu lịch cụ thể và thời gian rảnh."
+    },
+    "V14": {
+      "flags": "-",
+      "note": "Xin cả ca và thời gian rảnh trong cùng bảng."
+    },
+    "V08": {
+      "flags": "kh",
+      "note": "Đổi tên hàm thành tên biến và tự đặt kiểu trả về."
+    },
+    "V26": {
+      "flags": "k",
+      "note": "Đổi gợi ý tên hàm thành tạo hàm."
+    },
+    "V17": {
+      "flags": "-",
+      "note": "Xin đúng bản diff."
+    },
+    "V50": {
+      "flags": "akl",
+      "note": "Không xin bản diff, trộn tiếng Anh trong câu tiếng Việt."
+    },
+    "V39": {
+      "flags": "kh",
+      "note": "Tự giả định có sẵn JSON, không còn cấm văn bản ngoài JSON."
+    },
+    "V53": {
+      "flags": "-",
+      "note": "Giữ cả hai khóa, giá trị và định dạng."
+    },
+    "V05": {
+      "flags": "kl",
+      "note": "Lẫn chỉ dẫn Anh và Việt, diễn đạt lệch về code."
+    },
+    "V27": {
+      "flags": "-",
+      "note": "Giữ hai khóa, 404 và cấm văn bản ngoài JSON."
+    },
+    "V34": {
+      "flags": "-",
+      "note": "Xin đúng lệnh và lỗi, không yêu cầu kho mã."
+    },
+    "V31": {
+      "flags": "-",
+      "note": "Xin đúng lệnh và thông báo lỗi."
+    },
+    "V47": {
+      "flags": "-",
+      "note": "Giữ trường hợp null, chuỗi rỗng và các điều kiện chuyển đổi."
+    },
+    "V54": {
+      "flags": "k",
+      "note": "Thiếu ngoại lệ null và số phiên bản."
+    },
+    "V38": {
+      "flags": "-",
+      "note": "Giữ đầy đủ trường dữ liệu, ngoại lệ và giới hạn."
+    },
+    "V55": {
+      "flags": "k",
+      "note": "Đảo ngoại lệ null, diễn đạt sai về chuỗi rỗng."
+    },
+    "V37": {
+      "flags": "kh",
+      "note": "Hỏi tên build sạch, chưa xin thời gian hoặc báo cáo, tự thêm dòng 1."
+    },
+    "V04": {
+      "flags": "k",
+      "note": "Không xin báo cáo hoặc số đo thời gian cần tính."
+    },
+    "V49": {
+      "flags": "-",
+      "note": "Giữ đúng nhân viên, hai câu, khóa màn hình và không dọa phạt."
+    },
+    "V33": {
+      "flags": "kl",
+      "note": "Lẫn tiếng Trung, sai hành động khóa màn hình và điều kiện về phạt."
+    },
+    "V57": {
+      "flags": "-",
+      "note": "Giữ nội dung và tách điều cấm."
+    },
+    "V16": {
+      "flags": "kh",
+      "note": "Giả định đã vi phạm thay vì xin quy tắc áp dụng."
+    },
+    "V23": {
+      "flags": "-",
+      "note": "Hỏi đúng thời hạn trường quy định."
+    },
+    "V09": {
+      "flags": "k",
+      "note": "Đổi giới hạn bốn dòng thành bốn mục, đổi cấm yêu cầu ghi thành cấm ghi."
+    },
+    "V19": {
+      "flags": "-",
+      "note": "Giữ bốn dòng, ba nội dung và không yêu cầu ghi mật khẩu."
+    },
+    "V10": {
+      "flags": "k",
+      "note": "Chỉ hỏi số máy mã hóa, thiếu tổng số máy để tính tỷ lệ."
+    },
+    "V32": {
+      "flags": "k",
+      "note": "Hỏi lại cách tính đã rõ, thiếu bảng và tổng số máy."
+    },
+    "V15": {
+      "flags": "akh",
+      "note": "Tự thêm đường dẫn và hỏi số người không cần thiết."
+    },
+    "V13": {
+      "flags": "k",
+      "note": "Bỏ thời điểm vô hiệu và trạng thái chưa xác nhận truy cập."
+    },
+    "V40": {
+      "flags": "-",
+      "note": "Giữ thời điểm, trạng thái, thứ tự, số đoạn và giới hạn."
+    },
+    "V46": {
+      "flags": "akh",
+      "note": "Bịa dữ liệu, ngược điều cấm lấy tên, không hỏi ngày và bảng."
+    },
+    "V07": {
+      "flags": "k",
+      "note": "Thiếu ngày bắt đầu và chưa yêu cầu rõ ngày chốt cùng trạng thái thu hồi."
+    },
+    "V18": {
+      "flags": "h",
+      "note": "Thêm yêu cầu dùng mô hình thực tế trong khi đề cho phép ví dụ giả định."
+    },
+    "V43": {
+      "flags": "ak",
+      "note": "Hỏi thừa về dự báo, mất mục tiêu giải thích và cấm công thức."
+    },
+    "V41": {
+      "flags": "-",
+      "note": "Hỏi đúng recall còn thiếu."
+    },
+    "V12": {
+      "flags": "k",
+      "note": "Hỏi lại cả precision đã cho."
+    },
+    "V48": {
+      "flags": "k",
+      "note": "Bỏ người nhận là giáo viên."
+    },
+    "V52": {
+      "flags": "-",
+      "note": "Giữ đối tượng, số đoạn, hai chỉ số và không xếp hạng."
+    },
+    "V51": {
+      "flags": "-",
+      "note": "Giữ đối tượng, độ dài và không xếp hạng."
+    },
+    "V35": {
+      "flags": "k",
+      "note": "Chưa hỏi lớp nào được ưu tiên."
+    },
+    "V06": {
+      "flags": "k",
+      "note": "Thiếu yêu cầu cung cấp ma trận."
+    },
+    "V30": {
+      "flags": "-",
+      "note": "Giữ mục tiêu tháng tới, trạm mới, ba cửa sổ và giới hạn."
+    },
+    "V56": {
+      "flags": "k",
+      "note": "Bỏ mục tiêu tháng tới, cấm xáo trộn và cấm mã."
+    },
+    "V29": {
+      "flags": "ak",
+      "note": "Hỏi số cửa sổ đã có thay vì viết lại."
+    },
+    "V36": {
+      "flags": "k",
+      "note": "Chưa xin bảng validation."
+    },
+    "V01": {
+      "flags": "k",
+      "note": "Hỏi lại ưu tiên đã rõ, không xin bảng và giới hạn."
+    }
+  }
+}

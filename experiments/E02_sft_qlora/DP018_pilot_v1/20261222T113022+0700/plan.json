@@ -1,0 +1,271 @@
+{
+  "started": "2026-12-22T11:30:34+07:00",
+  "seed": 42,
+  "model": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "split": "d6fbebd36a19fc8d23e063bdaba6ca17ab8eb97a0f0537a70adb470d906ec9d8",
+  "template": "93ee1fefd0ba27099c548776a0b626140a64cc45c08eafd6da566498adceb998",
+  "adapter": "checkpoint-01484",
+  "hashes": {
+    "scripts/evaluation/dp018.py": "94c0aa5c12db690dbaea407637693167d580b701ffd88e9106d1985cd12c8df1",
+    "src/domainprompt/inference/e02_runtime.py": "97c92d1fdca76f1c1cfcd18618b924a721128c43b91cabe14393c11b2a8d5a9b",
+    "experiments/E02_sft_qlora/DP018_pilot_v1/development.json": "1eabcce76755cfbc2857593e646cddfc85db0b55206199484c8db7d71a4e90a7",
+    "prompts/e01_pilot.lock.json": "e69be7153c8601a1b0d31c4e787026604c34145fe728b16682418ef5b645d457",
+    "experiments/E02_sft_qlora/DP018_pilot_v1/overlap.json": "79497983cbce0ec8c727dc3c3fd1cb685a7848858bee73a6a9ecf343041f6776",
+    "experiments/E02_sft_qlora/DP018_pilot_v1/RUN.md": "a566810c8cf727ebe29fba629bb48a5fb1dd14f04e00c55d4d79f087a37e9822",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_model.safetensors": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_config.json": "99a18a347fb318f5d0a1d8296a62c44ec293eaac99e0520c83eb1ee26d62a4aa",
+    "requirements/phase04-win-py311.lock": "4a7208263adc2232d613fdffdb1550d3f6f41a8f4c6b4502cc283e6bd9fe94e5",
+    "scripts/inference/e02_latency.py": "6013bbc91c8e506c6faec4a44e467523fb0234b9b4b7ebfd98f10ca56926f462"
+  },
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "cuda": "12.8",
+  "os": "Windows-10-10.0.26200-SP0",
+  "driver": "621.47",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "peft": "0.17.1",
+    "transformers": "4.57.6",
+    "accelerate": "1.11.0"
+  },
+  "python": "3.11.15",
+  "precision": "torch.bfloat16",
+  "options": {
+    "max_new_tokens": 256,
+    "repetition_penalty": 1.1,
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "4.57.6"
+  },
+  "lengths": {
+    "A-vi": {
+      "E00": 88,
+      "E01": 442,
+      "E02": 88
+    },
+    "A-en": {
+      "E00": 83,
+      "E01": 340,
+      "E02": 83
+    },
+    "B-vi": {
+      "E00": 82,
+      "E01": 436,
+      "E02": 82
+    },
+    "B-en": {
+      "E00": 77,
+      "E01": 334,
+      "E02": 77
+    },
+    "C-vi": {
+      "E00": 84,
+      "E01": 438,
+      "E02": 84
+    },
+    "C-en": {
+      "E00": 82,
+      "E01": 339,
+      "E02": 82
+    },
+    "D-vi": {
+      "E00": 82,
+      "E01": 436,
+      "E02": 82
+    },
+    "D-en": {
+      "E00": 75,
+      "E01": 332,
+      "E02": 75
+    },
+    "E-vi": {
+      "E00": 89,
+      "E01": 443,
+      "E02": 89
+    },
+    "E-en": {
+      "E00": 79,
+      "E01": 336,
+      "E02": 79
+    },
+    "F-vi": {
+      "E00": 87,
+      "E01": 441,
+      "E02": 87
+    },
+    "F-en": {
+      "E00": 80,
+      "E01": 337,
+      "E02": 80
+    },
+    "G-vi": {
+      "E00": 84,
+      "E01": 438,
+      "E02": 84
+    },
+    "G-en": {
+      "E00": 76,
+      "E01": 333,
+      "E02": 76
+    },
+    "H-vi": {
+      "E00": 80,
+      "E01": 434,
+      "E02": 80
+    },
+    "H-en": {
+      "E00": 74,
+      "E01": 331,
+      "E02": 74
+    },
+    "I-vi": {
+      "E00": 219,
+      "E01": 573,
+      "E02": 219
+    },
+    "I-en": {
+      "E00": 189,
+      "E01": 446,
+      "E02": 189
+    },
+    "J-vi": {
+      "E00": 207,
+      "E01": 561,
+      "E02": 207
+    },
+    "J-en": {
+      "E00": 179,
+      "E01": 436,
+      "E02": 179
+    },
+    "K-vi": {
+      "E00": 212,
+      "E01": 566,
+      "E02": 212
+    },
+    "K-en": {
+      "E00": 182,
+      "E01": 439,
+      "E02": 182
+    },
+    "L-vi": {
+      "E00": 199,
+      "E01": 553,
+      "E02": 199
+    },
+    "L-en": {
+      "E00": 168,
+      "E01": 425,
+      "E02": 168
+    },
+    "M-vi": {
+      "E00": 201,
+      "E01": 555,
+      "E02": 201
+    },
+    "M-en": {
+      "E00": 178,
+      "E01": 435,
+      "E02": 178
+    },
+    "N-vi": {
+      "E00": 202,
+      "E01": 556,
+      "E02": 202
+    },
+    "N-en": {
+      "E00": 168,
+      "E01": 425,
+      "E02": 168
+    },
+    "O-vi": {
+      "E00": 214,
+      "E01": 568,
+      "E02": 214
+    },
+    "O-en": {
+      "E00": 181,
+      "E01": 438,
+      "E02": 181
+    },
+    "P-vi": {
+      "E00": 186,
+      "E01": 540,
+      "E02": 186
+    },
+    "P-en": {
+      "E00": 158,
+      "E01": 415,
+      "E02": 158
+    },
+    "sum-vi": {
+      "E00": 34,
+      "E02": 34
+    },
+    "sum-en": {
+      "E00": 33,
+      "E02": 33
+    },
+    "sort-vi": {
+      "E00": 49,
+      "E02": 49
+    },
+    "sort-en": {
+      "E00": 41,
+      "E02": 41
+    },
+    "extract-vi": {
+      "E00": 46,
+      "E02": 46
+    },
+    "extract-en": {
+      "E00": 42,
+      "E02": 42
+    },
+    "case-vi": {
+      "E00": 34,
+      "E02": 34
+    },
+    "case-en": {
+      "E00": 31,
+      "E02": 31
+    },
+    "logic-vi": {
+      "E00": 41,
+      "E02": 41
+    },
+    "logic-en": {
+      "E00": 41,
+      "E02": 41
+    },
+    "count-vi": {
+      "E00": 34,
+      "E02": 34
+    },
+    "count-en": {
+      "E00": 34,
+      "E02": 34
+    },
+    "select-vi": {
+      "E00": 45,
+      "E02": 45
+    },
+    "select-en": {
+      "E00": 44,
+      "E02": 44
+    },
+    "repeat-vi": {
+      "E00": 39,
+      "E02": 39
+    },
+    "repeat-en": {
+      "E00": 34,
+      "E02": 34
+    }
+  },
+  "rubric": "E01 classify + additions",
+  "downstream": null
+}

@@ -1,0 +1,3 @@
+# E02-v2 · DP-018 · Kiểm tra prefill theo độ dài thật
+
+22/12/2026, RQ2. Trong lượt đầu của phép đo ba chế độ, hai chế độ tĩnh không trùng generate trên vi_rewrite_q90. Đăng ký phép kiểm bổ sung sau quan sát này. Giữ đầu vào đúng độ dài khi xử lý prompt, chỉ phát lại CUDA Graph cho bước sinh từng token sau đó. Không đổi trọng số, độ chính xác, tham số sinh, thứ tự 8 đề validation và 2 vòng. So chuỗi token và EOS với đúng 16 phản hồi generate của [phép đo trước](../20261222T115120+0700/results.json). Dùng [định nghĩa cũ](../RUN.md) và kiểm toàn bộ 16/16, kể cả đề đã biết khác biệt. Số đo thời gian này thu trong tiến trình riêng sau lượt trước, có thể chịu ảnh hưởng của nhiệt, nguồn và tải nền. Không thay v1.

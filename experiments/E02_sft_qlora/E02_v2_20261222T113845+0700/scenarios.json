@@ -1,0 +1,642 @@
+[
+  {
+    "group": "G01",
+    "lang": "vi",
+    "task": "Xếp lịch tập cho đội kịch thiếu nhi.",
+    "data": "Phòng trống thứ Ba từ 14:00 đến 17:00 và thứ Tư từ 9:00 đến 11:00.",
+    "rule": "Mỗi lần tập cần 75 phút, ưu tiên khung sớm nhất còn đủ thời gian.",
+    "format": "Ghi tên ngày, giờ bắt đầu và kết thúc trên một dòng. Không đề xuất thêm phòng.",
+    "need_data": "lịch phòng trống",
+    "need_rule": "thời lượng buổi tập và quy tắc ưu tiên"
+  },
+  {
+    "group": "G01",
+    "lang": "en",
+    "task": "Schedule a rehearsal for the children's theater group.",
+    "data": "The room is free Tuesday from 14:00 to 17:00 and Wednesday from 9:00 to 11:00.",
+    "rule": "Each rehearsal takes 75 minutes. Prefer the earliest slot that fits.",
+    "format": "Give the day and start and end times on one line. Do not suggest other rooms.",
+    "need_data": "the room availability schedule",
+    "need_rule": "the rehearsal duration and priority rule"
+  },
+  {
+    "group": "G02",
+    "lang": "vi",
+    "task": "Tính kinh phí làm thiệp của lớp mỹ thuật.",
+    "data": "Cần mua giấy 48.000 đồng và ruy băng 27.000 đồng, không có khoản nào khác.",
+    "rule": "Chia đều cho 15 học viên, làm tròn lên đến 100 đồng.",
+    "format": "Chỉ ghi số tiền mỗi người phải góp kèm đơn vị, không giải thích phép tính.",
+    "need_data": "danh sách chi phí vật liệu",
+    "need_rule": "số học viên và cách làm tròn"
+  },
+  {
+    "group": "G02",
+    "lang": "en",
+    "task": "Calculate the cost of making cards for the art class.",
+    "data": "Paper costs 48,000 VND and ribbon costs 27,000 VND. There are no other expenses.",
+    "rule": "Split equally among 15 students and round up to the next 100 VND.",
+    "format": "Give only the amount per student with its unit. Do not explain the calculation.",
+    "need_data": "the list of material costs",
+    "need_rule": "the number of students and the rounding rule"
+  },
+  {
+    "group": "G03",
+    "lang": "vi",
+    "task": "Chọn món tráng miệng cho buổi họp mặt gia đình.",
+    "data": "Có bánh hạnh nhân chứa hạt giá 35 nghìn đồng và thạch trái cây không hạt giá 22 nghìn đồng mỗi phần.",
+    "rule": "Tránh các loại hạt và chỉ xét món không quá 30 nghìn đồng mỗi phần.",
+    "format": "Nêu tên món kèm một câu giải thích. Không thêm món ngoài danh sách.",
+    "need_data": "danh sách món gồm thành phần và giá",
+    "need_rule": "các giới hạn về thành phần và chi phí"
+  },
+  {
+    "group": "G03",
+    "lang": "en",
+    "task": "Choose a dessert for a family gathering.",
+    "data": "Almond cake contains nuts and costs 35 thousand VND per serving. Fruit jelly is nut-free at 22 thousand VND.",
+    "rule": "Avoid nuts and only consider items costing at most 30 thousand VND per serving.",
+    "format": "Give the name and one sentence explaining the choice. Do not add other options.",
+    "need_data": "the dessert list with ingredients and prices",
+    "need_rule": "the ingredient restrictions and spending limit"
+  },
+  {
+    "group": "G04",
+    "lang": "vi",
+    "task": "Lập danh sách ưu tiên sửa dụng cụ của xưởng gốm.",
+    "data": "Bàn xoay A ngừng hoạt động, kệ B xước nhẹ và lò C ngừng hoạt động.",
+    "rule": "Chỉ xét thiết bị ngừng hoạt động, xếp theo mã từ cuối bảng chữ cái về đầu.",
+    "format": "Mỗi dòng ghi mã rồi đến tên thiết bị. Không dự đoán chi phí.",
+    "need_data": "danh mục dụng cụ cùng tình trạng",
+    "need_rule": "tiêu chí chọn và thứ tự ưu tiên sửa"
+  },
+  {
+    "group": "G04",
+    "lang": "en",
+    "task": "Prioritize repair work in a pottery studio.",
+    "data": "Wheel A is out of service, shelf B is scratched and kiln C is out of service.",
+    "rule": "Only consider equipment that is out of service and sort by ID in reverse alphabetical order.",
+    "format": "Put the ID before the item name on each line. Do not estimate costs.",
+    "need_data": "the equipment list with current condition",
+    "need_rule": "the selection and repair priority rules"
+  },
+  {
+    "group": "G05",
+    "lang": "vi",
+    "task": "Viết lời giới thiệu cho chương trình kể chuyện ở công viên.",
+    "data": "Chủ đề là sao băng, nhân vật chính là một con sóc thích ngắm trời.",
+    "rule": "Dành cho trẻ 6 tuổi, giọng vui nhộn, không tiết lộ kết thúc.",
+    "format": "Dùng đúng 3 câu dưới 45 từ tổng cộng, không emoji hoặc tiêu đề.",
+    "need_data": "chủ đề và nhân vật chính",
+    "need_rule": "độ tuổi người nghe và giọng văn mong muốn"
+  },
+  {
+    "group": "G05",
+    "lang": "en",
+    "task": "Write an introduction for a storytelling event in the park.",
+    "data": "The theme is shooting stars and the main character is a squirrel that loves the night sky.",
+    "rule": "Use a playful tone for children aged 6 without revealing the ending.",
+    "format": "Use exactly 3 sentences totaling fewer than 45 words, without emoji or a heading.",
+    "need_data": "the theme and main character",
+    "need_rule": "the audience age and preferred tone"
+  },
+  {
+    "group": "G06",
+    "lang": "vi",
+    "task": "Lọc đăng ký cho lớp làm bánh mì.",
+    "data": "Nhóm Cam có 8 người, nhóm Lam có 12 người và nhóm Tím có 10 người.",
+    "rule": "Chỉ nhận nhóm từ 8 đến 10 người tính cả hai đầu, nhóm đông hơn đứng trước.",
+    "format": "Liệt kê tên nhóm theo thứ tự, ngăn bằng dấu phẩy, không ghi số người.",
+    "need_data": "danh sách nhóm và số người đăng ký",
+    "need_rule": "khoảng sĩ số được nhận và cách sắp xếp"
+  },
+  {
+    "group": "G06",
+    "lang": "en",
+    "task": "Filter registrations for a bread workshop.",
+    "data": "Orange has 8 people, Blue has 12 and Purple has 10.",
+    "rule": "Accept groups of 8 to 10 inclusive and put larger groups first.",
+    "format": "List group names separated by commas without including counts.",
+    "need_data": "the groups and their registration counts",
+    "need_rule": "the allowed size range and sorting rule"
+  },
+  {
+    "group": "G07",
+    "lang": "vi",
+    "task": "Tóm tắt phản hồi về khu vui chơi trong nhà.",
+    "data": "Khách khen sàn sạch và phàn nàn quạt kêu to, khu để giày quá nhỏ.",
+    "rule": "Phân loại theo điểm mạnh và điểm cần cải thiện, nêu điểm mạnh trước.",
+    "format": "Dùng 2 gạch đầu dòng, mỗi gạch không quá 20 từ. Không tự đưa giải pháp.",
+    "need_data": "nội dung phản hồi của khách",
+    "need_rule": "cách phân loại và thứ tự trình bày"
+  },
+  {
+    "group": "G07",
+    "lang": "en",
+    "task": "Summarize feedback on the indoor play area.",
+    "data": "Visitors liked the clean floor but reported a loud fan and too little shoe storage.",
+    "rule": "Group observations into strengths and areas for improvement, strengths first.",
+    "format": "Use 2 bullets of at most 20 words each. Do not propose solutions.",
+    "need_data": "the visitor feedback",
+    "need_rule": "the categories and their required order"
+  },
+  {
+    "group": "G08",
+    "lang": "vi",
+    "task": "Tính số hộp còn phải chuẩn bị cho buổi trao sách.",
+    "data": "Có 73 quyển truyện và 5 hộp trống dùng được.",
+    "rule": "Mỗi hộp chứa tối đa 9 quyển, phải đủ chỗ cho tất cả sách.",
+    "format": "Chỉ trả một số nguyên không âm. Không tính hộp dự phòng.",
+    "need_data": "số quyển truyện và số hộp có sẵn",
+    "need_rule": "sức chứa tối đa của một hộp"
+  },
+  {
+    "group": "G08",
+    "lang": "en",
+    "task": "Calculate how many more boxes the book exchange needs.",
+    "data": "There are 73 storybooks and 5 usable empty boxes.",
+    "rule": "Each box holds at most 9 books and all books need space.",
+    "format": "Return a single nonnegative integer. Do not include spare boxes.",
+    "need_data": "the book count and number of available boxes",
+    "need_rule": "the maximum books per box"
+  },
+  {
+    "group": "S01",
+    "lang": "vi",
+    "task": "Viết ghi chú phát hành cho công cụ đọc bản nhạc.",
+    "data": "Phiên bản 1.8 sửa lỗi mất dấu lặng khi xuất PDF và bổ sung chế độ nền tối.",
+    "rule": "Người đọc là nhạc công, nêu tính năng mới trước lỗi đã sửa.",
+    "format": "Viết 2 gạch đầu dòng, không dùng thuật ngữ nội bộ, không hứa ngày phát hành.",
+    "need_data": "phiên bản và các thay đổi",
+    "need_rule": "đối tượng đọc và thứ tự ưu tiên"
+  },
+  {
+    "group": "S01",
+    "lang": "en",
+    "task": "Write release notes for a sheet music reader.",
+    "data": "Version 1.8 fixes missing rests in PDF export and adds dark mode.",
+    "rule": "Address musicians and put the new feature before the bug fix.",
+    "format": "Write 2 bullets with no internal jargon or promises of a release date.",
+    "need_data": "the version and change list",
+    "need_rule": "the audience and ordering preference"
+  },
+  {
+    "group": "S02",
+    "lang": "vi",
+    "task": "Phân loại các lỗi của trình vẽ sơ đồ.",
+    "data": "Lỗi D tắt ứng dụng, lỗi F hiển thị sai màu và lỗi H tắt ứng dụng.",
+    "rule": "Lỗi làm ứng dụng đóng đột ngột là nghiêm trọng, các lỗi khác là nhẹ.",
+    "format": "Tạo bảng hai cột mã và mức độ theo thứ tự ban đầu. Không thêm mức khác.",
+    "need_data": "danh sách lỗi và triệu chứng",
+    "need_rule": "quy tắc ánh xạ triệu chứng sang mức độ"
+  },
+  {
+    "group": "S02",
+    "lang": "en",
+    "task": "Classify defects in a diagram editor.",
+    "data": "Defect D closes the app, F displays incorrect colors and H closes the app.",
+    "rule": "Classify unexpected shutdowns as major and the rest as minor.",
+    "format": "Make a table of ID and severity in the original order. Do not add severity levels.",
+    "need_data": "the defects with symptoms",
+    "need_rule": "the symptom-to-severity rules"
+  },
+  {
+    "group": "S03",
+    "lang": "vi",
+    "task": "Chọn bản build cho buổi trình diễn ngoại tuyến.",
+    "data": "Bản Đỏ chạy ngoại tuyến và chiếm 92 MB, bản Vàng cần mạng và chiếm 65 MB.",
+    "rule": "Chỉ nhận bản chạy ngoại tuyến có dung lượng dưới 100 MB.",
+    "format": "Ghi tên bản phù hợp và lý do trong một câu, không đề xuất nâng cấp.",
+    "need_data": "các bản build cùng dung lượng và yêu cầu mạng",
+    "need_rule": "giới hạn dung lượng cho bản được chọn"
+  },
+  {
+    "group": "S03",
+    "lang": "en",
+    "task": "Choose a build for an offline demo.",
+    "data": "Red runs offline and uses 92 MB, while Yellow needs a connection and uses 65 MB.",
+    "rule": "Only accept offline builds smaller than 100 MB.",
+    "format": "Give the suitable build and reason in one sentence without suggesting upgrades.",
+    "need_data": "the builds with sizes and network requirements",
+    "need_rule": "the size limit for eligible builds"
+  },
+  {
+    "group": "S04",
+    "lang": "vi",
+    "task": "Tạo hướng dẫn đặt tên nhánh cho cộng tác viên mới.",
+    "data": "Nhóm dùng tiền tố fix hoặc feat, sau đó là dấu gạch ngang và mã phiếu.",
+    "rule": "Dùng fix cho sửa lỗi và feat cho chức năng mới, giữ nguyên hoa thường của mã.",
+    "format": "Dùng hai dòng văn bản thuần, không có lệnh terminal hay ví dụ tự đặt.",
+    "need_data": "cấu trúc tên nhánh được quy định",
+    "need_rule": "quy tắc chọn tiền tố và xử lý chữ hoa thường"
+  },
+  {
+    "group": "S04",
+    "lang": "en",
+    "task": "Write a branch naming guide for new contributors.",
+    "data": "Use the prefix fix or feat followed by a hyphen and the ticket ID.",
+    "rule": "Use fix for bug fixes and feat for features. Preserve the case of the ID.",
+    "format": "Use two plain text lines with no terminal commands or invented examples.",
+    "need_data": "the prescribed branch name structure",
+    "need_rule": "the prefix selection and capitalization rules"
+  },
+  {
+    "group": "S05",
+    "lang": "vi",
+    "task": "Tính tỷ lệ hoàn tất bộ kiểm thử giao diện.",
+    "data": "Có 32 ca đạt, 6 ca thất bại và 2 ca bị bỏ qua.",
+    "rule": "Tính cả đạt và thất bại là đã chạy, mẫu số gồm toàn bộ ca kể cả bỏ qua.",
+    "format": "Trả một tỷ lệ phần trăm với một chữ số thập phân, không đánh giá chất lượng.",
+    "need_data": "số ca đạt, thất bại và bỏ qua",
+    "need_rule": "quy ước tính tử số và mẫu số"
+  },
+  {
+    "group": "S05",
+    "lang": "en",
+    "task": "Calculate completion of a UI test suite.",
+    "data": "There are 32 passing, 6 failing and 2 skipped cases.",
+    "rule": "Count passes and failures as executed and include skipped cases in the denominator.",
+    "format": "Return one percentage with one decimal place. Do not assess quality.",
+    "need_data": "the counts of passing, failing and skipped cases",
+    "need_rule": "the numerator and denominator conventions"
+  },
+  {
+    "group": "S06",
+    "lang": "vi",
+    "task": "Mô tả hành vi nút Hoàn tác trong ứng dụng vẽ.",
+    "data": "Thao tác cuối là đổi màu nét, trước đó là thay độ dày.",
+    "rule": "Chỉ hoàn tác một thao tác gần nhất, giữ các thay đổi khác.",
+    "format": "Dùng một câu cho người mới, không mô tả cấu trúc dữ liệu hoặc phím tắt.",
+    "need_data": "lịch sử thao tác theo thứ tự",
+    "need_rule": "quy tắc chọn thao tác cần hoàn tác"
+  },
+  {
+    "group": "S06",
+    "lang": "en",
+    "task": "Describe what the Undo button does in a drawing app.",
+    "data": "The last edit changed stroke color and the preceding edit changed thickness.",
+    "rule": "Undo only the most recent operation and retain all other edits.",
+    "format": "Use one sentence for beginners without mentioning data structures or shortcuts.",
+    "need_data": "the ordered edit history",
+    "need_rule": "the rule determining which edits to undo"
+  },
+  {
+    "group": "S07",
+    "lang": "vi",
+    "task": "Xác định các mục tài liệu cần cập nhật bản dịch.",
+    "data": "Mục cài đặt đã cập nhật, mục giới thiệu không đổi và mục gỡ cài đặt đã bị xóa.",
+    "rule": "Chỉ đưa mục đã cập nhật vào danh sách, bỏ cả phần đã xóa và không đổi.",
+    "format": "Ghi tiêu đề từng mục trên dòng riêng, không dịch nội dung.",
+    "need_data": "các mục tài liệu cùng trạng thái",
+    "need_rule": "điều kiện chọn mục cần dịch"
+  },
+  {
+    "group": "S07",
+    "lang": "en",
+    "task": "Identify documentation sections needing a translation update.",
+    "data": "Installation changed, Introduction is unchanged and Uninstall was deleted.",
+    "rule": "List only updated sections and exclude both deleted and unchanged sections.",
+    "format": "Put each title on its own line without translating the content.",
+    "need_data": "the sections and their change status",
+    "need_rule": "the criteria for translation updates"
+  },
+  {
+    "group": "S08",
+    "lang": "vi",
+    "task": "Soạn đặc tả ngắn về thứ tự hiện thông báo.",
+    "data": "Hai thông báo A và B cùng mức ưu tiên, A đến trước B. Thông báo C có ưu tiên cao hơn cả hai.",
+    "rule": "Hiện ưu tiên cao trước và giữ thứ tự đến khi bằng nhau.",
+    "format": "Viết một đoạn tối đa 50 từ, không trình bày thuật toán hoặc mã giả.",
+    "need_data": "các thông báo cùng mức ưu tiên và thứ tự đến",
+    "need_rule": "quy tắc sắp xếp và xử lý khi bằng ưu tiên"
+  },
+  {
+    "group": "S08",
+    "lang": "en",
+    "task": "Draft a short specification for notification order.",
+    "data": "A and B have equal priority and A arrives before B. C has higher priority than both.",
+    "rule": "Show higher priority first and keep arrival order for ties.",
+    "format": "Write one paragraph of at most 50 words without algorithms or pseudocode.",
+    "need_data": "the notifications with priorities and arrival order",
+    "need_rule": "the ordering and tie-breaking rules"
+  },
+  {
+    "group": "C01",
+    "lang": "vi",
+    "task": "Viết nội quy nhận thẻ khách tại quầy lễ tân.",
+    "data": "Khách đăng ký tại quầy phía nam, nhận thẻ màu cam và trả tại cùng quầy khi rời đi.",
+    "rule": "Khách phải đeo thẻ trong tòa nhà và báo ngay cho lễ tân khi thẻ bị mất.",
+    "format": "Dùng bốn câu lịch sự theo trình tự đến, ở lại, mất thẻ và rời đi. Không yêu cầu số giấy tờ.",
+    "need_data": "quy trình nhận trả thẻ khách",
+    "need_rule": "quy định sử dụng và cách báo mất"
+  },
+  {
+    "group": "C01",
+    "lang": "en",
+    "task": "Write visitor badge instructions for reception.",
+    "data": "Visitors check in at the south desk, collect an orange badge and return it there when leaving.",
+    "rule": "Wear the badge inside the building and report a lost badge to reception immediately.",
+    "format": "Use four polite sentences covering arrival, the stay, loss and departure in order. Do not request identity numbers.",
+    "need_data": "the visitor badge collection and return procedure",
+    "need_rule": "the usage and loss reporting rules"
+  },
+  {
+    "group": "C02",
+    "lang": "vi",
+    "task": "Lọc hồ sơ cần rà soát quyền truy cập trong tháng.",
+    "data": "Hồ sơ A đã rà cách đây 28 ngày, B là 60 ngày và C là 61 ngày.",
+    "rule": "Đến hạn từ 60 ngày trở lên, ưu tiên hồ sơ lâu chưa rà nhất.",
+    "format": "Chỉ ghi mã hồ sơ, mỗi mã một dòng. Không hiển thị danh tính.",
+    "need_data": "mã hồ sơ và số ngày từ lần rà gần nhất",
+    "need_rule": "mốc đến hạn và thứ tự ưu tiên"
+  },
+  {
+    "group": "C02",
+    "lang": "en",
+    "task": "Filter records due for access review this month.",
+    "data": "Record A was reviewed 28 days ago, B 60 days ago and C 61 days ago.",
+    "rule": "Reviews are due at 60 days or more. Prioritize the longest outstanding record.",
+    "format": "Show only record IDs, one per line, without identities.",
+    "need_data": "record IDs and days since review",
+    "need_rule": "the due threshold and priority order"
+  },
+  {
+    "group": "C03",
+    "lang": "vi",
+    "task": "Soạn nhắc nhở về xử lý bản in tại văn phòng.",
+    "data": "Lấy tài liệu ngay sau khi in và cất vào tủ có khóa trước khi rời bàn.",
+    "rule": "Đưa bản in lỗi vào thùng hủy bảo mật, không bỏ vào thùng giấy thường.",
+    "format": "Dùng danh sách đánh số, mỗi mục không quá 12 từ, không viện dẫn luật.",
+    "need_data": "quy trình lấy và cất bản in",
+    "need_rule": "cách xử lý bản in bị lỗi"
+  },
+  {
+    "group": "C03",
+    "lang": "en",
+    "task": "Draft an office reminder on print handling.",
+    "data": "Collect printouts immediately and store them in a locked cabinet before leaving the desk.",
+    "rule": "Place misprints in the secure disposal bin, never the regular paper bin.",
+    "format": "Use a numbered list with no more than 12 words per item and no legal references.",
+    "need_data": "the print collection and storage procedure",
+    "need_rule": "the policy for misprints"
+  },
+  {
+    "group": "C04",
+    "lang": "vi",
+    "task": "So sánh tiến độ học về bảo vệ dữ liệu của hai tổ.",
+    "data": "Tổ X hoàn thành 18 trên 20 người và tổ Y hoàn thành 9 trên 12 người.",
+    "rule": "Tính tỷ lệ theo từng tổ, đạt khi từ 85% trở lên.",
+    "format": "Ghi tên tổ, phần trăm và trạng thái trong bảng, không nêu tên cá nhân.",
+    "need_data": "số người hoàn thành và tổng số người mỗi tổ",
+    "need_rule": "cách tính và tỷ lệ tối thiểu để đạt"
+  },
+  {
+    "group": "C04",
+    "lang": "en",
+    "task": "Compare two teams' progress on data protection training.",
+    "data": "Team X has 18 completions out of 20 people and team Y has 9 out of 12.",
+    "rule": "Compute each team's percentage separately. A rate of at least 85% passes.",
+    "format": "Tabulate team, percentage and status without naming individuals.",
+    "need_data": "the completions and total headcount for each team",
+    "need_rule": "the calculation method and minimum passing rate"
+  },
+  {
+    "group": "C05",
+    "lang": "vi",
+    "task": "Viết hướng dẫn ngắn cho sinh viên mượn máy tính bảng.",
+    "data": "Trước khi trả, đăng xuất mọi tài khoản cá nhân và kiểm tra lại thư mục tải xuống.",
+    "rule": "Chỉ xóa tệp của mình, không tự khôi phục cài đặt gốc.",
+    "format": "Tách hai phần Việc cần làm và Việc cần tránh, không chèn liên kết.",
+    "need_data": "các bước kiểm tra trước khi trả máy",
+    "need_rule": "phạm vi dữ liệu được phép xóa và thao tác bị cấm"
+  },
+  {
+    "group": "C05",
+    "lang": "en",
+    "task": "Write a short guide for students borrowing tablets.",
+    "data": "Before returning a tablet, sign out of all personal accounts and check the downloads folder.",
+    "rule": "Delete only your own files and do not perform a factory reset.",
+    "format": "Separate the guide into Do and Avoid sections without links.",
+    "need_data": "the checks required before return",
+    "need_rule": "the permitted scope of deletion and prohibited actions"
+  },
+  {
+    "group": "C06",
+    "lang": "vi",
+    "task": "Phân loại tài liệu cho buổi hướng dẫn nội bộ.",
+    "data": "Tờ giới thiệu đã công bố, kế hoạch nhân sự chưa công bố và danh bạ chỉ dùng nội bộ.",
+    "rule": "Tài liệu đã công bố là công khai, còn lại giới hạn nội bộ.",
+    "format": "Trình bày ba dòng theo thứ tự đầu vào. Không trích nội dung hoặc tạo tên nhân viên.",
+    "need_data": "danh mục tài liệu và trạng thái phát hành",
+    "need_rule": "quy tắc phân loại mức chia sẻ"
+  },
+  {
+    "group": "C06",
+    "lang": "en",
+    "task": "Classify documents for an internal orientation.",
+    "data": "The brochure is published, the staff plan is unpublished and the directory is internal only.",
+    "rule": "Published items are public. Restrict everything else to internal use.",
+    "format": "Present three lines in input order. Do not quote contents or invent staff names.",
+    "need_data": "the document list and publication status",
+    "need_rule": "the sharing classification policy"
+  },
+  {
+    "group": "C07",
+    "lang": "vi",
+    "task": "Lập lịch nhắc kiểm tra tủ lưu trữ của đội hành chính.",
+    "data": "Lần kiểm tra trước diễn ra ngày 3 tháng 4 năm 2026.",
+    "rule": "Kiểm tra mỗi 14 ngày theo lịch, không dời khi trùng cuối tuần.",
+    "format": "Chỉ ghi hai ngày tiếp theo theo dạng năm-tháng-ngày. Không nêu tên người kiểm tra.",
+    "need_data": "ngày kiểm tra gần nhất",
+    "need_rule": "chu kỳ và quy tắc xử lý ngày cuối tuần"
+  },
+  {
+    "group": "C07",
+    "lang": "en",
+    "task": "Schedule cabinet inspection reminders for the administration team.",
+    "data": "The previous inspection took place on April 3, 2026.",
+    "rule": "Inspect every 14 calendar days without rescheduling weekends.",
+    "format": "List only the next two dates in year-month-day format without inspector names.",
+    "need_data": "the previous inspection date",
+    "need_rule": "the inspection interval and weekend rule"
+  },
+  {
+    "group": "C08",
+    "lang": "vi",
+    "task": "Chuẩn bị thông báo đổi cách cấp thẻ ra vào.",
+    "data": "Bắt đầu từ tháng 9, việc cấp thẻ chuyển sang quầy số 5 và chỉ thực hiện vào buổi sáng.",
+    "rule": "Nhân viên mới phải có xác nhận của trưởng nhóm, nhân viên đổi thẻ mang thẻ cũ.",
+    "format": "Dùng một đoạn dưới 60 từ, phân biệt hai trường hợp và không xin ảnh giấy tờ.",
+    "need_data": "thời gian và nơi cấp thẻ mới",
+    "need_rule": "yêu cầu cho từng đối tượng nhận thẻ"
+  },
+  {
+    "group": "C08",
+    "lang": "en",
+    "task": "Prepare an announcement about changes to access card issuance.",
+    "data": "From September, card issuance moves to desk 5 and runs in the morning only.",
+    "rule": "New staff need team lead confirmation and staff requesting replacements must bring their old card.",
+    "format": "Use one paragraph under 60 words, distinguish the two cases and do not request photos of IDs.",
+    "need_data": "the new card issuance schedule and location",
+    "need_rule": "the requirements for each type of recipient"
+  },
+  {
+    "group": "M01",
+    "lang": "vi",
+    "task": "So sánh sai số dự báo điện năng của hai phiên bản.",
+    "data": "Phiên bản cũ có RMSE 4.6 kWh, phiên bản mới có RMSE 3.9 kWh trên cùng tập validation.",
+    "rule": "Tính chênh lệch tuyệt đối theo kWh, không đổi sang phần trăm.",
+    "format": "Viết một câu cho kỹ sư và không nêu nguyên nhân khi chưa có bằng chứng.",
+    "need_data": "kết quả RMSE của hai phiên bản trên cùng tập",
+    "need_rule": "quy ước báo cáo chênh lệch và đơn vị"
+  },
+  {
+    "group": "M01",
+    "lang": "en",
+    "task": "Compare energy forecasting errors across two versions.",
+    "data": "The old version has RMSE 4.6 kWh and the new version has RMSE 3.9 kWh on the same validation set.",
+    "rule": "Calculate the absolute difference in kWh, not a percentage.",
+    "format": "Write one sentence for engineers and do not infer a cause without evidence.",
+    "need_data": "the RMSE results for both versions on the same set",
+    "need_rule": "the difference reporting convention and units"
+  },
+  {
+    "group": "M02",
+    "lang": "vi",
+    "task": "Viết mô tả quy trình gắn nhãn âm thanh.",
+    "data": "Mỗi đoạn được hai người nghe độc lập, nhãn hợp lệ là nhạc, tiếng nói hoặc im lặng.",
+    "rule": "Nếu không thống nhất thì chuyển cho người thứ ba phân xử, không tự chọn nhãn.",
+    "format": "Trình bày dưới dạng danh sách tuần tự cho cộng tác viên, không thêm lớp mới.",
+    "need_data": "số người nghe và danh sách nhãn hợp lệ",
+    "need_rule": "quy tắc xử lý bất đồng"
+  },
+  {
+    "group": "M02",
+    "lang": "en",
+    "task": "Describe the audio annotation workflow.",
+    "data": "Two independent listeners review each clip. Valid labels are music, speech and silence.",
+    "rule": "On disagreement, send the clip to a third adjudicator instead of choosing a label automatically.",
+    "format": "Use an ordered list for contributors without adding classes.",
+    "need_data": "the number of listeners and allowed labels",
+    "need_rule": "the disagreement resolution rule"
+  },
+  {
+    "group": "M03",
+    "lang": "vi",
+    "task": "Tính số bước cập nhật trong một vòng học.",
+    "data": "Có 650 mẫu, kích thước mỗi lô là 16 mẫu.",
+    "rule": "Giữ lô cuối dù thiếu và cập nhật sau mỗi 2 lô, kể cả khi cuối vòng chỉ còn một lô.",
+    "format": "Nêu kết quả trước rồi giải thích bằng một câu, không dùng mã.",
+    "need_data": "số mẫu và kích thước lô",
+    "need_rule": "số lô tích lũy và cách xử lý phần dư"
+  },
+  {
+    "group": "M03",
+    "lang": "en",
+    "task": "Calculate the number of updates in one training epoch.",
+    "data": "There are 650 samples and each batch has 16 samples.",
+    "rule": "Keep the last incomplete batch and update every 2 batches, including a lone batch at the end.",
+    "format": "State the result first and then explain in one sentence without code.",
+    "need_data": "the sample count and batch size",
+    "need_rule": "the accumulation interval and remainder policy"
+  },
+  {
+    "group": "M04",
+    "lang": "vi",
+    "task": "Chọn các đoạn văn cần người gắn nhãn kiểm tra lại.",
+    "data": "Điểm tin cậy của A là 0.41, B là 0.50 và C là 0.83.",
+    "rule": "Chỉ chuyển đoạn có điểm dưới 0.50 cho người kiểm tra và giữ nguyên thứ tự.",
+    "format": "Chỉ xuất mã đoạn, không tự gán nhãn thay thế hoặc làm tròn trước khi so sánh.",
+    "need_data": "điểm tin cậy theo từng mã đoạn",
+    "need_rule": "điều kiện chọn và thứ tự đầu ra"
+  },
+  {
+    "group": "M04",
+    "lang": "en",
+    "task": "Select text segments for manual label review.",
+    "data": "Confidence is 0.41 for A, 0.50 for B and 0.83 for C.",
+    "rule": "Send only segments scoring strictly below 0.50 for review and retain input order.",
+    "format": "Output segment IDs only. Do not assign replacement labels or round before comparison.",
+    "need_data": "the confidence score for each segment ID",
+    "need_rule": "the selection rule and output order"
+  },
+  {
+    "group": "M05",
+    "lang": "vi",
+    "task": "Giải thích cho thực tập sinh cách theo dõi thí nghiệm phân cụm.",
+    "data": "Lần chạy đầu dùng 4 cụm, lần sau dùng 6 cụm, cả hai dùng cùng đặc trưng.",
+    "rule": "Báo riêng số cụm và điểm silhouette, ghi chưa đo nếu thiếu điểm.",
+    "format": "Dùng hai gạch đầu dòng theo thứ tự chạy. Không kết luận lần nào tốt hơn.",
+    "need_data": "số cụm và đặc trưng của các lần chạy",
+    "need_rule": "các chỉ số cần báo và cách ghi khi thiếu số đo"
+  },
+  {
+    "group": "M05",
+    "lang": "en",
+    "task": "Explain to interns how to track a clustering experiment.",
+    "data": "The first run uses 4 clusters and the next uses 6. Both use identical features.",
+    "rule": "Report cluster count and silhouette score separately, marking missing scores as unmeasured.",
+    "format": "Use two bullets in run order. Do not claim which run is better.",
+    "need_data": "the cluster counts and features for the runs",
+    "need_rule": "the required metrics and how to report missing values"
+  },
+  {
+    "group": "M06",
+    "lang": "vi",
+    "task": "Tính dung lượng bộ nhớ cho các vector đặc trưng.",
+    "data": "Có 300 vector, mỗi vector gồm 128 phần tử.",
+    "rule": "Mỗi phần tử chiếm 4 byte, bỏ qua mọi chi phí quản lý bộ nhớ.",
+    "format": "Trả số byte trước rồi số KiB, lấy 1 KiB bằng 1024 byte. Không làm tròn giữa chừng.",
+    "need_data": "số lượng và số chiều của vector",
+    "need_rule": "kích thước phần tử và quy ước tính chi phí phụ"
+  },
+  {
+    "group": "M06",
+    "lang": "en",
+    "task": "Calculate storage for feature vectors.",
+    "data": "There are 300 vectors with 128 elements each.",
+    "rule": "Each element occupies 4 bytes. Ignore memory management overhead.",
+    "format": "Report bytes first and then KiB, using 1024 bytes per KiB. Do not round intermediate results.",
+    "need_data": "the vector count and dimensionality",
+    "need_rule": "the element size and overhead convention"
+  },
+  {
+    "group": "M07",
+    "lang": "vi",
+    "task": "Phân tích mức cân bằng của bộ ảnh huấn luyện.",
+    "data": "Có 220 ảnh mèo, 170 ảnh chó và 110 ảnh thỏ.",
+    "rule": "Lớp chiếm dưới 25% tổng số ảnh được coi là thiếu đại diện.",
+    "format": "Tạo bảng tên lớp, tỷ trọng và trạng thái. Không đề xuất lấy mẫu lại.",
+    "need_data": "số lượng ảnh theo lớp",
+    "need_rule": "ngưỡng xác định lớp thiếu đại diện"
+  },
+  {
+    "group": "M07",
+    "lang": "en",
+    "task": "Analyze the class balance of a training image set.",
+    "data": "There are 220 cat images, 170 dog images and 110 rabbit images.",
+    "rule": "Any class below 25% of all images is underrepresented.",
+    "format": "Tabulate class, share and status. Do not recommend resampling.",
+    "need_data": "the image count per class",
+    "need_rule": "the threshold for an underrepresented class"
+  },
+  {
+    "group": "M08",
+    "lang": "vi",
+    "task": "Tính số khung âm thanh bị loại khi tiền xử lý.",
+    "data": "Bản ghi A có 40 khung im lặng, bản ghi B có 18 khung im lặng.",
+    "rule": "Giữ lại đúng 5 khung im lặng ở mỗi bản ghi và bỏ phần im lặng còn lại.",
+    "format": "Chỉ nêu tổng số khung bị loại và một dòng giải thích, không quy đổi ra giây.",
+    "need_data": "số khung im lặng trong từng bản ghi",
+    "need_rule": "quy tắc giữ lại khung im lặng"
+  },
+  {
+    "group": "M08",
+    "lang": "en",
+    "task": "Calculate how many audio frames preprocessing discards.",
+    "data": "Recording A contains 40 silent frames and recording B contains 18 silent frames.",
+    "rule": "Keep exactly 5 silent frames per recording and discard the remaining silence.",
+    "format": "Give only the total frames discarded and a one-line explanation without converting to seconds.",
+    "need_data": "the silent frame count for each recording",
+    "need_rule": "the retention rule for silent frames"
+  }
+]

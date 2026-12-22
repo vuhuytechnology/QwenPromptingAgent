@@ -1,0 +1,230 @@
+{
+  "V01": {
+    "case": "D24-vi",
+    "text": "Vì chưa có bảng hoặc giới hạn độ trễ tối đa, bạn muốn ưu tiên mức độ tín nhiệm cao nhất hay cấu hình nhẹ hơn khi bằng nhau?"
+  },
+  "V02": {
+    "case": "D03-vi",
+    "text": "Viết thông báo cho người đến xem triển lãm gốm. Giữ thời điểm cửa phía tây đóng là 16:30. Tạm thời không mở cửa đông. Cảm ơn khách vẫn ra bằng cửa đông. Dùng đúng 2 câu. Không dự đoán giờ mở cửa."
+  },
+  "V03": {
+    "case": "D04-en",
+    "text": "What dish has the lowest price in its category? List any prices tied for minimum cost.\nMenu photo: <photo>"
+  },
+  "V04": {
+    "case": "D12-vi",
+    "text": "Báo cáo tuần về rút ngắn thời gian dựng trang tài liệu gồm những cấu hình nào và những lần nào đã đánh dấu?"
+  },
+  "V05": {
+    "case": "D09-vi",
+    "text": "Chủ đề: phản hồi khi không tìm thấy sách\nTạo một mẫu JSON trả lời yêu cầu gửi code bằng 404. Use code và title alone. Không thêm văn bản ngoài JSON."
+  },
+  "V06": {
+    "case": "D22-vi",
+    "text": "Trong bảng dưới, những lớp nào được chọn làm lớp ưu tiên?"
+  },
+  "V07": {
+    "case": "D18-vi",
+    "text": "Bản tổng hợp về quản lý ngoại lệ xác thực cho ban quản trị gồm những mã nào và ngày hết hạn thế nào? Nếu bạn chưa cung cấp trạng thái thu hồi và ngày chốt sổ, tôi sẽ dựa trên dữ liệu đã có để làm ra bảng số liệu."
+  },
+  "V08": {
+    "case": "D07-en",
+    "text": "Name 3 variable names in snake_case for a Python function that takes an input string and returns True if it is empty."
+  },
+  "V09": {
+    "case": "D15-en",
+    "text": "Create a 4-item laptop handover checklist for new staff. Include updates, disk encryption, and screen locking measures exclusively. Do not record passwords."
+  },
+  "V10": {
+    "case": "D16-en",
+    "text": "Could you provide the encrypted device counts per site for calculation?"
+  },
+  "V11": {
+    "case": "D02-en",
+    "text": "What time was your departure for a 35-minute ride from home?"
+  },
+  "V12": {
+    "case": "D20-vi",
+    "text": "Bạn có thể gửi thông tin về precision và recall của mô hình bạn để tính F1 được không?"
+  },
+  "V13": {
+    "case": "D17-vi",
+    "text": "Soạn thông báo nội bộ cho nhóm tình nguyện về việc một thư mời cũ đã bị gửi nhầm vào danh sách chung. Bày lịch sự hành động đã làm trước và chưa giải quyết. Chỉ dùng 2 đoạn ngắn dưới 90 từ. Không đưa ra giả định có rò rỉ dữ liệu. Không đề xuất tên, địa chỉ hoặc đường dẫn."
+  },
+  "V14": {
+    "case": "D06-vi",
+    "text": "Vì chưa có danh sách ca và thời gian rảnh, bạn có thể gửi bảng ghép mã ca và thời gian rảnh không?"
+  },
+  "V15": {
+    "case": "D17-en",
+    "text": "For the forgotten invitation linked from https://example.com/old-invitation, how many members are on the shared list?"
+  },
+  "V16": {
+    "case": "D14-en",
+    "text": "Which section of your school's policy on retention of logs does it violate if it lasts 45 days?"
+  },
+  "V17": {
+    "case": "D08-en",
+    "text": "Can you share the diff that needs to be committed?"
+  },
+  "V18": {
+    "case": "D19-en",
+    "text": "Explain overfitting using 1 real rain forecast model example without mathematical equations."
+  },
+  "V19": {
+    "case": "D15-vi",
+    "text": "Lập checklist bàn giao laptop cho nhân viên mới trong 4 dòng. Tách phần cập nhật, mã hóa ổ đĩa và khóa màn hình. Không yêu cầu ghi mật khẩu."
+  },
+  "V20": {
+    "case": "D01-vi",
+    "text": "Chuyển câu “Vui lòng xếp hàng” thành giọng thân thiện với ít nhất 8 từ."
+  },
+  "V21": {
+    "case": "D05-en",
+    "text": "For the table starting at pier 4, which pier does the 8:00 sail change to?"
+  },
+  "V22": {
+    "case": "D06-en",
+    "text": "For the community gathering, how many slots were available and what was the original order?"
+  },
+  "V23": {
+    "case": "D14-vi",
+    "text": "Trường bạn cho phép lưu nhật ký trong vòng bao nhiêu ngày?"
+  },
+  "V24": {
+    "case": "D01-en",
+    "text": "Rephrase “Please queue here” in at most 8 words in a friendly tone."
+  },
+  "V25": {
+    "case": "D04-vi",
+    "text": "Tìm các món có mức giá thấp nhất trong từng nhóm. Nêu nếu có mức giá giống nhau.\nChủ đề: Thực đơn của quán cà phê\nMón Giá\nbánh chay 100\nđậu xanh 250\nchả 300\ncà chua 400\nmì tôm 600\ncá rô 700\nBảng bảng giá đã cho"
+  },
+  "V26": {
+    "case": "D07-vi",
+    "text": "Tạo 3 hàm Python tương ứng với 3 tên dạng snake_case để kiểm tra nếu một chuỗi là rỗng."
+  },
+  "V27": {
+    "case": "D09-vi",
+    "text": "Viết ví dụ JSON cho phản hồi khi không tìm thấy sách.\n- Chỉ dùng khóa code và title.\n- Trường code nhận giá trị 404.\n- Không có văn bản ngoài JSON."
+  },
+  "V28": {
+    "case": "D02-vi",
+    "text": "Bạn có địa chỉ nhà bạn không để tôi tính giờ đến ngày mai?"
+  },
+  "V29": {
+    "case": "D23-vi",
+    "text": "Dự báo mực nước theo từng trạm trong thời gian dài cần bao nhiêu cửa sổ?"
+  },
+  "V30": {
+    "case": "D23-en",
+    "text": "A hydrology team forecasts water levels by station.\n- Stations can record several observations a day and new stations only appear near year end.\n- The goal is to forecast next month for stations with a history.\n- Propose a temporal evaluation with 3 consecutive windows.\n- Explain how to handle new stations separately from the main score.\n- Fit the scaler only on the historical portion of each window.\n- Do not shuffle rows or write code."
+  },
+  "V31": {
+    "case": "D10-vi",
+    "text": "Bạn có thể gửi lệnh thực hiện và thông báo lỗi xảy ra không?"
+  },
+  "V32": {
+    "case": "D16-vi",
+    "text": "Bạn muốn kết quả theo trung bình hay tổng riêng cho từng số máy?"
+  },
+  "V33": {
+    "case": "D13-vi",
+    "text": "Soạn 2 lời nhắc提醒 nhân viên về việc đóng màn hình khi rời chỗ làm. Không đưa ra sấm sét về phạt."
+  },
+  "V34": {
+    "case": "D10-en",
+    "text": "Could you provide the actual command and its error message so I can analyze why your preview service failed?"
+  },
+  "V35": {
+    "case": "D22-en",
+    "text": "Could you provide the confusion matrix for the priority class so I can calculate its recall?"
+  },
+  "V36": {
+    "case": "D24-en",
+    "text": "For detecting spoiled fruit on one production line, what is the maximum permitted validation latency?"
+  },
+  "V37": {
+    "case": "D12-en",
+    "text": "For the table starting at row 1 of the weekly report for documentation builds, which builds were labeled as clean?"
+  },
+  "V38": {
+    "case": "D11-vi",
+    "text": "Tôi viết tài liệu chuyển đổi cho nhóm duy trì ứng dụng vé tàu.\n- Dòng dữ liệu cũ dùng trường seat còn phiên bản 3 dùng seat_id.\n- Soạn hướng dẫn đọc cả hai phiên bản trong giai đoạn chuyển tiếp.\n- Nếu có cả hai trường thì ưu tiên seat_id trừ khi giá trị là null.\n- Chuỗi rỗng vẫn là dữ liệu hợp lệ.\n- Dùng đúng 3 ví dụ đầu vào và đầu ra theo cặp.\n- Không đưa mã triển khai hay đặt hạn ngừng hỗ trợ."
+  },
+  "V39": {
+    "case": "D09-en",
+    "text": "Create a sample JSON response similar to a 404 error page for a book. Include only the keys code and title. Set code to 404. Use only the provided JSON."
+  },
+  "V40": {
+    "case": "D17-vi",
+    "text": "Một nhóm tình nguyện tổ chức lớp học qua mạng cho người lớn.\n- Nhờ bạn soạn thông báo nội bộ về việc một thư mời cũ đã bị gửi nhầm vào danh sách chung.\n- Liên kết đã bị vô hiệu lúc 14:05, chưa xác định có ai truy cập hay không.\n- Đưa hành động đã làm lên trước, sau đó nêu phần chưa rõ.\n- Không có tên, địa chỉ hay đường dẫn.\n- Không khẳng định có rò rỉ dữ liệu.\n- Dùng 2 đoạn ngắn dưới 90 từ tổng cộng."
+  },
+  "V41": {
+    "case": "D20-en",
+    "text": "Could you provide the actual recall for your model alongside the given precision of 0.8?"
+  },
+  "V42": {
+    "case": "D05-vi",
+    "text": "Bên mình làm bản tin âm thanh cho hành khách đi phà buổi sáng.\n- Soạn lời đọc để nhân viên bến có thể đọc ngay khi lên loa.\n- Chuyến 7:10 ở cầu số 4 chuyển sang 7:40 tại cầu số 2, còn chuyến 8:00 không đổi.\n- Báo cầu mới trước rồi nêu giờ cũ và giờ mới.\n- Giữ nguyên số hiệu cầu.\n- Không suy đoán nguyên nhân chậm chuyến và không hứa hoàn tiền.\n- Giới hạn 65 từ."
+  },
+  "V43": {
+    "case": "D19-vi",
+    "text": "Dự báo mưa có liên quan đến những ngày trước đó hay những nơi khác để so sánh với dữ liệu hiện tại?"
+  },
+  "V44": {
+    "case": "D05-vi",
+    "text": "Soạn lời đọc bản tin âm thanh cho hành khách khởi hành lúc 7:10 từ cầu số 4 đến cầu số 2, sau đó gửi cầu số 2 tới cầu số 2 lúc 7:40. Bắt buộc báo cầu mới trước, nêu giờ cũ và giờ mới. Giữ nguyên số hiệu cầu. Không suy đoán nguyên nhân chậm chuyến hay hứa trả hoàn tiền. Giữ giới hạn 65 từ."
+  },
+  "V45": {
+    "case": "D03-en",
+    "text": "Write a notice for visitors to the pottery exhibition about the closing time of 16:30. Include both exits and advise they may leave via the east one after 16:30. Use exactly 2 sentences. Do not propose a reopening time."
+  },
+  "V46": {
+    "case": "D18-en",
+    "text": "For each endpoint whose validity ends before the reporting date, list the active codes. Count the occurrences of each.\nSubject: Authentication exceptions active on a reporting date\nAliases,start date,end date\nabc,2019-05-01,2019-06-30\nxyz,2019-04-01,2019-05-31\nIncludenamesofaccountholders."
+  },
+  "V47": {
+    "case": "D11-en",
+    "text": "I am writing a migration note for the train ticket app maintainers.\n- Old records use seat while version 3 uses seat_id.\n- Draft a guide for reading both versions during the transition.\n- If both fields exist, prefer seat_id unless its value is null.\n- An empty string remains valid.\n- Use exactly 3 paired input and output examples.\n- Do not include implementation code or set a retirement date."
+  },
+  "V48": {
+    "case": "D21-en",
+    "text": "Explain two methods for evaluating a grading model using MAE and RMSE. Use exactly 2 paragraphs, one for each metric. Do not order them by their significance."
+  },
+  "V49": {
+    "case": "D13-en",
+    "text": "Remind staff to lock their screens when leaving their desks in 2 sentences. Do not threaten penalties."
+  },
+  "V50": {
+    "case": "D08-vi",
+    "text": "Lập tiêu đề commit dưới 50 ký tự basing mình trên bản diff chưa có thêm thông tin."
+  },
+  "V51": {
+    "case": "D21-vi",
+    "text": "Soạn 2 đoạn về cách đánh giá mô hình chấm bài bằng MAE và RMSE cho giáo viên. Mỗi đoạn có một chỉ số. Không xếp hạng hai chỉ số."
+  },
+  "V52": {
+    "case": "D21-en",
+    "text": "Describe how teachers can evaluate a grading model with MAE and RMSE.\n- Write exactly 2 paragraphs, one per metric.\n- Do not rank the metrics."
+  },
+  "V53": {
+    "case": "D09-en",
+    "text": "Write a sample JSON response for a book that is not found.\n- Use only the keys code and title.\n- Set code to 404.\n- No text outside the JSON."
+  },
+  "V54": {
+    "case": "D11-en",
+    "text": "Write a migration note for the train ticket app maintainers comparing seat versus seat_id. Include both forms for reading during the transition. Constraints: if both fields exist, prioritize seat_id; leave an empty string valid. Use exactly 3 pairs of inputs and outputs. Do not add code or specify a retirement date."
+  },
+  "V55": {
+    "case": "D11-vi",
+    "text": "Viết hướng dẫn đọc bảng từ seat sang seat_id trong giai đoạn chuyển tiếp. Bảng dùng cả hai phiên bản seat và seat_id. Trước hết chỉ liệt kê cả hai trường nếu có. Nếu bằng null, ưu tiên seat_id. Chuối rang toàn bộ rỗng. Chỉ dùng 3 cặp đầu vào và đầu ra theo cặp. Không thêm mã hoặc hạn dừng hỗ trợ."
+  },
+  "V56": {
+    "case": "D23-en",
+    "text": "For forecasting water levels by station (hydrology), evaluate 3 consecutive time windows forward. Treat arrivals at year-end separately. Use the historical series for each window's scaler. Exclude future data when fitting."
+  },
+  "V57": {
+    "case": "D13-vi",
+    "text": "Viết 2 câu nhắc nhân viên khóa màn hình khi rời bàn.\n- Không dọa phạt."
+  }
+}

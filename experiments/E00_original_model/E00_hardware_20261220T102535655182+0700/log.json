@@ -1,0 +1,67 @@
+{
+  "run_id": "E00_hardware_20261220T102535655182+0700",
+  "started_at": "2026-12-20T10:25:35+07:00",
+  "step": "hardware",
+  "code_sha256": "9e38d0e09ce85b301ba0060c7895d2fec51ab95f5c577ce2e0355a71f7cdad17",
+  "status": "OK",
+  "lock_sha256": "f7694bdc042ea289c392e6be7774dac9059f26080505989b7186ea4cbd003b5a",
+  "before": {
+    "recorded": "2026-12-20T10:25:44+07:00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+      "driver_version": "621.47",
+      "compute_cap": "12.0",
+      "memory.total": "8151 MiB",
+      "memory.used": "1545 MiB",
+      "temperature.gpu": "55.44",
+      "power.draw": "7.35 W",
+      "power.limit": "[N/A]",
+      "pstate": "P8"
+    },
+    "power_plugged": true,
+    "available_ram_mib": 3742
+  },
+  "runtime": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.8.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu_name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "total_mib": 8124,
+    "device_arch": "sm_120",
+    "compiled_arches": [
+      "sm_61",
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ],
+    "cudnn": 91002,
+    "bf16_native": true,
+    "identity_matmul_256_max_abs_error": {
+      "torch.float32": 0.0,
+      "torch.float16": 0.0,
+      "torch.bfloat16": 0.0
+    }
+  },
+  "after": {
+    "recorded": "2026-12-20T10:26:02+07:00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+      "driver_version": "621.47",
+      "compute_cap": "12.0",
+      "memory.total": "8151 MiB",
+      "memory.used": "1683 MiB",
+      "temperature.gpu": "54.62",
+      "power.draw": "10.09 W",
+      "power.limit": "[N/A]",
+      "pstate": "P4"
+    },
+    "power_plugged": true,
+    "available_ram_mib": 2578
+  },
+  "ended_at": "2026-12-20T10:26:02+07:00"
+}

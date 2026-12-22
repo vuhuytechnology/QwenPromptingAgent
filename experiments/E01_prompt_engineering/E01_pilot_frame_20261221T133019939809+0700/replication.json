@@ -1,0 +1,11 @@
+{
+  "control": "E01_pilot_20261221T132358021774+0700",
+  "primary": "E01_pilot_frame_20261221T133019939809+0700",
+  "paired": 16,
+  "equal": 16,
+  "different": [],
+  "log_sha256": [
+    "1081b430cf9c772328ddc506b68f1bbcfe2888845f98bbc4c6637588024ebcec",
+    "d7e15c2786a8a87eaea6499f192ff71ba20784761ee858f91301bfe028f6939a"
+  ]
+}

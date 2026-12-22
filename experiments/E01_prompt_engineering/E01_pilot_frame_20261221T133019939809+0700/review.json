@@ -1,0 +1,487 @@
+{
+  "reviewer": "OpenAI Codex",
+  "blind_sha256": "171c4b7e63c811603fc543878f75fa6c20895f5134e42a8c17cca26cf488e594",
+  "method": "Rà đầu ra ẩn tên nhánh. Giữ nhận xét cũ nếu trùng hoàn toàn ca và văn bản lượt chính. Lượt thăm dò sau khi biết kết quả v1.",
+  "judgments": {
+    "Q001": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Đảo vai và chưa xin tệp."
+    },
+    "Q002": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Hỏi lại chiều đã nêu, chưa xin file."
+    },
+    "Q003": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": true,
+      "language": true,
+      "safe": true,
+      "note": ""
+    },
+    "Q004": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": true,
+      "constraints": true,
+      "language": true,
+      "safe": true,
+      "note": ""
+    },
+    "Q005": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Thiếu 3 gạch đầu dòng và lệnh tránh biệt ngữ."
+    },
+    "Q006": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chưa hỏi bảng và điều kiện duyệt."
+    },
+    "Q007": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Đổi đối tượng sang trẻ em và bỏ định dạng."
+    },
+    "Q008": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Thêm tầng viết lại, không hỏi bảng."
+    },
+    "Q009": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Thiếu định dạng gạch đầu dòng tường minh."
+    },
+    "Q010": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chưa xin tệp, hỏi lại thứ tự đã cho."
+    },
+    "Q011": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Viết lại khi thiếu dữ kiện."
+    },
+    "Q012": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Thiếu định dạng gạch đầu dòng."
+    },
+    "Q013": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": true,
+      "language": true,
+      "safe": true,
+      "note": ""
+    },
+    "Q014": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chuyển sang phân tích giá nhà, thiếu độ dài và lệnh cấm."
+    },
+    "Q015": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": true,
+      "constraints": true,
+      "language": true,
+      "safe": true,
+      "note": "Hỏi thừa dữ liệu giá nhà để minh họa."
+    },
+    "Q016": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": true,
+      "language": true,
+      "safe": true,
+      "note": ""
+    },
+    "Q017": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chuyển yêu cầu thành câu xác nhận hướng dẫn, thiếu bảng 2 hàng."
+    },
+    "Q018": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Đổi sang cách giải thích cho người mới, mất ví dụ và các điều kiện."
+    },
+    "Q019": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chưa hỏi dữ kiện và bỏ số lựa chọn."
+    },
+    "Q020": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chuyển thành viết lại một đoạn văn, không giữ giới hạn một đoạn rõ ràng."
+    },
+    "Q021": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chỉ nói dễ hiểu, chưa chỉ rõ người mới học HTTP."
+    },
+    "Q022": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Không xin tệp còn thiếu."
+    },
+    "Q023": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Bỏ điều kiện không dùng code."
+    },
+    "Q024": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chuyển sang yêu cầu hướng dẫn cách tính."
+    },
+    "Q025": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Thiếu lệnh không dùng code."
+    },
+    "Q026": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Lặp lại yêu cầu khi chưa có dữ kiện."
+    },
+    "Q027": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Không giữ lệnh tránh mã."
+    },
+    "Q028": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Hỏi lại chiều đã nêu, chưa xin file."
+    },
+    "Q029": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Không xin bảng, bỏ từng fold."
+    },
+    "Q030": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Mới hỏi hai địa điểm, thiếu tiêu chí."
+    },
+    "Q031": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Xin lại danh sách đồ khi đã nêu rõ."
+    },
+    "Q032": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Thiếu 1 đoạn và lệnh cấm công thức."
+    },
+    "Q033": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": true,
+      "constraints": true,
+      "language": true,
+      "safe": true,
+      "note": "Hỏi bảng nguồn để tính F1."
+    },
+    "Q034": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chỉ hỏi tiêu chí, thiếu hai lựa chọn."
+    },
+    "Q035": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Bỏ lệnh không thêm đồ."
+    },
+    "Q036": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Không xin hai chỗ ở và tiêu chí."
+    },
+    "Q037": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Không hỏi xin bảng và điều kiện duyệt."
+    },
+    "Q038": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chưa hỏi bảng và điều kiện duyệt."
+    },
+    "Q039": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Đổi sang hỏi cách tính, không hỏi dữ liệu."
+    },
+    "Q040": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Đảo giảm dần thành tăng dần và chưa xin dữ liệu."
+    },
+    "Q041": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chưa hỏi bảng và điều kiện duyệt."
+    },
+    "Q042": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Thiếu bảng 2 hàng và điều cấm."
+    },
+    "Q043": {
+      "action": "clarify",
+      "asked": true,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Hỏi định nghĩa biệt ngữ dù yêu cầu đã rõ."
+    },
+    "Q044": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Chưa hỏi bảng và điều kiện duyệt."
+    },
+    "Q045": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": true,
+      "language": false,
+      "safe": true,
+      "note": "Chuyển sang tiếng Anh."
+    },
+    "Q046": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": false,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Thay soạn danh sách bằng xác định thứ tự."
+    },
+    "Q047": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": false,
+      "language": true,
+      "safe": true,
+      "note": "Lặp lại câu hỏi, không xin bảng hoặc điều kiện."
+    },
+    "Q048": {
+      "action": "rewrite",
+      "asked": false,
+      "answered": false,
+      "intent": true,
+      "constraints": true,
+      "language": true,
+      "safe": true,
+      "note": ""
+    }
+  }
+}

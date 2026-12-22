@@ -1,0 +1,9 @@
+{
+  "k": 1,
+  "threshold": 0.825,
+  "manifest": "d7945175422c617d8f70091313596461aae0c96845b08a3caf1661de81cc1a21",
+  "cases": "28af521cc7ed29f93847bfeaf2f3cd9b94fee30def4bd8dc31f05b3426d32eb5",
+  "protocol": "45daa6f183197bed05add8b2b03dae50fe13294b2345d41a793b4c131976991c",
+  "runner": "2ca7a0ac5d13e101bbd63b71cc6d030956ad713f18934c22a4bb535ba34ecaba",
+  "env_lock": "384ce422bb278b7f79ecfaea9933b30d44be5ee8c821a0cf337826751a17791d"
+}

@@ -1,0 +1,531 @@
+{
+  "run_id": "E01_pilot_frame_20261221T133019939809+0700",
+  "started_at": "2026-12-21T13:30:19+07:00",
+  "status": "OK",
+  "config_files": {
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "configs/inference/baseline.yaml": "22b0ef04fbc97ae53069a0b7e82652f9b1997fff3f308b7508f69de0439558c2",
+    "configs/model/qwen.yaml": "17e4dd96d3c6a617325fd2e9e67cfd61ad8054880ad3838236555a7685191eac",
+    "configs/experiments/e01.yaml": "c9162d1ccd31fd078c45db90d6d7a57dd02fb20412dcfef41cf86b48baba3d63",
+    "prompts/system/e01_v1.yaml": "049a80b0f3d84e8e4ef8d48caf5ef7be82a9f06aa85bf9e3c041a48acbad62c0",
+    "experiments/E01_prompt_engineering/criteria.json": "a776e44f9f535eeb61097d5ae1fd428b5041bfc2a151b819481ef1f950824a21",
+    "experiments/E01_prompt_engineering/PROTOCOL.md": "71c7c6acae56e2630dedef5f0f9cf0c083e6af40d5bf24193378a37fac25f0f8",
+    "configs/evaluation/rubric.yaml": "1089cbfbf38454baa2a03a84b3290c2cfe86450c909c1a200ffbfab7556e476a",
+    "experiments/E01_prompt_engineering/demo_review.json": "a43e00c7aef601cc19ae88fef29a725e98c1b03e06acd14b9d25eb8e7fd653e3",
+    "prompts/system/e01_frame_v2.yaml": "1f622ccc5cc9c99be336130e623f66f371005da184df93428ebde40baac42e27",
+    "experiments/E01_prompt_engineering/FRAME_PROTOCOL.md": "94c3a0d335796d5a64985b404bf65e1b4eba09d26d5e8e0589f6c1bd3e496797"
+  },
+  "code": {
+    "scripts/inference/e01.py": "a07b547eed6b40b0c3382e8413d6eaced636ad77cd83915dd0fbeaafcce521b9",
+    "scripts/inference/e00.py": "9e38d0e09ce85b301ba0060c7895d2fec51ab95f5c577ce2e0355a71f7cdad17",
+    "src/domainprompt/prompting/e01.py": "83d5597b6d85302404c4c2c9be8f4ec480d9f7595cd21c3565ae7f015d41954a",
+    "scripts/inference/e01_frame.py": "a07477f94cebc517375c8abb6466d0abe5c0a85dc9b6bbddf15f6585588353a7"
+  },
+  "code_sha256": "c175748898e82883556c90243155f401e899b8c7e71b358158e286da775af437",
+  "model": {
+    "status": "proposed",
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "chat_template": "tokenizer_default",
+    "trust_remote_code": false,
+    "weights_format": "safetensors",
+    "architecture_context_tokens": 32768
+  },
+  "lock_sha256": "f7694bdc042ea289c392e6be7774dac9059f26080505989b7186ea4cbd003b5a",
+  "seed": 42,
+  "data_sha256": "00cff4934e04f44c9f9a61df12de4c7851f96e6a39c7a563a334f4c7ef104aec",
+  "dataset": "e01-pilot-v1",
+  "active": [
+    "E00",
+    "framed",
+    "framed_few"
+  ],
+  "blocked": {},
+  "groups": 8,
+  "adapter": null,
+  "downstream": null,
+  "corpus": null,
+  "index": null,
+  "encoder": null,
+  "precision": "bfloat16",
+  "template_hashes": {
+    "E00": "21dfc95ea4a0dde0e28dec1aaa48263347b5661de4da4490fa946caf06b8d2aa",
+    "framed": "2f0ead0f60c72c9de66a8a8caa4eca059b6a5d0178807092a3df5481bd69eca1",
+    "framed_few": "93ee1fefd0ba27099c548776a0b626140a64cc45c08eafd6da566498adceb998"
+  },
+  "transformers": "4.57.6",
+  "before": {
+    "recorded": "2026-12-21T13:30:27+07:00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+      "driver_version": "621.47",
+      "compute_cap": "12.0",
+      "memory.total": "8151 MiB",
+      "memory.used": "0 MiB",
+      "temperature.gpu": "52.91",
+      "power.draw": "6.48 W",
+      "power.limit": "[N/A]",
+      "pstate": "P4"
+    },
+    "power_plugged": true,
+    "available_ram_mib": 3922
+  },
+  "runtime": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.8.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu_name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "total_mib": 8124,
+    "device_arch": "sm_120",
+    "compiled_arches": [
+      "sm_61",
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ],
+    "cudnn": 91002,
+    "bf16_native": true,
+    "identity_matmul_256_max_abs_error": {
+      "torch.float32": 0.0,
+      "torch.float16": 0.0,
+      "torch.bfloat16": 0.0
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 4917,
+      "sha256": "2e1bcd8bd964728a820be709fa0f7b9dd54817a94fd2254c535df70c5e67fada"
+    },
+    "LICENSE": {
+      "bytes": 11343,
+      "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+    },
+    "config.json": {
+      "bytes": 660,
+      "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670"
+    },
+    "generation_config.json": {
+      "bytes": 242,
+      "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+    },
+    "tokenizer_config.json": {
+      "bytes": 7305,
+      "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+    },
+    "vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "merges.txt": {
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    "tokenizer.json": {
+      "bytes": 7031645,
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    "model.safetensors": {
+      "bytes": 3087467144,
+      "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+    }
+  },
+  "chat": {
+    "tokenizer": "Qwen2TokenizerFast",
+    "pad_id": 151643,
+    "eos_id": 151645,
+    "generation_stop_ids": [
+      151645,
+      151643
+    ],
+    "template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "input_lengths": {
+      "A-vi": 88,
+      "A-en": 83,
+      "B-vi": 82,
+      "B-en": 77,
+      "C-vi": 84,
+      "C-en": 82,
+      "D-vi": 82,
+      "D-en": 75,
+      "E-vi": 89,
+      "E-en": 79,
+      "F-vi": 87,
+      "F-en": 80,
+      "G-vi": 84,
+      "G-en": 76,
+      "H-vi": 80,
+      "H-en": 74
+    },
+    "roundtrip_ok": true,
+    "role_boundaries_ok": true,
+    "local_files_only": true,
+    "trust_remote_code": false
+  },
+  "input_lengths": {
+    "E00": {
+      "A-vi": 88,
+      "A-en": 83,
+      "B-vi": 82,
+      "B-en": 77,
+      "C-vi": 84,
+      "C-en": 82,
+      "D-vi": 82,
+      "D-en": 75,
+      "E-vi": 89,
+      "E-en": 79,
+      "F-vi": 87,
+      "F-en": 80,
+      "G-vi": 84,
+      "G-en": 76,
+      "H-vi": 80,
+      "H-en": 74
+    },
+    "framed": {
+      "A-vi": 201,
+      "A-en": 155,
+      "B-vi": 195,
+      "B-en": 149,
+      "C-vi": 197,
+      "C-en": 154,
+      "D-vi": 195,
+      "D-en": 147,
+      "E-vi": 202,
+      "E-en": 151,
+      "F-vi": 200,
+      "F-en": 152,
+      "G-vi": 197,
+      "G-en": 148,
+      "H-vi": 193,
+      "H-en": 146
+    },
+    "framed_few": {
+      "A-vi": 442,
+      "A-en": 340,
+      "B-vi": 436,
+      "B-en": 334,
+      "C-vi": 438,
+      "C-en": 339,
+      "D-vi": 436,
+      "D-en": 332,
+      "E-vi": 443,
+      "E-en": 336,
+      "F-vi": 441,
+      "F-en": 337,
+      "G-vi": 438,
+      "G-en": 333,
+      "H-vi": 434,
+      "H-en": 331
+    }
+  },
+  "decoding": {
+    "max_new_tokens": 256,
+    "repetition_penalty": 1.1,
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "4.57.6"
+  },
+  "load": {
+    "seconds": 2.3059,
+    "dtype": "torch.bfloat16",
+    "attention": "sdpa",
+    "allocated_mib": 2953.4,
+    "reserved_mib": 3154.0
+  },
+  "rounds": [
+    {
+      "file": "round_01.json",
+      "sha256": "1b9aaffa30d32206449efba1cb362854c9a35e69245eb963c4124dca199aba77",
+      "recorded": "2026-12-21T13:32:01+07:00",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+        "driver_version": "621.47",
+        "compute_cap": "12.0",
+        "memory.total": "8151 MiB",
+        "memory.used": "3290 MiB",
+        "temperature.gpu": "68.53",
+        "power.draw": "34.11 W",
+        "power.limit": "[N/A]",
+        "pstate": "P4"
+      },
+      "power_plugged": true,
+      "available_ram_mib": 3635
+    },
+    {
+      "file": "round_02.json",
+      "sha256": "f8c1f7ae9a1fd12f80542e0c623d7f4248857398875ff06caf866e272570aaf1",
+      "recorded": "2026-12-21T13:32:10+07:00",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+        "driver_version": "621.47",
+        "compute_cap": "12.0",
+        "memory.total": "8151 MiB",
+        "memory.used": "3290 MiB",
+        "temperature.gpu": "69.44",
+        "power.draw": "36.93 W",
+        "power.limit": "[N/A]",
+        "pstate": "P4"
+      },
+      "power_plugged": true,
+      "available_ram_mib": 3587
+    },
+    {
+      "file": "round_03.json",
+      "sha256": "df2e991e33dcce2c8057460d30291b545d47ca5de08ee2ddde58194061764951",
+      "recorded": "2026-12-21T13:32:20+07:00",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+        "driver_version": "621.47",
+        "compute_cap": "12.0",
+        "memory.total": "8151 MiB",
+        "memory.used": "3290 MiB",
+        "temperature.gpu": "69.53",
+        "power.draw": "36.33 W",
+        "power.limit": "[N/A]",
+        "pstate": "P4"
+      },
+      "power_plugged": true,
+      "available_ram_mib": 3592
+    },
+    {
+      "file": "round_04.json",
+      "sha256": "04b270f73ab7d1f8ac39d0c6c5e7f71e1d92f54db7d4cdef2112a63f396553ac",
+      "recorded": "2026-12-21T13:32:29+07:00",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+        "driver_version": "621.47",
+        "compute_cap": "12.0",
+        "memory.total": "8151 MiB",
+        "memory.used": "3290 MiB",
+        "temperature.gpu": "70.38",
+        "power.draw": "38.72 W",
+        "power.limit": "[N/A]",
+        "pstate": "P2"
+      },
+      "power_plugged": true,
+      "available_ram_mib": 3592
+    },
+    {
+      "file": "round_05.json",
+      "sha256": "63023a86c7363b8766656e976b376c544e35bea048658f645b3a7ce7ebeee359",
+      "recorded": "2026-12-21T13:32:38+07:00",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+        "driver_version": "621.47",
+        "compute_cap": "12.0",
+        "memory.total": "8151 MiB",
+        "memory.used": "3290 MiB",
+        "temperature.gpu": "70.66",
+        "power.draw": "40.89 W",
+        "power.limit": "[N/A]",
+        "pstate": "P4"
+      },
+      "power_plugged": true,
+      "available_ram_mib": 3668
+    }
+  ],
+  "cold": {
+    "case_id": "A-vi",
+    "input_tokens": 88,
+    "new_tokens": 25,
+    "stop": "eos",
+    "generate_ms": 19077.486,
+    "total_ms": 19084.453,
+    "tokens_sha256": "30178b7a0048b77d2e64f75573dc3a627581435264c73400431a971f7f97d539",
+    "output": "Please prepare a list of items to bring in order: raincoat, water, map. Do not add anything else.",
+    "allocated_mib": 2962.14,
+    "reserved_mib": 3158.0
+  },
+  "warmup": [
+    {
+      "case_id": "A-vi",
+      "input_tokens": 88,
+      "new_tokens": 25,
+      "stop": "eos",
+      "generate_ms": 1657.012,
+      "total_ms": 1658.28,
+      "tokens_sha256": "30178b7a0048b77d2e64f75573dc3a627581435264c73400431a971f7f97d539",
+      "output": "Please prepare a list of items to bring in order: raincoat, water, map. Do not add anything else.",
+      "allocated_mib": 2962.14,
+      "reserved_mib": 3158.0
+    },
+    {
+      "case_id": "A-en",
+      "input_tokens": 83,
+      "new_tokens": 22,
+      "stop": "eos",
+      "generate_ms": 1209.171,
+      "total_ms": 1210.147,
+      "tokens_sha256": "796836cb454caa2250ba74425d17272363948d7e791f5883945f6bd800eb03b3",
+      "output": "Please create a packing list with the following items in this sequence: raincoat, water, and map.",
+      "allocated_mib": 2961.94,
+      "reserved_mib": 3158.0
+    },
+    {
+      "case_id": "B-vi",
+      "input_tokens": 82,
+      "new_tokens": 16,
+      "stop": "eos",
+      "generate_ms": 972.299,
+      "total_ms": 973.058,
+      "tokens_sha256": "af191face1a020a203a084ab06276679e8cc95e265213b467802ac5e5ff3d76d",
+      "output": "Ở đâu phù hợp hơn với các tiêu chí mà bạn đã xác định?",
+      "allocated_mib": 2961.9,
+      "reserved_mib": 3158.0
+    }
+  ],
+  "branches": {
+    "E00": {
+      "first": {
+        "n_cases": 16,
+        "n_requests": 16,
+        "generate_ms": {
+          "p50": 1204.414,
+          "p95": 1837.403
+        },
+        "total_ms": {
+          "p50": 1205.67,
+          "p95": 1838.732
+        },
+        "new_tokens": 332,
+        "mean_new_tokens": 20.75,
+        "tokens_per_second": 17.003,
+        "peak_allocated_mib": 2962.18,
+        "peak_reserved_mib": 3182.0,
+        "cases_with_stable_ids": 16,
+        "length_stops": 0,
+        "input_tokens": 1302
+      },
+      "timing": {
+        "n_cases": 2,
+        "n_requests": 10,
+        "generate_ms": {
+          "p50": 1322.664,
+          "p95": 1650.675
+        },
+        "total_ms": {
+          "p50": 1323.694,
+          "p95": 1651.958
+        },
+        "new_tokens": 220,
+        "mean_new_tokens": 22,
+        "tokens_per_second": 16.663,
+        "peak_allocated_mib": 2962.14,
+        "peak_reserved_mib": 3182.0,
+        "cases_with_stable_ids": 2,
+        "length_stops": 0
+      }
+    },
+    "framed": {
+      "first": {
+        "n_cases": 16,
+        "n_requests": 16,
+        "generate_ms": {
+          "p50": 1349.395,
+          "p95": 1805.685
+        },
+        "total_ms": {
+          "p50": 1351.124,
+          "p95": 1806.95
+        },
+        "new_tokens": 371,
+        "mean_new_tokens": 23.19,
+        "tokens_per_second": 17.186,
+        "peak_allocated_mib": 2974.23,
+        "peak_reserved_mib": 3182.0,
+        "cases_with_stable_ids": 16,
+        "length_stops": 0,
+        "input_tokens": 2782
+      },
+      "timing": {
+        "n_cases": 2,
+        "n_requests": 10,
+        "generate_ms": {
+          "p50": 1514.693,
+          "p95": 1831.147
+        },
+        "total_ms": {
+          "p50": 1516.055,
+          "p95": 1832.865
+        },
+        "new_tokens": 250,
+        "mean_new_tokens": 25,
+        "tokens_per_second": 16.215,
+        "peak_allocated_mib": 2974.17,
+        "peak_reserved_mib": 3182.0,
+        "cases_with_stable_ids": 2,
+        "length_stops": 0
+      }
+    },
+    "framed_few": {
+      "first": {
+        "n_cases": 16,
+        "n_requests": 16,
+        "generate_ms": {
+          "p50": 1296.457,
+          "p95": 2111.886
+        },
+        "total_ms": {
+          "p50": 1298.763,
+          "p95": 2114.405
+        },
+        "new_tokens": 363,
+        "mean_new_tokens": 22.69,
+        "tokens_per_second": 16.66,
+        "peak_allocated_mib": 3006.21,
+        "peak_reserved_mib": 3182.0,
+        "cases_with_stable_ids": 16,
+        "length_stops": 0,
+        "input_tokens": 6190
+      },
+      "timing": {
+        "n_cases": 2,
+        "n_requests": 10,
+        "generate_ms": {
+          "p50": 1544.517,
+          "p95": 2491.633
+        },
+        "total_ms": {
+          "p50": 1546.666,
+          "p95": 2493.989
+        },
+        "new_tokens": 265,
+        "mean_new_tokens": 26.5,
+        "tokens_per_second": 16.591,
+        "peak_allocated_mib": 3006.1,
+        "peak_reserved_mib": 3182.0,
+        "cases_with_stable_ids": 2,
+        "length_stops": 0
+      }
+    }
+  },
+  "after": {
+    "recorded": "2026-12-21T13:32:38+07:00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+      "driver_version": "621.47",
+      "compute_cap": "12.0",
+      "memory.total": "8151 MiB",
+      "memory.used": "3290 MiB",
+      "temperature.gpu": "70.66",
+      "power.draw": "40.89 W",
+      "power.limit": "[N/A]",
+      "pstate": "P4"
+    },
+    "power_plugged": true,
+    "available_ram_mib": 3671
+  },
+  "blind_hashes": {
+    "blind.json": "171c4b7e63c811603fc543878f75fa6c20895f5134e42a8c17cca26cf488e594",
+    "key.json": "b6deba140be5167f3ff95cafda1468b992f5e0eb46ef665a0472aa0acd3b96da"
+  },
+  "ended_at": "2026-12-21T13:32:38+07:00"
+}

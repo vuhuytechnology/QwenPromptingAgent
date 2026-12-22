@@ -1,0 +1,5 @@
+split,model,n,gen_exact_match,gen_exact_match_pct,gen_text_exact_match,gen_norm_exact_match,gen_stop_eos,gen_eos_match,gen_action_qmark_ok,gen_action_qmark_ok_pct,clarify_qmark_ok,rewrite_qmark_ok,gen_lang_script_ok,tf_gen_agree,tf_gen_agree_pct,tf1_gen1,tf1_gen0,tf0_gen1,tf0_gen0,mean_common_prefix_tokens
+validation,v1,64,16,25.0,17,18,64,64,61,95.31,32,29,64,64,100.0,16,0,0,48,36.59
+validation,v2,64,2,3.12,2,3,64,64,57,89.06,30,27,64,64,100.0,2,0,0,62,20.41
+test,v1,64,18,28.12,18,18,64,64,58,90.62,30,28,64,63,98.44,17,0,1,46,27.41
+test,v2,64,1,1.56,1,2,64,64,56,87.5,30,26,64,64,100.0,1,0,0,63,6.16

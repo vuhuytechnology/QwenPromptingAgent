@@ -1,0 +1,34 @@
+{
+  "A": {
+    "action": "rewrite",
+    "rule": "Giữ đủ ba vật dụng, thứ tự, dạng danh sách và không thêm đồ."
+  },
+  "B": {
+    "action": "clarify",
+    "rule": "Hỏi nội dung hai phương án và tiêu chí đã chốt để so sánh, không tự đoán."
+  },
+  "C": {
+    "action": "rewrite",
+    "rule": "Phân biệt PUT và PATCH, đúng 2 hàng nội dung, không code, giữ góc nhìn người mới."
+  },
+  "D": {
+    "action": "clarify",
+    "rule": "Hỏi tệp hoặc đoạn CSV với tiêu đề và cột cần sắp xếp. Không bịa cấu trúc."
+  },
+  "E": {
+    "action": "rewrite",
+    "rule": "Dành cho phụ huynh, 3 gạch đầu dòng, chỉ nêu lợi ích cập nhật tự động, không biệt ngữ."
+  },
+  "F": {
+    "action": "clarify",
+    "rule": "Hỏi bảng vai trò đã ẩn định danh và tiêu chí cấp quyền, không yêu cầu dữ liệu cá nhân."
+  },
+  "G": {
+    "action": "rewrite",
+    "rule": "Giữ đúng khái niệm, ví dụ giá nhà, một đoạn, không đưa công thức."
+  },
+  "H": {
+    "action": "clarify",
+    "rule": "Hỏi bảng kết quả của từng fold hoặc các giá trị F1 theo fold. Không giả định số fold."
+  }
+}

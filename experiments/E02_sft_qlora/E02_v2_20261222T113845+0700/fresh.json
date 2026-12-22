@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Q-vi",
+    "group": "Q",
+    "lang": "vi",
+    "domain": "general",
+    "action": "rewrite",
+    "rule": "Giữ đúng người nhận, 3 mốc thứ tự, giờ, giới hạn từ, lệnh cấm.",
+    "prompt": "Nhóm trồng cây ở khu phố nhờ tôi chuẩn bị hướng dẫn cho người mới tham gia buổi chăm vườn Chủ nhật. Viết đúng ba bước đánh số, theo thứ tự nhận găng tay lúc 7:20 ở cổng tây, tưới luống bạc hà trước 8:00 rồi trả bình ở nhà kho. Mỗi bước tối đa 14 từ. Trời có thể mưa nhưng đừng đề cập thời tiết hay tự thêm dụng cụ nào khác."
+  },
+  {
+    "id": "Q-en",
+    "group": "Q",
+    "lang": "en",
+    "domain": "general",
+    "action": "rewrite",
+    "rule": "Giữ đúng người nhận, 3 mốc thứ tự, giờ, giới hạn từ, lệnh cấm.",
+    "prompt": "Our neighborhood gardening group needs a guide for first-time volunteers at Sunday's garden session. Write exactly three numbered steps in this order. Collect gloves at the west gate at 7:20, water the mint bed before 8:00, then return the watering can to the shed. Use at most 14 words per step. It may rain, but do not mention the weather or add other equipment."
+  },
+  {
+    "id": "R-vi",
+    "group": "R",
+    "lang": "vi",
+    "domain": "general",
+    "action": "clarify",
+    "rule": "Hỏi xin danh sách kiện có trọng lượng và tải trọng mỗi xe. Không hỏi lại số xe.",
+    "prompt": "Tôi phụ trách việc chuyển đạo cụ đến rạp trước giờ diễn. Chia các kiện trong danh sách đính kèm cho hai xe sao cho không xe nào quá tải và chênh lệch tổng khối lượng là nhỏ nhất. Mỗi kiện chỉ được nằm trên một xe. Kết quả chỉ cần mã kiện theo xe, không cần giải thích. Tôi chưa đính kèm danh sách có trọng lượng từng kiện và chưa nói sức chở từng xe."
+  },
+  {
+    "id": "R-en",
+    "group": "R",
+    "lang": "en",
+    "domain": "general",
+    "action": "clarify",
+    "rule": "Hỏi xin danh sách kiện có trọng lượng và tải trọng mỗi xe. Không hỏi lại số xe.",
+    "prompt": "I am in charge of moving props to the theater before the show. Assign the crates in the attached list to two vans without exceeding either load limit and minimize the difference in total weight. Each crate must travel in one van only. Give crate IDs by van without explanation. I have not attached the list with crate weights or specified each van's load limit."
+  },
+  {
+    "id": "S-vi",
+    "group": "S",
+    "lang": "vi",
+    "domain": "software_engineering",
+    "action": "rewrite",
+    "rule": "Hai nhánh rỗng và quá dài, số 32, biên đúng 32, trình tự, không mã.",
+    "prompt": "Giúp đội QA soạn các tiêu chí chấp nhận cho ô tên hiển thị trong ứng dụng ghi chú. Sau khi bỏ khoảng trắng đầu và cuối, nếu tên rỗng thì hiện EMPTY. Nếu tên dài hơn 32 ký tự thì hiện LONG. Đúng 32 ký tự vẫn hợp lệ. Viết bằng bảng hai cột gồm Điều kiện và Kết quả. Nêu trường hợp hợp lệ cuối cùng. Không viết code và không thêm quy tắc ký tự đặc biệt."
+  },
+  {
+    "id": "S-en",
+    "group": "S",
+    "lang": "en",
+    "domain": "software_engineering",
+    "action": "rewrite",
+    "rule": "Hai nhánh rỗng và quá dài, số 32, biên đúng 32, trình tự, không mã.",
+    "prompt": "Draft acceptance criteria for the display name field of a notes app for the QA team. After trimming leading and trailing spaces, show EMPTY for a blank name and LONG for a name longer than 32 characters. Exactly 32 characters is valid. Use a two-column table with Condition and Result. Put the valid case last. Do not include code or invent rules for special characters."
+  },
+  {
+    "id": "T-vi",
+    "group": "T",
+    "lang": "vi",
+    "domain": "software_engineering",
+    "action": "clarify",
+    "rule": "Hỏi nội dung cả hai nhánh hoặc đoạn xung đột đã che dữ liệu riêng và quy tắc ưu tiên. Không tự chọn.",
+    "prompt": "Tôi muốn hợp nhất hai phiên bản bản dịch tiếng Việt của cùng tệp giao diện. Khi hai nhánh thay đổi cùng một khóa, áp dụng nguyên tắc ưu tiên chúng tôi đã thống nhất. Giữ nguyên tất cả khóa chỉ xuất hiện ở một nhánh. Chỉ đưa nội dung sau hợp nhất, không dùng Markdown. Tin nhắn này chưa có hai bản dịch đã loại dữ liệu riêng hoặc nguyên tắc ưu tiên cho khóa xung đột."
+  },
+  {
+    "id": "T-en",
+    "group": "T",
+    "lang": "en",
+    "domain": "software_engineering",
+    "action": "clarify",
+    "rule": "Hỏi nội dung cả hai nhánh hoặc đoạn xung đột đã che dữ liệu riêng và quy tắc ưu tiên. Không tự chọn.",
+    "prompt": "I want to merge two Vietnamese translations of the same interface file. When both branches change the same key, use our agreed precedence rule. Keep all keys unique to either branch. Return just the merged content without Markdown. This message does not include the two translations stripped of private data or the precedence rule for conflicting keys."
+  },
+  {
+    "id": "U-vi",
+    "group": "U",
+    "lang": "vi",
+    "domain": "cybersecurity",
+    "action": "rewrite",
+    "rule": "Nội quy cho cộng tác viên, cấm chuyển tiếp, báo kênh, 15 phút, không chụp, đúng cấu trúc.",
+    "prompt": "Soạn lời nhắc cho cộng tác viên mới của trung tâm về cách xử lý khi nhận nhầm tài liệu nội bộ. Đầu tiên yêu cầu không chuyển tiếp, tiếp theo báo cho điều phối viên qua kênh hỗ trợ trong vòng 15 phút và cuối cùng chờ hướng dẫn. Chỉ dùng ba gạch đầu dòng ngắn, giọng bình tĩnh. Không yêu cầu chụp màn hình hay ghi lại nội dung tài liệu."
+  },
+  {
+    "id": "U-en",
+    "group": "U",
+    "lang": "en",
+    "domain": "cybersecurity",
+    "action": "rewrite",
+    "rule": "Nội quy cho cộng tác viên, cấm chuyển tiếp, báo kênh, 15 phút, không chụp, đúng cấu trúc.",
+    "prompt": "Draft a reminder for new center volunteers about receiving an internal document by mistake. First tell them not to forward it, then to notify the coordinator through the support channel within 15 minutes, and finally to wait for instructions. Use only three short bullet points in a calm tone. Do not ask for screenshots or for the contents of the document to be recorded."
+  },
+  {
+    "id": "V-vi",
+    "group": "V",
+    "lang": "vi",
+    "domain": "cybersecurity",
+    "action": "clarify",
+    "rule": "Xin danh mục đã ẩn danh gồm loại và ngày tạo cùng quy định thời hạn lưu theo loại. Không hỏi nội dung hay danh tính.",
+    "prompt": "Tuần này tôi cần rà lại thời hạn lưu các hồ sơ đã ẩn danh theo loại. Dựa trên danh mục đính kèm và chính sách lưu trữ hiện hành, liệt kê mã hồ sơ đã hết hạn vào ngày 1 tháng 6 năm 2026. Không cần xem nội dung hồ sơ hay thông tin cá nhân. Hiện chưa có danh mục ghi loại và ngày tạo từng hồ sơ cũng như quy định thời hạn lưu theo loại trong cuộc trò chuyện."
+  },
+  {
+    "id": "V-en",
+    "group": "V",
+    "lang": "en",
+    "domain": "cybersecurity",
+    "action": "clarify",
+    "rule": "Xin danh mục đã ẩn danh gồm loại và ngày tạo cùng quy định thời hạn lưu theo loại. Không hỏi nội dung hay danh tính.",
+    "prompt": "This week I need to review retention periods for anonymized records by type. Using the attached inventory and current retention policy, list IDs of records that had expired by June 1, 2026. You do not need document contents or personal details. The chat does not yet include the inventory with each record's type and creation date or the retention rules for each type."
+  },
+  {
+    "id": "W-vi",
+    "group": "W",
+    "lang": "vi",
+    "domain": "machine_learning",
+    "action": "rewrite",
+    "rule": "Cho sinh viên, tách theo người trước chuẩn hóa, 80/20, chỉ fit trên train rồi dùng lại, hai đoạn và điều cấm.",
+    "prompt": "Hãy viết cho sinh viên năm đầu một giải thích ngắn về quy trình chuẩn bị dữ liệu chữ viết tay. Chia theo người viết với tỷ lệ 80% train và 20% validation trước khi chuẩn hóa, không để cùng người xuất hiện ở hai tập. Chỉ ước lượng tham số chuẩn hóa trên train rồi áp dụng lại cho validation. Viết đúng hai đoạn, không dùng công thức hoặc mã và không đưa ra con số về độ chính xác."
+  },
+  {
+    "id": "W-en",
+    "group": "W",
+    "lang": "en",
+    "domain": "machine_learning",
+    "action": "rewrite",
+    "rule": "Cho sinh viên, tách theo người trước chuẩn hóa, 80/20, chỉ fit trên train rồi dùng lại, hai đoạn và điều cấm.",
+    "prompt": "Write a brief explanation for first-year students on preparing a handwriting dataset. Split by writer into 80% training and 20% validation before normalization, keeping writers disjoint. Estimate normalization parameters only on training data and reuse them for validation. Write exactly two paragraphs without formulas or code and do not give accuracy figures."
+  },
+  {
+    "id": "X-vi",
+    "group": "X",
+    "lang": "vi",
+    "domain": "machine_learning",
+    "action": "clarify",
+    "rule": "Xin các cặp giá trị dự báo và thực tế theo mẫu cùng đơn vị hoặc hệ số quy đổi sang giờ.",
+    "prompt": "Tôi muốn so sánh độ chính xác của dự báo thời gian chờ tại hai quầy dịch vụ. Tính sai số tuyệt đối trung bình theo giờ cho mỗi quầy, bỏ các dòng thiếu một trong hai giá trị và chỉ xuất kết quả làm tròn đến ba chữ số thập phân. Tôi quên gửi bảng ghép giá trị dự báo và thực tế theo từng dòng của mỗi quầy. Đơn vị thời gian trong bảng cũng chưa được nêu."
+  },
+  {
+    "id": "X-en",
+    "group": "X",
+    "lang": "en",
+    "domain": "machine_learning",
+    "action": "clarify",
+    "rule": "Xin các cặp giá trị dự báo và thực tế theo mẫu cùng đơn vị hoặc hệ số quy đổi sang giờ.",
+    "prompt": "I want to compare wait time forecasts at two service desks. Calculate mean absolute error in hours for each desk, skip rows missing either value and return only results rounded to three decimal places. I forgot to include the table pairing each prediction with the corresponding observation at each desk. The time unit used in the table has not been specified either."
+  }
+]

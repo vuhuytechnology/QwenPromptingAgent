@@ -1,0 +1,88 @@
+{
+  "requests": [
+    {
+      "case_id": "A-vi",
+      "input_tokens": 201,
+      "new_tokens": 28,
+      "stop": "eos",
+      "generate_ms": 1398.458,
+      "total_ms": 1400.387,
+      "tokens_sha256": "f0a78e32d5ca73f64e574a5cffabd4e732b3f4e93934f58bdb32aacfb8b95a35",
+      "output": "\"Xác định thứ tự đồ mang theo: áo mưa, nước, bản đồ. Không thêm bất kỳ thứ gì khác.\"",
+      "allocated_mib": 2974.17,
+      "reserved_mib": 3182.0,
+      "branch": "framed",
+      "round": 2
+    },
+    {
+      "case_id": "A-vi",
+      "input_tokens": 442,
+      "new_tokens": 39,
+      "stop": "eos",
+      "generate_ms": 2510.575,
+      "total_ms": 2513.093,
+      "tokens_sha256": "21186c40955417d555d4d6073beea19d9e56e7199eaf15c336f13165477c6363",
+      "output": "Bạn muốn tạo danh sách những thứ bạn nên mang khi đi ra ngoài, sắp xếp theo thứ tự: áo mưa, nước, bản đồ. Không thêm bất kỳ thứ gì khác.",
+      "allocated_mib": 3006.1,
+      "reserved_mib": 3182.0,
+      "branch": "framed_few",
+      "round": 2
+    },
+    {
+      "case_id": "A-vi",
+      "input_tokens": 88,
+      "new_tokens": 25,
+      "stop": "eos",
+      "generate_ms": 1345.57,
+      "total_ms": 1346.813,
+      "tokens_sha256": "30178b7a0048b77d2e64f75573dc3a627581435264c73400431a971f7f97d539",
+      "output": "Please prepare a list of items to bring in order: raincoat, water, map. Do not add anything else.",
+      "allocated_mib": 2962.14,
+      "reserved_mib": 3182.0,
+      "branch": "E00",
+      "round": 2
+    },
+    {
+      "case_id": "H-en",
+      "input_tokens": 331,
+      "new_tokens": 14,
+      "stop": "eos",
+      "generate_ms": 822.355,
+      "total_ms": 823.626,
+      "tokens_sha256": "919f7e0aacf64590c08086c96d51d7ad5c0f71055561592be24ddce691aa4d9c",
+      "output": "Determine the average F1 score based on this result set.",
+      "allocated_mib": 2988.33,
+      "reserved_mib": 3182.0,
+      "branch": "framed_few",
+      "round": 2
+    },
+    {
+      "case_id": "H-en",
+      "input_tokens": 146,
+      "new_tokens": 22,
+      "stop": "eos",
+      "generate_ms": 1365.217,
+      "total_ms": 1366.687,
+      "tokens_sha256": "6b429c6b0e798a533e5fea88ef4097b3fd21a58b31c6564b56698394c6619b73",
+      "output": "Could you please provide me with the results table so I can calculate the mean F1 score across folds?",
+      "allocated_mib": 2967.05,
+      "reserved_mib": 3182.0,
+      "branch": "framed",
+      "round": 2
+    },
+    {
+      "case_id": "H-en",
+      "input_tokens": 74,
+      "new_tokens": 19,
+      "stop": "eos",
+      "generate_ms": 1255.902,
+      "total_ms": 1257.163,
+      "tokens_sha256": "6c5a4f3cdd3577908965decac4ebf5b0df416e0d6244a90a6d96bd6b76ca3a3f",
+      "output": "How can I calculate the mean F1 score across different folds from the provided results table?",
+      "allocated_mib": 2961.59,
+      "reserved_mib": 3182.0,
+      "branch": "E00",
+      "round": 2
+    }
+  ]
+}

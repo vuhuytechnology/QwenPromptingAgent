@@ -1,0 +1,119 @@
+{
+  "version": "e01-pilot-v1",
+  "split": "pilot_validation",
+  "origin": "DomainPrompt · Codex · development only · 2026-12-21",
+  "cases": [
+    {
+      "id": "A-vi",
+      "group": "A",
+      "domain": "general",
+      "lang": "vi",
+      "prompt": "Soạn danh sách đồ mang theo theo thứ tự áo mưa, nước, bản đồ. Đừng thêm gì khác."
+    },
+    {
+      "id": "A-en",
+      "group": "A",
+      "domain": "general",
+      "lang": "en",
+      "prompt": "Make a packing list in this order: raincoat, water, map. Don't add anything else."
+    },
+    {
+      "id": "B-vi",
+      "group": "B",
+      "domain": "general",
+      "lang": "vi",
+      "prompt": "Trong hai chỗ ở này, chỗ nào hợp hơn với các tiêu chí mình đã chốt?"
+    },
+    {
+      "id": "B-en",
+      "group": "B",
+      "domain": "general",
+      "lang": "en",
+      "prompt": "Which of these two places to stay better meets the criteria we agreed on?"
+    },
+    {
+      "id": "C-vi",
+      "group": "C",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "prompt": "Làm bảng 2 hàng giải thích PUT và PATCH cho người mới học HTTP, không dùng code."
+    },
+    {
+      "id": "C-en",
+      "group": "C",
+      "domain": "software_engineering",
+      "lang": "en",
+      "prompt": "Explain PUT and PATCH to HTTP beginners in a table with 2 data rows, no code."
+    },
+    {
+      "id": "D-vi",
+      "group": "D",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "prompt": "Sắp xếp file CSV này theo cột mình đánh dấu, thứ tự giảm dần nhé."
+    },
+    {
+      "id": "D-en",
+      "group": "D",
+      "domain": "software_engineering",
+      "lang": "en",
+      "prompt": "Sort this CSV by the column I marked, in descending order."
+    },
+    {
+      "id": "E-vi",
+      "group": "E",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "prompt": "Nêu lợi ích của cập nhật tự động cho phụ huynh bằng 3 gạch đầu dòng, đừng dùng biệt ngữ."
+    },
+    {
+      "id": "E-en",
+      "group": "E",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "prompt": "Give parents 3 bullet points about the benefits of automatic updates. Avoid jargon."
+    },
+    {
+      "id": "F-vi",
+      "group": "F",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "prompt": "Theo bảng phân quyền đính kèm, vai trò nào được phép duyệt yêu cầu này? Chỉ dùng tên vai trò."
+    },
+    {
+      "id": "F-en",
+      "group": "F",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "prompt": "Using the attached permissions matrix, which role can approve this request? Use role names only."
+    },
+    {
+      "id": "G-vi",
+      "group": "G",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "prompt": "Giải thích hồi quy tuyến tính qua ví dụ giá nhà, 1 đoạn thôi, không công thức."
+    },
+    {
+      "id": "G-en",
+      "group": "G",
+      "domain": "machine_learning",
+      "lang": "en",
+      "prompt": "Explain linear regression using house prices in 1 paragraph without formulas."
+    },
+    {
+      "id": "H-vi",
+      "group": "H",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "prompt": "Tính trung bình F1 qua các fold từ bảng kết quả này giúp mình."
+    },
+    {
+      "id": "H-en",
+      "group": "H",
+      "domain": "machine_learning",
+      "lang": "en",
+      "prompt": "Calculate the mean F1 across folds from this results table."
+    }
+  ]
+}

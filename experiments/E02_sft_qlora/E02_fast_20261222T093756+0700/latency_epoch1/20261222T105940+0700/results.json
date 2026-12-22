@@ -1,0 +1,211 @@
+{
+  "started": "2026-12-22T11:19:22+07:00",
+  "checkpoint": 1484,
+  "hardware": "Windows-10-10.0.26200-SP0",
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "cuda": "12.8",
+  "python": "3.11.15",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "peft": "0.17.1",
+    "accelerate": "1.11.0"
+  },
+  "gpu": "driver_version, memory.total [MiB], temperature.gpu, power.limit [W]\n621.47, 8151 MiB, 66.03, [N/A]",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "split": "d6fbebd36a19fc8d23e063bdaba6ca17ab8eb97a0f0537a70adb470d906ec9d8",
+  "hashes": {
+    "configs/inference/e02_latency.yaml": "a581daf1eec1eda602f72512d24fb744449dc80893049bb01e537a404048ac02",
+    "configs/inference/baseline.yaml": "22b0ef04fbc97ae53069a0b7e82652f9b1997fff3f308b7508f69de0439558c2",
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "configs/training/e02_long_v1.yaml": "a17b55a106450a0f40755d88ca0e27ff6e90c6865796d10b4415ab9d3d36ba78",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_model.safetensors": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_config.json": "99a18a347fb318f5d0a1d8296a62c44ec293eaac99e0520c83eb1ee26d62a4aa",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/checkpoint.json": "2529594dc15012cd94e85a9e738b4cdf023351520ee1e6339fd37d2b4b1f5edb",
+    "configs/training/e02_fast.yaml": "6f21f1d112087968b0f1db96cefed9b29dca36593217bcc02618fd2593310687",
+    "scripts/inference/e02_latency.py": "6013bbc91c8e506c6faec4a44e467523fb0234b9b4b7ebfd98f10ca56926f462",
+    "src/domainprompt/inference/e02_runtime.py": "97c92d1fdca76f1c1cfcd18618b924a721128c43b91cabe14393c11b2a8d5a9b",
+    "src/domainprompt/inference/e02_eval.py": "6f270e846d5270651f76b0af3a645aeaf1f4153007797a173c90ea3ebc818884",
+    "requirements/phase04-win-py311.lock": "4a7208263adc2232d613fdffdb1550d3f6f41a8f4c6b4502cc283e6bd9fe94e5"
+  },
+  "config": {
+    "experiment": "E02",
+    "question": "RQ2",
+    "scope": "internal_validation",
+    "run": "configs/training/e02_fast.yaml",
+    "decoding": "configs/inference/baseline.yaml",
+    "pilot": "configs/experiments/e00_pilot.yaml",
+    "precision": "bfloat16",
+    "seed": 42,
+    "buckets": [
+      128,
+      256,
+      384,
+      512,
+      640,
+      768
+    ],
+    "warmup_per_mode": 3,
+    "repetitions": 2,
+    "input_quantiles": [
+      0.2,
+      0.9
+    ],
+    "modes": [
+      "generate",
+      "eager",
+      "graph"
+    ]
+  },
+  "eos": [
+    151645,
+    151643
+  ],
+  "load_seconds": 9.411471800000072,
+  "precision": "BF16 base + FP32 LoRA",
+  "setup_seconds": {
+    "generate": 0.000960299999860581,
+    "eager": 0.025948400000743277,
+    "graph": 3.9065999000004012
+  },
+  "finished": "2026-12-22T11:22:54+07:00",
+  "metrics": {
+    "generate": {
+      "ttft_ms": {
+        "n": 16,
+        "mean": 129.20059375,
+        "p50": 121.3528,
+        "p95": 347.528
+      },
+      "tpot_ms": {
+        "n": 16,
+        "mean": 103.69391008199958,
+        "p50": 106.1240330721003,
+        "p95": 156.08422285714286
+      },
+      "tps": {
+        "n": 16,
+        "mean": 10.137095692389622,
+        "p50": 8.747955474515173,
+        "p95": 17.29247854896342
+      },
+      "e2e_ms": {
+        "n": 16,
+        "mean": 4319.5818125,
+        "p50": 3696.0502,
+        "p95": 12641.8715
+      },
+      "input_tokens": {
+        "n": 16,
+        "mean": 238.625,
+        "p50": 219.0,
+        "p95": 438
+      },
+      "output_tokens": {
+        "n": 16,
+        "mean": 46.625,
+        "p50": 31.5,
+        "p95": 168
+      },
+      "n": 16,
+      "tokens": 746,
+      "throughput": 10.793868949322047,
+      "clipped": 0,
+      "empty": 0,
+      "equal_to_generate": 16,
+      "equal_to_eager": 16
+    },
+    "eager": {
+      "ttft_ms": {
+        "n": 16,
+        "mean": 119.75479375,
+        "p50": 123.07480000000001,
+        "p95": 172.8081
+      },
+      "tpot_ms": {
+        "n": 16,
+        "mean": 95.19708248524559,
+        "p50": 102.66684832506203,
+        "p95": 133.52683846153846
+      },
+      "tps": {
+        "n": 16,
+        "mean": 11.275951925814509,
+        "p50": 9.279339625842299,
+        "p95": 20.43677400413151
+      },
+      "e2e_ms": {
+        "n": 16,
+        "mean": 3720.64068125,
+        "p50": 3495.61215,
+        "p95": 8297.401
+      },
+      "input_tokens": {
+        "n": 16,
+        "mean": 238.625,
+        "p50": 219.0,
+        "p95": 438
+      },
+      "output_tokens": {
+        "n": 16,
+        "mean": 46.625,
+        "p50": 31.5,
+        "p95": 168
+      },
+      "n": 16,
+      "tokens": 746,
+      "throughput": 12.531443908293689,
+      "clipped": 0,
+      "empty": 0,
+      "equal_to_generate": 16,
+      "equal_to_eager": 16
+    },
+    "graph": {
+      "ttft_ms": {
+        "n": 16,
+        "mean": 62.6828875,
+        "p50": 57.44995,
+        "p95": 106.3359
+      },
+      "tpot_ms": {
+        "n": 16,
+        "mean": 19.475383377590628,
+        "p50": 19.664890556030794,
+        "p95": 20.45540909090909
+      },
+      "tps": {
+        "n": 16,
+        "mean": 46.81364319205392,
+        "p50": 47.75609131768909,
+        "p95": 51.65202006164459
+      },
+      "e2e_ms": {
+        "n": 16,
+        "mean": 975.45248125,
+        "p50": 697.8835,
+        "p95": 3431.7969
+      },
+      "input_tokens": {
+        "n": 16,
+        "mean": 238.625,
+        "p50": 219.0,
+        "p95": 438
+      },
+      "output_tokens": {
+        "n": 16,
+        "mean": 46.625,
+        "p50": 31.5,
+        "p95": 168
+      },
+      "n": 16,
+      "tokens": 746,
+      "throughput": 47.798330412007445,
+      "clipped": 0,
+      "empty": 0,
+      "equal_to_generate": 16,
+      "equal_to_eager": 16
+    }
+  },
+  "selected": "graph"
+}

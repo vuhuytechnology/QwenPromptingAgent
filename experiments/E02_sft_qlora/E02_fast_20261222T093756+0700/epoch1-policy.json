@@ -1,0 +1,9 @@
+{
+  "controller": "ddf15c6a38ea7a0726906bcfee6393291841d463d5f2a482a54b8afed504008c",
+  "early_stop": false,
+  "original_lr_schedule_steps": 4452,
+  "pid": 4484,
+  "resumed_from": 226,
+  "started": "2026-12-22T09:45:42+07:00",
+  "stop_after_step": 1484
+}

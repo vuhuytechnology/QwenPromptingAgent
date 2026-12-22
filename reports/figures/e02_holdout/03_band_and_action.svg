@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="680" viewBox="0 0 1160 680" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1160" height="680" fill="#FFFFFF" rx="8"/>
+<rect x="1" y="1" width="1158" height="678" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="8"/>
+<text x="32" y="38" font-size="20" font-weight="700" fill="#0F172A">So sánh Exact Match (%) theo Độ dài Prompt và Loại hành động</text>
+<text x="32" y="60" font-size="12.5" fill="#64748B">Trái: EM (penalty 1,1) trên Test · Phải: Delta (V2 − V1, điểm %) &amp; 95% CI block bootstrap</text>
+<rect x="920" y="22" width="13" height="13" fill="#2563EB" rx="2"/>
+<text x="938" y="33" font-size="12" font-weight="600" fill="#0F172A">Trái: V1 | Phải: Validation</text>
+<rect x="920" y="42" width="13" height="13" fill="#EA580C" rx="2"/>
+<text x="938" y="53" font-size="12" font-weight="600" fill="#0F172A">Trái: V2 | Phải: Test</text>
+<text x="75.0" y="103.0" font-size="14" font-weight="700" fill="#0F172A">Exact Match theo Độ dài Prompt trên tập Test (%)</text>
+<rect x="75.0" y="115.0" width="490.0" height="220.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="75.0" y1="335.0" x2="565.0" y2="335.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="339.0" font-size="11" text-anchor="end" fill="#64748B">0.0%</text>
+<line x1="75.0" y1="291.0" x2="565.0" y2="291.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="295.0" font-size="11" text-anchor="end" fill="#64748B">20.0%</text>
+<line x1="75.0" y1="247.0" x2="565.0" y2="247.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="251.0" font-size="11" text-anchor="end" fill="#64748B">40.0%</text>
+<line x1="75.0" y1="203.0" x2="565.0" y2="203.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="207.0" font-size="11" text-anchor="end" fill="#64748B">60.0%</text>
+<line x1="75.0" y1="159.0" x2="565.0" y2="159.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="163.0" font-size="11" text-anchor="end" fill="#64748B">80.0%</text>
+<line x1="75.0" y1="115.0" x2="565.0" y2="115.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="119.0" font-size="11" text-anchor="end" fill="#64748B">100.0%</text>
+<rect x="95.5" y="239.7" width="36.8" height="95.3" fill="#2563EB" rx="3"/>
+<text x="113.8" y="234.7" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">43.3%</text>
+<rect x="140.3" y="312.5" width="36.8" height="22.5" fill="#EA580C" rx="3"/>
+<text x="158.7" y="307.5" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">10.2%</text>
+<text x="136.2" y="353.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Short</text>
+<rect x="218.0" y="277.4" width="36.8" height="57.6" fill="#2563EB" rx="3"/>
+<text x="236.3" y="272.4" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">26.2%</text>
+<rect x="262.8" y="325.2" width="36.8" height="9.8" fill="#EA580C" rx="3"/>
+<text x="281.2" y="320.2" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">4.4%</text>
+<text x="258.8" y="353.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Medium</text>
+<rect x="340.5" y="289.7" width="36.8" height="45.3" fill="#2563EB" rx="3"/>
+<text x="358.8" y="284.7" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">20.6%</text>
+<rect x="385.3" y="329.4" width="36.8" height="5.6" fill="#EA580C" rx="3"/>
+<text x="403.7" y="324.4" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">2.5%</text>
+<text x="381.2" y="353.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Long</text>
+<rect x="463.0" y="301.2" width="36.8" height="33.8" fill="#2563EB" rx="3"/>
+<text x="481.3" y="296.2" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">15.4%</text>
+<rect x="507.8" y="334.0" width="36.8" height="1.0" fill="#EA580C" rx="3"/>
+<text x="526.2" y="329.0" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">0.5%</text>
+<text x="503.8" y="353.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Extended</text>
+<text x="75.0" y="403.0" font-size="14" font-weight="700" fill="#0F172A">Exact Match theo Loại hành động trên tập Test (%)</text>
+<rect x="75.0" y="415.0" width="490.0" height="210.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="75.0" y1="625.0" x2="565.0" y2="625.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="629.0" font-size="11" text-anchor="end" fill="#64748B">0.00%</text>
+<line x1="75.0" y1="583.0" x2="565.0" y2="583.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="587.0" font-size="11" text-anchor="end" fill="#64748B">20.00%</text>
+<line x1="75.0" y1="541.0" x2="565.0" y2="541.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="545.0" font-size="11" text-anchor="end" fill="#64748B">40.00%</text>
+<line x1="75.0" y1="499.0" x2="565.0" y2="499.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="503.0" font-size="11" text-anchor="end" fill="#64748B">60.00%</text>
+<line x1="75.0" y1="457.0" x2="565.0" y2="457.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="461.0" font-size="11" text-anchor="end" fill="#64748B">80.00%</text>
+<line x1="75.0" y1="415.0" x2="565.0" y2="415.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="419.0" font-size="11" text-anchor="end" fill="#64748B">100.00%</text>
+<rect x="150.9" y="558.4" width="42.0" height="66.6" fill="#2563EB" rx="3"/>
+<text x="171.9" y="553.4" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">31.70%</text>
+<rect x="202.1" y="614.0" width="42.0" height="11.0" fill="#EA580C" rx="3"/>
+<text x="223.1" y="609.0" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">5.22%</text>
+<text x="197.5" y="643.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Rewrite</text>
+<rect x="395.9" y="582.0" width="42.0" height="43.0" fill="#2563EB" rx="3"/>
+<text x="416.9" y="577.0" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">20.45%</text>
+<rect x="447.1" y="614.7" width="42.0" height="10.3" fill="#EA580C" rx="3"/>
+<text x="468.1" y="609.7" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">4.89%</text>
+<text x="442.5" y="643.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Clarify</text>
+<text x="725.0" y="103.0" font-size="14" font-weight="700" fill="#0F172A">Delta Exact Match (V2 − V1, điểm %) &amp; 95% CI</text>
+<rect x="725.0" y="115.0" width="345.0" height="510.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="725.0" y1="115.0" x2="725.0" y2="625.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="725.0" y="641.0" font-size="10.5" text-anchor="middle" fill="#64748B">-51.31</text>
+<line x1="811.2" y1="115.0" x2="811.2" y2="625.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="811.2" y="641.0" font-size="10.5" text-anchor="middle" fill="#64748B">-36.53</text>
+<line x1="897.5" y1="115.0" x2="897.5" y2="625.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="897.5" y="641.0" font-size="10.5" text-anchor="middle" fill="#64748B">-21.74</text>
+<line x1="983.8" y1="115.0" x2="983.8" y2="625.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="983.8" y="641.0" font-size="10.5" text-anchor="middle" fill="#64748B">-6.96</text>
+<line x1="1070.0" y1="115.0" x2="1070.0" y2="625.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1070.0" y="641.0" font-size="10.5" text-anchor="middle" fill="#64748B">+7.83</text>
+<line x1="1024.3" y1="115.0" x2="1024.3" y2="625.0" stroke="#0F172A" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="715.0" y="161.5" font-size="11.5" font-weight="600" text-anchor="end" fill="#0F172A">Short</text>
+<line x1="770.7" y1="150.5" x2="814.4" y2="150.5" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="792.8" cy="150.5" r="4" fill="#2563EB"/>
+<text x="820.4" y="154.0" font-size="10" font-weight="600" fill="#2563EB">-39.69 pp</text>
+<line x1="812.9" y1="164.5" x2="848.7" y2="164.5" stroke="#EA580C" stroke-width="2.2"/>
+<circle cx="831.2" cy="164.5" r="4" fill="#EA580C"/>
+<text x="854.7" y="168.0" font-size="10" font-weight="600" fill="#EA580C">-33.11 pp</text>
+<line x1="725.0" y1="200.0" x2="1070.0" y2="200.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="715.0" y="246.5" font-size="11.5" font-weight="600" text-anchor="end" fill="#0F172A">Medium</text>
+<line x1="909.4" y1="235.5" x2="946.6" y2="235.5" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="928.4" cy="235.5" r="4" fill="#2563EB"/>
+<text x="952.6" y="239.0" font-size="10" font-weight="600" fill="#2563EB">-16.44 pp</text>
+<line x1="874.8" y1="249.5" x2="917.6" y2="249.5" stroke="#EA580C" stroke-width="2.2"/>
+<circle cx="897.4" cy="249.5" r="4" fill="#EA580C"/>
+<text x="923.6" y="253.0" font-size="10" font-weight="600" fill="#EA580C">-21.75 pp</text>
+<line x1="725.0" y1="285.0" x2="1070.0" y2="285.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="715.0" y="331.5" font-size="11.5" font-weight="600" text-anchor="end" fill="#0F172A">Long</text>
+<line x1="870.8" y1="320.5" x2="927.3" y2="320.5" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="898.9" cy="320.5" r="4" fill="#2563EB"/>
+<text x="933.3" y="324.0" font-size="10" font-weight="600" fill="#2563EB">-21.51 pp</text>
+<line x1="895.2" y1="334.5" x2="942.3" y2="334.5" stroke="#EA580C" stroke-width="2.2"/>
+<circle cx="919.0" cy="334.5" r="4" fill="#EA580C"/>
+<text x="948.3" y="338.0" font-size="10" font-weight="600" fill="#EA580C">-18.05 pp</text>
+<line x1="725.0" y1="370.0" x2="1070.0" y2="370.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="715.0" y="416.5" font-size="11.5" font-weight="600" text-anchor="end" fill="#0F172A">Extended</text>
+<line x1="927.1" y1="405.5" x2="967.1" y2="405.5" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="947.2" cy="405.5" r="4" fill="#2563EB"/>
+<text x="973.1" y="409.0" font-size="10" font-weight="600" fill="#2563EB">-13.23 pp</text>
+<line x1="916.3" y1="419.5" x2="957.5" y2="419.5" stroke="#EA580C" stroke-width="2.2"/>
+<circle cx="937.2" cy="419.5" r="4" fill="#EA580C"/>
+<text x="963.5" y="423.0" font-size="10" font-weight="600" fill="#EA580C">-14.93 pp</text>
+<line x1="725.0" y1="455.0" x2="1070.0" y2="455.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="715.0" y="501.5" font-size="11.5" font-weight="600" text-anchor="end" fill="#0F172A">Rewrite</text>
+<line x1="845.6" y1="490.5" x2="889.7" y2="490.5" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="868.5" cy="490.5" r="4" fill="#2563EB"/>
+<text x="895.7" y="494.0" font-size="10" font-weight="600" fill="#2563EB">-26.71 pp</text>
+<line x1="847.5" y1="504.5" x2="890.5" y2="504.5" stroke="#EA580C" stroke-width="2.2"/>
+<circle cx="869.8" cy="504.5" r="4" fill="#EA580C"/>
+<text x="896.5" y="508.0" font-size="10" font-weight="600" fill="#EA580C">-26.48 pp</text>
+<line x1="725.0" y1="540.0" x2="1070.0" y2="540.0" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="715.0" y="586.5" font-size="11.5" font-weight="600" text-anchor="end" fill="#0F172A">Clarify</text>
+<line x1="897.0" y1="575.5" x2="932.3" y2="575.5" stroke="#2563EB" stroke-width="2.2"/>
+<circle cx="915.7" cy="575.5" r="4" fill="#2563EB"/>
+<text x="938.3" y="579.0" font-size="10" font-weight="600" fill="#2563EB">-18.62 pp</text>
+<line x1="915.9" y1="589.5" x2="949.8" y2="589.5" stroke="#EA580C" stroke-width="2.2"/>
+<circle cx="933.5" cy="589.5" r="4" fill="#EA580C"/>
+<text x="955.8" y="593.0" font-size="10" font-weight="600" fill="#EA580C">-15.57 pp</text>
+</svg>

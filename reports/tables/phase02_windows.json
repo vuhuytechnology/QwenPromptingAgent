@@ -1,0 +1,16 @@
+{
+  "comparisons": 16456,
+  "exact_matches": 0,
+  "long_inputs": 49,
+  "manifest_sha256": "b6b92c704e15682569408169d485edb9bb09ea8b5ae78b0aff9fb39af08b5ff8",
+  "maximum": {
+    "cosine": 0.878923,
+    "jaccard": 0.121005
+  },
+  "review": [],
+  "script_sha256": "4e52d86a6c393195682c98b480420c394b52dd60116326fca119e08878783799",
+  "step": 320,
+  "tokens_per_window": 384,
+  "truncated": {},
+  "windows": 187
+}

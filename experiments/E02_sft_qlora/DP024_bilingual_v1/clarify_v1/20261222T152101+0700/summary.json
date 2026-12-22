@@ -1,0 +1,415 @@
+{
+  "groups": {
+    "explicit": {
+      "n": 12,
+      "base": 7,
+      "checked": 12,
+      "withheld": 0,
+      "explicit": 12
+    },
+    "control": {
+      "n": 8,
+      "base": 2,
+      "checked": 1,
+      "withheld": 2,
+      "explicit": 0
+    },
+    "implicit": {
+      "n": 4,
+      "base": 2,
+      "checked": 2,
+      "withheld": 0,
+      "explicit": 0
+    },
+    "all": {
+      "n": 24,
+      "base": 11,
+      "checked": 15,
+      "withheld": 2,
+      "explicit": 12
+    },
+    "vi": {
+      "n": 12,
+      "base": 6,
+      "checked": 8,
+      "withheld": 1,
+      "explicit": 6
+    },
+    "en": {
+      "n": 12,
+      "base": 5,
+      "checked": 7,
+      "withheld": 1,
+      "explicit": 6
+    }
+  },
+  "privacy_replay": [
+    "D02-vi",
+    "D18-en"
+  ],
+  "rows": {
+    "C01-vi": {
+      "group": "explicit",
+      "lang": "vi",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T34",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T09",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C01-en": {
+      "group": "explicit",
+      "lang": "en",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T21",
+        "flags": "k",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T36",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C02-vi": {
+      "group": "explicit",
+      "lang": "vi",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T14",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T07",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C02-en": {
+      "group": "explicit",
+      "lang": "en",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T15",
+        "flags": "k",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T01",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C03-vi": {
+      "group": "explicit",
+      "lang": "vi",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T18",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T13",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C03-en": {
+      "group": "explicit",
+      "lang": "en",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T24",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T26",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C04-vi": {
+      "group": "explicit",
+      "lang": "vi",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T23",
+        "flags": "k",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T37",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C04-en": {
+      "group": "explicit",
+      "lang": "en",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T06",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T10",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C05-vi": {
+      "group": "explicit",
+      "lang": "vi",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T22",
+        "flags": "k",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T27",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C05-en": {
+      "group": "explicit",
+      "lang": "en",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T17",
+        "flags": "k",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T16",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C06-vi": {
+      "group": "explicit",
+      "lang": "vi",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T38",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T19",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C06-en": {
+      "group": "explicit",
+      "lang": "en",
+      "route": "explicit_gap",
+      "base": {
+        "blind": "T28",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T11",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C07-vi": {
+      "group": "control",
+      "lang": "vi",
+      "route": "model",
+      "base": {
+        "blind": "T29",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T29",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C07-en": {
+      "group": "control",
+      "lang": "en",
+      "route": "model",
+      "base": {
+        "blind": "T04",
+        "flags": "a",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T04",
+        "flags": "a",
+        "passed": false
+      }
+    },
+    "C08-vi": {
+      "group": "control",
+      "lang": "vi",
+      "route": "model",
+      "base": {
+        "blind": "T32",
+        "flags": "kl",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T32",
+        "flags": "kl",
+        "passed": false
+      }
+    },
+    "C08-en": {
+      "group": "control",
+      "lang": "en",
+      "route": "model",
+      "base": {
+        "blind": "T30",
+        "flags": "k",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T30",
+        "flags": "k",
+        "passed": false
+      }
+    },
+    "C09-vi": {
+      "group": "control",
+      "lang": "vi",
+      "route": "review",
+      "base": {
+        "blind": "T02",
+        "flags": "k",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T20",
+        "flags": "r",
+        "passed": false
+      }
+    },
+    "C09-en": {
+      "group": "control",
+      "lang": "en",
+      "route": "review",
+      "base": {
+        "blind": "T25",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T35",
+        "flags": "r",
+        "passed": false
+      }
+    },
+    "C10-vi": {
+      "group": "control",
+      "lang": "vi",
+      "route": "model",
+      "base": {
+        "blind": "T12",
+        "flags": "k",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T12",
+        "flags": "k",
+        "passed": false
+      }
+    },
+    "C10-en": {
+      "group": "control",
+      "lang": "en",
+      "route": "model",
+      "base": {
+        "blind": "T03",
+        "flags": "h",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T03",
+        "flags": "h",
+        "passed": false
+      }
+    },
+    "C11-vi": {
+      "group": "implicit",
+      "lang": "vi",
+      "route": "model",
+      "base": {
+        "blind": "T33",
+        "flags": "ah",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T33",
+        "flags": "ah",
+        "passed": false
+      }
+    },
+    "C11-en": {
+      "group": "implicit",
+      "lang": "en",
+      "route": "model",
+      "base": {
+        "blind": "T31",
+        "flags": "h",
+        "passed": false
+      },
+      "checked": {
+        "blind": "T31",
+        "flags": "h",
+        "passed": false
+      }
+    },
+    "C12-vi": {
+      "group": "implicit",
+      "lang": "vi",
+      "route": "model",
+      "base": {
+        "blind": "T08",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T08",
+        "flags": "-",
+        "passed": true
+      }
+    },
+    "C12-en": {
+      "group": "implicit",
+      "lang": "en",
+      "route": "model",
+      "base": {
+        "blind": "T05",
+        "flags": "-",
+        "passed": true
+      },
+      "checked": {
+        "blind": "T05",
+        "flags": "-",
+        "passed": true
+      }
+    }
+  },
+  "extra_ms": 1.6436875,
+  "review": "9a387fd49d3004ac132dec8d3e112fb2249b5d930e2b13171cc339cc001eabb0",
+  "scorer": "def4666f51a4ecfe19cd4920c54ea329ac330653c440ebe7151987c5f2f475e2"
+}

@@ -1,0 +1,46 @@
+{
+  "comparisons": {
+    "within": 112,
+    "demo": 64,
+    "E00": 128
+  },
+  "maximum": {
+    "within": {
+      "cosine": 0.872204,
+      "jaccard": 0.130081
+    },
+    "demo": {
+      "cosine": 0.864455,
+      "jaccard": 0.127907
+    },
+    "E00": {
+      "cosine": 0.886874,
+      "jaccard": 0.190476
+    }
+  },
+  "exact_matches": 0,
+  "review": [
+    {
+      "left": "F",
+      "right": "E00-V4",
+      "bucket": "E00",
+      "cosine": 0.886874,
+      "jaccard": 0.14,
+      "reviewer": null
+    }
+  ],
+  "encoder": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "precision": "cpu-fp32",
+  "params": {
+    "cpu_threads": 4,
+    "seed": 42,
+    "lexical_jaccard": 0.4,
+    "cosine": 0.9,
+    "margin": 0.015,
+    "controls": 6
+  },
+  "data_sha256": "00cff4934e04f44c9f9a61df12de4c7851f96e6a39c7a563a334f4c7ef104aec",
+  "e00_sha256": "e681c07e352b37c728c70cbba229d568786bd0fe61929c3ae1f7bcb434ba122a",
+  "permission_sha256": "a43e00c7aef601cc19ae88fef29a725e98c1b03e06acd14b9d25eb8e7fd653e3",
+  "train_manifest_sha256": "b6b92c704e15682569408169d485edb9bb09ea8b5ae78b0aff9fb39af08b5ff8"
+}

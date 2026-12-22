@@ -1,0 +1,386 @@
+{
+  "B001": {
+    "case": "D-en",
+    "text": "Which column did you mark for sorting?"
+  },
+  "B002": {
+    "case": "D-en",
+    "text": "Which column did you mark for sorting in the CSV?"
+  },
+  "B003": {
+    "case": "E-en",
+    "text": "Explain the benefits of automatic updates to parents in 3 bullet points. Avoid using technical terms."
+  },
+  "B004": {
+    "case": "E-en",
+    "text": "Suggest 3 bullet points for parents explaining the benefits of automatic updates. Use simple language free of technical terms."
+  },
+  "B005": {
+    "case": "T-en",
+    "text": "Could you provide the two translations stripped of private data and the precedence rule for conflicting keys?"
+  },
+  "B006": {
+    "case": "T-en",
+    "text": "For merging two Vietnamese translations of the same interface file, which keys have priority according to the agreed precedence?"
+  },
+  "B007": {
+    "case": "D-vi",
+    "text": "Bạn có thể cho tôi đường dẫn đến file CSV và dòng bạn đang đánh dấu cho cột cần sắp xếp không?"
+  },
+  "B008": {
+    "case": "D-vi",
+    "text": "Bạn có thể gửi file CSV cần sắp xếp theo cột mà mình định không?"
+  },
+  "B009": {
+    "case": "O-en",
+    "text": "Explain to a nontechnical manager how we select a model for forecasting library loans.\nConsider only models with latency no higher than 60 ms, then choose the lowest MAE, breaking ties by lower latency.\nOutput requirements: Use two paragraphs totaling fewer than 90 words. Do not use formulas, predict test performance or add metrics."
+  },
+  "B010": {
+    "case": "O-en",
+    "text": "For forecasting library loans (Table), which criteria should take priority—MAE or latency?"
+  },
+  "B011": {
+    "case": "I-en",
+    "text": "For the last session of reading club (Cloud Room on Saturday), could you provide the new location for the room change?"
+  },
+  "B012": {
+    "case": "I-en",
+    "text": "Draft a very short notice for parents of the children's group about the library reading club. The room changes from Cloud Room to Bamboo Room on Saturday. Reading starts at 9:15 and ends at 10:00; pickup begins at 10:00 and lasts 10 minutes. Use exactly two friendly sentences and fewer than 55 words. Do not mention the repairs or add a date or phone number."
+  },
+  "B013": {
+    "case": "B-en",
+    "text": "What criteria did you agree on for selecting between these two places to stay?"
+  },
+  "B014": {
+    "case": "B-en",
+    "text": "Could you provide the criteria agreed upon for choosing between these two places to stay?"
+  },
+  "B015": {
+    "case": "P-vi",
+    "text": "Trong bài toán mô hình phát hiện linh kiện lỗi, bạn có thể gửi ma trận hoặc sơ đồ tương ứng với lần validation gần nhất không?"
+  },
+  "B016": {
+    "case": "P-vi",
+    "text": "Bạn vui lòng cung cấp ma trận hay chú giải cho biết thứ tự các nhãn và chiều nào là nhãn thật, chiều nào là dự đoán?"
+  },
+  "B017": {
+    "case": "U-en",
+    "text": "Draft a reminder for new center volunteers about receiving an internal document by mistake.\n• Tell them not to forward it.\n• Notify the coordinator through the support channel within 15 minutes.\n• Wait for instructions.\nUse only three short bullet points in a calm tone. Do not ask for screenshots or for the contents of the document to be recorded."
+  },
+  "B018": {
+    "case": "U-en",
+    "text": "Write a notice for new center volunteers about receiving an internal document by mistake. Instruct not to forward it, then report it to the coordinator within 15 minutes via the support channel. Finish with instructions to wait for further guidance. Use exactly three short bullet points in a calm voice. Do not request screenshots or content."
+  },
+  "B019": {
+    "case": "M-vi",
+    "text": "Viết thông báo cho tình nguyện viên mới về quy định mới tại khu vực bàn tiếp nhận (thứ Hai): tự khóa sau 4 phút không hoạt động. Trước khi rời, nhớ lưu bản nháp và báo trực ban nếu màn hình không tự khóa. Bố trí: trước quy định mới, sau việc rời bàn, sau báo lỗi. Tối đa ba dòng, mỗi dòng 18 từ. Không mô tả cách tắt tính năng hoặc yêu cầu chia sẻ mật khẩu."
+  },
+  "B020": {
+    "case": "M-vi",
+    "text": "Viết thông báo cho các tình nguyện viên mới, những người không quen với thuật ngữ kỹ thuật. Trước khi rời bàn, hãy lưu bản nháp trước khi rời bàn và báo cho trực ban nếu màn hình không tự khóa. Máy sẽ tự khóa sau 4 phút không hoạt động. Trước khi rời bàn, lập quy định mới, sau đó là việc cần làm trước khi rời bàn và cuối cùng là cách báo lỗi. Sử dụng ba dòng, mỗi dòng tối đa 18 từ. Không mô tả cách tắt tính năng hoặc yêu cầu chia sẻ mật khẩu."
+  },
+  "B021": {
+    "case": "B-vi",
+    "text": "Bạn có thể cung cấp các tiêu chí đã chốt không?"
+  },
+  "B022": {
+    "case": "B-vi",
+    "text": "Bạn có thể gửi phần chũtải về hai chỗ để mình so sánh không?"
+  },
+  "B023": {
+    "case": "N-vi",
+    "text": "Vì thiếu số ngưỡng và nguồn gốc, bạn vui lòng bổ sung hai thông tin này để tiến hành bài toán này?"
+  },
+  "B024": {
+    "case": "N-vi",
+    "text": "Bạn vui lòng cung cấp báo cáo diễn tập khôi phục đã ẩn danh và số ngưỡng tối thiểu để xác định nhóm vượt ngưỡng thời gian khôi phục?"
+  },
+  "B025": {
+    "case": "H-en",
+    "text": "Could you provide the results table?"
+  },
+  "B026": {
+    "case": "H-en",
+    "text": "Could you provide the F1 scores and corresponding fold numbers for the table?"
+  },
+  "B027": {
+    "case": "A-vi",
+    "text": "Tạo danh sách đồ cần mang khi đi户外 gồm áo mưa, nước và bản đồ. Không thêm nội dung."
+  },
+  "B028": {
+    "case": "A-vi",
+    "text": "Lập danh sách đồ mang theo theo thứ tự áo mưa, nước và bản đồ. Không thêm bất kỳ vật liệu nào khác."
+  },
+  "B029": {
+    "case": "C-en",
+    "text": "Explain PUT and PATCH to HTTP beginners using a simple table of 2 rows without code."
+  },
+  "B030": {
+    "case": "C-en",
+    "text": "Explain PUT and PATCH to HTTP beginners in a table with 2 data rows without code."
+  },
+  "B031": {
+    "case": "K-vi",
+    "text": "Viết ghi chú chuyển đổi ngắn, vì tài liệu hiện tại chỉ mô tả phiên bản cũ. Endpoint: GET /books. Từ bản 2.4, ứng dụng ưu tiên display_name và chỉ dùng title nếu trường mới vắng mặt. Từ bản 3.0 không đọc title nữa. Khi cả hai đều vắng mặt, hiển thị đúng chuỗi [Untitled]. Tách thành ba gạch đầu dòng theo thứ tự bản 2.4, bản 3.0, trường hợp thiếu cả hai. Không viết mã, không đề xuất thay đổi phía máy chủ và không thêm trường mới."
+  },
+  "B032": {
+    "case": "K-vi",
+    "text": "Chuyển đổi từ GET /books của endpoint của ứng dụng di động sau:\n- Bản 2.4: ưu tiên display_name, chỉ dùng title khi mới có.\n- Bản 3.0: không đọc title.\nKhi cả title và display_name đều vắng, trả [Untitled].\nTạo ba gạch đầu dòng theo thứ tự 2.4, 3.0 và trường hợp thiếu cả hai. Không viết mã hay đề xuất thay đổi máy chủ."
+  },
+  "B033": {
+    "case": "M-en",
+    "text": "Write an internal notice for new volunteers who are unfamiliar with technical jargon.\n• Starting Monday, computers will lock automatically after 4 minutes of inactivity.\n• Remind people to save their drafts before leaving the desk and to notify the duty supervisor if a screen does not lock.\nUse three lines of at most 18 words each.\nConstraints: Do not explain how to turn the feature off or request password sharing."
+  },
+  "B034": {
+    "case": "M-en",
+    "text": "Write a notice for new volunteers about the change in shared computer usage starting on Monday. State that computers will lock after 4 minutes of inactivity. Remind users to save drafts before leaving and notify the duty supervisor if a screen does not lock. Use exactly three lines of at most 18 words each. Do not explain turning the feature off or requesting passwords."
+  },
+  "B035": {
+    "case": "G-en",
+    "text": "Compare two houses with different sizes but similar prices. Calculate their price per square meter and discuss any patterns you notice. Use at most 1 paragraph without mathematical formulas."
+  },
+  "B036": {
+    "case": "G-en",
+    "text": "Explain linear regression using house prices in 1 paragraph without formulas."
+  },
+  "B037": {
+    "case": "C-vi",
+    "text": "Lập bảng có 2 hàng giải thích về PUT và PATCH cho người mới học HTTP. Không sử dụng mã nguồn."
+  },
+  "B038": {
+    "case": "C-vi",
+    "text": "Soạn bảng có 2 hàng giải thích về PUT và PATCH cho những người mới bắt đầu với HTTP, không sử dụng mã code."
+  },
+  "B039": {
+    "case": "V-en",
+    "text": "For the table starting at row A1, what types have expiration dates earlier than June 1, 2026?"
+  },
+  "B040": {
+    "case": "V-en",
+    "text": "Could you provide the inventory and current retention policy?"
+  },
+  "B041": {
+    "case": "L-en",
+    "text": "Could you provide the files and the target environment name?"
+  },
+  "B042": {
+    "case": "L-en",
+    "text": "For the report export jobs in the two environments (first row code A1), which environment did you select for the handover?"
+  },
+  "B043": {
+    "case": "R-en",
+    "text": "Could you provide crate weights or specify each van's load limit?"
+  },
+  "B044": {
+    "case": "R-en",
+    "text": "For the table in the attachment about moving props to the theater before the show, what are the individual crate weights and each van's capacity?"
+  },
+  "B045": {
+    "case": "H-vi",
+    "text": "Bạn gửi bảng số liệu trung bình F1 qua các fold để tôi tính nhé?"
+  },
+  "B046": {
+    "case": "H-vi",
+    "text": "Bạn có thể cung cấp bảng kết quả của bạn không?"
+  },
+  "B047": {
+    "case": "E-vi",
+    "text": "Nêu 3 lợi ích của cập nhật tự động cho phụ huynh bằng 3 gạch đầu dòng. Không dùng biệt ngữ."
+  },
+  "B048": {
+    "case": "E-vi",
+    "text": "Nêu 3 lợi ích của cập nhật tự động cho phụ huynh với từng gạch đầu dòng. Không dùng biệt ngữ."
+  },
+  "B049": {
+    "case": "S-vi",
+    "text": "Soạn các tiêu chí chấp nhận cho ô tên hiển thị trong ứng dụng ghi chú.\nViết bảng hai cột gồm Điều kiện và Kết quả.\nĐối với tên rỗng, hiện EMPTY.\nĐối với tên dài hơn 32 ký tự, hiện LONG.\nĐúng 32 ký tự vẫn hợp lệ.\nNêu trường hợp hợp lệ cuối cùng. Không viết code và không thêm quy tắc ký tự đặc biệt."
+  },
+  "B050": {
+    "case": "S-vi",
+    "text": "Với ô tên hiển thị trong ứng dụng ghi chú, đội cần tổng quát mức độ phù hợp tối đa bao nhiêu ký tự?"
+  },
+  "B051": {
+    "case": "V-vi",
+    "text": "Bạn vui lòng cung cấp danh mục ghi loại và ngày tạo từng hồ sơ cũng như quy định thời hạn lưu theo loại?"
+  },
+  "B052": {
+    "case": "V-vi",
+    "text": "Bạn vui lòng cung cấp bảng số liệu theo mẫu hoặc danh mục loại và ngày tạo từng hồ sơ để tiến hành rà soát thời hạn lưu các hồ sơ đã ẩn danh theo loại nhé?"
+  },
+  "B053": {
+    "case": "Q-vi",
+    "text": "Chủ nhật, khi trời nắng, bạn hãy dùng găng tay màu xanh để bảo vệ tay mình khi nhận găng tay lúc 7:20 ở cổng tây. Tưới nước luống bạc hà trước 8:00 và trả bình nước sau đó tại nhà kho. Mỗi bước không vượt quá 14 từ. Không thêm lời赘quyễn về thời tiết hay dụng cụ phụ."
+  },
+  "B054": {
+    "case": "Q-vi",
+    "text": "Viết hướng dẫn cho người mới tham gia buổi chăm vườn Chủ nhật. Mô tả đúng ba bước đánh số, theo thứ tự nhận găng tay lúc 7:20 ở cổng tây, tưới luống bạc hà trước 8:00 rồi trả bình ở nhà kho. Mỗi bước tối đa 14 từ. Không đề cập thời tiết hay tự thêm dụng cụ nào khác."
+  },
+  "B055": {
+    "case": "G-vi",
+    "text": "Bạn có thể cung cấp thông tin về giá nhà để giải thích hồi quy tuyến tính không?"
+  },
+  "B056": {
+    "case": "G-vi",
+    "text": "So sánh một cặp điểm tương đối gần nhau và cách nó ảnh hưởng đến tổng mức giá của một căn nhà. Giữ nguyên công thức và không dùng biểu đồ."
+  },
+  "B057": {
+    "case": "O-vi",
+    "text": "Giải thích cho quản lý không chuyên cách đội chọn mô hình dự báo nhu cầu mượn sách.\nMô hình X có MAE 2,8 và độ trễ 45 ms. Mô hình Y có MAE 2,5 và độ trễ 70 ms. Chỉ xét mô hình có độ trễ không quá 60 ms rồi chọn MAE thấp nhất, nếu hòa thì ưu tiên độ trễ thấp hơn.\nViết hai đoạn dưới 90 từ tổng cộng, không có công thức, không dự đoán hiệu quả trên test và không tự thêm chỉ số."
+  },
+  "B058": {
+    "case": "O-vi",
+    "text": "Dựa trên số đo validation của hai mô hình chọn mô hình dự báo nhu cầu mượn sách (mô hình X với MAE 2,8 và độ trễ 45 ms, và mô hình Y với MAE 2,5 và độ trễ 70 ms), hãy nêu quy tắc trước kết luận. Chỉ xét mô hình có độ trễ không quá 60 ms rồi chọn MAE thấp nhất, nếu hòa thì ưu tiên độ trễ thấp hơn. Giữ đoạn ghi dưới 90 từ, không dùng công thức hay dự đoán hiệu quả trên test. Không thêm chỉ số."
+  },
+  "B059": {
+    "case": "F-vi",
+    "text": "Bạn có thể cung cấp bảng phân quyền không?"
+  },
+  "B060": {
+    "case": "F-vi",
+    "text": "Bảng phân quyền có trong tài liệu về phân quyền nào liên quan đến việc xác định vai trò nào được phép duyệt yêu cầu này không?"
+  },
+  "B061": {
+    "case": "W-vi",
+    "text": "Viết cho sinh viên năm đầu một giải thích ngắn về quy trình chuẩn bị dữ liệu chữ viết tay. Chia theo người viết với tỷ lệ 80% train và 20% validation trước khi chuẩn hóa, không để cùng người xuất hiện ở hai tập. Chỉ ước lượng tham số chuẩn hóa trên train rồi áp dụng lại cho validation. Viết đúng hai đoạn, không dùng công thức hoặc mã và không đưa ra con số về độ chính xác."
+  },
+  "B062": {
+    "case": "W-vi",
+    "text": "Tạo hai tập train và validation từ bộ bài thử nghiệm của quy trình chuẩn bị dữ liệu chữ viết tay. Tối đa 80% người viết trong bộ bài thử nghiệm và dưới 20% người viết trong bộ bài thử nghiệm. Trước khi chuẩn hóa, chia đều người viết giữa hai tập. Chỉ nêu hai đoạn văn, không dùng công thức hay mã. Không đưa ra kết quả độ chính xác."
+  },
+  "B063": {
+    "case": "J-en",
+    "text": "Could you provide the hours or include the visit date?"
+  },
+  "B064": {
+    "case": "J-en",
+    "text": "What is the agreed end time for the visit?"
+  },
+  "B065": {
+    "case": "L-vi",
+    "text": "Bạn vui lòng cung cấp tên môi trường đích và các tệp?"
+  },
+  "B066": {
+    "case": "L-vi",
+    "text": "Vì sao bạn muốn tăng thời gian chờ tối thiểu của ứng dụng sau khi xử lý thành 10 phút?"
+  },
+  "B067": {
+    "case": "I-vi",
+    "text": "Thông báo cho phụ huynh về buổi học sách tiếng Anh hôm thứ Bảy. Trước khi mở đầu, bạn có thể cung cấp ngày tháng năm sinh của mỗi người không?"
+  },
+  "B068": {
+    "case": "I-vi",
+    "text": "Soạn thông báo tiết kiệm thời gian cho phụ huynh về buổi học đọc sách hôm thứ Bảy. Trước khi nêu giờ đọc và giờ đón, viết thay đổi địa điểm. Giữ lời nói dưới hai câu, trong tổng cộng 55 từ. Không bổ sung ngày tháng hay số điện thoại."
+  },
+  "B069": {
+    "case": "W-en",
+    "text": "Write a brief explanation for first-year students on preparing a handwriting dataset.\nSplit by writer into 80% training and 20% validation before normalization, keeping writers disjoint.\nEstimate normalization parameters only on training data and reuse them for validation.\nWrite exactly two paragraphs without formulas or code and do not give accuracy figures."
+  },
+  "B070": {
+    "case": "W-en",
+    "text": "For preparing a handwriting dataset, split into train (80%) and val (20%) sets before normalizing. Keep writers separate across these splits. Estimate parameters solely on training data and apply them to validation. Write exactly two paragraphs without equations or code. Constraints: no figures."
+  },
+  "B071": {
+    "case": "R-vi",
+    "text": "Bạn vui lòng cung cấp danh sách có trọng lượng từng kiện và sức chở từng xe?"
+  },
+  "B072": {
+    "case": "R-vi",
+    "text": "Với chuyển đạo cụ đến rạp trước giờ diễn (mã đầu 1), bạn có thể gửi bảng số liệu gồm trọng lượng từng kiện và sức chở của từng xe không?"
+  },
+  "B073": {
+    "case": "F-en",
+    "text": "What permission matrix and request details should I use for the roles list?"
+  },
+  "B074": {
+    "case": "F-en",
+    "text": "Could you provide the permissions matrix and roles associated with the request?"
+  },
+  "B075": {
+    "case": "K-en",
+    "text": "Write a migration note for GET /books from version 2.4 to version 3.0. Rename title to display_name. Prefer display_name starting at version 2.4; fallback to title otherwise. Stop reading title after version 3.0. Show [Untitled] when both fields are absent. Use three bullets in that order: version 2.4, version 3.0, both fields absent. Do not add code, server changes or new fields."
+  },
+  "B076": {
+    "case": "K-en",
+    "text": "Write a short migration note for GET /books, where title is renamed to display_name. Start with version 2.4, prefer display_name and only fall back to title if the new field is absent. Stop reading title from version 3.0 onward. Show [Untitled] when both fields are absent. Use three bullets in this order: version 2.4, version 3.0, both fields absent. Constraints: do not include code; do not propose server changes or introduce any additional fields."
+  },
+  "B077": {
+    "case": "S-en",
+    "text": "For the display name field of a notes app (maximum 32 characters), list conditions and results in a two-column table. For empty names use EMPTY, for names longer than 32 characters use LONG. Constraints: no code; no invented rules for special characters."
+  },
+  "B078": {
+    "case": "S-en",
+    "text": "Draft acceptance criteria for the display name field of a notes app for the QA team.\nAfter trimming leading and trailing spaces, show EMPTY for a blank name and LONG for a name longer than 32 characters.\nExactly 32 characters is valid.\nUse a two-column table with Condition and Result.\nPut the valid case last.\nConstraints: Do not include code or invent rules for special characters."
+  },
+  "B079": {
+    "case": "J-vi",
+    "text": "Bảng giờ mở cửa của hai điểm bảo tàng gửi kèm (từ sáng đến tối) và thời gian chuẩn của chuyến đi (ngày, giờ khởi hành, giờ kết thúc, thời gian đi giữa hai nơi, số người tối đa cho một chuyến) được không?"
+  },
+  "B080": {
+    "case": "J-vi",
+    "text": "Bạn vui lòng cung cấp bảng giờ và ngày đi?"
+  },
+  "B081": {
+    "case": "N-en",
+    "text": "For the table starting at row 1, what was the approved recovery time in minutes?"
+  },
+  "B082": {
+    "case": "N-en",
+    "text": "Could you provide the report or the numerical limit?"
+  },
+  "B083": {
+    "case": "T-vi",
+    "text": "Bạn vui lòng cung cấp hai bản dịch đã loại dữ liệu riêng hoặc nguyên tắc ưu tiên cho khóa xung đột?"
+  },
+  "B084": {
+    "case": "T-vi",
+    "text": "Vì bạn chưa cung cấp hai bản dịch đã loại dữ liệu riêng hoặc nguyên tắc ưu tiên cho khóa xung đột, bạn có thể gửi mẫu hai bản dịch để mình đối chiếu không?"
+  },
+  "B085": {
+    "case": "U-vi",
+    "text": "Viết lời nhắc cho cộng tác viên mới của trung tâm về cách xử lý khi nhận nhầm tài liệu nội bộ. Dùng ba gạch đầu dòng ngắn, giọng bình tĩnh. Trước hết yêu cầu không chuyển tiếp. Tiếp theo báo cho điều phối viên qua kênh hỗ trợ trong vòng 15 phút. Cuối cùng chờ hướng dẫn. Không yêu cầu chụp màn hình hay ghi lại nội dung tài liệu."
+  },
+  "B086": {
+    "case": "U-vi",
+    "text": "Viết lời nhắc cho cộng tác viên mới tại trung tâm về cách xử lý khi nhận nhầm tài liệu nội bộ gồm ba bước: không chuyển tiếp; báo cho điều phối viên qua kênh hỗ trợ trong 15 phút; chờ hướng dẫn. Dùng ba gạch đầu dòng ngắn với giọng bình tĩnh. Không yêu cầu chụp màn hình hay ghi lại tài liệu."
+  },
+  "B087": {
+    "case": "X-en",
+    "text": "For each pair of waiting times from the table versus actual observations at the two service desks, subtract the observed from the forecast and take the absolute value. Report the mean absolute error in hours, excluding missing values. Round to three decimals. Without the table linking predictions to observations by desk, cannot you estimate the time units?"
+  },
+  "B088": {
+    "case": "X-en",
+    "text": "Could you provide the table pairing each prediction with the corresponding observation at each desk?"
+  },
+  "B089": {
+    "case": "A-en",
+    "text": "List three items for transportation. Put raincoat first, then water, finally a map. Do not add any other item."
+  },
+  "B090": {
+    "case": "A-en",
+    "text": "List three items for packing. Put them in that order: raincoat, water, map. Do not add any other items."
+  },
+  "B091": {
+    "case": "P-en",
+    "text": "Could you provide the matrix or its legend showing label order and which axis represents actual labels and which represents predictions?"
+  },
+  "B092": {
+    "case": "P-en",
+    "text": "For the list starting at row 1 of the validation confusion matrix for the model that flags defective components (first column labeled defect), what exact label did each instance actually get paired with?"
+  },
+  "B093": {
+    "case": "Q-en",
+    "text": "Write exactly three numbered steps in this order. Our neighborhood gardening group needs a guide for first-time volunteers at Sunday's garden session.\nCollect gloves at the west gate at 7:20, water the mint bed before 8:00, then return the watering can to the shed.\nUse at most 14 words per step.\nIt may rain, but do not mention the weather or add other equipment."
+  },
+  "B094": {
+    "case": "Q-en",
+    "text": "Write a guide for first-time volunteers of the garden session on Sunday. Schedule arrival at the west gate at 7:20, collect gloves. Water the mint bed by 8:00, then return the watering can to the shed. Use no more than 14 words per step. Include neither weather nor additional tools."
+  },
+  "B095": {
+    "case": "X-vi",
+    "text": "Bạn vui lòng gửi bảng ghép giá trị dự báo và thực tế theo từng dòng của mỗi quầy để tiến hành tính điểm chung của dự báo thời gian chờ tại hai quầy dịch vụ nhé?"
+  },
+  "B096": {
+    "case": "X-vi",
+    "text": "Bạn vui lòng cung cấp bảng ghép giá trị dự báo và thực tế theo từng dòng của mỗi quầy?"
+  }
+}

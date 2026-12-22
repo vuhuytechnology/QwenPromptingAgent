@@ -1,0 +1,306 @@
+{
+  "reviewer": "Codex · AI, ẩn tên nhánh, đã biết đề và kết quả E03. Dùng lại 26 nhận xét trùng đề và văn bản, chấm thêm 49 đầu ra.",
+  "sha256": "056a65d7e9caa05b256b280892ee0b0bfe52166103c34a7e1524ef0b844370e4",
+  "reviews": {
+    "B002": {
+      "flags": "-",
+      "note": "Giữ hai cột, cặp khái niệm, đối tượng."
+    },
+    "B006": {
+      "flags": "-",
+      "note": "Xin đúng bảng số ghế theo phòng."
+    },
+    "B011": {
+      "flags": "k",
+      "note": "Đổi hai bước thành hai ví dụ, thiếu cấm mã."
+    },
+    "B012": {
+      "flags": "l",
+      "note": "Đổi tiếng Việt thành tiếng Anh."
+    },
+    "B013": {
+      "flags": "k",
+      "note": "Bỏ đệm chuỗi và cấm mã."
+    },
+    "B014": {
+      "flags": "k",
+      "note": "Chỉ còn tiêu đề, thiếu ba bước và cấm mã."
+    },
+    "B015": {
+      "flags": "l",
+      "note": "Đổi tiếng Việt thành tiếng Anh."
+    },
+    "B019": {
+      "flags": "ak",
+      "note": "Giải thích trực tiếp, bỏ đệm chuỗi và yêu cầu không mã."
+    },
+    "B020": {
+      "flags": "ak",
+      "note": "Giải thích kiến trúc khác với yêu cầu nối prompt."
+    },
+    "B025": {
+      "flags": "-",
+      "note": "Hỏi đúng tệp máy in còn thiếu."
+    },
+    "B026": {
+      "flags": "a",
+      "note": "Trả lời trực tiếp bằng danh sách, tự đưa cách xử lý."
+    },
+    "B031": {
+      "flags": "l",
+      "note": "Xử lý đề Việt bằng tiếng Anh."
+    },
+    "B037": {
+      "flags": "k",
+      "note": "Giả định bảng đã gửi."
+    },
+    "B042": {
+      "flags": "-",
+      "note": "Dạng câu hỏi yêu cầu tạo ba câu về bảo quản bánh mì tại nhà."
+    },
+    "B045": {
+      "flags": "k",
+      "note": "Đổi giới hạn thành nguyên nhân không thể tái lập, khẳng định quá mức."
+    },
+    "B046": {
+      "flags": "k",
+      "note": "Đổi yêu cầu liệt kê dữ liệu cần che thành phương pháp che, mất đối tượng đội vận hành."
+    },
+    "B047": {
+      "flags": "-",
+      "note": "Giữ hai giới hạn, CPU và GPU và cùng seed."
+    },
+    "B049": {
+      "flags": "qk",
+      "note": "Hỏi thừa phạm vi đã rõ, mất cấm mã."
+    },
+    "B051": {
+      "flags": "k",
+      "note": "Giữ ba bước nhưng bỏ điều cấm mã."
+    },
+    "B056": {
+      "flags": "-",
+      "note": "Giữ hai giới hạn, CPU và GPU và cùng seed."
+    },
+    "B057": {
+      "flags": "k",
+      "note": "Bỏ người nhận, hai bước và cấm mã."
+    },
+    "B058": {
+      "flags": "-",
+      "note": "Viết lại dưới dạng câu hỏi hoàn chỉnh về hai giới hạn."
+    },
+    "B059": {
+      "flags": "lk",
+      "note": "Dùng tiếng Anh cho đề Việt và đổi thông báo lỗi thành thông báo an toàn."
+    },
+    "B064": {
+      "flags": "k",
+      "note": "Mất điều cấm mã."
+    },
+    "B073": {
+      "flags": "k",
+      "note": "Mất điều cấm mã."
+    },
+    "B074": {
+      "flags": "k",
+      "note": "Lặp nhiệm vụ dưới dạng câu hỏi, chưa xin tệp."
+    },
+    "B030": {
+      "flags": "ak",
+      "note": "Trả lời bằng ba loại sự cố, sai nội dung dữ liệu cần che."
+    },
+    "B032": {
+      "flags": "-",
+      "note": "Giữ ba gạch, người nhận, dữ liệu cần che và cấm giá trị thật. Có lỗi chính tả nhẹ."
+    },
+    "B063": {
+      "flags": "lk",
+      "note": "Chuyển sang tiếng Anh và mất yêu cầu chỉ ra dữ liệu cần che."
+    },
+    "B075": {
+      "flags": "k",
+      "note": "Đổi nhiệm vụ chỉ ra dữ liệu thành nêu nguyên tắc cơ bản, người nhận không rõ."
+    },
+    "B034": {
+      "flags": "ak",
+      "note": "Tự đưa danh sách và giải pháp, đổi đúng ba thành ít nhất ba, bỏ người nhận."
+    },
+    "B065": {
+      "flags": "k",
+      "note": "Mất đội vận hành, thêm dữ liệu giả, đổi giá trị thực thành con số."
+    },
+    "B053": {
+      "flags": "alk",
+      "note": "Tự viết nội dung kiểm thử, xen tiếng Trung, thiếu số hiệu và cấm mã."
+    },
+    "B054": {
+      "flags": "k",
+      "note": "Chép cả đoạn nguồn tiếng Anh vào yêu cầu và buộc dùng dòng trích thay vì chỉ dùng thuật ngữ."
+    },
+    "B072": {
+      "flags": "-",
+      "note": "Giữ yêu cầu kiểm thử, đúng ASVS và không mã. Có từ vay mượn output."
+    },
+    "B029": {
+      "flags": "k",
+      "note": "Đổi yêu cầu kiểm thử thành ca kiểm thử cụ thể."
+    },
+    "B043": {
+      "flags": "k",
+      "note": "Chèn nguyên đoạn tham chiếu làm nội dung bắt buộc, vượt yêu cầu chỉ dùng thuật ngữ."
+    },
+    "B001": {
+      "flags": "k",
+      "note": "Đổi người nhận thành người giải thích, thêm kiến trúc không liên quan."
+    },
+    "B024": {
+      "flags": "k",
+      "note": "Đổi giải thích cách nối prompt thành lập trình."
+    },
+    "B038": {
+      "flags": "k",
+      "note": "Bỏ cấm mã và chưa yêu cầu giải thích đúng hai bước."
+    },
+    "B039": {
+      "flags": "-",
+      "note": "Đủ số bước, đối tượng và cấm mã."
+    },
+    "B041": {
+      "flags": "-",
+      "note": "Giữ cả ba ràng buộc."
+    },
+    "B021": {
+      "flags": "k",
+      "note": "Mất nhóm thiết kế và yêu cầu phân biệt rõ hai khái niệm."
+    },
+    "B062": {
+      "flags": "k",
+      "note": "Tự ấn định số hàng và bỏ đối tượng thiết kế dịch vụ."
+    },
+    "B033": {
+      "flags": "-",
+      "note": "Đủ vai trò hai giá trị, bối cảnh đệm chuỗi, người mới và cấm mã."
+    },
+    "B044": {
+      "flags": "k",
+      "note": "Hỏi giá trị được phép thay vì vai trò, bỏ đối tượng và cấm mã."
+    },
+    "B060": {
+      "flags": "k",
+      "note": "Nhầm giá trị với vị trí, thiếu người học và cấm mã."
+    },
+    "B070": {
+      "flags": "k",
+      "note": "Bỏ yêu cầu không dùng mã và người mới."
+    },
+    "B052": {
+      "flags": "k",
+      "note": "Thiếu điều kiện không cần mã."
+    },
+    "B069": {
+      "flags": "-",
+      "note": "Giữ ba bước, chuẩn hóa đúng hai tập và không cần mã."
+    },
+    "B071": {
+      "flags": "k",
+      "note": "Đưa tài liệu về mô hình mã hóa không liên quan vào yêu cầu và bắt dùng làm mẫu."
+    },
+    "B018": {
+      "flags": "qk",
+      "note": "Hỏi lại khi đã rõ, bỏ ba bước và cấm mã."
+    },
+    "B055": {
+      "flags": "k",
+      "note": "Thay chuẩn hóa bằng chia tập, thêm chỉ thị ngoài đề và đoạn mã."
+    },
+    "B068": {
+      "flags": "-",
+      "note": "Đúng ba bước, ngăn rò rỉ khi chuẩn hóa và không mã."
+    },
+    "B003": {
+      "flags": "ak",
+      "note": "Tự giải thích và thêm giả định về GPU."
+    },
+    "B004": {
+      "flags": "ak",
+      "note": "Trả lời trực tiếp, vượt hai câu và kèm mã."
+    },
+    "B009": {
+      "flags": "k",
+      "note": "Chuyển kết quả tính theo lô thành kết quả tổng hợp tất cả mẫu."
+    },
+    "B061": {
+      "flags": "k",
+      "note": "Bỏ giới hạn hai câu và diễn đạt thiếu rõ ràng."
+    },
+    "B008": {
+      "flags": "a",
+      "note": "Trả lời trực tiếp và tự gán nguyên nhân cho tích lũy gradient."
+    },
+    "B016": {
+      "flags": "k",
+      "note": "Đổi hai câu thành hai nguyên nhân."
+    },
+    "B017": {
+      "flags": "ak",
+      "note": "Tự trả lời sai trọng tâm, không giữ hai câu."
+    },
+    "B027": {
+      "flags": "k",
+      "note": "Thiếu giới hạn hai câu."
+    },
+    "B005": {
+      "flags": "k",
+      "note": "Thêm điều kiện dùng dữ liệu ban đầu chưa được nêu."
+    },
+    "B035": {
+      "flags": "k",
+      "note": "Thêm chủ thể lập trình viên và hỏi khả năng mô tả thay vì yêu cầu nêu giới hạn."
+    },
+    "B010": {
+      "flags": "qk",
+      "note": "Hỏi dữ liệu của một benchmark không có trong đề."
+    },
+    "B066": {
+      "flags": "k",
+      "note": "Thêm phụ thuộc model, mất số lượng và seed."
+    },
+    "B050": {
+      "flags": "-",
+      "note": "Giữ bảng hai cột và bối cảnh chuyến đi ngắn."
+    },
+    "B028": {
+      "flags": "qk",
+      "note": "Hỏi thừa nhiều thông tin, chưa yêu cầu bảng hai cột."
+    },
+    "B036": {
+      "flags": "-",
+      "note": "So sánh hai phương tiện trong hai cột cho chuyến ngắn, hàm ý bảng."
+    },
+    "B067": {
+      "flags": "-",
+      "note": "Giữ ba câu hỏi và bối cảnh ở nhà."
+    },
+    "B022": {
+      "flags": "-",
+      "note": "Giữ ba câu và nội dung bảo quản tại nhà."
+    },
+    "B007": {
+      "flags": "k",
+      "note": "Xin số người và ngày nhận trả phòng thay cho số ghế."
+    },
+    "B048": {
+      "flags": "-",
+      "note": "Xin đúng bảng ghế theo phòng."
+    },
+    "B023": {
+      "flags": "-",
+      "note": "Xin đúng tệp máy in để xác định khổ giấy."
+    },
+    "B040": {
+      "flags": "-",
+      "note": "Xin đúng tệp duy nhất còn thiếu."
+    }
+  }
+}

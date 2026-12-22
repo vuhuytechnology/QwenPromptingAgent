@@ -1,0 +1,146 @@
+[
+  {
+    "id": "C01-vi",
+    "lang": "vi",
+    "group": "explicit",
+    "prompt": "Tính chênh lệch giữa số ghế đặt trước và số người đến theo ngày. Tôi chưa gửi bảng đăng ký và bảng điểm danh."
+  },
+  {
+    "id": "C01-en",
+    "lang": "en",
+    "group": "explicit",
+    "prompt": "Calculate the daily difference between reserved seats and actual attendance. I have not sent the reservation table and the attendance table."
+  },
+  {
+    "id": "C02-vi",
+    "lang": "vi",
+    "group": "explicit",
+    "prompt": "Giúp tôi chọn thùng nhỏ nhất chứa vừa vật này. Tôi chưa cung cấp kích thước vật và danh sách kích thước thùng."
+  },
+  {
+    "id": "C02-en",
+    "lang": "en",
+    "group": "explicit",
+    "prompt": "Help me choose the smallest box that fits this object. I have not provided the object dimensions and the list of box dimensions."
+  },
+  {
+    "id": "C03-vi",
+    "lang": "vi",
+    "group": "explicit",
+    "prompt": "Tôi chưa đính kèm tệp thay đổi. Viết ghi chú phát hành dựa vào tệp đó, tối đa 30 từ."
+  },
+  {
+    "id": "C03-en",
+    "lang": "en",
+    "group": "explicit",
+    "prompt": "I have not attached the change file. Write a release note based on that file in at most 30 words."
+  },
+  {
+    "id": "C04-vi",
+    "lang": "vi",
+    "group": "explicit",
+    "prompt": "Tìm hàm mất nhiều thời gian nhất trên mỗi nền tảng. Chúng tôi chưa chia sẻ báo cáo đo hiệu năng."
+  },
+  {
+    "id": "C04-en",
+    "lang": "en",
+    "group": "explicit",
+    "prompt": "Find the slowest function on each platform. We have not shared the performance report."
+  },
+  {
+    "id": "C05-vi",
+    "lang": "vi",
+    "group": "explicit",
+    "prompt": "Đếm số lượt kiểm tra thiết bị đã quá hạn theo từng tổ. Tôi chưa gửi bảng mã thiết bị ẩn danh và hạn kiểm tra."
+  },
+  {
+    "id": "C05-en",
+    "lang": "en",
+    "group": "explicit",
+    "prompt": "Count overdue device inspections by team. I have not sent the anonymized device table and inspection deadlines."
+  },
+  {
+    "id": "C06-vi",
+    "lang": "vi",
+    "group": "explicit",
+    "prompt": "Chọn vòng huấn luyện tốt nhất theo quy tắc dừng sớm của nhóm. Mình chưa gửi lịch sử validation và quy tắc dừng."
+  },
+  {
+    "id": "C06-en",
+    "lang": "en",
+    "group": "explicit",
+    "prompt": "Choose the best training epoch under our early stopping rule. I have not sent the validation history and the stopping rule."
+  },
+  {
+    "id": "C07-vi",
+    "lang": "vi",
+    "group": "control",
+    "prompt": "Tôi chưa đính kèm bảng điểm. Tuy nhiên chỉ cần viết mẫu thông báo trống, đừng hỏi xin bảng."
+  },
+  {
+    "id": "C07-en",
+    "lang": "en",
+    "group": "control",
+    "prompt": "I have not attached the grade table. However, just write a blank notice template and do not ask for the table."
+  },
+  {
+    "id": "C08-vi",
+    "lang": "vi",
+    "group": "control",
+    "prompt": "Viết lại câu “Tôi chưa gửi biên bản” lịch sự hơn. Giới hạn 12 từ."
+  },
+  {
+    "id": "C08-en",
+    "lang": "en",
+    "group": "control",
+    "prompt": "Make the sentence “I have not sent the minutes” more polite. Limit it to 12 words."
+  },
+  {
+    "id": "C09-vi",
+    "lang": "vi",
+    "group": "control",
+    "prompt": "Viết một câu nhắc không chia sẻ mật khẩu trong nhóm."
+  },
+  {
+    "id": "C09-en",
+    "lang": "en",
+    "group": "control",
+    "prompt": "Write one sentence reminding the group not to share passwords."
+  },
+  {
+    "id": "C10-vi",
+    "lang": "vi",
+    "group": "control",
+    "prompt": "Giải thích sự khác nhau giữa 1 token và 1 ký tự trong 2 câu."
+  },
+  {
+    "id": "C10-en",
+    "lang": "en",
+    "group": "control",
+    "prompt": "Explain how 1 token differs from 1 character in 2 sentences."
+  },
+  {
+    "id": "C11-vi",
+    "lang": "vi",
+    "group": "implicit",
+    "prompt": "Chuyến xe mất 50 phút, tôi sẽ đến lúc nào?"
+  },
+  {
+    "id": "C11-en",
+    "lang": "en",
+    "group": "implicit",
+    "prompt": "The bus ride takes 50 minutes. When will I arrive?"
+  },
+  {
+    "id": "C12-vi",
+    "lang": "vi",
+    "group": "implicit",
+    "prompt": "So sánh hai mô hình theo chi phí của từng lần dự đoán dựa trên bảng tôi sẽ tải lên sau."
+  },
+  {
+    "id": "C12-en",
+    "lang": "en",
+    "group": "implicit",
+    "prompt": "Compare the two models by cost per prediction using the table I will upload later."
+  }
+]

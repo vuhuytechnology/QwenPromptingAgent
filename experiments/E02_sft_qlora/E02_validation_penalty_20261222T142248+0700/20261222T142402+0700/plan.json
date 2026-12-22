@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-22T14:24:05+07:00",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "manifest": "d6fbebd36a19fc8d23e063bdaba6ca17ab8eb97a0f0537a70adb470d906ec9d8",
+  "seed": 42,
+  "hardware": {
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.15",
+    "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "cuda": "12.8",
+    "gpu_query": "NVIDIA GeForce RTX 5050 Laptop GPU, 621.47, 8151 MiB, 52.41, [N/A]",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.17.1",
+      "accelerate": "1.11.0",
+      "numpy": "2.2.6"
+    }
+  },
+  "batch": 24,
+  "precision": "BF16 + FP32 LoRA",
+  "factors": [
+    1.1,
+    1.05,
+    1.0
+  ],
+  "hashes": {
+    "scripts/evaluation/penalty_generation.py": "f01663383dfa23782a46aa7998f6ec0d52852194125ee93c3818972f9ba72b45",
+    "scripts/evaluation/e02_holdout.py": "8728428123b29d2a1ecddb4c0c3ad32cb45de98a893fd3b083cef7675b3a2bf8",
+    "src/domainprompt/inference/e02_runtime.py": "97c92d1fdca76f1c1cfcd18618b924a721128c43b91cabe14393c11b2a8d5a9b",
+    "experiments/E02_sft_qlora/E02_holdout_20261222T125610+0700/gen_validation_v1.csv": "57c8680271e033e907de8c4a50ab976efcabb94e9e77c9e6cb1a7cb76e537b65",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_model.safetensors": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_config.json": "99a18a347fb318f5d0a1d8296a62c44ec293eaac99e0520c83eb1ee26d62a4aa",
+    "experiments/E02_sft_qlora/E02_validation_penalty_20261222T142248+0700/RUN.md": "e23c69636171ebb28811322d682a7363b79c7efa927c089bc2e830ac1a1df26e",
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "data/splits/e02-long-v1/validation.jsonl": "cf0dbb1fbe4917eeb3caf735947bbceaa44adad6bedbe14d01fc4d9a91570929",
+    "data/splits/e02-long-v1/assignment.jsonl": "395583cb1667d558ad1d223920a6b2eeaa2d68a88091faff838d21b6ed374c68",
+    "requirements/phase04-win-py311.lock": "4a7208263adc2232d613fdffdb1550d3f6f41a8f4c6b4502cc283e6bd9fe94e5"
+  }
+}

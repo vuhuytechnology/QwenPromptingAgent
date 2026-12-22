@@ -1,0 +1,98 @@
+{
+  "C02-en": {
+    "checked": "T01",
+    "base": "T15"
+  },
+  "C09-vi": {
+    "base": "T02",
+    "checked": "T20"
+  },
+  "C10-en": {
+    "base": "T03",
+    "checked": "T03"
+  },
+  "C07-en": {
+    "base": "T04",
+    "checked": "T04"
+  },
+  "C12-en": {
+    "checked": "T05",
+    "base": "T05"
+  },
+  "C04-en": {
+    "base": "T06",
+    "checked": "T10"
+  },
+  "C02-vi": {
+    "checked": "T07",
+    "base": "T14"
+  },
+  "C12-vi": {
+    "base": "T08",
+    "checked": "T08"
+  },
+  "C01-vi": {
+    "checked": "T09",
+    "base": "T34"
+  },
+  "C06-en": {
+    "checked": "T11",
+    "base": "T28"
+  },
+  "C10-vi": {
+    "base": "T12",
+    "checked": "T12"
+  },
+  "C03-vi": {
+    "checked": "T13",
+    "base": "T18"
+  },
+  "C05-en": {
+    "checked": "T16",
+    "base": "T17"
+  },
+  "C06-vi": {
+    "checked": "T19",
+    "base": "T38"
+  },
+  "C01-en": {
+    "base": "T21",
+    "checked": "T36"
+  },
+  "C05-vi": {
+    "base": "T22",
+    "checked": "T27"
+  },
+  "C04-vi": {
+    "base": "T23",
+    "checked": "T37"
+  },
+  "C03-en": {
+    "base": "T24",
+    "checked": "T26"
+  },
+  "C09-en": {
+    "base": "T25",
+    "checked": "T35"
+  },
+  "C07-vi": {
+    "checked": "T29",
+    "base": "T29"
+  },
+  "C08-en": {
+    "checked": "T30",
+    "base": "T30"
+  },
+  "C11-en": {
+    "checked": "T31",
+    "base": "T31"
+  },
+  "C08-vi": {
+    "base": "T32",
+    "checked": "T32"
+  },
+  "C11-vi": {
+    "checked": "T33",
+    "base": "T33"
+  }
+}

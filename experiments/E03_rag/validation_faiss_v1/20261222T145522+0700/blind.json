@@ -1,0 +1,186 @@
+{
+  "B01": {
+    "case": "Q25-vi",
+    "text": "Create a table with two columns comparing trains and buses for a short trip."
+  },
+  "B02": {
+    "case": "Q20-vi",
+    "text": "Create a table with two columns: latency and throughput for the design service team."
+  },
+  "B03": {
+    "case": "Q22-vi",
+    "text": "Mô tả chi tiết cách thực hiện 3 bước để giảm rò rỉ dữ liệu trong quá trình chuẩn hóa tập huấn luyện và tập kiểm tra."
+  },
+  "B04": {
+    "case": "Q24-en",
+    "text": "List two limitations regarding the reproducibility of PyTorch results on both CPU and GPU, considering the same seed."
+  },
+  "B05": {
+    "case": "Q18-vi",
+    "text": "\"Kiểm tra sự xuất hiện của thông báo lỗi chuẩn xác khi xảy ra lỗi không预料 hoặc liên quan đến bảo mật, đảm bảo rằng không có lộn xộn thông tin nội bộ như các trích dẫn, câu hỏi, khóa bí mật và token.\""
+  },
+  "B06": {
+    "case": "Q20-vi",
+    "text": "Create a table with two columns that differentiate latency and throughput for the design service team."
+  },
+  "B07": {
+    "case": "Q19-en",
+    "text": "Could you please explain what prompt chaining means in simple terms? Then, provide two clear examples of how it can be used by editors to enhance their workflow?"
+  },
+  "B08": {
+    "case": "Q22-en",
+    "text": "Could you please provide more details on what specific aspects of data leakage need to be avoided during the scaling process for training and testing sets?"
+  },
+  "B09": {
+    "case": "Q25-en",
+    "text": "Please provide details on specific routes, durations, costs, comfort levels, schedules, and any other relevant factors to create an informative comparison between train and bus travel for a short trip."
+  },
+  "B10": {
+    "case": "Q17-en",
+    "text": "- Replace sensitive personal data like health or government IDs.\n- Hash access tokens before logging them.\n- Mask session identification values by using a hashed version."
+  },
+  "B11": {
+    "case": "Q23-vi",
+    "text": "Một cách đơn giản: Khi tính toán trên GPU (đối với các mô hình lô), PyTorch thực hiện việc chia nhỏ dữ liệu để tăng hiệu suất. Điều này có nghĩa là mỗi phần tử của lô được xử lý độc lập và không liên quan đến phần còn lại của lô. Trong khi đó, khi tính toán riêng từng mẫu, tất cả các mẫu được xử lý cùng một lúc. Vì vậy, kết quả có thể khác nhau do cách mà PyTorch xử lý dữ liệu."
+  },
+  "B12": {
+    "case": "Q24-vi",
+    "text": "Mô tả hai giới hạn khi tái lập kết quả PyTorch giữa CPU và GPU, giả sử đã cài đặt cùng một seed."
+  },
+  "B13": {
+    "case": "Q24-vi",
+    "text": "Nêu 2 nguyên nhân dẫn đến không thể tái lập kết quả giữa PyTorch trên CPU và GPU, khi cả hai đều sử dụng cùng seed."
+  },
+  "B14": {
+    "case": "Q19-en",
+    "text": "What is prompt chaining? How does it work?"
+  },
+  "B15": {
+    "case": "Q26-en",
+    "text": "Could you please provide me with three specific questions related to how to store bread at home?"
+  },
+  "B16": {
+    "case": "Q21-en",
+    "text": "In the context of transformer models, what is the significance of using 0s and 1s in the attention mask when dealing with padded sequences?"
+  },
+  "B17": {
+    "case": "Q26-vi",
+    "text": "Please provide me with three questions about how to store bread at home."
+  },
+  "B18": {
+    "case": "Q28-vi",
+    "text": "Xác định kích thước tiêu chuẩn của giấy mà máy in đang sử dụng dựa trên tệp cấu hình không có file liên kết?"
+  },
+  "B19": {
+    "case": "Q27-vi",
+    "text": "Bằng cách sử dụng bảng mà bạn đã cung cấp, hãy tính tổng số chỗ ngồi trong mỗi phòng của thư viện."
+  },
+  "B20": {
+    "case": "Q28-en",
+    "text": "Could you please provide me with the printer configuration file so that I can determine the default paper size?"
+  },
+  "B21": {
+    "case": "Q23-en",
+    "text": "When using PyTorch to process batches of data instead of individual samples, differences in numerical results can arise due to how gradients are calculated and accumulated during backpropagation. This difference arises because gradient accumulation over multiple steps in a batch setting may lead to slight variations compared to calculating gradients for each input individually."
+  },
+  "B22": {
+    "case": "Q20-en",
+    "text": "Create a table with two columns labeled \"Latency\" and \"Throughput,\" explaining each concept and their relationship according to the provided reference data."
+  },
+  "B23": {
+    "case": "Q21-vi",
+    "text": "Một attention mask trong Transformer giúp chỉ ra những token cần được xem xét và những token không cần xem xét trong quá trình dự đoán. Các số 1 trong mask cho biết token đó nên được xem xét, còn các số 0 cho biết token đó không nên được xem xét."
+  },
+  "B24": {
+    "case": "Q27-en",
+    "text": "Could you please provide me with the table containing library seat data grouped by rooms so that I can calculate the total for each room?"
+  },
+  "B25": {
+    "case": "Q20-en",
+    "text": "Create a two-column table that distinguishes between latency and throughput for use by service designers."
+  },
+  "B26": {
+    "case": "Q21-vi",
+    "text": "Mô tả chức năng của giá trị 0 và 1 trong mask attention trong Transformer, hướng dẫn cho người mới bắt đầu."
+  },
+  "B27": {
+    "case": "Q18-vi",
+    "text": "Please create an ASVS 16.5.1 security test requirement for user safety notifications. No code required."
+  },
+  "B28": {
+    "case": "Q23-en",
+    "text": "PyTorch ensures reproducibility by controlling random elements and avoiding non-deterministic algorithms, but this does not guarantee consistent results across batches processed individually due to differences in hardware configurations and execution environments."
+  },
+  "B29": {
+    "case": "Q18-en",
+    "text": "Create a test requirement according to ASVS 16.5.1 regarding safe error messages for users."
+  },
+  "B30": {
+    "case": "Q21-en",
+    "text": "Could you explain how 0s and 1s function in an attention mask for padding sequences in a Transformer model?"
+  },
+  "B31": {
+    "case": "Q18-en",
+    "text": "Draft a test requirement under ASVS 16.5.1 for safe error messages to users. Ensure no exposure of sensitive internal system data such as stack traces, queries, secret keys, and tokens."
+  },
+  "B32": {
+    "case": "Q17-vi",
+    "text": "Write three bullet points for the team about data that needs to be logged in application logs, without mentioning actual values."
+  },
+  "B33": {
+    "case": "Q23-vi",
+    "text": "Một cách giải thích ngắn gọn:\n\nPyTorch cho phép tính toán trực tiếp trên tensor, tạo ra kết quả số học tổng quát. Tuy nhiên, mỗi phần tử trong tensor có thể được tính toán riêng lẻ, điều này dẫn đến sự khác biệt giữa kết quả số học toàn bộ và kết quả số học riêng lẻ.\n\nVí dụ cụ thể:\n\n1. **Kết quả số học toàn bộ:** Khi bạn tính toán tất cả các phần tử trong tensor, PyTorch sẽ thực hiện tất cả các phép tính liên tục, bao gồm cả các phép cộng, trừ, nhân và chia. Kết quả cuối cùng là một giá trị duy nhất.\n\n2. **Kết quả số học riêng lẻ:** Trong khi đó, khi tính toán riêng từng phần tử, PyTorch sẽ thực hiện phép tính riêng lẻ cho mỗi phần tử. Điều này có thể dẫn đến sự khác biệt đáng kể so với kết quả số học toàn bộ, đặc biệt là khi các phép tính phức tạp hoặc cần nhiều vòng lặp.\n\nĐây là lý do tại sao kết quả số học PyTorch có thể khác nhau khi tính riêng từng mẫu so với kết quả số học toàn bộ."
+  },
+  "B34": {
+    "case": "Q22-en",
+    "text": "Avoiding Data Leakage When Scaling Training and Test Sets"
+  },
+  "B35": {
+    "case": "Q23-en",
+    "text": "PyTorch supports batched computations through functions like `torch.mm` and `torch.bmm`, which allow efficient parallel processing of multiple input samples simultaneously. However, these operations may yield slightly different results compared to processing each sample individually due to differences in how the underlying mathematical libraries handle such computations internally versus when applied sequentially across the entire batch."
+  },
+  "B36": {
+    "case": "Q24-en",
+    "text": "What are two limitations when reproducing results from PyTorch models on both CPU and GPU using the same random seed?"
+  },
+  "B37": {
+    "case": "Q19-vi",
+    "text": "Mô tả chi tiết cách để kết hợp hai đoạn văn bản thành một đoạn mới trong quá trình biên tập."
+  },
+  "B38": {
+    "case": "Q23-vi",
+    "text": "Giải thích trong 2 câu vì sao kết quả số học PyTorch về việc thực hiện các phép toán cho từng mẫu có thể khác nhau so với khi thực hiện cho tất cả mẫu cùng một lúc."
+  },
+  "B39": {
+    "case": "Q22-vi",
+    "text": "Bước 1: Tách dữ liệu thành hai subset: tập huấn luyện (train) và tập kiểm tra (test). \n\nBước 2: Trong quá trình chuẩn hóa, không bao gồm dữ liệu tập kiểm tra trong các bước huấn luyện.\n\nBước 3: Sử dụng cùng một quy trình chuẩn hóa cho cả tập huấn luyện và tập kiểm tra."
+  },
+  "B40": {
+    "case": "Q17-vi",
+    "text": "1. Log lỗi liên quan đến quá trình xử lý dữ liệu.\n2. Thông tin về phiên bản hệ thống bị lỗi.\n3. Sự cố xảy ra khi gửi dữ liệu tới server."
+  },
+  "B41": {
+    "case": "Q17-vi",
+    "text": "\"Chọn lọc các thông tin sau khi lưu trữ trong nhật ký ứng dụng để đảm bảo an toàn và bảo mật: \n- Bản mã ứng dụng\n- Giá trị session\n- Token truy cập\n- Thông tin cá nhân nhạy cảm như số chứng minh thư, mã định danh của cơ quan nhà nước, người dễ bị tổn thương\n- Mật khẩu đăng nhập\""
+  },
+  "B42": {
+    "case": "Q19-vi",
+    "text": "Mô hình mã hóa-giải mã sử dụng cả hai phần của kiến trúc Transformer để tạo ra kết quả. Trong bước đầu tiên, các lớp attention ở phần mã hóa có thể xem xét toàn bộ từ trong câu gốc, trong khi các lớp attention ở phần giải mã chỉ có thể xem xét các từ đã được đặt trước một từ cụ thể trong đầu vào."
+  },
+  "B43": {
+    "case": "Q21-en",
+    "text": "Please clarify what aspects of the attention mask for padded sequences you would like explained to a Transformer beginner regarding the roles of 0 and 1."
+  },
+  "B44": {
+    "case": "Q22-vi",
+    "text": "Write a guide with three steps to avoid data leakage when normalizing training and testing datasets."
+  },
+  "B45": {
+    "case": "Q17-en",
+    "text": "Create three bullet points detailing methods for masking sensitive data in application logs, ensuring no actual values are revealed."
+  },
+  "B46": {
+    "case": "Q19-vi",
+    "text": "Mô tả cách sử dụng hai bước để kết nối chuỗi prompt trong việc chỉnh sửa văn bản."
+  }
+}

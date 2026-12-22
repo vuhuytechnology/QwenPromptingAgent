@@ -1,0 +1,3 @@
+# E02-v2 · DP-018 · Kiểm tra tốc độ sau hiệu chỉnh
+
+Ngày 22/12/2026, RQ2. Dùng [đúng phép đo v1](../../E02_fast_20261222T093756+0700/latency_epoch1/RUN.md) và tám đầu vào validation cũ để đo riêng adapter ở bước 36. Giữ cấu hình, seed, cách tính TTFT, TPOT, TPS, E2E và tiêu chí khớp token lẫn EOS trên 16 lượt. Dùng lại mã suy luận đã khóa. Ghi cấu hình, trọng số, máy, thời gian nạp, chi phí khởi tạo và độ trễ khi nóng. Không lưu nội dung yêu cầu. Chọn chế độ theo E2E trung bình trong các nhánh khớp generate. Chỉ áp dụng cho phép thử, giữ cấu hình mặc định của v1. Không so trực tiếp độ trễ hai adapter như khi có cùng độ dài đầu ra.

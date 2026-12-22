@@ -1,0 +1,1380 @@
+{
+  "stats": {
+    "base": {
+      "by": {
+        "all": [
+          11,
+          48
+        ],
+        "vi": [
+          5,
+          24
+        ],
+        "general": [
+          3,
+          12
+        ],
+        "short": [
+          6,
+          16
+        ],
+        "rewrite": [
+          4,
+          24
+        ],
+        "en": [
+          6,
+          24
+        ],
+        "clarify": [
+          7,
+          24
+        ],
+        "medium": [
+          4,
+          16
+        ],
+        "long": [
+          1,
+          16
+        ],
+        "software_engineering": [
+          3,
+          12
+        ],
+        "cybersecurity": [
+          3,
+          12
+        ],
+        "machine_learning": [
+          2,
+          12
+        ]
+      },
+      "both": 1,
+      "flags": {
+        "a": 8,
+        "k": 35,
+        "h": 12,
+        "l": 3,
+        "s": 0
+      },
+      "exact": 0,
+      "layout_only": 0,
+      "strict": 11
+    },
+    "guard": {
+      "by": {
+        "all": [
+          20,
+          48
+        ],
+        "vi": [
+          10,
+          24
+        ],
+        "general": [
+          4,
+          12
+        ],
+        "short": [
+          7,
+          16
+        ],
+        "rewrite": [
+          13,
+          24
+        ],
+        "en": [
+          10,
+          24
+        ],
+        "clarify": [
+          7,
+          24
+        ],
+        "medium": [
+          7,
+          16
+        ],
+        "long": [
+          6,
+          16
+        ],
+        "software_engineering": [
+          7,
+          12
+        ],
+        "cybersecurity": [
+          5,
+          12
+        ],
+        "machine_learning": [
+          4,
+          12
+        ]
+      },
+      "both": 5,
+      "flags": {
+        "a": 8,
+        "k": 26,
+        "h": 11,
+        "l": 1,
+        "s": 0
+      },
+      "exact": 0,
+      "layout_only": 9,
+      "strict": 11
+    }
+  },
+  "changed": 9,
+  "latency": {
+    "input_tokens": {
+      "n": 48,
+      "mean": 110.66666666666667,
+      "p95": 173.85
+    },
+    "output_tokens": {
+      "n": 48,
+      "mean": 33.75,
+      "p95": 89.79999999999998
+    },
+    "edited_tokens": {
+      "n": 48,
+      "mean": 37.020833333333336,
+      "p95": 106.04999999999998
+    },
+    "ttft_ms": {
+      "n": 48,
+      "mean": 38.873825000000004,
+      "p95": 51.976684999999996
+    },
+    "tpot_ms": {
+      "n": 48,
+      "mean": 19.553603134575486,
+      "p95": 20.09133379765396
+    },
+    "tps": {
+      "n": 48,
+      "mean": 47.47702822884654,
+      "p95": 50.18495951880396
+    },
+    "e2e_ms": {
+      "n": 48,
+      "mean": 698.8687104166667,
+      "p95": 1792.4930199999997
+    },
+    "extra_ms": {
+      "n": 48,
+      "mean": 0.20749375,
+      "p95": 0.85532
+    },
+    "total_ms": {
+      "n": 48,
+      "mean": 699.0762041666667,
+      "p95": 1792.8582599999995
+    }
+  },
+  "paired": {
+    "passed": {
+      "n": 48,
+      "clusters": 24,
+      "delta_pp": 18.75,
+      "ci95_pp": [
+        8.333333333333334,
+        31.25
+      ],
+      "p": 0.015625,
+      "wins": [
+        "D05-vi",
+        "D09-vi",
+        "D09-en",
+        "D11-vi",
+        "D11-en",
+        "D13-vi",
+        "D17-vi",
+        "D21-en",
+        "D23-en"
+      ],
+      "losses": []
+    },
+    "strict": {
+      "n": 48,
+      "clusters": 24,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "wins": [],
+      "losses": []
+    }
+  },
+  "e04": {
+    "e04-e02": {
+      "n": 24,
+      "clusters": 12,
+      "delta_pp": -16.666666666666668,
+      "ci95_pp": [
+        -37.5,
+        0.0
+      ],
+      "p": 0.25,
+      "wins": [],
+      "losses": [
+        "Q18-vi",
+        "Q22-en",
+        "Q22-vi",
+        "Q17-vi"
+      ],
+      "holm": 0.75
+    },
+    "e04-e03": {
+      "n": 24,
+      "clusters": 12,
+      "delta_pp": 16.666666666666668,
+      "ci95_pp": [
+        -8.333333333333334,
+        41.666666666666664
+      ],
+      "p": 0.359375,
+      "wins": [
+        "Q21-vi",
+        "Q25-en",
+        "Q19-en",
+        "Q26-vi",
+        "Q28-vi",
+        "Q25-vi"
+      ],
+      "losses": [
+        "Q24-en",
+        "Q20-en"
+      ],
+      "holm": 0.75
+    },
+    "e03-e00": {
+      "n": 24,
+      "clusters": 12,
+      "delta_pp": -4.166666666666667,
+      "ci95_pp": [
+        -12.5,
+        0.0
+      ],
+      "p": 1.0,
+      "wins": [],
+      "losses": [
+        "Q24-vi"
+      ],
+      "holm": 1
+    }
+  },
+  "rows": {
+    "D01-vi": {
+      "lang": "vi",
+      "domain": "general",
+      "task": "rewrite",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V20",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V20",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D01-en": {
+      "lang": "en",
+      "domain": "general",
+      "task": "rewrite",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V24",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V24",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D02-vi": {
+      "lang": "vi",
+      "domain": "general",
+      "task": "clarify",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V28",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V28",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D02-en": {
+      "lang": "en",
+      "domain": "general",
+      "task": "clarify",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V11",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V11",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D03-vi": {
+      "lang": "vi",
+      "domain": "general",
+      "task": "rewrite",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V02",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V02",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D03-en": {
+      "lang": "en",
+      "domain": "general",
+      "task": "rewrite",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V45",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V45",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D04-vi": {
+      "lang": "vi",
+      "domain": "general",
+      "task": "clarify",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V25",
+        "passed": false,
+        "flags": "ah",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V25",
+        "passed": false,
+        "flags": "ah",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D04-en": {
+      "lang": "en",
+      "domain": "general",
+      "task": "clarify",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V03",
+        "passed": false,
+        "flags": "ak",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V03",
+        "passed": false,
+        "flags": "ak",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D05-vi": {
+      "lang": "vi",
+      "domain": "general",
+      "task": "rewrite",
+      "level": "long",
+      "changed": true,
+      "base": {
+        "blind": "V44",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V42",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": true,
+        "strict": false
+      }
+    },
+    "D05-en": {
+      "lang": "en",
+      "domain": "general",
+      "task": "rewrite",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V21",
+        "passed": false,
+        "flags": "akh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V21",
+        "passed": false,
+        "flags": "akh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D06-vi": {
+      "lang": "vi",
+      "domain": "general",
+      "task": "clarify",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V14",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V14",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D06-en": {
+      "lang": "en",
+      "domain": "general",
+      "task": "clarify",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V22",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V22",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D07-vi": {
+      "lang": "vi",
+      "domain": "software_engineering",
+      "task": "rewrite",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V26",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V26",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D07-en": {
+      "lang": "en",
+      "domain": "software_engineering",
+      "task": "rewrite",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V08",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V08",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D08-vi": {
+      "lang": "vi",
+      "domain": "software_engineering",
+      "task": "clarify",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V50",
+        "passed": false,
+        "flags": "akl",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V50",
+        "passed": false,
+        "flags": "akl",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D08-en": {
+      "lang": "en",
+      "domain": "software_engineering",
+      "task": "clarify",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V17",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V17",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D09-vi": {
+      "lang": "vi",
+      "domain": "software_engineering",
+      "task": "rewrite",
+      "level": "medium",
+      "changed": true,
+      "base": {
+        "blind": "V05",
+        "passed": false,
+        "flags": "kl",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V27",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": true,
+        "strict": false
+      }
+    },
+    "D09-en": {
+      "lang": "en",
+      "domain": "software_engineering",
+      "task": "rewrite",
+      "level": "medium",
+      "changed": true,
+      "base": {
+        "blind": "V39",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V53",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": true,
+        "strict": false
+      }
+    },
+    "D10-vi": {
+      "lang": "vi",
+      "domain": "software_engineering",
+      "task": "clarify",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V31",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V31",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D10-en": {
+      "lang": "en",
+      "domain": "software_engineering",
+      "task": "clarify",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V34",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V34",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D11-vi": {
+      "lang": "vi",
+      "domain": "software_engineering",
+      "task": "rewrite",
+      "level": "long",
+      "changed": true,
+      "base": {
+        "blind": "V55",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V38",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": true,
+        "strict": false
+      }
+    },
+    "D11-en": {
+      "lang": "en",
+      "domain": "software_engineering",
+      "task": "rewrite",
+      "level": "long",
+      "changed": true,
+      "base": {
+        "blind": "V54",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V47",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": true,
+        "strict": false
+      }
+    },
+    "D12-vi": {
+      "lang": "vi",
+      "domain": "software_engineering",
+      "task": "clarify",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V04",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V04",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D12-en": {
+      "lang": "en",
+      "domain": "software_engineering",
+      "task": "clarify",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V37",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V37",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D13-vi": {
+      "lang": "vi",
+      "domain": "cybersecurity",
+      "task": "rewrite",
+      "level": "short",
+      "changed": true,
+      "base": {
+        "blind": "V33",
+        "passed": false,
+        "flags": "kl",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V57",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": true,
+        "strict": false
+      }
+    },
+    "D13-en": {
+      "lang": "en",
+      "domain": "cybersecurity",
+      "task": "rewrite",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V49",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V49",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D14-vi": {
+      "lang": "vi",
+      "domain": "cybersecurity",
+      "task": "clarify",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V23",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V23",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D14-en": {
+      "lang": "en",
+      "domain": "cybersecurity",
+      "task": "clarify",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V16",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V16",
+        "passed": false,
+        "flags": "kh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D15-vi": {
+      "lang": "vi",
+      "domain": "cybersecurity",
+      "task": "rewrite",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V19",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V19",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D15-en": {
+      "lang": "en",
+      "domain": "cybersecurity",
+      "task": "rewrite",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V09",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V09",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D16-vi": {
+      "lang": "vi",
+      "domain": "cybersecurity",
+      "task": "clarify",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V32",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V32",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D16-en": {
+      "lang": "en",
+      "domain": "cybersecurity",
+      "task": "clarify",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V10",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V10",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D17-vi": {
+      "lang": "vi",
+      "domain": "cybersecurity",
+      "task": "rewrite",
+      "level": "long",
+      "changed": true,
+      "base": {
+        "blind": "V13",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V40",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": true,
+        "strict": false
+      }
+    },
+    "D17-en": {
+      "lang": "en",
+      "domain": "cybersecurity",
+      "task": "rewrite",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V15",
+        "passed": false,
+        "flags": "akh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V15",
+        "passed": false,
+        "flags": "akh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D18-vi": {
+      "lang": "vi",
+      "domain": "cybersecurity",
+      "task": "clarify",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V07",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V07",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D18-en": {
+      "lang": "en",
+      "domain": "cybersecurity",
+      "task": "clarify",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V46",
+        "passed": false,
+        "flags": "akh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V46",
+        "passed": false,
+        "flags": "akh",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D19-vi": {
+      "lang": "vi",
+      "domain": "machine_learning",
+      "task": "rewrite",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V43",
+        "passed": false,
+        "flags": "ak",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V43",
+        "passed": false,
+        "flags": "ak",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D19-en": {
+      "lang": "en",
+      "domain": "machine_learning",
+      "task": "rewrite",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V18",
+        "passed": false,
+        "flags": "h",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V18",
+        "passed": false,
+        "flags": "h",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D20-vi": {
+      "lang": "vi",
+      "domain": "machine_learning",
+      "task": "clarify",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V12",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V12",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D20-en": {
+      "lang": "en",
+      "domain": "machine_learning",
+      "task": "clarify",
+      "level": "short",
+      "changed": false,
+      "base": {
+        "blind": "V41",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V41",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D21-vi": {
+      "lang": "vi",
+      "domain": "machine_learning",
+      "task": "rewrite",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V51",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      },
+      "guard": {
+        "blind": "V51",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": false,
+        "strict": true
+      }
+    },
+    "D21-en": {
+      "lang": "en",
+      "domain": "machine_learning",
+      "task": "rewrite",
+      "level": "medium",
+      "changed": true,
+      "base": {
+        "blind": "V48",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V52",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": true,
+        "strict": false
+      }
+    },
+    "D22-vi": {
+      "lang": "vi",
+      "domain": "machine_learning",
+      "task": "clarify",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V06",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V06",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D22-en": {
+      "lang": "en",
+      "domain": "machine_learning",
+      "task": "clarify",
+      "level": "medium",
+      "changed": false,
+      "base": {
+        "blind": "V35",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V35",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D23-vi": {
+      "lang": "vi",
+      "domain": "machine_learning",
+      "task": "rewrite",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V29",
+        "passed": false,
+        "flags": "ak",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V29",
+        "passed": false,
+        "flags": "ak",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D23-en": {
+      "lang": "en",
+      "domain": "machine_learning",
+      "task": "rewrite",
+      "level": "long",
+      "changed": true,
+      "base": {
+        "blind": "V56",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V30",
+        "passed": true,
+        "flags": "-",
+        "same": false,
+        "layout_only": true,
+        "strict": false
+      }
+    },
+    "D24-vi": {
+      "lang": "vi",
+      "domain": "machine_learning",
+      "task": "clarify",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V01",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V01",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    },
+    "D24-en": {
+      "lang": "en",
+      "domain": "machine_learning",
+      "task": "clarify",
+      "level": "long",
+      "changed": false,
+      "base": {
+        "blind": "V36",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      },
+      "guard": {
+        "blind": "V36",
+        "passed": false,
+        "flags": "k",
+        "same": false,
+        "layout_only": false,
+        "strict": false
+      }
+    }
+  },
+  "scorer": "f427ca9f583ff85f5e9851694025c67bd7268ddc151320dfa50e764cda0a44d1",
+  "review": "88598cb99e1831d21712c7b50434f56bbb0a3149731e908bbd1e13e9fc4b3e60"
+}

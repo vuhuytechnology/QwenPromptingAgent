@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-22T11:19:05+07:00",
+  "attempt": "2026-12-22T09:45:42+07:00",
+  "best": 0.05440830328947202,
+  "best_step": 1484,
+  "created": 1797907539.6044,
+  "elapsed_seconds": 5603.09,
+  "epoch": 1,
+  "last_checkpoint": 1484,
+  "microbatch": [
+    4,
+    2560,
+    true
+  ],
+  "peak_mib": 2296.56689453125,
+  "peak_reserved_mib": 2506.0,
+  "pid": 4484,
+  "planned_steps": 4452,
+  "run_id": "E02_fast_20261222T093756+0700",
+  "seen": 23742,
+  "stale": 0,
+  "status": "paused",
+  "step": 1484,
+  "target_tokens": 1857676,
+  "train_seconds": 6550.514000000002,
+  "validation_loss": 0.05440830328947202
+}

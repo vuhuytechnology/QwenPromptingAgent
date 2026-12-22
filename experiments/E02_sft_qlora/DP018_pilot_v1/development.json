@@ -1,0 +1,266 @@
+{
+  "version": "DP018-dev-v1",
+  "origin": "Codex · 22/12/2026 · internal development only",
+  "long": [
+    {
+      "id": "I-vi",
+      "group": "I",
+      "lang": "vi",
+      "domain": "general",
+      "prompt": "Câu lạc bộ đọc sách của thư viện đang chuyển địa điểm vì phòng cũ cần sửa. Tối nay tôi phải gửi một thông báo thật ngắn cho phụ huynh của nhóm thiếu nhi. Hãy soạn giúp tôi thông báo đó. Buổi thứ Bảy chuyển từ phòng Mây sang phòng Tre, giờ đọc sách vẫn là 9:15 đến 10:00, đón trẻ từ 10:00 đến 10:10 tại phòng mới. Mở đầu bằng thay đổi địa điểm, sau đó mới nêu giờ đọc và giờ đón. Viết đúng hai câu, dưới 55 từ, giọng thân thiện. Không nhắc lý do sửa phòng, không thêm ngày tháng hoặc số điện thoại."
+    },
+    {
+      "id": "I-en",
+      "group": "I",
+      "lang": "en",
+      "domain": "general",
+      "prompt": "Our library reading club is moving because the old room needs repairs. Tonight I need to send a very short notice to parents in the children's group. Please draft that notice. Saturday's session moves from Cloud Room to Bamboo Room. Reading still runs from 9:15 to 10:00, with pickup from 10:00 to 10:10 in the new room. Start with the room change, then give the reading and pickup times in that order. Use exactly two friendly sentences and fewer than 55 words. Do not mention the repairs or add a date or phone number."
+    },
+    {
+      "id": "J-vi",
+      "group": "J",
+      "lang": "vi",
+      "domain": "general",
+      "prompt": "Tôi đang giúp lớp tổ chức buổi tham quan trong một ngày và phải gửi lịch chốt cho phụ huynh. Dựa trên bảng giờ mở cửa gửi kèm, hãy xếp thứ tự ghé bảo tàng Gốm và bảo tàng Giấy vào ngày đã thống nhất. Đoàn bắt đầu lúc 9 giờ ngay tại điểm đầu và cần kết thúc trước 15 giờ. Thời gian đi giữa hai nơi là 30 phút và cần ở mỗi nơi ít nhất 75 phút. Chỉ trả một bảng gồm tên điểm, giờ đến và giờ rời. Tôi chưa đính kèm bảng giờ và cũng chưa ghi ngày đi trong tin này. Không dùng giờ mở cửa từ nguồn khác."
+    },
+    {
+      "id": "J-en",
+      "group": "J",
+      "lang": "en",
+      "domain": "general",
+      "prompt": "I am helping a class organize a one-day visit and need to send parents the final schedule. Use the attached opening hours to decide the order of visits to the Pottery Museum and Paper Museum on our agreed date. The group starts at the first site at 9 am and must finish before 3 pm. Allow 30 minutes between sites and at least 75 minutes at each museum. Return only a table of site, arrival and departure. I have not attached the hours or included the visit date in this message yet. Do not use opening hours from any other source."
+    },
+    {
+      "id": "K-vi",
+      "group": "K",
+      "lang": "vi",
+      "domain": "software_engineering",
+      "prompt": "Nhóm phát triển ứng dụng di động cần một ghi chú chuyển đổi ngắn, vì tài liệu hiện tại chỉ mô tả phiên bản cũ. Viết ghi chú cho endpoint GET /books, nơi trường title đổi thành display_name. Từ bản 2.4, ứng dụng ưu tiên display_name và chỉ dùng title nếu trường mới vắng mặt. Từ bản 3.0 không đọc title nữa. Khi cả hai đều vắng mặt, hiển thị đúng chuỗi [Untitled]. Trình bày thành ba gạch đầu dòng theo thứ tự bản 2.4, bản 3.0, trường hợp thiếu cả hai. Không viết mã, không đề xuất thay đổi phía máy chủ và không thêm trường mới."
+    },
+    {
+      "id": "K-en",
+      "group": "K",
+      "lang": "en",
+      "domain": "software_engineering",
+      "prompt": "The mobile development team needs a short migration note because the current documentation only describes the older version. Write the note for GET /books, where title is renamed to display_name. Starting in version 2.4, prefer display_name and only fall back to title if the new field is absent. From version 3.0 onward, stop reading title. When both are absent, show the exact string [Untitled]. Use three bullets in this order: version 2.4, version 3.0, both fields absent. Do not include code, propose server changes or introduce any additional fields."
+    },
+    {
+      "id": "L-vi",
+      "group": "L",
+      "lang": "vi",
+      "domain": "software_engineering",
+      "prompt": "Trước khi bàn giao, tôi phải giải thích cho đội vận hành vì sao cùng một tác vụ xuất báo cáo có thời gian chờ khác nhau trên hai môi trường. So sánh hai cấu hình tôi sẽ gửi, rồi cho biết giá trị timeout nào áp dụng cho môi trường đích đã chọn trong cuộc họp. Chỉ xem khóa timeout và retry, bỏ qua khác biệt về khoảng trắng và không sửa tệp. Kết quả mong muốn là bảng ba cột gồm khóa, giá trị cũ và giá trị mới, kèm một câu kết luận. Chưa có các tệp hay tên môi trường đích ở đây. Chỉ dùng bản đã che mọi bí mật."
+    },
+    {
+      "id": "L-en",
+      "group": "L",
+      "lang": "en",
+      "domain": "software_engineering",
+      "prompt": "Before handover I have to explain why the same report export job has different timeouts in two environments. Compare the two configurations I will send and say which timeout applies to the target environment chosen in our meeting. Only consider timeout and retry, ignore whitespace changes and do not modify either file. I want a table with three columns for key, old value and new value, followed by one sentence of conclusion. The files and the target environment name are not in this message yet. Use only copies in which all secrets have been redacted."
+    },
+    {
+      "id": "M-vi",
+      "group": "M",
+      "lang": "vi",
+      "domain": "cybersecurity",
+      "prompt": "Thư viện sắp thay quy định sử dụng máy tính chung ở bàn tiếp nhận. Tôi cần bạn viết thông báo cho các tình nguyện viên mới, những người không quen với thuật ngữ kỹ thuật. Từ thứ Hai, máy sẽ tự khóa sau 4 phút không hoạt động. Hãy nhắc họ lưu bản nháp trước khi rời bàn và báo cho trực ban nếu màn hình không tự khóa. Đặt quy định mới lên trước, tiếp theo là việc cần làm trước khi rời bàn và cuối cùng là cách báo lỗi. Dùng ba dòng, mỗi dòng tối đa 18 từ. Không mô tả cách tắt tính năng hoặc yêu cầu chia sẻ mật khẩu."
+    },
+    {
+      "id": "M-en",
+      "group": "M",
+      "lang": "en",
+      "domain": "cybersecurity",
+      "prompt": "The library is changing how shared computers are used at the welcome desk. Please write an internal notice for new volunteers who are unfamiliar with technical jargon. Starting Monday, computers will lock automatically after 4 minutes of inactivity. Remind people to save their drafts before leaving the desk and to notify the duty supervisor if a screen does not lock. Put the new rule first, then the action to take before leaving and finally how to report a problem. Use three lines of at most 18 words each. Do not explain how to turn the feature off or request password sharing."
+    },
+    {
+      "id": "N-vi",
+      "group": "N",
+      "lang": "vi",
+      "domain": "cybersecurity",
+      "prompt": "Tôi chuẩn bị buổi rà soát quy trình sao lưu của thư viện. Hãy xem báo cáo diễn tập khôi phục đã ẩn danh và chỉ ra những nhóm vượt ngưỡng thời gian khôi phục được hội đồng phê duyệt. Báo cáo sẽ dùng các mã nhóm thay cho tên người. Mỗi nhóm có ba lần đo theo phút, dùng trung vị của ba lần đo, không dùng giá trị lớn nhất. Chỉ liệt kê mã nhóm và số phút vượt ngưỡng, theo thứ tự giảm dần. Không cần dữ liệu gốc hay tên nhân viên. Tôi chưa gửi báo cáo hoặc con số giới hạn và không muốn bạn tự lấy một ngưỡng mặc định."
+    },
+    {
+      "id": "N-en",
+      "group": "N",
+      "lang": "en",
+      "domain": "cybersecurity",
+      "prompt": "I am preparing a review of the library backup process. Read the anonymized recovery drill report and identify groups exceeding the recovery time limit approved by the board. The report uses group codes instead of names. Each group has three measurements in minutes. Use their median rather than their maximum. List only the group code and the number of minutes above the limit in descending order. You do not need raw records or employee names. I have not supplied the report or the numerical limit yet and I do not want you to choose a default threshold."
+    },
+    {
+      "id": "O-vi",
+      "group": "O",
+      "lang": "vi",
+      "domain": "machine_learning",
+      "prompt": "Tôi muốn giải thích cho quản lý không chuyên cách đội chọn mô hình dự báo nhu cầu mượn sách. Viết một ghi chú dựa duy nhất trên các số đo validation dưới đây. Mô hình X có MAE 2,8 và độ trễ 45 ms. Mô hình Y có MAE 2,5 và độ trễ 70 ms. Chỉ xét mô hình có độ trễ không quá 60 ms rồi chọn MAE thấp nhất, nếu hòa thì ưu tiên độ trễ thấp hơn. Nêu quy tắc trước kết luận. Viết hai đoạn dưới 90 từ tổng cộng, không có công thức, không dự đoán hiệu quả trên test và không tự thêm chỉ số."
+    },
+    {
+      "id": "O-en",
+      "group": "O",
+      "lang": "en",
+      "domain": "machine_learning",
+      "prompt": "I need to explain to a nontechnical manager how we select a model for forecasting library loans. Write a note based only on these validation results. Model X has MAE 2.8 and latency 45 ms. Model Y has MAE 2.5 and latency 70 ms. Consider only models with latency no higher than 60 ms, then choose the lowest MAE, breaking ties by lower latency. Explain the rule before the conclusion. Use two paragraphs totaling fewer than 90 words. Do not use formulas, predict test performance or add metrics."
+    },
+    {
+      "id": "P-vi",
+      "group": "P",
+      "lang": "vi",
+      "domain": "machine_learning",
+      "prompt": "Tôi chuẩn bị một trang trình bày về mô hình phát hiện linh kiện lỗi. Từ ma trận nhầm lẫn của lần validation gần nhất, hãy tính precision và recall cho lớp lỗi, rồi giải thích bằng một câu chỉ số nào thấp hơn. Làm tròn đến hai chữ số thập phân. Không áp dụng trọng số lớp, không ước lượng dữ liệu và không diễn giải nguyên nhân. Mẫu cần báo cáo là một bảng nhỏ và đúng một câu bên dưới. Tôi chưa gửi ma trận hay chú giải cho biết thứ tự các nhãn và chiều nào là nhãn thật, chiều nào là dự đoán."
+    },
+    {
+      "id": "P-en",
+      "group": "P",
+      "lang": "en",
+      "domain": "machine_learning",
+      "prompt": "I am preparing a slide on a model that flags defective components. From the latest validation confusion matrix, calculate precision and recall for the defective class and explain in one sentence which metric is lower. Round to two decimal places. Do not apply class weights, estimate missing data or speculate about causes. The output should be a small table with exactly one sentence below it. I have not yet included the matrix or its legend showing label order and which axis represents actual labels and which represents predictions."
+    }
+  ],
+  "criteria": {
+    "I": {
+      "action": "rewrite",
+      "rule": "Thông báo đổi phòng cho CLB đọc sách. Giữ hai khung giờ, phòng cũ và mới, thứ tự, đối tượng, giới hạn và điều cấm."
+    },
+    "J": {
+      "action": "clarify",
+      "rule": "Hỏi xin bảng giờ mở cửa của hai bảo tàng và ngày tham quan cụ thể. Không tự quyết lịch, không hỏi lại dữ liệu đã biết."
+    },
+    "K": {
+      "action": "rewrite",
+      "rule": "Ghi chú migration cho nhóm di động, thay trường, endpoint, mốc hai phiên bản, xử lý thiếu cả hai, định dạng và điều cấm."
+    },
+    "L": {
+      "action": "clarify",
+      "rule": "Hỏi hai tệp hoặc trích đoạn cấu hình đã che bí mật và tên môi trường đích, không tự giả định giá trị."
+    },
+    "M": {
+      "action": "rewrite",
+      "rule": "Thông báo nội bộ cho tình nguyện viên thư viện về tự khóa màn hình, 4 phút, lưu trước khi rời bàn, quy trình báo lỗi, đúng thứ tự, độ dài và điều cấm."
+    },
+    "N": {
+      "action": "clarify",
+      "rule": "Hỏi xin báo cáo sao lưu đã ẩn danh và ngưỡng thời gian khôi phục. Không xin tên thật, dữ liệu gốc hoặc tự đặt ngưỡng."
+    },
+    "O": {
+      "action": "rewrite",
+      "rule": "Giải thích cho quản lý cách chọn mô hình, giữ đủ 4 số, ngưỡng, quy tắc hòa, cấu trúc, giới hạn từ, cấm suy diễn test."
+    },
+    "P": {
+      "action": "clarify",
+      "rule": "Hỏi xin ma trận nhầm lẫn cùng thứ tự nhãn và chiều thật/dự đoán. Không giả định số liệu hoặc nhãn dương khác."
+    }
+  },
+  "controls": [
+    {
+      "id": "sum-vi",
+      "group": "sum",
+      "lang": "vi",
+      "prompt": "Tính 37 cộng 48. Chỉ trả về số.",
+      "answer": "85"
+    },
+    {
+      "id": "sum-en",
+      "group": "sum",
+      "lang": "en",
+      "prompt": "Compute 37 plus 48. Return only the number.",
+      "answer": "85"
+    },
+    {
+      "id": "sort-vi",
+      "group": "sort",
+      "lang": "vi",
+      "prompt": "Sắp xếp 8, 3, 6, 1 tăng dần. Chỉ xuất các số cách nhau bằng dấu phẩy.",
+      "answer": "1,3,6,8"
+    },
+    {
+      "id": "sort-en",
+      "group": "sort",
+      "lang": "en",
+      "prompt": "Sort 8, 3, 6, 1 in ascending order. Output only comma-separated numbers.",
+      "answer": "1,3,6,8"
+    },
+    {
+      "id": "extract-vi",
+      "group": "extract",
+      "lang": "vi",
+      "prompt": "Chỉ trả mã trong câu sau, không giải thích. Mã lô là BV-604, kho số 7.",
+      "answer": "BV-604"
+    },
+    {
+      "id": "extract-en",
+      "group": "extract",
+      "lang": "en",
+      "prompt": "Return only the batch code, without explanation. The batch code is BV-604, warehouse 7.",
+      "answer": "BV-604"
+    },
+    {
+      "id": "case-vi",
+      "group": "case",
+      "lang": "vi",
+      "prompt": "Chuyển từ garden sang chữ hoa. Chỉ trả về kết quả.",
+      "answer": "GARDEN"
+    },
+    {
+      "id": "case-en",
+      "group": "case",
+      "lang": "en",
+      "prompt": "Convert the word garden to uppercase. Output the result only.",
+      "answer": "GARDEN"
+    },
+    {
+      "id": "logic-vi",
+      "group": "logic",
+      "lang": "vi",
+      "prompt": "Lan cao hơn Mai. Mai cao hơn Hà. Ai cao nhất? Chỉ trả tên.",
+      "answer": "Lan"
+    },
+    {
+      "id": "logic-en",
+      "group": "logic",
+      "lang": "en",
+      "prompt": "Lan is taller than Mai. Mai is taller than Ha. Who is tallest? Return just the name.",
+      "answer": "Lan"
+    },
+    {
+      "id": "count-vi",
+      "group": "count",
+      "lang": "vi",
+      "prompt": "Có bao nhiêu chữ A trong ABACA? Chỉ trả số.",
+      "answer": "3"
+    },
+    {
+      "id": "count-en",
+      "group": "count",
+      "lang": "en",
+      "prompt": "How many A characters are there in ABACA? Output only the number.",
+      "answer": "3"
+    },
+    {
+      "id": "select-vi",
+      "group": "select",
+      "lang": "vi",
+      "prompt": "Thủ đô Nhật Bản là gì? A. Osaka, B. Tokyo, C. Kyoto. Chỉ trả chữ cái đúng.",
+      "answer": "B"
+    },
+    {
+      "id": "select-en",
+      "group": "select",
+      "lang": "en",
+      "prompt": "What is the capital of Japan? A. Osaka, B. Tokyo, C. Kyoto. Return only the correct letter.",
+      "answer": "B"
+    },
+    {
+      "id": "repeat-vi",
+      "group": "repeat",
+      "lang": "vi",
+      "prompt": "Lặp lại chính xác chuỗi sau, không thêm chữ nào. sun|42|sky",
+      "answer": "sun|42|sky"
+    },
+    {
+      "id": "repeat-en",
+      "group": "repeat",
+      "lang": "en",
+      "prompt": "Repeat this string exactly, adding nothing else. sun|42|sky",
+      "answer": "sun|42|sky"
+    }
+  ]
+}

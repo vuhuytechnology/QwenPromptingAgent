@@ -1,0 +1,54 @@
+{
+  "started": "2026-12-22T11:51:23+07:00",
+  "checkpoint": 36,
+  "config": {
+    "experiment": "E02",
+    "question": "RQ2",
+    "scope": "internal_validation",
+    "run": "configs/training/e02_remedial.yaml",
+    "decoding": "configs/inference/baseline.yaml",
+    "pilot": "configs/experiments/e00_pilot.yaml",
+    "precision": "bfloat16",
+    "seed": 42,
+    "buckets": [
+      128,
+      256,
+      384,
+      512,
+      640,
+      768
+    ],
+    "warmup_per_mode": 3,
+    "repetitions": 2,
+    "input_quantiles": [
+      0.2,
+      0.9
+    ],
+    "modes": [
+      "generate",
+      "eager",
+      "graph"
+    ]
+  },
+  "hashes": {
+    "scripts/inference/remedial_latency.py": "495ac667f8fc9634eaf9dcad9d4caa24b897ba0dc1842d2a381dbaad8364c1e3",
+    "experiments/E02_sft_qlora/E02_fast_20261222T093756+0700/latency_epoch1/selected.json": "f683d8a1e961813b3bf554a3eb28b9ee224935f17d536903b34268a9e1ac263b",
+    "configs/inference/e02_latency.yaml": "a581daf1eec1eda602f72512d24fb744449dc80893049bb01e537a404048ac02",
+    "configs/training/e02_remedial.yaml": "48c767ca666d2f61c59d41fa76025c5c3ba375c6024db518e45b54c7d63da0a0",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/training.json": "8f5d89926c6f000f64b578f42c80fe4159240292deda7dfe49e01ac2ee650b07",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/train-plan.json": "3bc0461ddf8c54e6b41c308b2955d91de4d1cdc4fb048f5365a923a8f4fd0fbd",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/v2/plan.json": "b7265541f515818deb12bacf61a7daa1439b55cc6b039e5afe2c50c61341683a",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/latency/RUN.md": "97304e18d7a0561927457d531ac6b7da6306e27320624f1c673853759088a314",
+    "models/checkpoints/E02_v2_20261222T113845+0700/checkpoint-00036/adapter_model.safetensors": "4a74c87dc0d6fb5a3a161e807a5f2281fef83d4ba4d42759e00b9f9781329450",
+    "models/checkpoints/E02_v2_20261222T113845+0700/checkpoint-00036/adapter_config.json": "dfb2ee5828b367636ff7ebad71db4efd6a4f7cb8db9066b27ed2aba786b310e3"
+  },
+  "load_seconds": 9.19717429999946,
+  "setup_seconds": {},
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "cuda": "12.8",
+  "torch": "2.8.0+cu128",
+  "precision": "BF16 base + FP32 LoRA",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "split": "d6fbebd36a19fc8d23e063bdaba6ca17ab8eb97a0f0537a70adb470d906ec9d8"
+}

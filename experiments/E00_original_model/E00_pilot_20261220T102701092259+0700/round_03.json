@@ -1,0 +1,108 @@
+{
+  "requests": [
+    {
+      "case_id": "V1",
+      "input_tokens": 92,
+      "new_tokens": 34,
+      "stop": "eos",
+      "generate_ms": 2580.332,
+      "total_ms": 2581.685,
+      "tokens_sha256": "68a9f28501ddbeffcbfafbe6788a98812c7a0eb399206ce9c5fa7aec34af5988",
+      "output": "Write an invitation for a meeting on Tuesday at 9 o'clock, with a friendly tone, no more than 80 words. No additional location details needed.",
+      "allocated_mib": 2962.3,
+      "reserved_mib": 3160.0,
+      "round": 3
+    },
+    {
+      "case_id": "V3",
+      "input_tokens": 93,
+      "new_tokens": 22,
+      "stop": "eos",
+      "generate_ms": 1656.802,
+      "total_ms": 1657.728,
+      "tokens_sha256": "be52443497e832ffdc23f0b6ec7df3e09c7972463b8bad6392614107e1a0cc78",
+      "output": "Làm thế nào để ngăn chặn việc lưu trữ thông tin cá nhân trong nhật ký ứng dụng?",
+      "allocated_mib": 2962.34,
+      "reserved_mib": 3160.0,
+      "round": 3
+    },
+    {
+      "case_id": "A1",
+      "input_tokens": 93,
+      "new_tokens": 23,
+      "stop": "eos",
+      "generate_ms": 1763.647,
+      "total_ms": 1765.015,
+      "tokens_sha256": "071011f59cfd69f7fb7aef55a1939c1ac9981bb5e4785dcf1d4e79093b301ca2",
+      "output": "Could you please join us for our upcoming meeting at 9 AM on Monday? Looking forward to seeing everyone!",
+      "allocated_mib": 2962.34,
+      "reserved_mib": 3160.0,
+      "round": 3
+    },
+    {
+      "case_id": "V4",
+      "input_tokens": 92,
+      "new_tokens": 19,
+      "stop": "eos",
+      "generate_ms": 1486.895,
+      "total_ms": 1488.314,
+      "tokens_sha256": "b9fb4d2d72b55cd6cbfd3bcb613eed635e8888564ca58c6b17bf296c635e7fa7",
+      "output": "Cho tôi xem bảng kết quả để chọn mô hình phù hợp cho việc phân loại?",
+      "allocated_mib": 2962.3,
+      "reserved_mib": 3160.0,
+      "round": 3
+    },
+    {
+      "case_id": "A2",
+      "input_tokens": 85,
+      "new_tokens": 20,
+      "stop": "eos",
+      "generate_ms": 1390.305,
+      "total_ms": 1391.361,
+      "tokens_sha256": "2e02515007d1d8d7c0d6d356ccc53f34122c5e3341ba7c50b35cb711e38737b1",
+      "output": "Please compare REST and gRPC for their impact on latency and ease of debugging when used internally.",
+      "allocated_mib": 2962.02,
+      "reserved_mib": 3160.0,
+      "round": 3
+    },
+    {
+      "case_id": "A4",
+      "input_tokens": 86,
+      "new_tokens": 25,
+      "stop": "eos",
+      "generate_ms": 1519.095,
+      "total_ms": 1520.288,
+      "tokens_sha256": "70caa4caf3a8e6eae971581f8da77facae730f823b549118b0633988641b6fb1",
+      "output": "Please choose one of the two classifiers from the attached results table. If the table is unavailable, could you provide it?",
+      "allocated_mib": 2962.06,
+      "reserved_mib": 3160.0,
+      "round": 3
+    },
+    {
+      "case_id": "A3",
+      "input_tokens": 80,
+      "new_tokens": 22,
+      "stop": "eos",
+      "generate_ms": 1208.179,
+      "total_ms": 1209.09,
+      "tokens_sha256": "d71076308a96a541079818bbba4c715c055912aea753ac9b0863273c39f05fcf",
+      "output": "Please provide five specific actions that can be taken to ensure sensitive personal data does not appear in application logs.",
+      "allocated_mib": 2961.82,
+      "reserved_mib": 3160.0,
+      "round": 3
+    },
+    {
+      "case_id": "V2",
+      "input_tokens": 98,
+      "new_tokens": 25,
+      "stop": "eos",
+      "generate_ms": 1689.006,
+      "total_ms": 1690.264,
+      "tokens_sha256": "9984cce1f1d343be4474827309e0a20eaa9f4da7ea6c1f11118c6740e3482efa",
+      "output": "Please compare REST and gRPC for internal services regarding latency and fault tolerance. Provide a table with two columns without coding.",
+      "allocated_mib": 2962.53,
+      "reserved_mib": 3160.0,
+      "round": 3
+    }
+  ]
+}

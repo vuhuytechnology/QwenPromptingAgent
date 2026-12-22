@@ -1,0 +1,8 @@
+{
+  "adapter": "models/checkpoints/E02_v2_20261222T113845+0700/checkpoint-00036",
+  "best": 0.13951726257801056,
+  "best_step": 36,
+  "finished": "2026-12-22T11:45:19+07:00",
+  "sha256": "4a74c87dc0d6fb5a3a161e807a5f2281fef83d4ba4d42759e00b9f9781329450",
+  "status": "completed"
+}

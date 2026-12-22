@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="440" viewBox="0 0 1120 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1120" height="440" fill="#FFFFFF" rx="8"/>
+<rect x="1" y="1" width="1118" height="438" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="8"/>
+<text x="32" y="38" font-size="20" font-weight="700" fill="#0F172A">Kiểm tự sinh độc lập Transformers Generate (n=64 mỗi tập · 32 cặp cân bằng)</text>
+<text x="32" y="60" font-size="12.5" fill="#64748B">Không cấp nhãn · Greedy + KV cache + penalty 1,1 · Không suy rộng ra tỷ lệ toàn tập</text>
+<rect x="850" y="22" width="14" height="14" fill="#2563EB" rx="2"/>
+<text x="870" y="34" font-size="12.5" font-weight="600" fill="#0F172A">E02-v1</text>
+<rect x="960" y="22" width="14" height="14" fill="#EA580C" rx="2"/>
+<text x="980" y="34" font-size="12.5" font-weight="600" fill="#0F172A">E02-v2</text>
+<text x="75.0" y="103.0" font-size="14" font-weight="700" fill="#0F172A">Validation · Kiểm tự sinh (n=64)</text>
+<rect x="75.0" y="115.0" width="455.0" height="270.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="75.0" y1="385.0" x2="530.0" y2="385.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="389.0" font-size="11" text-anchor="end" fill="#64748B">0.0%</text>
+<line x1="75.0" y1="331.0" x2="530.0" y2="331.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="335.0" font-size="11" text-anchor="end" fill="#64748B">21.0%</text>
+<line x1="75.0" y1="277.0" x2="530.0" y2="277.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="281.0" font-size="11" text-anchor="end" fill="#64748B">42.0%</text>
+<line x1="75.0" y1="223.0" x2="530.0" y2="223.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="227.0" font-size="11" text-anchor="end" fill="#64748B">63.0%</text>
+<line x1="75.0" y1="169.0" x2="530.0" y2="169.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="173.0" font-size="11" text-anchor="end" fill="#64748B">84.0%</text>
+<line x1="75.0" y1="115.0" x2="530.0" y2="115.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67.0" y="119.0" font-size="11" text-anchor="end" fill="#64748B">105.0%</text>
+<rect x="94.0" y="320.7" width="34.1" height="64.3" fill="#2563EB" rx="3"/>
+<text x="111.1" y="315.7" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">25.0%</text>
+<rect x="135.6" y="377.0" width="34.1" height="8.0" fill="#EA580C" rx="3"/>
+<text x="152.7" y="372.0" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">3.1%</text>
+<text x="131.9" y="403.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Khớp nhãn+EOS</text>
+<rect x="207.7" y="127.9" width="34.1" height="257.1" fill="#2563EB" rx="3"/>
+<text x="224.8" y="122.9" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">100.0%</text>
+<rect x="249.4" y="127.9" width="34.1" height="257.1" fill="#EA580C" rx="3"/>
+<text x="266.4" y="122.9" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">100.0%</text>
+<text x="245.6" y="403.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Dừng EOS chuẩn</text>
+<rect x="321.5" y="139.9" width="34.1" height="245.1" fill="#2563EB" rx="3"/>
+<text x="338.6" y="134.9" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">95.3%</text>
+<rect x="363.1" y="156.0" width="34.1" height="229.0" fill="#EA580C" rx="3"/>
+<text x="380.2" y="151.0" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">89.1%</text>
+<text x="359.4" y="403.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Hành động '?'</text>
+<rect x="435.2" y="127.9" width="34.1" height="257.1" fill="#2563EB" rx="3"/>
+<text x="452.3" y="122.9" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">100.0%</text>
+<rect x="476.9" y="127.9" width="34.1" height="257.1" fill="#EA580C" rx="3"/>
+<text x="493.9" y="122.9" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">100.0%</text>
+<text x="473.1" y="403.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Đồng thuận TF</text>
+<text x="615.0" y="103.0" font-size="14" font-weight="700" fill="#0F172A">Test · Kiểm tự sinh (n=64)</text>
+<rect x="615.0" y="115.0" width="455.0" height="270.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="615.0" y1="385.0" x2="1070.0" y2="385.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="607.0" y="389.0" font-size="11" text-anchor="end" fill="#64748B">0.0%</text>
+<line x1="615.0" y1="331.0" x2="1070.0" y2="331.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="607.0" y="335.0" font-size="11" text-anchor="end" fill="#64748B">21.0%</text>
+<line x1="615.0" y1="277.0" x2="1070.0" y2="277.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="607.0" y="281.0" font-size="11" text-anchor="end" fill="#64748B">42.0%</text>
+<line x1="615.0" y1="223.0" x2="1070.0" y2="223.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="607.0" y="227.0" font-size="11" text-anchor="end" fill="#64748B">63.0%</text>
+<line x1="615.0" y1="169.0" x2="1070.0" y2="169.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="607.0" y="173.0" font-size="11" text-anchor="end" fill="#64748B">84.0%</text>
+<line x1="615.0" y1="115.0" x2="1070.0" y2="115.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="607.0" y="119.0" font-size="11" text-anchor="end" fill="#64748B">105.0%</text>
+<rect x="634.0" y="312.7" width="34.1" height="72.3" fill="#2563EB" rx="3"/>
+<text x="651.1" y="307.7" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">28.1%</text>
+<rect x="675.6" y="381.0" width="34.1" height="4.0" fill="#EA580C" rx="3"/>
+<text x="692.7" y="376.0" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">1.6%</text>
+<text x="671.9" y="403.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Khớp nhãn+EOS</text>
+<rect x="747.7" y="127.9" width="34.1" height="257.1" fill="#2563EB" rx="3"/>
+<text x="764.8" y="122.9" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">100.0%</text>
+<rect x="789.4" y="127.9" width="34.1" height="257.1" fill="#EA580C" rx="3"/>
+<text x="806.4" y="122.9" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">100.0%</text>
+<text x="785.6" y="403.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Dừng EOS chuẩn</text>
+<rect x="861.5" y="152.0" width="34.1" height="233.0" fill="#2563EB" rx="3"/>
+<text x="878.6" y="147.0" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">90.6%</text>
+<rect x="903.1" y="160.0" width="34.1" height="225.0" fill="#EA580C" rx="3"/>
+<text x="920.2" y="155.0" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">87.5%</text>
+<text x="899.4" y="403.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Hành động '?'</text>
+<rect x="975.2" y="131.9" width="34.1" height="253.1" fill="#2563EB" rx="3"/>
+<text x="992.3" y="126.9" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">98.4%</text>
+<rect x="1016.9" y="127.9" width="34.1" height="257.1" fill="#EA580C" rx="3"/>
+<text x="1033.9" y="122.9" font-size="10.5" font-weight="600" text-anchor="middle" fill="#0F172A">100.0%</text>
+<text x="1013.1" y="403.0" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0F172A">Đồng thuận TF</text>
+</svg>

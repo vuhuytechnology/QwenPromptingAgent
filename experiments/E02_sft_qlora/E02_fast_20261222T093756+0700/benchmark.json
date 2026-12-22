@@ -1,0 +1,80 @@
+{
+  "batched": 0.4810965657234192,
+  "chosen": [
+    4,
+    2560,
+    true
+  ],
+  "reference": 0.48045217446264277,
+  "step": 142,
+  "trials": [
+    {
+      "accepted": true,
+      "peak_mib": 2263.90625,
+      "seconds": 3.6089999999999236,
+      "setting": [
+        4,
+        2560,
+        true
+      ],
+      "sizes": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "warmup": 4.125
+    },
+    {
+      "accepted": true,
+      "peak_mib": 2783.435546875,
+      "seconds": 4.25,
+      "setting": [
+        8,
+        4096,
+        true
+      ],
+      "sizes": [
+        6,
+        8,
+        2
+      ],
+      "warmup": 4.375
+    },
+    {
+      "accepted": true,
+      "peak_mib": 3560.515625,
+      "seconds": 4.608999999999924,
+      "setting": [
+        16,
+        6144,
+        true
+      ],
+      "sizes": [
+        9,
+        7
+      ],
+      "warmup": 4.733999999999924
+    },
+    {
+      "accepted": true,
+      "peak_mib": 5849.33447265625,
+      "seconds": 4.3279999999999745,
+      "setting": [
+        8,
+        1024,
+        false
+      ],
+      "sizes": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        3
+      ],
+      "warmup": 4.655999999999949
+    }
+  ]
+}

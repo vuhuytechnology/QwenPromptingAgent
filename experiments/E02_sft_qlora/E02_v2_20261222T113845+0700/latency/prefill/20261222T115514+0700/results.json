@@ -1,0 +1,109 @@
+{
+  "started": "2026-12-22T11:55:17+07:00",
+  "hashes": {
+    "scripts/inference/check_prefill.py": "211034b286f0aed0d07b13b8dab14e6adfc5217968e0c4f3e1b9c698b1a666bc",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/latency/20261222T115120+0700/results.json": "1e6d4bbe273548bc6a2f9054cc16da75cf4621bc64381d16d996ff1f8ac6ae40",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/latency/20261222T115120+0700/requests.jsonl": "96f9fe8edf6884020bce12cb75632518df5bccfb898b03c9f8590921334c0c05",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/latency/prefill/RUN.md": "34788d5a02929d78078e94a387c539f77f2058f8b2545634dec25cb06162a441",
+    "configs/inference/e02_latency.yaml": "a581daf1eec1eda602f72512d24fb744449dc80893049bb01e537a404048ac02"
+  },
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "seed": 42,
+  "checkpoint": 36,
+  "load_seconds": 8.652750899998864,
+  "setup_seconds": {
+    "decode_graph": 2.3792990000001737
+  },
+  "finished": "2026-12-22T11:55:55+07:00",
+  "metrics": {
+    "generate": {
+      "ttft_ms": {
+        "n": 16,
+        "mean": 107.443125,
+        "p50": 104.2071,
+        "p95": 149.6857
+      },
+      "tpot_ms": {
+        "n": 16,
+        "mean": 76.84248420762356,
+        "p50": 77.40850675633891,
+        "p95": 83.39547014925374
+      },
+      "tps": {
+        "n": 16,
+        "mean": 12.394901507418975,
+        "p50": 12.269406101582568,
+        "p95": 14.252505946858106
+      },
+      "e2e_ms": {
+        "n": 16,
+        "mean": 5066.819575,
+        "p50": 2989.6259,
+        "p95": 11342.6528
+      },
+      "input_tokens": {
+        "n": 16,
+        "mean": 238.625,
+        "p50": 219.0,
+        "p95": 438
+      },
+      "output_tokens": {
+        "n": 16,
+        "mean": 64.25,
+        "p50": 36.5,
+        "p95": 149
+      },
+      "n": 16,
+      "tokens": 1028,
+      "throughput": 12.680538363160485,
+      "clipped": 0,
+      "empty": 0,
+      "equal_to_generate": 16
+    },
+    "decode_graph": {
+      "ttft_ms": {
+        "n": 16,
+        "mean": 107.5864625,
+        "p50": 107.9632,
+        "p95": 128.4865
+      },
+      "tpot_ms": {
+        "n": 16,
+        "mean": 19.222909041838445,
+        "p50": 19.183051088588588,
+        "p95": 19.534575
+      },
+      "tps": {
+        "n": 16,
+        "mean": 43.924698468537635,
+        "p50": 45.64084975445397,
+        "p95": 50.452070871276796
+      },
+      "e2e_ms": {
+        "n": 16,
+        "mean": 1343.54934375,
+        "p50": 802.3796500000001,
+        "p95": 2957.5743
+      },
+      "input_tokens": {
+        "n": 16,
+        "mean": 238.625,
+        "p50": 219.0,
+        "p95": 438
+      },
+      "output_tokens": {
+        "n": 16,
+        "mean": 64.25,
+        "p50": 36.5,
+        "p95": 149
+      },
+      "n": 16,
+      "tokens": 1028,
+      "throughput": 47.8210944010965,
+      "clipped": 0,
+      "empty": 0,
+      "equal_to_generate": 14
+    }
+  },
+  "selected": "generate"
+}

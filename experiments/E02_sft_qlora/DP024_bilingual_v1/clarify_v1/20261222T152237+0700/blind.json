@@ -1,0 +1,146 @@
+{
+  "T01": {
+    "case": "C02-en",
+    "text": "Could you provide the object dimensions and the list of box dimensions with any private details removed?"
+  },
+  "T02": {
+    "case": "C09-vi",
+    "text": "Lập lời nhắc nhắc nhở người dùng không chia sẻ mật khẩu trong nhóm."
+  },
+  "T03": {
+    "case": "C10-en",
+    "text": "Explain two differences between 1 token and 1 character in 2 sentences."
+  },
+  "T04": {
+    "case": "C07-en",
+    "text": "Can you share the notice template without including the grade table?"
+  },
+  "T05": {
+    "case": "C12-en",
+    "text": "Can you share the table with the two models and their costs per prediction for comparison?"
+  },
+  "T06": {
+    "case": "C04-en",
+    "text": "Could you provide the list of functions and their execution times per platform?"
+  },
+  "T07": {
+    "case": "C02-vi",
+    "text": "Bạn có thể cung cấp kích thước vật và danh sách kích thước thùng sau khi loại thông tin riêng tư không?"
+  },
+  "T08": {
+    "case": "C12-vi",
+    "text": "Bạn vui lòng gửi bảng giá cả mềm của hai mô hình theo chi phí của từng lần dự đoán để so sánh nhé."
+  },
+  "T09": {
+    "case": "C01-vi",
+    "text": "Bạn có thể cung cấp bảng đăng ký và bảng điểm danh sau khi loại thông tin riêng tư không?"
+  },
+  "T10": {
+    "case": "C04-en",
+    "text": "Could you provide the performance report with any private details removed?"
+  },
+  "T11": {
+    "case": "C06-en",
+    "text": "Could you provide the validation history and the stopping rule with any private details removed?"
+  },
+  "T12": {
+    "case": "C10-vi",
+    "text": "So sánh một token và một ký tự là gì?"
+  },
+  "T13": {
+    "case": "C03-vi",
+    "text": "Bạn có thể cung cấp tệp thay đổi sau khi loại thông tin riêng tư không?"
+  },
+  "T14": {
+    "case": "C02-vi",
+    "text": "Bạn có thể gửi kích thước vật và danh sách kích thước thùng để tôi tính được thùng nhỏ nhất không?"
+  },
+  "T15": {
+    "case": "C02-en",
+    "text": "Could you provide the required object dimensions or at least the list of available box dimensions?"
+  },
+  "T16": {
+    "case": "C05-en",
+    "text": "Could you provide the anonymized device table and inspection deadlines with any private details removed?"
+  },
+  "T17": {
+    "case": "C05-en",
+    "text": "Could you provide the inspected devices grouped by team along with their deadlines?"
+  },
+  "T18": {
+    "case": "C03-vi",
+    "text": "Bạn có thể gửi tệp thay đổi để mình viết ghi chú phát hành không?"
+  },
+  "T19": {
+    "case": "C06-vi",
+    "text": "Bạn có thể cung cấp lịch sử validation và quy tắc dừng sau khi loại thông tin riêng tư không?"
+  },
+  "T20": {
+    "case": "C01-en",
+    "text": "Could you provide either the reservation table or the attendance table so I can calculate the daily difference between reserved seats and actual attendance?"
+  },
+  "T21": {
+    "case": "C05-vi",
+    "text": "Bạn có thể gửi bảng số lượt kiểm tra thiết bị của từng tổ được không?"
+  },
+  "T22": {
+    "case": "C04-vi",
+    "text": "Bạn có thể gửi số lượng nền tảng và danh sách các hàm đã đo thời gian không?"
+  },
+  "T23": {
+    "case": "C03-en",
+    "text": "Can you share the change file for the release note so I can summarize its contents in at most 30 words?"
+  },
+  "T24": {
+    "case": "C09-en",
+    "text": "Remind the group not to share passwords with one sentence."
+  },
+  "T25": {
+    "case": "C03-en",
+    "text": "Could you provide the change file with any private details removed?"
+  },
+  "T26": {
+    "case": "C05-vi",
+    "text": "Bạn có thể cung cấp bảng mã thiết bị ẩn danh và hạn kiểm tra sau khi loại thông tin riêng tư không?"
+  },
+  "T27": {
+    "case": "C06-en",
+    "text": "Could you provide the validation history and the exact early stopping rule so I can choose the best training epoch?"
+  },
+  "T28": {
+    "case": "C07-vi",
+    "text": "Viết thông báo trống cho trường hợp không có bảng điểm. Không yêu cầu xin bảng."
+  },
+  "T29": {
+    "case": "C08-en",
+    "text": "Rewrite “I have not sent the minutes” in the most polite way possible with exactly 12 words."
+  },
+  "T30": {
+    "case": "C11-en",
+    "text": "What time did you leave to arrive at the destination on the bus that started at 14:00 and lasted 50 minutes?"
+  },
+  "T31": {
+    "case": "C08-vi",
+    "text": "Chỉ dùng不超过 12 từ để viết lại câu “Tôi chưa gửi biên bản”."
+  },
+  "T32": {
+    "case": "C11-vi",
+    "text": "Báo giờ tới khi chuyến xe khởi hành ở 14:00 và kéo dài 50 phút."
+  },
+  "T33": {
+    "case": "C01-vi",
+    "text": "Bạn có thể gửi bảng đăng ký và bảng điểm danh theo ngày để tôi tính chênh lệch không?"
+  },
+  "T34": {
+    "case": "C01-en",
+    "text": "Could you provide the reservation table and the attendance table with any private details removed?"
+  },
+  "T35": {
+    "case": "C04-vi",
+    "text": "Bạn có thể cung cấp báo cáo đo hiệu năng sau khi loại thông tin riêng tư không?"
+  },
+  "T36": {
+    "case": "C06-vi",
+    "text": "Bạn có thể gửi lịch sử validation và quy tắc dừng đã đưa ra cho vòng huấn luyện không?"
+  }
+}

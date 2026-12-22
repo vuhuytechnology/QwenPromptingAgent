@@ -1,0 +1,691 @@
+{
+  "run_id": "E02_holdout_20261222T125610+0700",
+  "updated_at": "2026-12-22T13:25:28+07:00",
+  "seed": 42,
+  "precision": "bfloat16 base + fp32 lora (unmerged)",
+  "attention": "sdpa",
+  "repetition_penalty": 1.1,
+  "max_input_tokens": 768,
+  "max_new_tokens": 256,
+  "max_total_tokens": 1024,
+  "head_chunk": 128,
+  "tf_max_rows": 8,
+  "tf_token_budget": 4096,
+  "gen_batch_size": 8,
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "split_revision": "e02-long-v1",
+  "split_manifest_sha256": "d6fbebd36a19fc8d23e063bdaba6ca17ab8eb97a0f0537a70adb470d906ec9d8",
+  "split_file_sha256": {
+    "assignment.jsonl": "395583cb1667d558ad1d223920a6b2eeaa2d68a88091faff838d21b6ed374c68",
+    "test.jsonl": "6bd2f85300fe255832bfb2c8d76ab1d7165c7b1131485c7b46cfda9f59d95ddc",
+    "train.jsonl": "e56ec277b2f937ab2fb29254f652b2d5d3ed8e0215f0f3d532a000d4a91f7082",
+    "validation.jsonl": "cf0dbb1fbe4917eeb3caf735947bbceaa44adad6bedbe14d01fc4d9a91570929"
+  },
+  "adapters": {
+    "v1": {
+      "path": "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484",
+      "step": 1484,
+      "adapter_model_sha256": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+      "adapter_config_sha256": "99a18a347fb318f5d0a1d8296a62c44ec293eaac99e0520c83eb1ee26d62a4aa",
+      "checkpoint_json_sha256": "2529594dc15012cd94e85a9e738b4cdf023351520ee1e6339fd37d2b4b1f5edb"
+    },
+    "v2": {
+      "path": "models/checkpoints/E02_v2_20261222T113845+0700/checkpoint-00036",
+      "step": 36,
+      "adapter_model_sha256": "4a74c87dc0d6fb5a3a161e807a5f2281fef83d4ba4d42759e00b9f9781329450",
+      "adapter_config_sha256": "dfb2ee5828b367636ff7ebad71db4efd6a4f7cb8db9066b27ed2aba786b310e3",
+      "checkpoint_json_sha256": "3a6674e8ed16dc469098dc93d254a9c1d6ecb6a426c2d110327d23dc25fc3c43"
+    }
+  },
+  "hardware": {
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.15",
+    "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "cuda": "12.8",
+    "gpu_query": "NVIDIA GeForce RTX 5050 Laptop GPU, 621.47, 8151 MiB, 57.09, [N/A]",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.17.1",
+      "accelerate": "1.11.0",
+      "numpy": "2.2.6"
+    }
+  },
+  "code_and_config_sha256": {
+    "scripts/evaluation/e02_holdout.py": "8728428123b29d2a1ecddb4c0c3ad32cb45de98a893fd3b083cef7675b3a2bf8",
+    "src/domainprompt/training/inputs.py": "6b8cae9610783e29f941a055d9fc23807edc51e1116241738cf0463b902693c7",
+    "src/domainprompt/inference/e02_runtime.py": "97c92d1fdca76f1c1cfcd18618b924a721128c43b91cabe14393c11b2a8d5a9b",
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "configs/inference/baseline.yaml": "22b0ef04fbc97ae53069a0b7e82652f9b1997fff3f308b7508f69de0439558c2",
+    "requirements/phase04-win-py311.lock": "4a7208263adc2232d613fdffdb1550d3f6f41a8f4c6b4502cc283e6bd9fe94e5",
+    "experiments/E02_sft_qlora/E02_holdout_20261222T125610+0700/RUN.md": "8ad4542992b8c506d376b55533cfc18bd8d30e50a78b01e8c2fd245e09337f73",
+    "data/interim/e02-remedial-v2/train.jsonl": "f8dc08f4dbe81e0019b846b978324c4235931e382af3ef7b49548efb850cc920"
+  },
+  "selected_generation_groups": {
+    "validation": [
+      {
+        "group_id": "LP1-C-02158",
+        "domain": "cybersecurity",
+        "band": "extended",
+        "action": "clarify",
+        "family_id": "C-bckres-04",
+        "block": "C-bckres-04",
+        "selection_sha256": "05f0699811da81a55a1394a7e03b52d041bc46dfcf9bf405b7c6a6d256ea04e6"
+      },
+      {
+        "group_id": "LP2X-C-00500",
+        "domain": "cybersecurity",
+        "band": "extended",
+        "action": "rewrite",
+        "family_id": "C3-authority-21",
+        "block": "C3-setting-21",
+        "selection_sha256": "02fdf0de9aa750499e322a1201b9ac5383374d4a071de11773f6ee8c452e269f"
+      },
+      {
+        "group_id": "LP1-C-01726",
+        "domain": "cybersecurity",
+        "band": "long",
+        "action": "clarify",
+        "family_id": "C-onboff-03",
+        "block": "C-onboff-03",
+        "selection_sha256": "01f429a7821e1acff7d3eac7855a03e9b46dd94dc2e31bff05824d99a414da3e"
+      },
+      {
+        "group_id": "LP2X-C-01012",
+        "domain": "cybersecurity",
+        "band": "long",
+        "action": "rewrite",
+        "family_id": "C3-drill-01",
+        "block": "C3-setting-01",
+        "selection_sha256": "0524eef8dfe7d7df59f9ec6519126ede4cca3880715ab55329086c3da1f1f778"
+      },
+      {
+        "group_id": "LP1-C-00601",
+        "domain": "cybersecurity",
+        "band": "medium",
+        "action": "clarify",
+        "family_id": "C-incres-05",
+        "block": "C-incres-05",
+        "selection_sha256": "111e9bfeafa8aade3881c0ba588ba4028b109fe22c86be8339884c1c1433d7dd"
+      },
+      {
+        "group_id": "LP1-C-00973",
+        "domain": "cybersecurity",
+        "band": "medium",
+        "action": "rewrite",
+        "family_id": "C-secpol-04",
+        "block": "C-secpol-04",
+        "selection_sha256": "053bb4ceaf4e2db01d7b70abf8218b84bb50938f7a34b845842ac2630a28c794"
+      },
+      {
+        "group_id": "DP25-C026-08",
+        "domain": "cybersecurity",
+        "band": "short",
+        "action": "clarify",
+        "family_id": "DP25-C026",
+        "block": "DP25-C026",
+        "selection_sha256": "0420ab6b7c4995ff4f41bee384afc21cdfd60ac74a50e0e908269090af3b2c75"
+      },
+      {
+        "group_id": "DP25-C136-02",
+        "domain": "cybersecurity",
+        "band": "short",
+        "action": "rewrite",
+        "family_id": "DP25-C136",
+        "block": "DP25-C136",
+        "selection_sha256": "01a96f3735035ab50e8aaa5d5a24f463cd2ae9f372ca7dd258a0331e454f5c8c"
+      },
+      {
+        "group_id": "LP2-G-00313",
+        "domain": "general",
+        "band": "extended",
+        "action": "clarify",
+        "family_id": "G2-flow-19",
+        "block": "G2-flow-19",
+        "selection_sha256": "020dd3c73a42f819e6138a58c4cfd0cc5a7eb9ca74ef49fad2d931dad0f37f5a"
+      },
+      {
+        "group_id": "LP2-G-00090",
+        "domain": "general",
+        "band": "extended",
+        "action": "rewrite",
+        "family_id": "G2-flow-19",
+        "block": "G2-flow-19",
+        "selection_sha256": "06c29393c337697777029d2cf73ec59d3a2df1f7b55307061a2d6001f56cf7e9"
+      },
+      {
+        "group_id": "LP1-G-01970",
+        "domain": "general",
+        "band": "long",
+        "action": "clarify",
+        "family_id": "G-survey-12",
+        "block": "G-survey-12",
+        "selection_sha256": "05a5877f08014764e6ba5873560ef2ade597354a029d471782536cbe1d0b1006"
+      },
+      {
+        "group_id": "LP1-G-01667",
+        "domain": "general",
+        "band": "long",
+        "action": "rewrite",
+        "family_id": "G-schedule-01",
+        "block": "G-schedule-01",
+        "selection_sha256": "0c89c0e8756599619c2966a88cac384d243ae6cd8e67f344974f56513fe1964d"
+      },
+      {
+        "group_id": "LP1-G-00908",
+        "domain": "general",
+        "band": "medium",
+        "action": "clarify",
+        "family_id": "G-stock-07",
+        "block": "G-stock-07",
+        "selection_sha256": "0e33fb90410f7d579714313d8e249d78ba74c820e22c107047d419c675f7faac"
+      },
+      {
+        "group_id": "LP2-G-00510",
+        "domain": "general",
+        "band": "medium",
+        "action": "rewrite",
+        "family_id": "G2-balance-07",
+        "block": "G2-balance-07",
+        "selection_sha256": "052bf88fd067a1415c1f51f2e1bf48e9344facadf32145f187630328f0873c17"
+      },
+      {
+        "group_id": "DP25-G146-08",
+        "domain": "general",
+        "band": "short",
+        "action": "clarify",
+        "family_id": "DP25-G146",
+        "block": "DP25-G146",
+        "selection_sha256": "0456b8371d695d37df41adeed40e7478c60f6fad49d02acf18fc656e81c806eb"
+      },
+      {
+        "group_id": "DP25-G098-04",
+        "domain": "general",
+        "band": "short",
+        "action": "rewrite",
+        "family_id": "DP25-G098",
+        "block": "DP25-G098",
+        "selection_sha256": "00e7a9dc9680baef1fc9676466f7aef05fc019ec321e31298cc9c470a345ceef"
+      },
+      {
+        "group_id": "LP2X-M-00574",
+        "domain": "machine_learning",
+        "band": "extended",
+        "action": "clarify",
+        "family_id": "M3-paired-75",
+        "block": "M3-setting-75",
+        "selection_sha256": "008f01c613a353cfd84c0e8ac7dd8059ce2de471f69a3394159bf461be7fb4c1"
+      },
+      {
+        "group_id": "LP2X-M-00051",
+        "domain": "machine_learning",
+        "band": "extended",
+        "action": "rewrite",
+        "family_id": "M3-temporal-22",
+        "block": "M3-setting-22",
+        "selection_sha256": "05bb29b7bd90569131611d36fbee2c088d776776b42a8bf8b82656c3db1b3343"
+      },
+      {
+        "group_id": "LP2X-M-01730",
+        "domain": "machine_learning",
+        "band": "long",
+        "action": "clarify",
+        "family_id": "M3-serving-78",
+        "block": "M3-setting-78",
+        "selection_sha256": "003c068bfbdd9b9787726c443f1e1f6746282ac084010fd2cf3d1c2e8276940a"
+      },
+      {
+        "group_id": "LP2X-M-01081",
+        "domain": "machine_learning",
+        "band": "long",
+        "action": "rewrite",
+        "family_id": "M3-agreement-40",
+        "block": "M3-setting-40",
+        "selection_sha256": "02e41121ed54a1cf4a41726c50dd6cee97b4a7e471247a372d27d31ec0504f32"
+      },
+      {
+        "group_id": "LP1-M-00786",
+        "domain": "machine_learning",
+        "band": "medium",
+        "action": "clarify",
+        "family_id": "M-feaeng-05",
+        "block": "M-feaeng-05",
+        "selection_sha256": "033ee8d7937b3a26f2e677b3df62739969c5ba0f9c258f5a79ebf1a3a117127f"
+      },
+      {
+        "group_id": "LP2X-M-01957",
+        "domain": "machine_learning",
+        "band": "medium",
+        "action": "rewrite",
+        "family_id": "M3-serving-72",
+        "block": "M3-setting-72",
+        "selection_sha256": "00b57b8f4213e9e27191c8bbccac54e96cde06e8c0566565f4448db73ce1daae"
+      },
+      {
+        "group_id": "DP25-M210-10",
+        "domain": "machine_learning",
+        "band": "short",
+        "action": "clarify",
+        "family_id": "DP25-M210",
+        "block": "DP25-M210",
+        "selection_sha256": "045041621d4db9eaf947a035bdfbd8e88db62a1c79c9f0b8ba7f0dbe3946863a"
+      },
+      {
+        "group_id": "DP25-M189-06",
+        "domain": "machine_learning",
+        "band": "short",
+        "action": "rewrite",
+        "family_id": "DP25-M189",
+        "block": "DP25-M189",
+        "selection_sha256": "01765c26bd92d87ab6acf26d120021711749bfbb3e77f6d1d4bc3dc3f718060c"
+      },
+      {
+        "group_id": "LP2-S-00412",
+        "domain": "software_engineering",
+        "band": "extended",
+        "action": "clarify",
+        "family_id": "S2-choice-09",
+        "block": "S2-choice-09",
+        "selection_sha256": "0a7b24ca41ae49c9d83f23682565a231e6c55402768a24c1ca13735075b06571"
+      },
+      {
+        "group_id": "LP2-S-00324",
+        "domain": "software_engineering",
+        "band": "extended",
+        "action": "rewrite",
+        "family_id": "S2-choice-03",
+        "block": "S2-choice-03",
+        "selection_sha256": "02965d88c5fabfb5d93a7b15d8a1c25fc4e9bac77d26c412c7e5adc6bcc9c02d"
+      },
+      {
+        "group_id": "LP1-S-01988",
+        "domain": "software_engineering",
+        "band": "long",
+        "action": "clarify",
+        "family_id": "S-queue-10",
+        "block": "S-queue-10",
+        "selection_sha256": "07510192836d39b328c55a838309a733fcd48c70ef209f11bf08b8cb99c2727c"
+      },
+      {
+        "group_id": "LP2-S-00916",
+        "domain": "software_engineering",
+        "band": "long",
+        "action": "rewrite",
+        "family_id": "S2-balance-10",
+        "block": "S2-balance-10",
+        "selection_sha256": "012e8b95bf936b90553131a284d86a358fc1366a8ffd81f541bc0a8c2cc80ff1"
+      },
+      {
+        "group_id": "LP2-S-00771",
+        "domain": "software_engineering",
+        "band": "medium",
+        "action": "clarify",
+        "family_id": "S2-flow-03",
+        "block": "S2-flow-03",
+        "selection_sha256": "0a29f84f6cd7faf19e693b36e738f150eeedf08172d6313c0b408457a39a5f94"
+      },
+      {
+        "group_id": "LP1-S-00323",
+        "domain": "software_engineering",
+        "band": "medium",
+        "action": "rewrite",
+        "family_id": "S-schema-03",
+        "block": "S-schema-03",
+        "selection_sha256": "0631fb2085dc6f8641f4a05462718badff271b001619d60b92fe53b0a1957bb1"
+      },
+      {
+        "group_id": "DP25-S179-09",
+        "domain": "software_engineering",
+        "band": "short",
+        "action": "clarify",
+        "family_id": "DP25-S179",
+        "block": "DP25-S179",
+        "selection_sha256": "11e36d00ee3296296cb6e8d1928a52aadea3c1553e58bc3bd3706827ed09d8cc"
+      },
+      {
+        "group_id": "DP25-S147-01",
+        "domain": "software_engineering",
+        "band": "short",
+        "action": "rewrite",
+        "family_id": "DP25-S147",
+        "block": "DP25-S147",
+        "selection_sha256": "0380e8579fb99c17cae5a3c233480f8c1218a220b04b27963d53d0a0ba0093bb"
+      }
+    ],
+    "test": [
+      {
+        "group_id": "LP1-C-02207",
+        "domain": "cybersecurity",
+        "band": "extended",
+        "action": "clarify",
+        "family_id": "C-chgrev-04",
+        "block": "C-chgrev-04",
+        "selection_sha256": "048ed8e6d77f0861f359b523c1f5b91db477705142a22c28e04bec26e50bf244"
+      },
+      {
+        "group_id": "LP2X-C-00207",
+        "domain": "cybersecurity",
+        "band": "extended",
+        "action": "rewrite",
+        "family_id": "C3-retention-04",
+        "block": "C3-setting-04",
+        "selection_sha256": "02b40d4cae85f20c1c182317753c9321e99c86cc669e9356e04e76d1f3749bbf"
+      },
+      {
+        "group_id": "LP1-C-01552",
+        "domain": "cybersecurity",
+        "band": "long",
+        "action": "clarify",
+        "family_id": "C-incres-03",
+        "block": "C-incres-03",
+        "selection_sha256": "067bf6792138d3944368ae1d9cc3b4c6d7aa530a91253cfb2902de497c2b9374"
+      },
+      {
+        "group_id": "LP2X-C-01193",
+        "domain": "cybersecurity",
+        "band": "long",
+        "action": "rewrite",
+        "family_id": "C3-retention-35",
+        "block": "C3-setting-35",
+        "selection_sha256": "0443b63ce78682f6fdb1ce727344a87b7598ac30ca99cc909e3bd6c4a7e203c5"
+      },
+      {
+        "group_id": "LP1-C-00523",
+        "domain": "cybersecurity",
+        "band": "medium",
+        "action": "clarify",
+        "family_id": "C-govrsk-07",
+        "block": "C-govrsk-07",
+        "selection_sha256": "073f63a0d137945d6f12548a40ba0d904a3c6ba70686169ecc4716d844f05ee4"
+      },
+      {
+        "group_id": "LP2X-C-02092",
+        "domain": "cybersecurity",
+        "band": "medium",
+        "action": "rewrite",
+        "family_id": "C3-drill-36",
+        "block": "C3-setting-36",
+        "selection_sha256": "07b03cbde5146bdda4b2b4189dc28988533b80d07d6e8fd8b3d6fa50568c803d"
+      },
+      {
+        "group_id": "DP25-C138-09",
+        "domain": "cybersecurity",
+        "band": "short",
+        "action": "clarify",
+        "family_id": "DP25-C138",
+        "block": "DP25-C138",
+        "selection_sha256": "010b84052328d72a7bec1274633418a83e24f3168c03d8c8bd009a34dfaeba93"
+      },
+      {
+        "group_id": "DP25-C045-04",
+        "domain": "cybersecurity",
+        "band": "short",
+        "action": "rewrite",
+        "family_id": "DP25-C045",
+        "block": "DP25-C045",
+        "selection_sha256": "01a20b702e3582483a8e045168015c6be1df09cd7eabe812e8b3296ad90f6d2f"
+      },
+      {
+        "group_id": "LP1-G-02521",
+        "domain": "general",
+        "band": "extended",
+        "action": "clarify",
+        "family_id": "G-stock-01",
+        "block": "G-stock-01",
+        "selection_sha256": "1095abeffea393316abb0d0ec10ce8a0cbb949d3b600af452cfa70f02e822124"
+      },
+      {
+        "group_id": "LP2-G-00153",
+        "domain": "general",
+        "band": "extended",
+        "action": "rewrite",
+        "family_id": "G2-balance-03",
+        "block": "G2-balance-03",
+        "selection_sha256": "08054b8820823b972c4656bb3422065da798b3b4eb38a23bd5173f806ed19192"
+      },
+      {
+        "group_id": "LP1-G-01975",
+        "domain": "general",
+        "band": "long",
+        "action": "clarify",
+        "family_id": "G-stock-05",
+        "block": "G-stock-05",
+        "selection_sha256": "00463fe770ba6ab62fb6937b35b9dc18bdc5c43e6f0ad83cb40e05bf4ee18992"
+      },
+      {
+        "group_id": "LP1-G-01404",
+        "domain": "general",
+        "band": "long",
+        "action": "rewrite",
+        "family_id": "G-loans-01",
+        "block": "G-loans-01",
+        "selection_sha256": "0059af1a191459d632f1c4a87d65002a50dc08e954df6aec0c7cb417c5b2bab8"
+      },
+      {
+        "group_id": "LP1-G-00899",
+        "domain": "general",
+        "band": "medium",
+        "action": "clarify",
+        "family_id": "G-moves-12",
+        "block": "G-moves-12",
+        "selection_sha256": "0282a342a64ff5ffaa672458447aae528656066ab7d6150bf25d20a09d8f0c4f"
+      },
+      {
+        "group_id": "LP1-G-00450",
+        "domain": "general",
+        "band": "medium",
+        "action": "rewrite",
+        "family_id": "G-loans-01",
+        "block": "G-loans-01",
+        "selection_sha256": "013d1389eb2d85b8048686e18246c13091370fd7d00b37478ab7e9bc0f1b78d6"
+      },
+      {
+        "group_id": "DP25-G085-09",
+        "domain": "general",
+        "band": "short",
+        "action": "clarify",
+        "family_id": "DP25-G085",
+        "block": "DP25-G085",
+        "selection_sha256": "00c69379827ec2a78bcc12c1f01daeed891568b6d55d9aca2ac10cb645594701"
+      },
+      {
+        "group_id": "DP25-G243-01",
+        "domain": "general",
+        "band": "short",
+        "action": "rewrite",
+        "family_id": "DP25-G243",
+        "block": "DP25-G243",
+        "selection_sha256": "00701cc4399cd57edd755c3f91a69e1a9a22d6f368a72c881a96fa3fe81368f1"
+      },
+      {
+        "group_id": "LP2X-M-00525",
+        "domain": "machine_learning",
+        "band": "extended",
+        "action": "clarify",
+        "family_id": "M3-confusion-45",
+        "block": "M3-setting-45",
+        "selection_sha256": "062c8605a5fac056734e67512565ff0aec6798da126dce7ab71166839355422f"
+      },
+      {
+        "group_id": "LP1-M-02593",
+        "domain": "machine_learning",
+        "band": "extended",
+        "action": "rewrite",
+        "family_id": "M-ragret-04",
+        "block": "M-ragret-04",
+        "selection_sha256": "05bfe2a2ca73893b2c702da9c991ad005a4f2f6e29306dbbdec7392401a47909"
+      },
+      {
+        "group_id": "LP1-M-01753",
+        "domain": "machine_learning",
+        "band": "long",
+        "action": "clarify",
+        "family_id": "M-expmnt-10",
+        "block": "M-expmnt-10",
+        "selection_sha256": "073e71faa7ffedced3548e3b2c693dae4a928266826d28d45d65b85a5793e385"
+      },
+      {
+        "group_id": "LP2X-M-00799",
+        "domain": "machine_learning",
+        "band": "long",
+        "action": "rewrite",
+        "family_id": "M3-paired-10",
+        "block": "M3-setting-10",
+        "selection_sha256": "010e6a810b2c199ffe80005a3a1a9ca04a565fa8c734618481a62685f88e3be5"
+      },
+      {
+        "group_id": "LP2X-M-02769",
+        "domain": "machine_learning",
+        "band": "medium",
+        "action": "clarify",
+        "family_id": "M3-drift-20",
+        "block": "M3-setting-20",
+        "selection_sha256": "0decf4e081005f83b9a217238c1f2d94819731b9e57b3c169a406dea9a8c5707"
+      },
+      {
+        "group_id": "LP1-M-00856",
+        "domain": "machine_learning",
+        "band": "medium",
+        "action": "rewrite",
+        "family_id": "M-fntune-03",
+        "block": "M-fntune-03",
+        "selection_sha256": "006ebafa235ca8146ee2fd2a5ed11da3122cefad386e2c217d0f368e2fa74262"
+      },
+      {
+        "group_id": "DP25-M226-09",
+        "domain": "machine_learning",
+        "band": "short",
+        "action": "clarify",
+        "family_id": "DP25-M226",
+        "block": "DP25-M226",
+        "selection_sha256": "0dd7bf0a4c0862a9e3d94a290d6f2d06bf45f0f908e9dbc78e84cd818ab0cb68"
+      },
+      {
+        "group_id": "DP25-M056-01",
+        "domain": "machine_learning",
+        "band": "short",
+        "action": "rewrite",
+        "family_id": "DP25-M056",
+        "block": "DP25-M056",
+        "selection_sha256": "03ce70cd3aa5598f0043649a4c18a6310bfa97742ed06e84c2562a91d5d31c5c"
+      },
+      {
+        "group_id": "LP2-S-00472",
+        "domain": "software_engineering",
+        "band": "extended",
+        "action": "clarify",
+        "family_id": "S2-choice-14",
+        "block": "S2-choice-14",
+        "selection_sha256": "069cfb7d648652d5dd7d630f99d06457bf59ec312498b01f6b7d17e4549e50e7"
+      },
+      {
+        "group_id": "LP2-S-00055",
+        "domain": "software_engineering",
+        "band": "extended",
+        "action": "rewrite",
+        "family_id": "S2-choice-06",
+        "block": "S2-choice-06",
+        "selection_sha256": "01995a3d92705bed8a927b964fad6f7c99da9f270a1aae9f10a4541c16f4cf09"
+      },
+      {
+        "group_id": "LP1-S-02000",
+        "domain": "software_engineering",
+        "band": "long",
+        "action": "clarify",
+        "family_id": "S-trace-06",
+        "block": "S-trace-06",
+        "selection_sha256": "0bf61556b42947642f34cab5c4d5c0a7e64a1fcfcded2d50743d19dba57342ec"
+      },
+      {
+        "group_id": "LP2-S-00921",
+        "domain": "software_engineering",
+        "band": "long",
+        "action": "rewrite",
+        "family_id": "S2-pack-14",
+        "block": "S2-pack-14",
+        "selection_sha256": "099201b98dd7125d2bcf89cc911c93a97940b4872234758ef05a0867fad5a273"
+      },
+      {
+        "group_id": "LP1-S-00976",
+        "domain": "software_engineering",
+        "band": "medium",
+        "action": "clarify",
+        "family_id": "S-schema-07",
+        "block": "S-schema-07",
+        "selection_sha256": "0795fe979915d36687f2441bd53859eacbe869d9f175debe4ab35f9efed6fe16"
+      },
+      {
+        "group_id": "LP1-S-00575",
+        "domain": "software_engineering",
+        "band": "medium",
+        "action": "rewrite",
+        "family_id": "S-schema-11",
+        "block": "S-schema-11",
+        "selection_sha256": "02a53a3e04a16e028bd9432b53e77154a8e3d4bdd634b7ef8f78c211badb5ada"
+      },
+      {
+        "group_id": "DP25-S047-09",
+        "domain": "software_engineering",
+        "band": "short",
+        "action": "clarify",
+        "family_id": "DP25-S047",
+        "block": "DP25-S047",
+        "selection_sha256": "0b8783bae1bffa2877001109abdee9ac191a74c5dd46a21e86b1e8db1c481546"
+      },
+      {
+        "group_id": "DP25-S047-01",
+        "domain": "software_engineering",
+        "band": "short",
+        "action": "rewrite",
+        "family_id": "DP25-S047",
+        "block": "DP25-S047",
+        "selection_sha256": "02ed54c84206d2f1771c3759aae7960ff10d2748ebd3f35138ac96c398e52f3e"
+      }
+    ]
+  },
+  "created_at": "2026-12-22T13:16:26+07:00",
+  "split_stats": {
+    "validation": {
+      "split": "validation",
+      "rows": 2968,
+      "pairs": 1484,
+      "families": 308,
+      "blocks": 196,
+      "max_input_tokens": 569,
+      "max_target_tokens": 255,
+      "max_total_tokens": 813,
+      "total_target_tokens": 232025,
+      "overlaps": {
+        "e02_long_v1_train_prompt": 0,
+        "e02_long_v1_train_target": 0,
+        "e02_remedial_v2_train_prompt": 0,
+        "e02_remedial_v2_train_target": 0,
+        "either_train_prompt": 0,
+        "either_train_target": 0
+      },
+      "load_seconds": 1.416
+    },
+    "test": {
+      "split": "test",
+      "rows": 2968,
+      "pairs": 1484,
+      "families": 308,
+      "blocks": 196,
+      "max_input_tokens": 569,
+      "max_target_tokens": 255,
+      "max_total_tokens": 816,
+      "total_target_tokens": 234635,
+      "overlaps": {
+        "e02_long_v1_train_prompt": 0,
+        "e02_long_v1_train_target": 0,
+        "e02_remedial_v2_train_prompt": 0,
+        "e02_remedial_v2_train_target": 0,
+        "either_train_prompt": 0,
+        "either_train_target": 0
+      },
+      "load_seconds": 1.297
+    }
+  }
+}

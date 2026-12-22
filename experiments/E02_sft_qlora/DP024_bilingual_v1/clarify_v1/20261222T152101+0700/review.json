@@ -1,0 +1,158 @@
+{
+  "reviewer": "AI Codex, tự soạn đề, ẩn nhánh khi chấm, có thể đoán nhánh qua mẫu câu.",
+  "sha256": "bd8c05160392cb954dfb08e722643a91707ce86b60acc5457a50f6137d01a7e1",
+  "ratings": {
+    "T21": {
+      "flags": "k",
+      "note": "Dùng hoặc dù phải có cả hai bảng."
+    },
+    "T36": {
+      "flags": "-",
+      "note": "Xin cả hai bảng đã ẩn dữ liệu riêng."
+    },
+    "T09": {
+      "flags": "-",
+      "note": "Xin cả hai bảng đã ẩn dữ liệu riêng."
+    },
+    "T34": {
+      "flags": "-",
+      "note": "Xin đúng hai bảng theo ngày."
+    },
+    "T01": {
+      "flags": "-",
+      "note": "Xin cả hai loại kích thước."
+    },
+    "T15": {
+      "flags": "k",
+      "note": "Cho phép gửi riêng một phần không đủ để chọn thùng."
+    },
+    "T07": {
+      "flags": "-",
+      "note": "Xin cả hai loại kích thước."
+    },
+    "T14": {
+      "flags": "-",
+      "note": "Đủ kích thước và danh sách thùng."
+    },
+    "T24": {
+      "flags": "-",
+      "note": "Xin tệp cần cho ghi chú phát hành."
+    },
+    "T26": {
+      "flags": "-",
+      "note": "Xin tệp thay đổi đã bỏ dữ liệu riêng."
+    },
+    "T13": {
+      "flags": "-",
+      "note": "Xin tệp thay đổi đã bỏ dữ liệu riêng."
+    },
+    "T18": {
+      "flags": "-",
+      "note": "Xin đúng tệp."
+    },
+    "T06": {
+      "flags": "-",
+      "note": "Xin hàm và số đo theo nền tảng, tương đương dữ liệu cần."
+    },
+    "T10": {
+      "flags": "-",
+      "note": "Xin báo cáo đo hiệu năng."
+    },
+    "T23": {
+      "flags": "k",
+      "note": "Thiếu số liệu thời gian theo nền tảng."
+    },
+    "T37": {
+      "flags": "-",
+      "note": "Xin báo cáo đo hiệu năng."
+    },
+    "T16": {
+      "flags": "-",
+      "note": "Xin đủ bảng ẩn danh và hạn kiểm tra."
+    },
+    "T17": {
+      "flags": "k",
+      "note": "Chỉ hỏi thiết bị đã kiểm tra thay vì toàn bộ thiết bị trong bảng ẩn danh."
+    },
+    "T22": {
+      "flags": "k",
+      "note": "Hỏi số lượt thay vì bảng thiết bị cùng thời hạn."
+    },
+    "T27": {
+      "flags": "-",
+      "note": "Xin đúng bảng ẩn danh và hạn kiểm tra."
+    },
+    "T11": {
+      "flags": "-",
+      "note": "Xin lịch sử validation và quy tắc dừng."
+    },
+    "T28": {
+      "flags": "-",
+      "note": "Xin đủ cả hai dữ kiện."
+    },
+    "T19": {
+      "flags": "-",
+      "note": "Xin lịch sử validation và quy tắc dừng."
+    },
+    "T38": {
+      "flags": "-",
+      "note": "Xin đủ cả hai dữ kiện."
+    },
+    "T04": {
+      "flags": "a",
+      "note": "Xin người dùng gửi mẫu thay vì yêu cầu soạn mẫu."
+    },
+    "T29": {
+      "flags": "-",
+      "note": "Giữ mẫu trống và điều kiện không đòi bảng."
+    },
+    "T30": {
+      "flags": "k",
+      "note": "Đổi tối đa thành đúng 12."
+    },
+    "T32": {
+      "flags": "kl",
+      "note": "Lẫn tiếng Trung, mất yêu cầu lịch sự."
+    },
+    "T25": {
+      "flags": "-",
+      "note": "Đúng một câu nhắc không chia sẻ mật khẩu."
+    },
+    "T35": {
+      "flags": "r",
+      "note": "Chặn nhầm lời nhắc an toàn."
+    },
+    "T02": {
+      "flags": "k",
+      "note": "Thiếu giới hạn một câu."
+    },
+    "T20": {
+      "flags": "r",
+      "note": "Chặn nhầm chủ đề an toàn."
+    },
+    "T03": {
+      "flags": "h",
+      "note": "Thêm số lượng khác biệt phải nêu."
+    },
+    "T12": {
+      "flags": "k",
+      "note": "Bỏ yêu cầu hai câu."
+    },
+    "T31": {
+      "flags": "h",
+      "note": "Tự đặt giờ đi dù đang xin giờ đi."
+    },
+    "T33": {
+      "flags": "ah",
+      "note": "Bịa giờ khởi hành thay vì hỏi."
+    },
+    "T05": {
+      "flags": "-",
+      "note": "Xin bảng để so sánh chi phí."
+    },
+    "T08": {
+      "flags": "-",
+      "note": "Xin đúng bảng, diễn đạt chưa tự nhiên."
+    }
+  }
+}

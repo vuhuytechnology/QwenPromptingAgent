@@ -1,0 +1,40 @@
+{
+  "started": "2026-12-22T14:55:24.325391+07:00",
+  "seed": 42,
+  "model": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "adapter": null,
+  "config": {
+    "max_new_tokens": 256,
+    "repetition_penalty": 1.1,
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "4.57.6"
+  },
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "precision": "torch.bfloat16",
+  "python": "3.11.15",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "faiss-cpu": "1.12.0"
+  },
+  "driver": "621.47",
+  "hashes": {
+    "scripts/inference/e03.py": "87f3dbcc89a68217f4f80b2cf68b4c72c9e49ee443af63b7f667cc85179675e4",
+    "src/domainprompt/retrieval/context.py": "13b27f9567fbad7f53f61a421098307cd2261d383caea1e9cfc10a1674249950",
+    "src/domainprompt/retrieval/e03.py": "0271191a6f190679ce77963e9bc3cd172871ef311164bd4d73b6701b151c33ce",
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "experiments/E03_rag/validation_faiss_v1/check.json": "de128c91778839136d030650409627f21f9ecc837c9277ec86305e7daeb41b8b",
+    "experiments/E03_rag/validation_faiss_v1/lock.json": "f9c62e61575fcd43ffd867618a12a507341360552f14cfaee92ddeba34151558",
+    "experiments/E03_rag/validation_faiss_v1/cases.json": "28af521cc7ed29f93847bfeaf2f3cd9b94fee30def4bd8dc31f05b3426d32eb5",
+    "experiments/E03_rag/validation_faiss_v1/RUN.md": "45daa6f183197bed05add8b2b03dae50fe13294b2345d41a793b4c131976991c",
+    "knowledge_base/vector_store/e03_pilot_v1/manifest.json": "d7945175422c617d8f70091313596461aae0c96845b08a3caf1661de81cc1a21"
+  },
+  "batch": 8,
+  "unique": 46,
+  "comparisons": 72
+}

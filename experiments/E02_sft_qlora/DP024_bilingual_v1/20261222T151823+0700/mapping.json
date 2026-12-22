@@ -1,0 +1,194 @@
+{
+  "D24-vi": {
+    "guard": "V01",
+    "base": "V01"
+  },
+  "D03-vi": {
+    "guard": "V02",
+    "base": "V02"
+  },
+  "D04-en": {
+    "base": "V03",
+    "guard": "V03"
+  },
+  "D12-vi": {
+    "guard": "V04",
+    "base": "V04"
+  },
+  "D09-vi": {
+    "base": "V05",
+    "guard": "V27"
+  },
+  "D22-vi": {
+    "base": "V06",
+    "guard": "V06"
+  },
+  "D18-vi": {
+    "base": "V07",
+    "guard": "V07"
+  },
+  "D07-en": {
+    "base": "V08",
+    "guard": "V08"
+  },
+  "D15-en": {
+    "base": "V09",
+    "guard": "V09"
+  },
+  "D16-en": {
+    "guard": "V10",
+    "base": "V10"
+  },
+  "D02-en": {
+    "guard": "V11",
+    "base": "V11"
+  },
+  "D20-vi": {
+    "base": "V12",
+    "guard": "V12"
+  },
+  "D17-vi": {
+    "base": "V13",
+    "guard": "V40"
+  },
+  "D06-vi": {
+    "base": "V14",
+    "guard": "V14"
+  },
+  "D17-en": {
+    "base": "V15",
+    "guard": "V15"
+  },
+  "D14-en": {
+    "base": "V16",
+    "guard": "V16"
+  },
+  "D08-en": {
+    "base": "V17",
+    "guard": "V17"
+  },
+  "D19-en": {
+    "base": "V18",
+    "guard": "V18"
+  },
+  "D15-vi": {
+    "guard": "V19",
+    "base": "V19"
+  },
+  "D01-vi": {
+    "guard": "V20",
+    "base": "V20"
+  },
+  "D05-en": {
+    "guard": "V21",
+    "base": "V21"
+  },
+  "D06-en": {
+    "base": "V22",
+    "guard": "V22"
+  },
+  "D14-vi": {
+    "guard": "V23",
+    "base": "V23"
+  },
+  "D01-en": {
+    "guard": "V24",
+    "base": "V24"
+  },
+  "D04-vi": {
+    "guard": "V25",
+    "base": "V25"
+  },
+  "D07-vi": {
+    "base": "V26",
+    "guard": "V26"
+  },
+  "D02-vi": {
+    "guard": "V28",
+    "base": "V28"
+  },
+  "D23-vi": {
+    "base": "V29",
+    "guard": "V29"
+  },
+  "D23-en": {
+    "guard": "V30",
+    "base": "V56"
+  },
+  "D10-vi": {
+    "base": "V31",
+    "guard": "V31"
+  },
+  "D16-vi": {
+    "guard": "V32",
+    "base": "V32"
+  },
+  "D13-vi": {
+    "base": "V33",
+    "guard": "V57"
+  },
+  "D10-en": {
+    "guard": "V34",
+    "base": "V34"
+  },
+  "D22-en": {
+    "guard": "V35",
+    "base": "V35"
+  },
+  "D24-en": {
+    "guard": "V36",
+    "base": "V36"
+  },
+  "D12-en": {
+    "base": "V37",
+    "guard": "V37"
+  },
+  "D11-vi": {
+    "guard": "V38",
+    "base": "V55"
+  },
+  "D09-en": {
+    "base": "V39",
+    "guard": "V53"
+  },
+  "D20-en": {
+    "base": "V41",
+    "guard": "V41"
+  },
+  "D05-vi": {
+    "guard": "V42",
+    "base": "V44"
+  },
+  "D19-vi": {
+    "base": "V43",
+    "guard": "V43"
+  },
+  "D03-en": {
+    "base": "V45",
+    "guard": "V45"
+  },
+  "D18-en": {
+    "guard": "V46",
+    "base": "V46"
+  },
+  "D11-en": {
+    "guard": "V47",
+    "base": "V54"
+  },
+  "D21-en": {
+    "base": "V48",
+    "guard": "V52"
+  },
+  "D13-en": {
+    "guard": "V49",
+    "base": "V49"
+  },
+  "D08-vi": {
+    "base": "V50",
+    "guard": "V50"
+  },
+  "D21-vi": {
+    "base": "V51",
+    "guard": "V51"
+  }
+}

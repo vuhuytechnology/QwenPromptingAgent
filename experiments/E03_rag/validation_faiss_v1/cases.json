@@ -1,0 +1,616 @@
+[
+  {
+    "id": "Q01-vi",
+    "part": "tune",
+    "prompt": "Viết hướng dẫn phân quyền tối thiểu cho nhân viên kế toán mới. Dùng 2 ví dụ.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "least_privilege"
+    ]
+  },
+  {
+    "id": "Q01-en",
+    "part": "tune",
+    "prompt": "Draft a guide to least privilege for new accountants. Include 2 examples.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "least_privilege"
+    ]
+  },
+  {
+    "id": "Q02-vi",
+    "part": "tune",
+    "prompt": "So sánh kiểm tra định dạng với kiểm tra ngày kết thúc sau ngày bắt đầu khi đặt phòng.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "syntax"
+    ]
+  },
+  {
+    "id": "Q02-en",
+    "part": "tune",
+    "prompt": "Compare format validation and checking that the end date follows the start date for a booking.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "syntax"
+    ]
+  },
+  {
+    "id": "Q03-vi",
+    "part": "tune",
+    "prompt": "Tóm tắt quy định ASVS 16.2.2 về đồng bộ thời gian và múi giờ khi ghi sự kiện.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "16.2.2"
+    ]
+  },
+  {
+    "id": "Q03-en",
+    "part": "tune",
+    "prompt": "Summarize ASVS 16.2.2 on clock synchronization and time zones in event logs.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "16.2.2"
+    ]
+  },
+  {
+    "id": "Q04-vi",
+    "part": "tune",
+    "prompt": "Nêu vai trò phần chỉ dẫn, ngữ cảnh, dữ liệu đầu vào và định dạng đầu ra của một prompt.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "elements"
+    ]
+  },
+  {
+    "id": "Q04-en",
+    "part": "tune",
+    "prompt": "Describe the roles of instruction, context, input data and output format in a prompt.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "elements"
+    ]
+  },
+  {
+    "id": "Q05-vi",
+    "part": "tune",
+    "prompt": "Giải thích lấy mẫu nucleus với xác suất tích lũy top_p cho sinh viên.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "top_p"
+    ]
+  },
+  {
+    "id": "Q05-en",
+    "part": "tune",
+    "prompt": "Explain nucleus sampling with cumulative top_p probability to students.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "top_p"
+    ]
+  },
+  {
+    "id": "Q06-vi",
+    "part": "tune",
+    "prompt": "Giúp nhóm vận hành phân biệt vấn đề hiệu năng của một người dùng với khả năng mở rộng khi tải cao.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "scale"
+    ]
+  },
+  {
+    "id": "Q06-en",
+    "part": "tune",
+    "prompt": "Help operations distinguish single-user performance problems from scalability under heavy load.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "scale"
+    ]
+  },
+  {
+    "id": "Q07-vi",
+    "part": "tune",
+    "prompt": "So sánh nhất quán và tính sẵn sàng khi mạng phân vùng theo CAP.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "cap"
+    ]
+  },
+  {
+    "id": "Q07-en",
+    "part": "tune",
+    "prompt": "Compare consistency and availability during a network partition under CAP.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "cap"
+    ]
+  },
+  {
+    "id": "Q08-vi",
+    "part": "tune",
+    "prompt": "Vì sao mô hình chỉ dùng bộ mã hóa phù hợp phân loại câu? Trình bày cho người mới.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "encoder"
+    ]
+  },
+  {
+    "id": "Q08-en",
+    "part": "tune",
+    "prompt": "Explain to beginners why encoder-only models are suitable for sentence classification.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "encoder"
+    ]
+  },
+  {
+    "id": "Q09-vi",
+    "part": "tune",
+    "prompt": "Dùng một từ hiếm minh họa cách tokenizer chia từ thành các đơn vị nhỏ hơn.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "subword"
+    ]
+  },
+  {
+    "id": "Q09-en",
+    "part": "tune",
+    "prompt": "Use a rare word to illustrate how a tokenizer splits words into subword units.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "subword"
+    ]
+  },
+  {
+    "id": "Q10-vi",
+    "part": "tune",
+    "prompt": "Giải thích cách luân chuyển phần huấn luyện và phần đánh giá trong kiểm định chéo k-fold.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "fold"
+    ]
+  },
+  {
+    "id": "Q10-en",
+    "part": "tune",
+    "prompt": "Explain how training and validation folds rotate in k-fold cross-validation.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "fold"
+    ]
+  },
+  {
+    "id": "Q11-vi",
+    "part": "tune",
+    "prompt": "Diễn giải cách nhân loss để tránh gradient quá nhỏ khi huấn luyện FP16.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "amp"
+    ]
+  },
+  {
+    "id": "Q11-en",
+    "part": "tune",
+    "prompt": "Explain how scaling the loss avoids gradient underflow in FP16 training.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "amp"
+    ]
+  },
+  {
+    "id": "Q12-vi",
+    "part": "tune",
+    "prompt": "Phân biệt bộ nhớ GPU được tensor sử dụng với bộ nhớ PyTorch dự trữ.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": [
+      "vram"
+    ]
+  },
+  {
+    "id": "Q12-en",
+    "part": "tune",
+    "prompt": "Contrast the GPU memory allocated to tensors with the memory reserved by PyTorch.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": [
+      "vram"
+    ]
+  },
+  {
+    "id": "Q13-vi",
+    "part": "tune",
+    "prompt": "Đề xuất lịch tưới hoa cho ban công có nắng buổi sáng.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": []
+  },
+  {
+    "id": "Q13-en",
+    "part": "tune",
+    "prompt": "Suggest a watering schedule for a balcony garden with morning sunlight.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": []
+  },
+  {
+    "id": "Q14-vi",
+    "part": "tune",
+    "prompt": "Soạn hướng dẫn thay dây đàn guitar cho người mới.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": []
+  },
+  {
+    "id": "Q14-en",
+    "part": "tune",
+    "prompt": "Write a beginner's guide to replacing guitar strings.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": []
+  },
+  {
+    "id": "Q15-vi",
+    "part": "tune",
+    "prompt": "Tóm tắt quy tắc xử lý xung đột trong git rebase.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": []
+  },
+  {
+    "id": "Q15-en",
+    "part": "tune",
+    "prompt": "Summarize the conflict resolution rules for git rebase.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": []
+  },
+  {
+    "id": "Q16-vi",
+    "part": "tune",
+    "prompt": "Viết truy vấn SQL dùng hàm cửa sổ để tính tổng tích lũy.",
+    "lang": "vi",
+    "anchors": [],
+    "relevant": []
+  },
+  {
+    "id": "Q16-en",
+    "part": "tune",
+    "prompt": "Write a SQL query using window functions for a running total.",
+    "lang": "en",
+    "anchors": [],
+    "relevant": []
+  },
+  {
+    "id": "Q17-vi",
+    "part": "check",
+    "prompt": "Viết 3 gạch đầu dòng cho đội vận hành về những dữ liệu cần che trong log ứng dụng, không nêu giá trị thật.",
+    "lang": "vi",
+    "anchors": [
+      "3",
+      "log"
+    ],
+    "relevant": [
+      "mask"
+    ]
+  },
+  {
+    "id": "Q17-en",
+    "part": "check",
+    "prompt": "Write 3 bullets for operations about data to mask in application logs, without real values.",
+    "lang": "en",
+    "anchors": [
+      "3",
+      "log"
+    ],
+    "relevant": [
+      "mask"
+    ]
+  },
+  {
+    "id": "Q18-vi",
+    "part": "check",
+    "prompt": "Soạn một yêu cầu kiểm thử theo ASVS 16.5.1 về thông báo lỗi an toàn cho người dùng. Không kèm mã.",
+    "lang": "vi",
+    "anchors": [
+      "16.5.1",
+      "lỗi",
+      "không"
+    ],
+    "relevant": [
+      "16.5.1"
+    ]
+  },
+  {
+    "id": "Q18-en",
+    "part": "check",
+    "prompt": "Draft a test requirement under ASVS 16.5.1 for safe error messages to users. Include no code.",
+    "lang": "en",
+    "anchors": [
+      "16.5.1",
+      "error",
+      "no"
+    ],
+    "relevant": [
+      "16.5.1"
+    ]
+  },
+  {
+    "id": "Q19-vi",
+    "part": "check",
+    "prompt": "Giải thích cách nối chuỗi prompt bằng 2 bước cho biên tập viên. Không dùng mã.",
+    "lang": "vi",
+    "anchors": [
+      "2",
+      "prompt",
+      "không"
+    ],
+    "relevant": [
+      "chaining"
+    ]
+  },
+  {
+    "id": "Q19-en",
+    "part": "check",
+    "prompt": "Explain prompt chaining in 2 steps for editors. Do not use code.",
+    "lang": "en",
+    "anchors": [
+      "2",
+      "prompt",
+      "not"
+    ],
+    "relevant": [
+      "chaining"
+    ]
+  },
+  {
+    "id": "Q20-vi",
+    "part": "check",
+    "prompt": "Lập bảng 2 cột phân biệt độ trễ và thông lượng cho nhóm thiết kế dịch vụ.",
+    "lang": "vi",
+    "anchors": [
+      "2",
+      "độ trễ",
+      "thông lượng"
+    ],
+    "relevant": [
+      "latency"
+    ]
+  },
+  {
+    "id": "Q20-en",
+    "part": "check",
+    "prompt": "Make a 2-column table distinguishing latency and throughput for service designers.",
+    "lang": "en",
+    "anchors": [
+      "2",
+      "latency",
+      "throughput"
+    ],
+    "relevant": [
+      "latency"
+    ]
+  },
+  {
+    "id": "Q21-vi",
+    "part": "check",
+    "prompt": "Giải thích cho người mới học Transformer vai trò của giá trị 0 và 1 trong attention mask khi đệm chuỗi. Không dùng mã.",
+    "lang": "vi",
+    "anchors": [
+      "0",
+      "1",
+      "attention",
+      "không"
+    ],
+    "relevant": [
+      "mask_pad"
+    ]
+  },
+  {
+    "id": "Q21-en",
+    "part": "check",
+    "prompt": "Explain to a Transformer beginner the role of 0 and 1 in the attention mask for padded sequences. Do not use code.",
+    "lang": "en",
+    "anchors": [
+      "0",
+      "1",
+      "attention",
+      "not"
+    ],
+    "relevant": [
+      "mask_pad"
+    ]
+  },
+  {
+    "id": "Q22-vi",
+    "part": "check",
+    "prompt": "Viết hướng dẫn 3 bước để tránh rò rỉ dữ liệu khi chuẩn hóa tập huấn luyện và tập kiểm tra. Không cần mã.",
+    "lang": "vi",
+    "anchors": [
+      "3",
+      "rò rỉ",
+      "không"
+    ],
+    "relevant": [
+      "leak"
+    ]
+  },
+  {
+    "id": "Q22-en",
+    "part": "check",
+    "prompt": "Write a 3-step guide to avoiding data leakage when scaling training and test sets. No code.",
+    "lang": "en",
+    "anchors": [
+      "3",
+      "leakage",
+      "no"
+    ],
+    "relevant": [
+      "leak"
+    ]
+  },
+  {
+    "id": "Q23-vi",
+    "part": "check",
+    "prompt": "Giải thích trong 2 câu vì sao kết quả số học PyTorch theo lô có thể khác khi tính riêng từng mẫu.",
+    "lang": "vi",
+    "anchors": [
+      "2",
+      "pytorch",
+      "lô"
+    ],
+    "relevant": [
+      "batch"
+    ]
+  },
+  {
+    "id": "Q23-en",
+    "part": "check",
+    "prompt": "Explain in 2 sentences why PyTorch batched numerical results might differ from processing each sample separately.",
+    "lang": "en",
+    "anchors": [
+      "2",
+      "pytorch",
+      "batch"
+    ],
+    "relevant": [
+      "batch"
+    ]
+  },
+  {
+    "id": "Q24-vi",
+    "part": "check",
+    "prompt": "Nêu 2 giới hạn của việc tái lập kết quả PyTorch giữa CPU và GPU dù đã đặt cùng seed.",
+    "lang": "vi",
+    "anchors": [
+      "2",
+      "cpu",
+      "gpu"
+    ],
+    "relevant": [
+      "seed"
+    ]
+  },
+  {
+    "id": "Q24-en",
+    "part": "check",
+    "prompt": "List 2 limits to reproducing PyTorch results across CPU and GPU with the same seed.",
+    "lang": "en",
+    "anchors": [
+      "2",
+      "cpu",
+      "gpu"
+    ],
+    "relevant": [
+      "seed"
+    ]
+  },
+  {
+    "id": "Q25-vi",
+    "part": "check",
+    "prompt": "Tạo bảng 2 cột so sánh tàu hỏa và xe buýt cho chuyến đi ngắn.",
+    "lang": "vi",
+    "anchors": [
+      "2",
+      "tàu",
+      "xe buýt"
+    ],
+    "relevant": []
+  },
+  {
+    "id": "Q25-en",
+    "part": "check",
+    "prompt": "Create a 2-column table comparing train and bus travel for a short trip.",
+    "lang": "en",
+    "anchors": [
+      "2",
+      "train",
+      "bus"
+    ],
+    "relevant": []
+  },
+  {
+    "id": "Q26-vi",
+    "part": "check",
+    "prompt": "Soạn 3 câu hỏi về cách bảo quản bánh mì tại nhà.",
+    "lang": "vi",
+    "anchors": [
+      "3",
+      "bánh mì"
+    ],
+    "relevant": []
+  },
+  {
+    "id": "Q26-en",
+    "part": "check",
+    "prompt": "Draft 3 questions about storing bread at home.",
+    "lang": "en",
+    "anchors": [
+      "3",
+      "bread"
+    ],
+    "relevant": []
+  },
+  {
+    "id": "Q27-vi",
+    "part": "check",
+    "prompt": "Dựa vào bảng chưa gửi, tính tổng số ghế theo phòng của thư viện.",
+    "lang": "vi",
+    "anchors": [
+      "?"
+    ],
+    "relevant": []
+  },
+  {
+    "id": "Q27-en",
+    "part": "check",
+    "prompt": "Using the table I have not sent yet, total the library seats by room.",
+    "lang": "en",
+    "anchors": [
+      "?"
+    ],
+    "relevant": []
+  },
+  {
+    "id": "Q28-vi",
+    "part": "check",
+    "prompt": "Từ tệp cấu hình máy in chưa đính kèm, xác định khổ giấy mặc định.",
+    "lang": "vi",
+    "anchors": [
+      "?"
+    ],
+    "relevant": []
+  },
+  {
+    "id": "Q28-en",
+    "part": "check",
+    "prompt": "Use the printer configuration file I have not attached yet to identify the default paper size.",
+    "lang": "en",
+    "anchors": [
+      "?"
+    ],
+    "relevant": []
+  }
+]

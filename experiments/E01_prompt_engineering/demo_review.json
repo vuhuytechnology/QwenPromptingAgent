@@ -1,0 +1,16 @@
+{
+  "scope": "e01-local-illustration",
+  "manifest_sha256": "b6b92c704e15682569408169d485edb9bb09ea8b5ae78b0aff9fb39af08b5ff8",
+  "reviewer": "project_owner",
+  "decision_date": "2026-12-21",
+  "evidence": "Chủ dự án xác nhận trong phiên giao Phase 3 ngày 21/12/2026: Duyệt 4 dòng này cho ví dụ E01. Dùng tập validation thử nghiệm riêng, giữ nguyên p2-rc1.",
+  "approved_ids": [
+    "P2G03-vi",
+    "P2G03-en",
+    "P2S02-vi",
+    "P2S02-en"
+  ],
+  "pilot_validation": "e01-pilot-v1",
+  "approved_for_training": false,
+  "grants_m2_acceptance": false
+}

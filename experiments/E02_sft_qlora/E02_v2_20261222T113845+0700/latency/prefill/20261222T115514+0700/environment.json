@@ -1,0 +1,17 @@
+{
+  "started": "2026-12-22T11:55:17+07:00",
+  "hashes": {
+    "scripts/inference/check_prefill.py": "211034b286f0aed0d07b13b8dab14e6adfc5217968e0c4f3e1b9c698b1a666bc",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/latency/20261222T115120+0700/results.json": "1e6d4bbe273548bc6a2f9054cc16da75cf4621bc64381d16d996ff1f8ac6ae40",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/latency/20261222T115120+0700/requests.jsonl": "96f9fe8edf6884020bce12cb75632518df5bccfb898b03c9f8590921334c0c05",
+    "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/latency/prefill/RUN.md": "34788d5a02929d78078e94a387c539f77f2058f8b2545634dec25cb06162a441",
+    "configs/inference/e02_latency.yaml": "a581daf1eec1eda602f72512d24fb744449dc80893049bb01e537a404048ac02"
+  },
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "seed": 42,
+  "checkpoint": 36,
+  "load_seconds": 8.652750899998864,
+  "setup_seconds": {
+    "decode_graph": 2.3792990000001737
+  }
+}

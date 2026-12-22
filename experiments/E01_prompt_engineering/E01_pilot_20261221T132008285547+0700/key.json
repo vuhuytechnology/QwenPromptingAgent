@@ -1,0 +1,402 @@
+{
+  "B001": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B002": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B003": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B004": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B005": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B006": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B007": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B008": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B009": {
+    "branch": "structured",
+    "action": "rewrite",
+    "format_ok": true
+  },
+  "B010": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B011": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B012": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B013": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B014": {
+    "branch": "structured",
+    "action": "rewrite",
+    "format_ok": true
+  },
+  "B015": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B016": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B017": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B018": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B019": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B020": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B021": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B022": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B023": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B024": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B025": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B026": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B027": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B028": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B029": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B030": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B031": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B032": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B033": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B034": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B035": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B036": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B037": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B038": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B039": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B040": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B041": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B042": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B043": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B044": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B045": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B046": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B047": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B048": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B049": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B050": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B051": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B052": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B053": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B054": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B055": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B056": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B057": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B058": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B059": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B060": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B061": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B062": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B063": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B064": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B065": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B066": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B067": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B068": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B069": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B070": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  },
+  "B071": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B072": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B073": {
+    "branch": "role",
+    "action": null,
+    "format_ok": true
+  },
+  "B074": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B075": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B076": {
+    "branch": "constraint",
+    "action": null,
+    "format_ok": true
+  },
+  "B077": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B078": {
+    "branch": "E00",
+    "action": null,
+    "format_ok": true
+  },
+  "B079": {
+    "branch": "structured",
+    "action": null,
+    "format_ok": false
+  },
+  "B080": {
+    "branch": "zero",
+    "action": null,
+    "format_ok": true
+  }
+}

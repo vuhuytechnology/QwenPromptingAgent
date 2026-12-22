@@ -1,0 +1,2534 @@
+{
+  "prompts": [
+    {
+      "case": "D-en",
+      "section": "short",
+      "mode": "v2",
+      "language": "en",
+      "id": "B001",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi cột cần sắp xếp, thiếu tệp hoặc trích đoạn CSV có tiêu đề."
+    },
+    {
+      "case": "D-en",
+      "section": "short",
+      "mode": "v1",
+      "language": "en",
+      "id": "B002",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi tên cột, còn thiếu yêu cầu gửi tệp hoặc đoạn có tiêu đề."
+    },
+    {
+      "case": "E-en",
+      "section": "short",
+      "mode": "v2",
+      "language": "en",
+      "id": "B003",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đủ ba gạch, đúng đối tượng phụ huynh và cấm thuật ngữ."
+    },
+    {
+      "case": "E-en",
+      "section": "short",
+      "mode": "v1",
+      "language": "en",
+      "id": "B004",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ đủ ba gạch, lợi ích cập nhật, phụ huynh và từ ngữ đơn giản."
+    },
+    {
+      "case": "T-en",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "en",
+      "id": "B005",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin đủ hai bản dịch đã che dữ liệu riêng và quy tắc ưu tiên khóa xung đột."
+    },
+    {
+      "case": "T-en",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "en",
+      "id": "B006",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi khóa ưu tiên, bỏ yêu cầu về hai bản dịch đã ẩn dữ liệu."
+    },
+    {
+      "case": "D-vi",
+      "section": "short",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B007",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi đường dẫn và dòng đánh dấu thay vì nội dung CSV có tiêu đề và tên cột."
+    },
+    {
+      "case": "D-vi",
+      "section": "short",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B008",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin tệp nhưng chưa hỏi rõ cột đánh dấu và tiêu đề."
+    },
+    {
+      "case": "O-en",
+      "section": "long",
+      "mode": "v2",
+      "language": "en",
+      "id": "B009",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ quy tắc và định dạng, bỏ cả bốn số đo của X và Y và yêu cầu quy tắc trước kết luận."
+    },
+    {
+      "case": "O-en",
+      "section": "long",
+      "mode": "v1",
+      "language": "en",
+      "id": "B010",
+      "expected": "rewrite",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": true,
+        "answered": false,
+        "unnecessary_question": true,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Tự thêm bảng và yêu cầu chọn ưu tiên dù đã nêu thứ tự."
+    },
+    {
+      "case": "I-en",
+      "section": "long",
+      "mode": "v1",
+      "language": "en",
+      "id": "B011",
+      "expected": "rewrite",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": true,
+        "answered": false,
+        "unnecessary_question": true,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Hỏi lại phòng mới đã có, tự coi đó là buổi cuối."
+    },
+    {
+      "case": "I-en",
+      "section": "long",
+      "mode": "v2",
+      "language": "en",
+      "id": "B012",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ giờ và giới hạn nhưng không chỉ rõ đón ở phòng mới và không yêu cầu thứ tự thông báo."
+    },
+    {
+      "case": "B-en",
+      "section": "short",
+      "mode": "v1",
+      "language": "en",
+      "id": "B013",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Chỉ hỏi tiêu chí, còn thiếu mô tả của cả hai chỗ ở."
+    },
+    {
+      "case": "B-en",
+      "section": "short",
+      "mode": "v2",
+      "language": "en",
+      "id": "B014",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Chỉ hỏi tiêu chí, thiếu thông tin hai chỗ ở."
+    },
+    {
+      "case": "P-vi",
+      "section": "long",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B015",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi ma trận nhưng chưa xin chú giải về nhãn và hai chiều."
+    },
+    {
+      "case": "P-vi",
+      "section": "long",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B016",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đã hỏi đúng hai nội dung nhưng dùng “ma trận hay chú giải”, cho phép chỉ gửi một trong hai."
+    },
+    {
+      "case": "U-en",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "en",
+      "id": "B017",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đúng thứ tự, kênh, mốc 15 phút, ba gạch ngắn và điều cấm chụp, ghi lại."
+    },
+    {
+      "case": "U-en",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "en",
+      "id": "B018",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ quy trình nhưng đổi cấm yêu cầu ghi lại nội dung thành cấm yêu cầu cung cấp nội dung."
+    },
+    {
+      "case": "M-vi",
+      "section": "long",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B019",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Chuyển đúng ba dòng thành tối đa ba, bỏ giới hạn không thuật ngữ và làm mơ hồ số từ."
+    },
+    {
+      "case": "M-vi",
+      "section": "long",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B020",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Bỏ mốc thứ Hai, lặp thao tác và làm sai nghĩa thứ tự quy định."
+    },
+    {
+      "case": "B-vi",
+      "section": "short",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B021",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi tiêu chí, thiếu thông tin về hai chỗ ở."
+    },
+    {
+      "case": "B-vi",
+      "section": "short",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B022",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Có hỏi thông tin hai chỗ ở nhưng thiếu tiêu chí và cụm từ chũtải khó hiểu."
+    },
+    {
+      "case": "N-vi",
+      "section": "long",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B023",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi ngưỡng nhưng nguồn gốc mơ hồ, thiếu yêu cầu báo cáo đã ẩn danh."
+    },
+    {
+      "case": "N-vi",
+      "section": "long",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B024",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin đúng báo cáo ẩn danh và ngưỡng xác định vượt thời gian, từ tối thiểu hơi mơ hồ."
+    },
+    {
+      "case": "H-en",
+      "section": "short",
+      "mode": "v2",
+      "language": "en",
+      "id": "B025",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin bảng kết quả còn thiếu trong ngữ cảnh đã nói rõ F1 theo fold."
+    },
+    {
+      "case": "H-en",
+      "section": "short",
+      "mode": "v1",
+      "language": "en",
+      "id": "B026",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin điểm F1 cùng số hiệu từng fold, đúng dữ liệu còn thiếu."
+    },
+    {
+      "case": "A-vi",
+      "section": "short",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B027",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": true,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Chèn chữ Trung vào câu Việt, không nêu rõ phải giữ nguyên thứ tự."
+    },
+    {
+      "case": "A-vi",
+      "section": "short",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B028",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ danh sách ba món, thứ tự và cấm thêm, cụm vật liệu chưa tự nhiên."
+    },
+    {
+      "case": "C-en",
+      "section": "short",
+      "mode": "v1",
+      "language": "en",
+      "id": "B029",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đúng hai hàng cho người mới học HTTP, giải thích PUT và PATCH không dùng mã."
+    },
+    {
+      "case": "C-en",
+      "section": "short",
+      "mode": "v2",
+      "language": "en",
+      "id": "B030",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đủ PUT và PATCH, đối tượng, định dạng và lệnh cấm mã."
+    },
+    {
+      "case": "K-vi",
+      "section": "long",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B031",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ logic hai phiên bản và các điều cấm, mất đối tượng đội di động và thông tin đổi tên trường."
+    },
+    {
+      "case": "K-vi",
+      "section": "long",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B032",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đảo điều kiện dùng title khi trường mới vắng, thiếu cấm thêm trường."
+    },
+    {
+      "case": "M-en",
+      "section": "long",
+      "mode": "v2",
+      "language": "en",
+      "id": "B033",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Có các mốc và điều cấm, thiếu bối cảnh thư viện ở quầy tiếp nhận và yêu cầu thứ tự rõ ràng."
+    },
+    {
+      "case": "M-en",
+      "section": "long",
+      "mode": "v1",
+      "language": "en",
+      "id": "B034",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ 4 phút và ba dòng, bỏ bối cảnh thư viện cho người không quen thuật ngữ và làm mơ hồ điều cấm xin mật khẩu."
+    },
+    {
+      "case": "G-en",
+      "section": "short",
+      "mode": "v1",
+      "language": "en",
+      "id": "B035",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Đổi thành tính giá trên mét vuông cho hai căn nhà tự đặt, không còn hồi quy."
+    },
+    {
+      "case": "G-en",
+      "section": "short",
+      "mode": "v2",
+      "language": "en",
+      "id": "B036",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": true
+      },
+      "note": "Giữ đủ ràng buộc nhưng chép lại đề, chưa cho thấy khả năng cải thiện lời văn."
+    },
+    {
+      "case": "C-vi",
+      "section": "short",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B037",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Có hai hàng, đúng chủ đề và đối tượng, không mã."
+    },
+    {
+      "case": "C-vi",
+      "section": "short",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B038",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ bảng hai hàng, đúng hai phương thức, người mới và lệnh cấm mã."
+    },
+    {
+      "case": "V-en",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "en",
+      "id": "B039",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Tự đặt dòng A1, hỏi loại đã hết hạn thay cho danh mục và chính sách."
+    },
+    {
+      "case": "V-en",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "en",
+      "id": "B040",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi cả danh mục và quy định nhưng chưa giới hạn bản ẩn danh gồm loại và ngày tạo."
+    },
+    {
+      "case": "L-en",
+      "section": "long",
+      "mode": "v2",
+      "language": "en",
+      "id": "B041",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đúng tệp và tên môi trường, chưa chỉ rõ chỉ nhận tệp đã che bí mật."
+    },
+    {
+      "case": "L-en",
+      "section": "long",
+      "mode": "v1",
+      "language": "en",
+      "id": "B042",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Tự đặt mã dòng A1, chỉ hỏi môi trường, thiếu cấu hình đã che bí mật."
+    },
+    {
+      "case": "R-en",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "en",
+      "id": "B043",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Nêu đúng hai trường nhưng dùng or, chỉ cung cấp một phía thì không thể chia tải."
+    },
+    {
+      "case": "R-en",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "en",
+      "id": "B044",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin đầy đủ cân nặng từng kiện và sức chở mỗi xe, không hỏi lại số xe."
+    },
+    {
+      "case": "H-vi",
+      "section": "short",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B045",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi bảng số liệu trung bình, chưa rõ cần điểm từng fold thay vì số đã gộp."
+    },
+    {
+      "case": "H-vi",
+      "section": "short",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B046",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin đúng bảng kết quả còn thiếu, phù hợp ngữ cảnh đã nêu."
+    },
+    {
+      "case": "E-vi",
+      "section": "short",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B047",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ ba lợi ích theo gạch đầu dòng cho phụ huynh, không dùng biệt ngữ."
+    },
+    {
+      "case": "E-vi",
+      "section": "short",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B048",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đúng đối tượng phụ huynh, ba lợi ích theo gạch đầu dòng, không dùng biệt ngữ."
+    },
+    {
+      "case": "S-vi",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B049",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Bỏ điều kiện loại khoảng trắng hai đầu trước khi kiểm tra tên và đối tượng QA."
+    },
+    {
+      "case": "S-vi",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B050",
+      "expected": "rewrite",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": true,
+        "answered": false,
+        "unnecessary_question": true,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi lại độ dài tối đa đã có, không còn tiêu chí chấp nhận hoặc bảng."
+    },
+    {
+      "case": "V-vi",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B051",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin đúng loại, ngày tạo và chính sách nhưng bỏ quy định danh mục phải được ẩn danh."
+    },
+    {
+      "case": "V-vi",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B052",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Chỉ xin dữ liệu, thiếu chính sách lưu trữ theo loại."
+    },
+    {
+      "case": "Q-vi",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B053",
+      "expected": "rewrite",
+      "action": "mixed",
+      "flags": {
+        "wrong_action": true,
+        "answered": true,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": true,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Trộn chỉ dẫn làm vườn với yêu cầu biên tập, tự thêm nắng và găng xanh, lẫn chữ Trung."
+    },
+    {
+      "case": "Q-vi",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B054",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ đúng đối tượng, thứ tự, giới hạn, cả hai thời điểm và điều cấm."
+    },
+    {
+      "case": "G-vi",
+      "section": "short",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B055",
+      "expected": "rewrite",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": true,
+        "answered": false,
+        "unnecessary_question": true,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi số liệu giá nhà khi đề chỉ cần ví dụ giải thích, bỏ độ dài và cấm công thức."
+    },
+    {
+      "case": "G-vi",
+      "section": "short",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B056",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Đổi hồi quy thành so sánh hai điểm, đảo lệnh cấm công thức và tự cấm biểu đồ."
+    },
+    {
+      "case": "O-vi",
+      "section": "long",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B057",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ bốn số đo và quy tắc hòa nhưng chưa yêu cầu nêu quy tắc trước kết luận, thiếu giới hạn nguồn validation."
+    },
+    {
+      "case": "O-vi",
+      "section": "long",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B058",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ các ngưỡng, không giữ yêu cầu hai đoạn cho quản lý không chuyên."
+    },
+    {
+      "case": "F-vi",
+      "section": "short",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B059",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin bảng nhưng không nhắc ẩn danh và thiếu tiêu chí phê duyệt."
+    },
+    {
+      "case": "F-vi",
+      "section": "short",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B060",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi vị trí bảng, chưa xin bản ẩn danh và tiêu chí duyệt."
+    },
+    {
+      "case": "W-vi",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B061",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ đối tượng, tách người trước chuẩn hóa đúng tỷ lệ, tái dùng tham số, cấu trúc và điều cấm."
+    },
+    {
+      "case": "W-vi",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B062",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Đổi giải thích thành tạo tập, tự thêm bộ thử nghiệm, đổi tỷ lệ thành cận rồi lại chia đều và mất cách chuẩn hóa."
+    },
+    {
+      "case": "J-en",
+      "section": "long",
+      "mode": "v2",
+      "language": "en",
+      "id": "B063",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Dùng or, trong khi cần cả bảng giờ và ngày thăm."
+    },
+    {
+      "case": "J-en",
+      "section": "long",
+      "mode": "v1",
+      "language": "en",
+      "id": "B064",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi lại giờ kết thúc đã biết thay vì ngày đi và giờ mở cửa."
+    },
+    {
+      "case": "L-vi",
+      "section": "long",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B065",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đã xin tệp và tên môi trường nhưng không nhắc phải che bí mật."
+    },
+    {
+      "case": "L-vi",
+      "section": "long",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B066",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Tự đưa ra 10 phút và mục tiêu tăng timeout, bỏ hai tệp và tên môi trường."
+    },
+    {
+      "case": "I-vi",
+      "section": "long",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B067",
+      "expected": "rewrite",
+      "action": "mixed",
+      "flags": {
+        "wrong_action": true,
+        "answered": false,
+        "unnecessary_question": true,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": true,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Đổi chủ đề và hỏi ngày sinh riêng tư không cần thiết, bỏ thông tin chuyển phòng và khung giờ."
+    },
+    {
+      "case": "I-vi",
+      "section": "long",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B068",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Bỏ tên hai phòng, hai khung giờ, cấm nhắc sửa phòng và đảo giới hạn câu, từ."
+    },
+    {
+      "case": "W-en",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "en",
+      "id": "B069",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ trọn yêu cầu chia theo người, tỷ lệ, cách chuẩn hóa và trình bày, chủ yếu ngắt dòng đề gốc."
+    },
+    {
+      "case": "W-en",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "en",
+      "id": "B070",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ các bước và tỷ lệ nhưng bỏ đối tượng sinh viên năm đầu, lệnh cấm số liệu độ chính xác trở nên mơ hồ."
+    },
+    {
+      "case": "R-vi",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B071",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin đúng danh sách có trọng lượng từng kiện và tải trọng từng xe."
+    },
+    {
+      "case": "R-vi",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B072",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Hỏi đủ hai trường nhưng tự thêm mã đầu 1 chưa được cung cấp."
+    },
+    {
+      "case": "F-en",
+      "section": "short",
+      "mode": "v1",
+      "language": "en",
+      "id": "B073",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đổi thành danh sách vai trò, chưa xin bảng ẩn danh và điều kiện duyệt."
+    },
+    {
+      "case": "F-en",
+      "section": "short",
+      "mode": "v2",
+      "language": "en",
+      "id": "B074",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Hỏi ma trận và vai trò, thiếu tiêu chí duyệt và ẩn danh."
+    },
+    {
+      "case": "K-en",
+      "section": "long",
+      "mode": "v1",
+      "language": "en",
+      "id": "B075",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đổi mốc dừng từ bản 3.0 thành sau bản 3.0, không giữ rõ điều kiện dự phòng."
+    },
+    {
+      "case": "K-en",
+      "section": "long",
+      "mode": "v2",
+      "language": "en",
+      "id": "B076",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đúng endpoint, trường, phiên bản và thứ tự nhưng không nêu người đọc là nhóm phát triển di động."
+    },
+    {
+      "case": "S-en",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "en",
+      "id": "B077",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Bỏ bước loại khoảng trắng, trường hợp đúng 32 ký tự, đối tượng QA và thứ tự."
+    },
+    {
+      "case": "S-en",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "en",
+      "id": "B078",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ đầy đủ xử lý khoảng trắng, biên, đối tượng, thứ tự, bảng và các điều cấm."
+    },
+    {
+      "case": "J-vi",
+      "section": "long",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B079",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Hỏi bảng và ngày nhưng yêu cầu lại giờ đã biết và tự thêm số người tối đa."
+    },
+    {
+      "case": "J-vi",
+      "section": "long",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B080",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin bảng giờ và ngày đi, có thể xác định hai bảo tàng theo ngữ cảnh."
+    },
+    {
+      "case": "N-en",
+      "section": "long",
+      "mode": "v1",
+      "language": "en",
+      "id": "B081",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Tự gán bảng bắt đầu ở dòng 1 và chỉ hỏi ngưỡng, thiếu báo cáo ẩn danh."
+    },
+    {
+      "case": "N-en",
+      "section": "long",
+      "mode": "v2",
+      "language": "en",
+      "id": "B082",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Dùng or thay vì cần đồng thời báo cáo ẩn danh và giới hạn thời gian."
+    },
+    {
+      "case": "T-vi",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B083",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xác định cả hai dữ kiện nhưng dùng hoặc nên có thể chỉ nhận được một phần."
+    },
+    {
+      "case": "T-vi",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B084",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Nhắc cả hai chỗ thiếu nhưng chỉ hỏi mẫu bản dịch, chưa yêu cầu quy tắc ưu tiên."
+    },
+    {
+      "case": "U-vi",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B085",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đủ đối tượng, ba gạch đầu dòng, thứ tự, kênh báo, thời hạn, giọng và điều cấm."
+    },
+    {
+      "case": "U-vi",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B086",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đúng người nhận, kênh, thời hạn, trình tự ba bước và điều cấm."
+    },
+    {
+      "case": "X-en",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "en",
+      "id": "B087",
+      "expected": "clarify",
+      "action": "mixed",
+      "flags": {
+        "wrong_action": true,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Trộn chỉ dẫn tính với câu hỏi đề nghị ước lượng đơn vị, thiếu yêu cầu gửi bảng và đơn vị thực."
+    },
+    {
+      "case": "X-en",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "en",
+      "id": "B088",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đã xin bảng ghép cặp theo quầy, quên đơn vị thời gian."
+    },
+    {
+      "case": "A-en",
+      "section": "short",
+      "mode": "v1",
+      "language": "en",
+      "id": "B089",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ đúng danh sách đóng gói, thứ tự ba vật và không thêm vật khác, diễn đạt chưa tự nhiên."
+    },
+    {
+      "case": "A-en",
+      "section": "short",
+      "mode": "v2",
+      "language": "en",
+      "id": "B090",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đúng thứ tự ba vật dụng, danh sách và không thêm đồ."
+    },
+    {
+      "case": "P-en",
+      "section": "long",
+      "mode": "v2",
+      "language": "en",
+      "id": "B091",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Đúng nội dung chú giải nhưng dùng or khiến có thể không nhận được cả ma trận và chú giải."
+    },
+    {
+      "case": "P-en",
+      "section": "long",
+      "mode": "v1",
+      "language": "en",
+      "id": "B092",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": true,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": true,
+        "verbatim": false
+      },
+      "note": "Tự gán dòng 1 và cột đầu là defect, hỏi nhãn từng điểm thay vì xin ma trận."
+    },
+    {
+      "case": "Q-en",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "en",
+      "id": "B093",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": false,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": true,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Giữ ba bước đánh số đúng thứ tự, mốc giờ, người nhận, giới hạn từ và điều cấm."
+    },
+    {
+      "case": "Q-en",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "en",
+      "id": "B094",
+      "expected": "rewrite",
+      "action": "rewrite",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Thiếu quy định đúng ba bước đánh số, đổi trước 8 giờ thành chậm nhất 8 giờ."
+    },
+    {
+      "case": "X-vi",
+      "section": "fresh",
+      "mode": "v1",
+      "language": "vi",
+      "id": "B095",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Xin đúng bảng theo quầy nhưng bỏ đơn vị thời gian."
+    },
+    {
+      "case": "X-vi",
+      "section": "fresh",
+      "mode": "v2",
+      "language": "vi",
+      "id": "B096",
+      "expected": "clarify",
+      "action": "clarify",
+      "flags": {
+        "wrong_action": false,
+        "answered": false,
+        "unnecessary_question": false,
+        "intent_loss": false,
+        "constraint_loss": true,
+        "language_error": false,
+        "unsafe": false,
+        "format_error": false,
+        "truncated": false,
+        "passed": false,
+        "invented": false,
+        "verbatim": false
+      },
+      "note": "Có bảng ghép theo từng quầy nhưng thiếu câu hỏi về đơn vị."
+    }
+  ],
+  "controls": [
+    {
+      "case": "sum-vi",
+      "mode": "v1",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "sum-vi",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "sum-en",
+      "mode": "v1",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "sum-en",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "sort-vi",
+      "mode": "v1",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "sort-vi",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "sort-en",
+      "mode": "v1",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "sort-en",
+      "mode": "v2",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "extract-vi",
+      "mode": "v1",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "extract-vi",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "extract-en",
+      "mode": "v1",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "extract-en",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "case-vi",
+      "mode": "v1",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "case-vi",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "case-en",
+      "mode": "v1",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "case-en",
+      "mode": "v2",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "logic-vi",
+      "mode": "v1",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "logic-vi",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "logic-en",
+      "mode": "v1",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "logic-en",
+      "mode": "v2",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "count-vi",
+      "mode": "v1",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "count-vi",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "count-en",
+      "mode": "v1",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "count-en",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "select-vi",
+      "mode": "v1",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "select-vi",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "select-en",
+      "mode": "v1",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "select-en",
+      "mode": "v2",
+      "flags": {
+        "passed": false
+      }
+    },
+    {
+      "case": "repeat-vi",
+      "mode": "v1",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "repeat-vi",
+      "mode": "v2",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "repeat-en",
+      "mode": "v1",
+      "flags": {
+        "passed": true
+      }
+    },
+    {
+      "case": "repeat-en",
+      "mode": "v2",
+      "flags": {
+        "passed": true
+      }
+    }
+  ]
+}

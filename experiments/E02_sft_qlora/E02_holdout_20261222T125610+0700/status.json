@@ -1,0 +1,180 @@
+{
+  "run_id": "E02_holdout_20261222T125610+0700",
+  "created_at": "2026-12-22T13:16:25+07:00",
+  "test_opened": true,
+  "test_opened_at": "2026-12-22T13:25:30+07:00",
+  "stages": {
+    "tf_validation_v1": {
+      "status": "completed",
+      "completed_at": "2026-12-22T13:19:15+07:00",
+      "file": "tf_validation_v1.csv",
+      "rows": 2968,
+      "sha256": "48f0d930a8fbe21c3bc9f0a30b1321553c613d91dea3ff339cd567b4ddac2951",
+      "summary": {
+        "rows": 2968,
+        "target_tokens": 232025,
+        "pen_exact_matches": 890,
+        "pen_exact_match_pct": 29.9865,
+        "loss": 0.0870336054658662,
+        "perplexity": 1.0909333404254082,
+        "raw_token_accuracy_pct": 97.7179,
+        "seconds": 158.542,
+        "rows_per_sec": 18.721,
+        "peak_allocated_mib": 3241.23,
+        "batches": 382,
+        "max_rows": 8,
+        "token_budget": 4096
+      }
+    },
+    "gen_validation_v1": {
+      "status": "completed",
+      "completed_at": "2026-12-22T13:20:58+07:00",
+      "file": "gen_validation_v1.csv",
+      "rows": 64,
+      "sha256": "57c8680271e033e907de8c4a50ab976efcabb94e9e77c9e6cb1a7cb76e537b65",
+      "summary": {
+        "rows": 64,
+        "gen_exact_matches": 16,
+        "gen_exact_match_pct": 25.0,
+        "gen_stop_eos": 64,
+        "gen_eos_match": 64,
+        "gen_action_qmark_ok": 61,
+        "gen_lang_script_ok": 64,
+        "tf_gen_agree": 64,
+        "seconds": 102.671,
+        "peak_allocated_mib": 3316.11,
+        "batch_size": 8
+      }
+    },
+    "tf_validation_v2": {
+      "status": "completed",
+      "completed_at": "2026-12-22T13:23:36+07:00",
+      "file": "tf_validation_v2.csv",
+      "rows": 2968,
+      "sha256": "952e1359d97554f2536729568e1030357954c953e976f5e136da3b8a0945f185",
+      "summary": {
+        "rows": 2968,
+        "target_tokens": 232025,
+        "pen_exact_matches": 169,
+        "pen_exact_match_pct": 5.6941,
+        "loss": 0.17267529623151823,
+        "perplexity": 1.1884801384452934,
+        "raw_token_accuracy_pct": 95.085,
+        "seconds": 153.01,
+        "rows_per_sec": 19.397,
+        "peak_allocated_mib": 3240.24,
+        "batches": 382,
+        "max_rows": 8,
+        "token_budget": 4096
+      }
+    },
+    "gen_validation_v2": {
+      "status": "completed",
+      "completed_at": "2026-12-22T13:25:02+07:00",
+      "file": "gen_validation_v2.csv",
+      "rows": 64,
+      "sha256": "f4d4eaee5a152ceca1892d7892c5c0955647a2a3cc3db38b665a02e292127c7b",
+      "summary": {
+        "rows": 64,
+        "gen_exact_matches": 2,
+        "gen_exact_match_pct": 3.125,
+        "gen_stop_eos": 64,
+        "gen_eos_match": 64,
+        "gen_action_qmark_ok": 57,
+        "gen_lang_script_ok": 64,
+        "tf_gen_agree": 64,
+        "seconds": 86.218,
+        "peak_allocated_mib": 3317.35,
+        "batch_size": 8
+      }
+    },
+    "tf_test_v1": {
+      "status": "completed",
+      "completed_at": "2026-12-22T13:28:12+07:00",
+      "file": "tf_test_v1.csv",
+      "rows": 2968,
+      "sha256": "cc9a0b74ac0c13b8cdfd3fd674baeb8b358bd5481b74986c39fd4dd5549834a3",
+      "summary": {
+        "rows": 2968,
+        "target_tokens": 234635,
+        "pen_exact_matches": 842,
+        "pen_exact_match_pct": 28.3693,
+        "loss": 0.08932436485709319,
+        "perplexity": 1.093435270786336,
+        "raw_token_accuracy_pct": 97.6777,
+        "seconds": 153.774,
+        "rows_per_sec": 19.301,
+        "peak_allocated_mib": 3241.65,
+        "batches": 382,
+        "max_rows": 8,
+        "token_budget": 4096
+      }
+    },
+    "gen_test_v1": {
+      "status": "completed",
+      "completed_at": "2026-12-22T13:29:49+07:00",
+      "file": "gen_test_v1.csv",
+      "rows": 64,
+      "sha256": "626bdfd3a1411f69000f28d30920e435e5863fc2810d2d034086b1a349910fd0",
+      "summary": {
+        "rows": 64,
+        "gen_exact_matches": 18,
+        "gen_exact_match_pct": 28.125,
+        "gen_stop_eos": 64,
+        "gen_eos_match": 64,
+        "gen_action_qmark_ok": 58,
+        "gen_lang_script_ok": 64,
+        "tf_gen_agree": 63,
+        "seconds": 96.7,
+        "peak_allocated_mib": 3326.76,
+        "batch_size": 8
+      }
+    },
+    "tf_test_v2": {
+      "status": "completed",
+      "completed_at": "2026-12-22T13:32:27+07:00",
+      "file": "tf_test_v2.csv",
+      "rows": 2968,
+      "sha256": "3475f957ca4ba7a51db2e0f1a74eeff31092b5b3b1ca91d5dc70f992aab0a89f",
+      "summary": {
+        "rows": 2968,
+        "target_tokens": 234635,
+        "pen_exact_matches": 152,
+        "pen_exact_match_pct": 5.1213,
+        "loss": 0.17450102826631037,
+        "perplexity": 1.1906519666916897,
+        "raw_token_accuracy_pct": 95.0331,
+        "seconds": 154.028,
+        "rows_per_sec": 19.269,
+        "peak_allocated_mib": 3239.71,
+        "batches": 382,
+        "max_rows": 8,
+        "token_budget": 4096
+      }
+    },
+    "gen_test_v2": {
+      "status": "completed",
+      "completed_at": "2026-12-22T13:34:05+07:00",
+      "file": "gen_test_v2.csv",
+      "rows": 64,
+      "sha256": "1e8f096722acd4ee780a33b25c92a1a554faa77e532f4733c2e9cddf26546142",
+      "summary": {
+        "rows": 64,
+        "gen_exact_matches": 1,
+        "gen_exact_match_pct": 1.5625,
+        "gen_stop_eos": 64,
+        "gen_eos_match": 64,
+        "gen_action_qmark_ok": 56,
+        "gen_lang_script_ok": 64,
+        "tf_gen_agree": 64,
+        "seconds": 98.415,
+        "peak_allocated_mib": 3327.46,
+        "batch_size": 8
+      }
+    }
+  },
+  "errors": [],
+  "updated_at": "2026-12-22T13:34:05+07:00",
+  "test_sha256": "6bd2f85300fe255832bfb2c8d76ab1d7165c7b1131485c7b46cfda9f59d95ddc",
+  "test_open_basis": "project_owner_explicit_internal_e02_holdout_20261222"
+}

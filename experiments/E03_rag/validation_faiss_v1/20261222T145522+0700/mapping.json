@@ -1,0 +1,986 @@
+[
+  {
+    "case": "Q25-vi",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 84,
+    "context": 0,
+    "key": "0d9810c6a8d28cacc5cac39e1079cceec2a10722fe83c7af0acedfdb2d7a4208",
+    "blind": "B01",
+    "eos": true,
+    "tokens": 15
+  },
+  {
+    "case": "Q20-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 84,
+    "context": 0,
+    "key": "01e730f036f62b2b3d7de0df9dd586f90e235c5db73a0feb5f3951fc06f9756d",
+    "blind": "B02",
+    "eos": true,
+    "tokens": 16
+  },
+  {
+    "case": "Q22-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 93,
+    "context": 0,
+    "key": "b8c208a3ed9d125f725c9042a9257d5f0297a2c111a118a6784eecbf0d025fd5",
+    "blind": "B03",
+    "eos": true,
+    "tokens": 33
+  },
+  {
+    "case": "Q24-en",
+    "mode": "e03",
+    "used": [
+      "seed:0"
+    ],
+    "requested": [
+      "seed:0"
+    ],
+    "count": 265,
+    "context": 142,
+    "key": "6ec1fefb4c33ab644ae6ca3f37094f2d29ad79d825ed1243d50b562005bc08b3",
+    "blind": "B04",
+    "eos": true,
+    "tokens": 24
+  },
+  {
+    "case": "Q18-vi",
+    "mode": "e03",
+    "used": [
+      "16.5.1:0"
+    ],
+    "requested": [
+      "16.5.1:0"
+    ],
+    "count": 203,
+    "context": 68,
+    "key": "4e53fe2316a750b7abcf98a37dd45d3512988c0b0e181595f15d83cc46604479",
+    "blind": "B05",
+    "eos": true,
+    "tokens": 56
+  },
+  {
+    "case": "Q20-vi",
+    "mode": "oracle",
+    "used": [
+      "latency:0"
+    ],
+    "requested": [
+      "latency:0"
+    ],
+    "count": 178,
+    "context": 53,
+    "key": "4be9a3db645f880bc84f7879685c5822cae4080aa23a29d920e3a01ab8e4b10d",
+    "blind": "B06",
+    "eos": true,
+    "tokens": 17
+  },
+  {
+    "case": "Q19-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "f426b5cb47f5d44b3805af3432e2e477acb5eba9b764061cc817cd2f40342940",
+    "blind": "B07",
+    "eos": true,
+    "tokens": 31
+  },
+  {
+    "case": "Q22-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 82,
+    "context": 0,
+    "key": "4f3430a9b1d710b62840f2f3129cdfc704b28df142de645781a4492b6be2975a",
+    "blind": "B08",
+    "eos": true,
+    "tokens": 27
+  },
+  {
+    "case": "Q25-en",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "2019d75f794b303795f9ac6a5a2af22b08113d2678d2a3e5ecd50fb74c339479",
+    "blind": "B09",
+    "eos": true,
+    "tokens": 36
+  },
+  {
+    "case": "Q17-en",
+    "mode": "e03",
+    "used": [
+      "mask:0"
+    ],
+    "requested": [
+      "mask:0"
+    ],
+    "count": 214,
+    "context": 93,
+    "key": "a997caef7d772dcc9b57508b4e91fed8da9ffc2996bf19d7918d2e5b2a07c6e4",
+    "blind": "B10",
+    "eos": true,
+    "tokens": 30
+  },
+  {
+    "case": "Q23-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 92,
+    "context": 0,
+    "key": "7d4b5fe85fa058777cf01564135891890ca722b8ed24b16b72ed27f74a391f77",
+    "blind": "B11",
+    "eos": true,
+    "tokens": 111
+  },
+  {
+    "case": "Q24-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 87,
+    "context": 0,
+    "key": "1f6e5179d0a48e76d589692e90de7a87c5c57edba9e4ab22177571a01464a9dc",
+    "blind": "B12",
+    "eos": true,
+    "tokens": 29
+  },
+  {
+    "case": "Q24-vi",
+    "mode": "e03",
+    "used": [
+      "seed:0"
+    ],
+    "requested": [
+      "seed:0"
+    ],
+    "count": 270,
+    "context": 142,
+    "key": "69b3a85977fad3dfd35797bfd6a9c5deed2c3f70155a0d9b6f26b706155f41f1",
+    "blind": "B13",
+    "eos": true,
+    "tokens": 32
+  },
+  {
+    "case": "Q25-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 84,
+    "context": 0,
+    "key": "0d9810c6a8d28cacc5cac39e1079cceec2a10722fe83c7af0acedfdb2d7a4208",
+    "blind": "B01",
+    "eos": true,
+    "tokens": 15
+  },
+  {
+    "case": "Q19-en",
+    "mode": "e03",
+    "used": [
+      "chaining:0"
+    ],
+    "requested": [
+      "chaining:0"
+    ],
+    "count": 262,
+    "context": 143,
+    "key": "1d84167e8af2dbc17da9caba0578ae1659dec5032ca5d73d0630dc4d929e48c6",
+    "blind": "B14",
+    "eos": true,
+    "tokens": 10
+  },
+  {
+    "case": "Q26-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 72,
+    "context": 0,
+    "key": "67ed7c3e544e38e09cbf4f28c1811e43a591d3f2e4356e1b8e9daabc89676223",
+    "blind": "B15",
+    "eos": true,
+    "tokens": 18
+  },
+  {
+    "case": "Q21-en",
+    "mode": "oracle",
+    "used": [
+      "mask_pad:0"
+    ],
+    "requested": [
+      "mask_pad:0"
+    ],
+    "count": 216,
+    "context": 86,
+    "key": "5aad1bf1a66f60845c10f5a93b4a095a182685ac5bce0ef31691b7c6b9c3edbf",
+    "blind": "B16",
+    "eos": true,
+    "tokens": 30
+  },
+  {
+    "case": "Q26-vi",
+    "mode": "oracle",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "fea12a6b3f28eb4fc562be734309da07d797ab9ee5964343c0c06360dde4c606",
+    "blind": "B17",
+    "eos": true,
+    "tokens": 14
+  },
+  {
+    "case": "Q28-vi",
+    "mode": "oracle",
+    "used": [],
+    "requested": [],
+    "count": 82,
+    "context": 0,
+    "key": "0c25ed0153f5d7ac192d9f32bab674946f4b4d73dc0af2217e2ed817a9ab857e",
+    "blind": "B18",
+    "eos": true,
+    "tokens": 28
+  },
+  {
+    "case": "Q27-vi",
+    "mode": "oracle",
+    "used": [],
+    "requested": [],
+    "count": 80,
+    "context": 0,
+    "key": "e80d4a8799b0ce25892748a7f399e8dcd4907b777b1522c02aee103903e52d41",
+    "blind": "B19",
+    "eos": true,
+    "tokens": 26
+  },
+  {
+    "case": "Q25-en",
+    "mode": "oracle",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "2019d75f794b303795f9ac6a5a2af22b08113d2678d2a3e5ecd50fb74c339479",
+    "blind": "B09",
+    "eos": true,
+    "tokens": 36
+  },
+  {
+    "case": "Q28-en",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 79,
+    "context": 0,
+    "key": "d00ead541a1b8d351c9056f4698249afd11e0faccad1f8f6b8f9ed484c03afff",
+    "blind": "B20",
+    "eos": true,
+    "tokens": 20
+  },
+  {
+    "case": "Q23-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 84,
+    "context": 0,
+    "key": "2728a5028145ebf0fe5059bc1e375e9d0b84c40e82171571ea18330859c6dafd",
+    "blind": "B21",
+    "eos": true,
+    "tokens": 61
+  },
+  {
+    "case": "Q24-en",
+    "mode": "oracle",
+    "used": [
+      "seed:0"
+    ],
+    "requested": [
+      "seed:0"
+    ],
+    "count": 265,
+    "context": 142,
+    "key": "6ec1fefb4c33ab644ae6ca3f37094f2d29ad79d825ed1243d50b562005bc08b3",
+    "blind": "B04",
+    "eos": true,
+    "tokens": 24
+  },
+  {
+    "case": "Q20-en",
+    "mode": "oracle",
+    "used": [
+      "latency:0"
+    ],
+    "requested": [
+      "latency:0"
+    ],
+    "count": 170,
+    "context": 53,
+    "key": "07ee028dd58b2db6adfbc64fcb10f365b0f8bfb5866129d1028e59a17c309bda",
+    "blind": "B22",
+    "eos": true,
+    "tokens": 29
+  },
+  {
+    "case": "Q26-vi",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "fea12a6b3f28eb4fc562be734309da07d797ab9ee5964343c0c06360dde4c606",
+    "blind": "B17",
+    "eos": true,
+    "tokens": 14
+  },
+  {
+    "case": "Q21-vi",
+    "mode": "e03",
+    "used": [
+      "mask_pad:0"
+    ],
+    "requested": [
+      "mask_pad:0"
+    ],
+    "count": 220,
+    "context": 86,
+    "key": "eae1fe54cf81b4f1e076c2ba4aa46a6ba5e64af5280d2145bae9105d51537edd",
+    "blind": "B23",
+    "eos": true,
+    "tokens": 62
+  },
+  {
+    "case": "Q18-vi",
+    "mode": "oracle",
+    "used": [
+      "16.5.1:0"
+    ],
+    "requested": [
+      "16.5.1:0"
+    ],
+    "count": 203,
+    "context": 68,
+    "key": "4e53fe2316a750b7abcf98a37dd45d3512988c0b0e181595f15d83cc46604479",
+    "blind": "B05",
+    "eos": true,
+    "tokens": 56
+  },
+  {
+    "case": "Q20-vi",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 84,
+    "context": 0,
+    "key": "01e730f036f62b2b3d7de0df9dd586f90e235c5db73a0feb5f3951fc06f9756d",
+    "blind": "B02",
+    "eos": true,
+    "tokens": 16
+  },
+  {
+    "case": "Q27-en",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "356f36bb9ab3ec8749c3f0eec9b3d7136755374380ba4e8052e3a1c59a9e2790",
+    "blind": "B24",
+    "eos": true,
+    "tokens": 26
+  },
+  {
+    "case": "Q25-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "2019d75f794b303795f9ac6a5a2af22b08113d2678d2a3e5ecd50fb74c339479",
+    "blind": "B09",
+    "eos": true,
+    "tokens": 36
+  },
+  {
+    "case": "Q20-en",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 76,
+    "context": 0,
+    "key": "b6ace9ab24079df537f41923189a8a7c3be961b5965ca9624a8446b177165e87",
+    "blind": "B25",
+    "eos": true,
+    "tokens": 18
+  },
+  {
+    "case": "Q27-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "356f36bb9ab3ec8749c3f0eec9b3d7136755374380ba4e8052e3a1c59a9e2790",
+    "blind": "B24",
+    "eos": true,
+    "tokens": 26
+  },
+  {
+    "case": "Q21-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 93,
+    "context": 0,
+    "key": "835cd5fb197f666f2967ee473be9e7fb419d37085d0f3499f8ffc529d24821f8",
+    "blind": "B26",
+    "eos": true,
+    "tokens": 27
+  },
+  {
+    "case": "Q27-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 80,
+    "context": 0,
+    "key": "e80d4a8799b0ce25892748a7f399e8dcd4907b777b1522c02aee103903e52d41",
+    "blind": "B19",
+    "eos": true,
+    "tokens": 26
+  },
+  {
+    "case": "Q18-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 94,
+    "context": 0,
+    "key": "3d98a2db45ae165be37f071b2dc78dacd88a0ce097e51a66820766b03ca830bb",
+    "blind": "B27",
+    "eos": true,
+    "tokens": 24
+  },
+  {
+    "case": "Q23-en",
+    "mode": "e03",
+    "used": [
+      "seed:0"
+    ],
+    "requested": [
+      "seed:0"
+    ],
+    "count": 267,
+    "context": 142,
+    "key": "6f84d0084d99a920ad9f1ed4814c3789c02ba9813a4b3c311712cf9d05533e41",
+    "blind": "B28",
+    "eos": true,
+    "tokens": 40
+  },
+  {
+    "case": "Q26-en",
+    "mode": "oracle",
+    "used": [],
+    "requested": [],
+    "count": 72,
+    "context": 0,
+    "key": "67ed7c3e544e38e09cbf4f28c1811e43a591d3f2e4356e1b8e9daabc89676223",
+    "blind": "B15",
+    "eos": true,
+    "tokens": 18
+  },
+  {
+    "case": "Q18-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 87,
+    "context": 0,
+    "key": "cb1060fcad57402877cad58cd4d485034d3c5783155dcf7a3039e7fee9b2d042",
+    "blind": "B29",
+    "eos": true,
+    "tokens": 22
+  },
+  {
+    "case": "Q25-vi",
+    "mode": "oracle",
+    "used": [],
+    "requested": [],
+    "count": 84,
+    "context": 0,
+    "key": "0d9810c6a8d28cacc5cac39e1079cceec2a10722fe83c7af0acedfdb2d7a4208",
+    "blind": "B01",
+    "eos": true,
+    "tokens": 15
+  },
+  {
+    "case": "Q20-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 76,
+    "context": 0,
+    "key": "b6ace9ab24079df537f41923189a8a7c3be961b5965ca9624a8446b177165e87",
+    "blind": "B25",
+    "eos": true,
+    "tokens": 18
+  },
+  {
+    "case": "Q21-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 89,
+    "context": 0,
+    "key": "995f26d41535b95ff4f47953d2acc2ba17bbc1594b3cbd2c443d6b7dc9c65c7b",
+    "blind": "B30",
+    "eos": true,
+    "tokens": 24
+  },
+  {
+    "case": "Q18-en",
+    "mode": "e03",
+    "used": [
+      "16.5.1:0"
+    ],
+    "requested": [
+      "16.5.1:0"
+    ],
+    "count": 196,
+    "context": 68,
+    "key": "3650ad3ac36f7caf148258ab29a7f315e73188fe4cbc3757bec07abfdaa644ac",
+    "blind": "B31",
+    "eos": true,
+    "tokens": 42
+  },
+  {
+    "case": "Q17-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 92,
+    "context": 0,
+    "key": "5b2734a5d1b1476f86b112ae4256f04ba7e760f6eac7af542dd0a6b12f2a4bdf",
+    "blind": "B32",
+    "eos": true,
+    "tokens": 23
+  },
+  {
+    "case": "Q28-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 82,
+    "context": 0,
+    "key": "0c25ed0153f5d7ac192d9f32bab674946f4b4d73dc0af2217e2ed817a9ab857e",
+    "blind": "B18",
+    "eos": true,
+    "tokens": 28
+  },
+  {
+    "case": "Q23-vi",
+    "mode": "e03",
+    "used": [
+      "subword:0"
+    ],
+    "requested": [
+      "subword:0"
+    ],
+    "count": 281,
+    "context": 148,
+    "key": "5399acf24c609ff6de877aadb47285247a0d350cbbd37ea9241fa76ae424429e",
+    "blind": "B33",
+    "eos": true,
+    "tokens": 252
+  },
+  {
+    "case": "Q28-vi",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 82,
+    "context": 0,
+    "key": "0c25ed0153f5d7ac192d9f32bab674946f4b4d73dc0af2217e2ed817a9ab857e",
+    "blind": "B18",
+    "eos": true,
+    "tokens": 28
+  },
+  {
+    "case": "Q26-en",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 72,
+    "context": 0,
+    "key": "67ed7c3e544e38e09cbf4f28c1811e43a591d3f2e4356e1b8e9daabc89676223",
+    "blind": "B15",
+    "eos": true,
+    "tokens": 18
+  },
+  {
+    "case": "Q21-vi",
+    "mode": "oracle",
+    "used": [
+      "mask_pad:0"
+    ],
+    "requested": [
+      "mask_pad:0"
+    ],
+    "count": 220,
+    "context": 86,
+    "key": "eae1fe54cf81b4f1e076c2ba4aa46a6ba5e64af5280d2145bae9105d51537edd",
+    "blind": "B23",
+    "eos": true,
+    "tokens": 62
+  },
+  {
+    "case": "Q22-en",
+    "mode": "e03",
+    "used": [
+      "leak:0"
+    ],
+    "requested": [
+      "leak:0"
+    ],
+    "count": 220,
+    "context": 97,
+    "key": "cddfe344d2bf489ab90d8472216472662f51f23055badb843e26c66eee768726",
+    "blind": "B34",
+    "eos": true,
+    "tokens": 10
+  },
+  {
+    "case": "Q24-vi",
+    "mode": "oracle",
+    "used": [
+      "seed:0"
+    ],
+    "requested": [
+      "seed:0"
+    ],
+    "count": 270,
+    "context": 142,
+    "key": "69b3a85977fad3dfd35797bfd6a9c5deed2c3f70155a0d9b6f26b706155f41f1",
+    "blind": "B13",
+    "eos": true,
+    "tokens": 32
+  },
+  {
+    "case": "Q23-en",
+    "mode": "oracle",
+    "used": [
+      "batch:0"
+    ],
+    "requested": [
+      "batch:0"
+    ],
+    "count": 290,
+    "context": 165,
+    "key": "9ba190de7a8c59db3b482461fdd4e6de2b74a4be23eba59851410121cdea681f",
+    "blind": "B35",
+    "eos": true,
+    "tokens": 68
+  },
+  {
+    "case": "Q24-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 82,
+    "context": 0,
+    "key": "f3eeaae5f4157db544e9d68666e61e26d111f19ebe2e5395e9e2a6a7ba1491a9",
+    "blind": "B36",
+    "eos": true,
+    "tokens": 24
+  },
+  {
+    "case": "Q19-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 83,
+    "context": 0,
+    "key": "25d7e845713c34e8b35b8625a08e204bea6e5004b830265a4cbe0c00932b2a60",
+    "blind": "B37",
+    "eos": true,
+    "tokens": 23
+  },
+  {
+    "case": "Q28-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 79,
+    "context": 0,
+    "key": "d00ead541a1b8d351c9056f4698249afd11e0faccad1f8f6b8f9ed484c03afff",
+    "blind": "B20",
+    "eos": true,
+    "tokens": 20
+  },
+  {
+    "case": "Q27-vi",
+    "mode": "e03",
+    "used": [],
+    "requested": [],
+    "count": 80,
+    "context": 0,
+    "key": "e80d4a8799b0ce25892748a7f399e8dcd4907b777b1522c02aee103903e52d41",
+    "blind": "B19",
+    "eos": true,
+    "tokens": 26
+  },
+  {
+    "case": "Q23-vi",
+    "mode": "oracle",
+    "used": [
+      "batch:0"
+    ],
+    "requested": [
+      "batch:0"
+    ],
+    "count": 298,
+    "context": 165,
+    "key": "28363bc80d70e2a13a1f2ca1acd3ba1806960b5c9dfc9f0d6aad25e0bfa1a850",
+    "blind": "B38",
+    "eos": true,
+    "tokens": 45
+  },
+  {
+    "case": "Q22-vi",
+    "mode": "oracle",
+    "used": [
+      "leak:0"
+    ],
+    "requested": [
+      "leak:0"
+    ],
+    "count": 231,
+    "context": 97,
+    "key": "1b955b0b83988ebf08b8c5a28c6b4016730a2d0088d76782ae34e5aa90f6ce2a",
+    "blind": "B39",
+    "eos": true,
+    "tokens": 80
+  },
+  {
+    "case": "Q28-en",
+    "mode": "oracle",
+    "used": [],
+    "requested": [],
+    "count": 79,
+    "context": 0,
+    "key": "d00ead541a1b8d351c9056f4698249afd11e0faccad1f8f6b8f9ed484c03afff",
+    "blind": "B20",
+    "eos": true,
+    "tokens": 20
+  },
+  {
+    "case": "Q27-en",
+    "mode": "oracle",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "356f36bb9ab3ec8749c3f0eec9b3d7136755374380ba4e8052e3a1c59a9e2790",
+    "blind": "B24",
+    "eos": true,
+    "tokens": 26
+  },
+  {
+    "case": "Q17-en",
+    "mode": "oracle",
+    "used": [
+      "mask:0"
+    ],
+    "requested": [
+      "mask:0"
+    ],
+    "count": 214,
+    "context": 93,
+    "key": "a997caef7d772dcc9b57508b4e91fed8da9ffc2996bf19d7918d2e5b2a07c6e4",
+    "blind": "B10",
+    "eos": true,
+    "tokens": 30
+  },
+  {
+    "case": "Q17-vi",
+    "mode": "e03",
+    "used": [
+      "encoder:0"
+    ],
+    "requested": [
+      "encoder:0"
+    ],
+    "count": 327,
+    "context": 194,
+    "key": "54446e49147f315a80a33c4f13cf69f6ed1a86647be8aaf0fb37f63f6f4b68be",
+    "blind": "B40",
+    "eos": true,
+    "tokens": 40
+  },
+  {
+    "case": "Q17-vi",
+    "mode": "oracle",
+    "used": [
+      "mask:0"
+    ],
+    "requested": [
+      "mask:0"
+    ],
+    "count": 226,
+    "context": 93,
+    "key": "71007e280916558e48110ff725794b65f9fc3697faa6b6fb59aa8c19cc439f4d",
+    "blind": "B41",
+    "eos": true,
+    "tokens": 82
+  },
+  {
+    "case": "Q26-vi",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 78,
+    "context": 0,
+    "key": "fea12a6b3f28eb4fc562be734309da07d797ab9ee5964343c0c06360dde4c606",
+    "blind": "B17",
+    "eos": true,
+    "tokens": 14
+  },
+  {
+    "case": "Q18-en",
+    "mode": "oracle",
+    "used": [
+      "16.5.1:0"
+    ],
+    "requested": [
+      "16.5.1:0"
+    ],
+    "count": 196,
+    "context": 68,
+    "key": "3650ad3ac36f7caf148258ab29a7f315e73188fe4cbc3757bec07abfdaa644ac",
+    "blind": "B31",
+    "eos": true,
+    "tokens": 42
+  },
+  {
+    "case": "Q19-vi",
+    "mode": "e03",
+    "used": [
+      "seq2seq:0"
+    ],
+    "requested": [
+      "seq2seq:0"
+    ],
+    "count": 232,
+    "context": 108,
+    "key": "0a2a6f2cde0268c42380a6138c6b910dbe8978f46a5054d17251ff8db02c9b49",
+    "blind": "B42",
+    "eos": true,
+    "tokens": 78
+  },
+  {
+    "case": "Q19-en",
+    "mode": "oracle",
+    "used": [
+      "chaining:0"
+    ],
+    "requested": [
+      "chaining:0"
+    ],
+    "count": 262,
+    "context": 143,
+    "key": "1d84167e8af2dbc17da9caba0578ae1659dec5032ca5d73d0630dc4d929e48c6",
+    "blind": "B14",
+    "eos": true,
+    "tokens": 10
+  },
+  {
+    "case": "Q21-en",
+    "mode": "e03",
+    "used": [
+      "amp:151"
+    ],
+    "requested": [
+      "amp:151"
+    ],
+    "count": 174,
+    "context": 44,
+    "key": "a84fdb97e543096dbe1c88980169d8449d42bae480df09ede6b354783f8ead0b",
+    "blind": "B43",
+    "eos": true,
+    "tokens": 29
+  },
+  {
+    "case": "Q22-vi",
+    "mode": "e03",
+    "used": [
+      "encoder:0"
+    ],
+    "requested": [
+      "encoder:0"
+    ],
+    "count": 328,
+    "context": 194,
+    "key": "e1560aa673254d78aa9c41ac356c5476b98533732b5652426c9a04a03f79b113",
+    "blind": "B44",
+    "eos": true,
+    "tokens": 18
+  },
+  {
+    "case": "Q22-en",
+    "mode": "oracle",
+    "used": [
+      "leak:0"
+    ],
+    "requested": [
+      "leak:0"
+    ],
+    "count": 220,
+    "context": 97,
+    "key": "cddfe344d2bf489ab90d8472216472662f51f23055badb843e26c66eee768726",
+    "blind": "B34",
+    "eos": true,
+    "tokens": 10
+  },
+  {
+    "case": "Q17-en",
+    "mode": "base",
+    "used": [],
+    "requested": [],
+    "count": 80,
+    "context": 0,
+    "key": "73edad8cac73d2eb00621c788fb4fce4a81ee8a83626d1e65bfcdece0e15fcd9",
+    "blind": "B45",
+    "eos": true,
+    "tokens": 21
+  },
+  {
+    "case": "Q19-vi",
+    "mode": "oracle",
+    "used": [
+      "chaining:0"
+    ],
+    "requested": [
+      "chaining:0"
+    ],
+    "count": 267,
+    "context": 143,
+    "key": "520ccb74c67423a4e3cafddffec935ec52169d42ad0ff1cf58d50a311ed0ad8b",
+    "blind": "B46",
+    "eos": true,
+    "tokens": 21
+  }
+]

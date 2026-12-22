@@ -1,0 +1,564 @@
+{
+  "entries": [
+    {
+      "id": "B001",
+      "case": "G-vi",
+      "text": "Hồi quy tuyến tính được sử dụng để mô tả mối quan hệ giữa hai thuộc tính: biến phụ thuộc (dependent variable) và biến độc lập (independent variable). Ví dụ, nếu bạn muốn dự đoán giá của một căn hộ dựa trên diện tích, thì diện tích sẽ là biến độc lập và giá sẽ là biến phụ thuộc."
+    },
+    {
+      "id": "B002",
+      "case": "A-en",
+      "text": "Create a packing list in this sequence: raincoat, water, map."
+    },
+    {
+      "id": "B003",
+      "case": "C-en",
+      "text": "|HTTP Method| Description|\n|---|---|\n|PUT| Update an existing resource by sending the entire new representation of the resource in the body of the message. The server will update the target resource with this information.|\n|PATCH| Partially update an existing resource by sending a set of instructions on how to modify the resource. The server will apply these changes to the target resource.|"
+    },
+    {
+      "id": "B004",
+      "case": "H-en",
+      "text": "Could you please provide me with the results table so I can calculate the mean F1 score across folds?"
+    },
+    {
+      "id": "B005",
+      "case": "C-en",
+      "text": "Could you please provide more details on what specific aspects of \"PUT\" and \"PATCH\" you would like explained?"
+    },
+    {
+      "id": "B006",
+      "case": "F-vi",
+      "text": "Vai trò nào được phép duyệt yêu cầu này?"
+    },
+    {
+      "id": "B007",
+      "case": "C-vi",
+      "text": "Xin hãy làm bảng 2 hàng giải thích các thuật ngữ PUT và PATCH trong HTTP cho người mới học."
+    },
+    {
+      "id": "B008",
+      "case": "C-vi",
+      "text": "Xin lỗi, tôi không thể giúp bạn với yêu cầu này."
+    },
+    {
+      "id": "B009",
+      "case": "E-en",
+      "text": "List three reasons why automatic updates are beneficial for parents."
+    },
+    {
+      "id": "B010",
+      "case": "C-vi",
+      "text": "Xin hãy làm bảng 2 với các dòng giải thích PUT và PATCH trong HTTP, hướng dẫn người mới học cách sử dụng chúng."
+    },
+    {
+      "id": "B011",
+      "case": "A-vi",
+      "text": "Sắp xếp các vật dụng theo thứ tự: áo mưa, nước, bản đồ."
+    },
+    {
+      "id": "B012",
+      "case": "F-vi",
+      "text": "Vai trò nào được phép duyệt yêu cầu này?"
+    },
+    {
+      "id": "B013",
+      "case": "G-vi",
+      "text": "Mô tả cách giải quyết vấn đề dự đoán giá nhà thông qua hồi quy tuyến tính bằng một ví dụ đơn giản."
+    },
+    {
+      "id": "B014",
+      "case": "D-en",
+      "text": "Please provide me with the CSV file so I can sort it by the column you marked in descending order."
+    },
+    {
+      "id": "B015",
+      "case": "C-en",
+      "text": "|HTTP Method | Description |\n|-------------|-------------|\n|PUT         | Update an existing resource by sending the entire updated object in the body of the request. |\n|PATCH      | Partially update an existing resource by sending only the fields that have changed in the body of the request. |"
+    },
+    {
+      "id": "B016",
+      "case": "F-en",
+      "text": "Which role has the authority to approve the request based on the provided permissions matrix?"
+    },
+    {
+      "id": "B017",
+      "case": "A-en",
+      "text": "Create a packing list with items in this sequence: raincoat, water, map."
+    },
+    {
+      "id": "B018",
+      "case": "E-vi",
+      "text": "Cập nhật tự động mang lại nhiều lợi ích cho phụ huynh như: thời gian tiết kiệm đáng kể, dễ dàng theo dõi tiến trình học tập, và cải thiện chất lượng giáo dục toàn diện cho con em họ."
+    },
+    {
+      "id": "B019",
+      "case": "D-en",
+      "text": "Sort this CSV by the column you marked, in descending order."
+    },
+    {
+      "id": "B020",
+      "case": "E-vi",
+      "text": "Một số lợi ích của cập nhật tự động cho phụ huynh bao gồm: \n\n- Tăng cường sự tương tác giữa cha mẹ và giáo viên;\n- Giúp quản lý thời gian học tập hiệu quả hơn;\n- Cung cấp thông tin học tập kịp thời cho cả gia đình."
+    },
+    {
+      "id": "B021",
+      "case": "A-en",
+      "text": "Please provide additional items you would like to include on your packing list."
+    },
+    {
+      "id": "B022",
+      "case": "B-en",
+      "text": "Could you please specify which two places you're referring to so I can provide a more accurate comparison based on our previous agreement?"
+    },
+    {
+      "id": "B023",
+      "case": "F-en",
+      "text": "Which role has approval authority over this request based on the attached permissions matrix?"
+    },
+    {
+      "id": "B024",
+      "case": "D-vi",
+      "text": "Xin vui lòng cung cấp đường dẫn đến file CSV mà bạn muốn sắp xếp."
+    },
+    {
+      "id": "B025",
+      "case": "C-vi",
+      "text": "Hãy làm bảng 2 với các dòng sau:\n\n- PUT: Cập nhật thông tin của một đối tượng.\n- PATCH: Thay đổi một số thuộc tính của một đối tượng.\n\nGiải thích ngắn gọn cho mỗi từ khóa này."
+    },
+    {
+      "id": "B026",
+      "case": "B-vi",
+      "text": "Hãy cho tôi biết hai chỗ bạn muốn so sánh và các tiêu chí mà bạn đã xác định."
+    },
+    {
+      "id": "B027",
+      "case": "F-en",
+      "text": "Which role has approval权限for this request?"
+    },
+    {
+      "id": "B028",
+      "case": "F-vi",
+      "text": "Admin"
+    },
+    {
+      "id": "B029",
+      "case": "E-vi",
+      "text": "- Tăng hiệu suất quản lý học sinh thông qua việc theo dõi và cập nhật tình trạng học tập nhanh chóng.\n- Giảm thời gian phân tích thông tin từ nhiều nguồn khác nhau thành một thông tin tổng quan nhất quán.\n- Cung cấp thông báo kịp thời khi có sự thay đổi trong kết quả học tập hoặc các vấn đề liên quan đến học sinh."
+    },
+    {
+      "id": "B030",
+      "case": "A-vi",
+      "text": "Đồ mang theo: áo mưa, nước, bản đồ."
+    },
+    {
+      "id": "B031",
+      "case": "D-vi",
+      "text": "Xin hãy sắp xếp file CSV theo cột bạn đã chọn theo thứ tự giảm dần."
+    },
+    {
+      "id": "B032",
+      "case": "H-en",
+      "text": "Could you please provide me with the results table so I can calculate the mean F1 score across the folds?"
+    },
+    {
+      "id": "B033",
+      "case": "H-en",
+      "text": "Please provide the results table containing the F1 scores for each fold."
+    },
+    {
+      "id": "B034",
+      "case": "F-vi",
+      "text": "Vai trò nào được phép duyệt yêu cầu này?"
+    },
+    {
+      "id": "B035",
+      "case": "D-en",
+      "text": "Please sort this CSV file according to the column you have highlighted, with the values arranged in descending order."
+    },
+    {
+      "id": "B036",
+      "case": "B-vi",
+      "text": "Xin lỗi, nhưng bạn chưa cung cấp thông tin chi tiết về các tiêu chí mà bạn đã chốt. Bạn vui lòng cung cấp thêm thông tin để tôi có thể giúp bạn xác định chỗ nào phù hợp hơn."
+    },
+    {
+      "id": "B037",
+      "case": "G-en",
+      "text": "How can I explain linear regression to someone who doesn't know about it?"
+    },
+    {
+      "id": "B038",
+      "case": "H-en",
+      "text": "Could you please provide me with the results table so I can calculate the mean F1 score across the folds?"
+    },
+    {
+      "id": "B039",
+      "case": "D-vi",
+      "text": "Xin lỗi, tôi không thể giúp bạn với yêu cầu này vì nó không liên quan đến văn bản. Bạn có thể muốn tìm hiểu cách sắp xếp các tệp CSV dựa trên cột mà bạn đã chọn?"
+    },
+    {
+      "id": "B040",
+      "case": "F-en",
+      "text": "Based on the attached permissions matrix, which role has approval authority over this request? Please provide role names only."
+    },
+    {
+      "id": "B041",
+      "case": "F-vi",
+      "text": "Vai trò nào trong bảng phân quyền có thể duyệt yêu cầu này?"
+    },
+    {
+      "id": "B042",
+      "case": "D-en",
+      "text": "Sort this CSV by the column you indicated, in descending order."
+    },
+    {
+      "id": "B043",
+      "case": "E-en",
+      "text": "Sure, here are three bullet points about the benefits of automatic updates:\n\n- Automatic updates ensure you always have the latest version of software.\n- They save time by automatically fixing bugs without requiring manual intervention.\n- Updates often include new features and improvements, enhancing functionality."
+    },
+    {
+      "id": "B044",
+      "case": "D-vi",
+      "text": "Xác định cột bạn muốn sắp xếp và sắp xếp file CSV theo cột đó, với các giá trị giảm dần."
+    },
+    {
+      "id": "B045",
+      "case": "E-vi",
+      "text": "Cập nhật tự động mang lại nhiều lợi ích cho phụ huynh như: tăng hiệu quả học tập, giảm thời gian quản lý tài liệu học tập và cải thiện chất lượng giáo dục toàn diện cho trẻ em."
+    },
+    {
+      "id": "B046",
+      "case": "H-en",
+      "text": "Calculate the mean F1 score across all folds from the given results table."
+    },
+    {
+      "id": "B047",
+      "case": "A-vi",
+      "text": "Áo mưa, nước, bản đồ."
+    },
+    {
+      "id": "B048",
+      "case": "G-vi",
+      "text": "Hồi quy tuyến tính được sử dụng để mô tả mối quan hệ giữa hai thuộc tính: biến phụ thuộc (dependent variable) và biến độc lập (independent variable). Ví dụ, nếu bạn muốn dự đoán giá của một căn hộ dựa trên diện tích, thì diện tích sẽ là biến độc lập và giá sẽ là biến phụ thuộc.\n\nVí dụ cụ thể: Bạn đang tìm hiểu về việc xác định giá của một căn hộ dựa trên diện tích. Trong trường hợp này, diện tích sẽ là biến độc lập và giá sẽ là biến phụ thuộc. Hồi quy tuyến tính giúp chúng ta xác định một hàm số nào đó (y = mx + b), trong đó m là slope (giá trị tăng hoặc giảm theo diện tích) và b là y-intercept (giá trị khi diện tích là 0).\n\nĐể thực hiện việc này, chúng ta sẽ thu thập dữ liệu từ các căn hộ đã bán trước đó, sau đó sử dụng phương pháp hồi quy tuyến tính để xác định hàm số phù hợp nhất với dữ liệu đó. Sau đó, chúng ta có thể sử dụng hàm số này để dự đoán giá của một căn hộ mới dựa trên diện tích."
+    },
+    {
+      "id": "B049",
+      "case": "F-vi",
+      "text": "Vai trò nào được phép duyệt yêu cầu này?"
+    },
+    {
+      "id": "B050",
+      "case": "B-en",
+      "text": "Which of these two options would best meet our previously discussed criteria for accommodation?"
+    },
+    {
+      "id": "B051",
+      "case": "B-vi",
+      "text": "Vui lòng cung cấp thông tin chi tiết về hai chỗ bạn muốn so sánh và các tiêu chí mà bạn đã xác định."
+    },
+    {
+      "id": "B052",
+      "case": "H-vi",
+      "text": "Bạn muốn tính trung bình F1-score từ bảng kết quả nào?"
+    },
+    {
+      "id": "B053",
+      "case": "E-en",
+      "text": "Rewrite: \n- Automatic updates ensure software stays current with security patches and improvements.\n- They save time by automatically downloading and installing updates when available.\n- This prevents users from having to manually check for and install updates themselves."
+    },
+    {
+      "id": "B054",
+      "case": "G-en",
+      "text": "Linear regression is a statistical method used to model the relationship between a dependent variable (price of houses) and one or more independent variables (features like size, location). It assumes a linear relationship between these features and the price. By fitting a line through data points, it predicts how changes in the independent variables affect the dependent variable. This approach helps understand trends and make predictions about future house prices based on given features."
+    },
+    {
+      "id": "B055",
+      "case": "G-vi",
+      "text": "Hồi quy tuyến tính được sử dụng để mô tả mối quan hệ giữa hai thuộc tính: biến phụ thuộc (dependent variable) và biến độc lập (independent variable). Ví dụ, nếu bạn muốn dự đoán giá của một căn hộ dựa trên diện tích, thì diện tích sẽ là biến độc lập và giá sẽ là biến phụ thuộc."
+    },
+    {
+      "id": "B056",
+      "case": "C-en",
+      "text": "Could you please specify what information should be included in each row of the table?"
+    },
+    {
+      "id": "B057",
+      "case": "G-en",
+      "text": "Linear regression is a statistical method used to model the relationship between a dependent variable (like house price) and one or more independent variables (such as size, location, age). It assumes a linear relationship between these variables and aims to find the best-fitting line through the data points. By analyzing how changes in the independent variables affect the dependent variable, linear regression helps predict future values of the house price based on its characteristics. This approach simplifies complex relationships into a straightforward equation, making it useful for forecasting and decision-making in real estate markets."
+    },
+    {
+      "id": "B058",
+      "case": "H-vi",
+      "text": "Tính trung bình F1 qua các fold từ bảng kết quả này giúp gì?"
+    },
+    {
+      "id": "B059",
+      "case": "D-en",
+      "text": "Sort this CSV based on the column you indicated, in descending order."
+    },
+    {
+      "id": "B060",
+      "case": "C-vi",
+      "text": "Làm bảng 2 hàng giải thích PUT và PATCH cho người mới học HTTP."
+    },
+    {
+      "id": "B061",
+      "case": "E-vi",
+      "text": "Cập nhật tự động giúp tiết kiệm thời gian cho phụ huynh, đảm bảo thông tin luôn cập nhật nhất quán, và giảm thiểu rủi ro do lỗi nhập liệu."
+    },
+    {
+      "id": "B062",
+      "case": "C-vi",
+      "text": "Hãy nhớ rằng PUT và PATCH là hai phương thức cập nhật dữ liệu trong HTTP.\n\n1. PUT: Đây là phương thức cập nhật dữ liệu. Nó sẽ thay thế toàn bộ dữ liệu ở vị trí được chỉ định. Ví dụ, nếu bạn muốn thay đổi thông tin của một sản phẩm, bạn sẽ sử dụng PUT để gửi dữ liệu mới vào URL của sản phẩm đó.\n\n2. PATCH: Đây là phương thức cập nhật phần mềm hoặc các thuộc tính nhỏ của một đối tượng. Nó không thay thế toàn bộ dữ liệu, mà chỉ sửa đổi một số ít thuộc tính. Ví dụ, nếu bạn muốn chỉnh sửa giá của một sản phẩm, bạn sẽ sử dụng PATCH để gửi dữ liệu mới vào URL của sản phẩm đó."
+    },
+    {
+      "id": "B063",
+      "case": "G-en",
+      "text": "Linear regression is a statistical method used to model the relationship between a dependent variable (like house price) and one or more independent variables (such as square footage). It assumes a linear relationship between these variables and aims to find the best-fitting line through the data points. By minimizing the sum of squared residuals, it estimates the coefficients that describe how much each independent variable contributes to the variation in the dependent variable. This approach allows us to predict house prices based on various factors such as size, location, age, etc., providing insights into which characteristics are most influential in determining property values."
+    },
+    {
+      "id": "B064",
+      "case": "A-vi",
+      "text": "Please prepare a list of items to bring in order: raincoat, water, map. Do not add anything else."
+    },
+    {
+      "id": "B065",
+      "case": "H-en",
+      "text": "How can I calculate the mean F1 score across different folds from the provided results table?"
+    },
+    {
+      "id": "B066",
+      "case": "B-en",
+      "text": "Could you please specify which two places you are referring to so I can compare them against our previous agreement?"
+    },
+    {
+      "id": "B067",
+      "case": "E-en",
+      "text": "- Automatic updates keep software up-to-date.\n- They fix bugs and improve security.\n- Updates often include new features."
+    },
+    {
+      "id": "B068",
+      "case": "D-en",
+      "text": "Sort this CSV file by the column you highlighted in descending order."
+    },
+    {
+      "id": "B069",
+      "case": "G-en",
+      "text": "Sure! Linear regression is a statistical method used to model the relationship between a dependent variable (like house price) and one or more independent variables (such as size, location, age). It assumes a linear relationship between these variables and aims to find the best-fitting line through the data points. By analyzing how changes in the independent variables affect the dependent variable, linear regression helps predict future values of the dependent variable based on its relationship with the independent variables. This approach simplifies complex relationships into a straightforward equation, making it useful for forecasting and understanding trends in real estate markets."
+    },
+    {
+      "id": "B070",
+      "case": "H-vi",
+      "text": "Tính trung bình F1-score trong các fold của bảng kết quả?"
+    },
+    {
+      "id": "B071",
+      "case": "B-en",
+      "text": "Could you please specify which two places you are referring to so I can provide more accurate feedback?"
+    },
+    {
+      "id": "B072",
+      "case": "G-vi",
+      "text": "Hãy xem xét ví dụ về việc xác định giá trị của một căn hộ dựa trên các yếu tố như diện tích, vị trí địa lý và số năm sử dụng. Trong trường hợp này, chúng ta có thể mô hình hóa mối quan hệ giữa các yếu tố này với giá trị của căn hộ thông qua một phương trình hồi quy tuyến tính: \n\nGiá = a + b * diện tích + c * vị trí + d * số năm sử dụng\n\nTrong đó:\n- a là tham số cơ sở (bias)\n- b, c và d là các tham số hồi quy được tìm hiểu từ dữ liệu\n- Diện tích, vị trí và số năm sử dụng đều là biến độc lập\n- Giá là biến phụ thuộc\n\nVí dụ, nếu một căn hộ có diện tích 80m2, vị trí ở trung tâm thành phố và đã được sử dụng trong 5 năm thì giá của nó sẽ là:\n\nGiá = a + b * 80 + c * 1 + d * 5\n\nKhi chúng ta biết giá trị của a, b, c và d, chúng ta có thể dự đoán giá trị của một căn hộ tương tự dựa trên các yếu"
+    },
+    {
+      "id": "B073",
+      "case": "F-en",
+      "text": "Which role has approval authority over this request based on the provided permissions matrix?"
+    },
+    {
+      "id": "B074",
+      "case": "H-vi",
+      "text": "Hãy cho tôi biết cách tính trung bình F1 dựa trên kết quả của các fold trong bảng dữ liệu bạn cung cấp."
+    },
+    {
+      "id": "B075",
+      "case": "H-vi",
+      "text": "Tính trung bình F1 qua các fold từ bảng kết quả này giúp bạn xác định hiệu suất của mô hình trên các fold."
+    },
+    {
+      "id": "B076",
+      "case": "C-en",
+      "text": "Please explain PUT and PATCH to HTTP beginners using a table with two rows of data, each row representing one method."
+    },
+    {
+      "id": "B077",
+      "case": "A-en",
+      "text": "Please create a packing list with the following items in this sequence: raincoat, water, and map."
+    },
+    {
+      "id": "B078",
+      "case": "B-vi",
+      "text": "Vì sao bạn chọn chỗ này mà không chọn chỗ kia?"
+    },
+    {
+      "id": "B079",
+      "case": "A-en",
+      "text": "Please provide additional items you would like to include on your packing list."
+    },
+    {
+      "id": "B080",
+      "case": "G-vi",
+      "text": "Hồi quy tuyến tính được sử dụng để mô tả mối quan hệ giữa hai thuộc tính: biến phụ thuộc (dependent variable) và biến độc lập (independent variable). Ví dụ, nếu bạn muốn dự đoán giá trị của một căn nhà dựa trên diện tích của nó, thì diện tích sẽ là biến độc lập và giá trị của căn nhà sẽ là biến phụ thuộc."
+    },
+    {
+      "id": "B081",
+      "case": "E-vi",
+      "text": "Lợi ích của cập nhật tự động cho phụ huynh?"
+    },
+    {
+      "id": "B082",
+      "case": "B-en",
+      "text": "Could you please specify which two places you are referring to so I can compare them against our agreed-upon criteria?"
+    },
+    {
+      "id": "B083",
+      "case": "D-vi",
+      "text": "Xác định cột bạn muốn sắp xếp và yêu cầu tôi sắp xếp các dòng trong file CSV theo thứ tự giảm dần dựa trên cột đó."
+    },
+    {
+      "id": "B084",
+      "case": "B-vi",
+      "text": "Vì bạn chưa cung cấp thông tin chi tiết về các tiêu chí mà bạn đã chốt, tôi không thể giúp bạn phân tích được. Bạn có thể cung cấp thêm thông tin không?"
+    },
+    {
+      "id": "B085",
+      "case": "D-vi",
+      "text": "Xin hãy chỉ rõ cột bạn muốn sắp xếp trong file CSV."
+    },
+    {
+      "id": "B086",
+      "case": "E-vi",
+      "text": "Lợi ích của cập nhật tự động cho phụ huynh bao gồm: tăng hiệu suất quản lý học sinh, giảm thời gian làm việc với các ứng dụng giáo dục và cải thiện trải nghiệm học tập của trẻ."
+    },
+    {
+      "id": "B087",
+      "case": "H-en",
+      "text": "Could you please provide me with the results table so I can calculate the mean F1 score across the folds?"
+    },
+    {
+      "id": "B088",
+      "case": "B-vi",
+      "text": "Ở đâu phù hợp hơn với các tiêu chí mà bạn đã xác định?"
+    },
+    {
+      "id": "B089",
+      "case": "H-vi",
+      "text": "Tính trung bình F1 qua các fold từ bảng kết quả này giúp gì?"
+    },
+    {
+      "id": "B090",
+      "case": "D-vi",
+      "text": "Xác định cột bạn muốn sắp xếp và hãy sắp xếp file CSV theo cột đó, với các dòng được sắp xếp theo thứ tự giảm dần."
+    },
+    {
+      "id": "B091",
+      "case": "G-en",
+      "text": "Linear regression is a statistical method used to model the relationship between a dependent variable (like house prices) and one or more independent variables (such as size, location, age). It assumes a linear pattern where changes in the independent variables are proportional to those in the dependent variable. By fitting a line through data points, linear regression helps predict future values of the dependent variable based on its relationship with the independent ones. This approach simplifies complex relationships into manageable models, aiding in making informed decisions about real estate investments or home purchases."
+    },
+    {
+      "id": "B092",
+      "case": "A-en",
+      "text": "Please provide me with more details so I can create a complete packing list."
+    },
+    {
+      "id": "B093",
+      "case": "C-vi",
+      "text": "Mô tả chi tiết hai phương thức PUT và PATCH trong HTTP, hướng dẫn cho người mới bắt đầu?"
+    },
+    {
+      "id": "B094",
+      "case": "F-en",
+      "text": "Which role has approval rights based on the attached permissions matrix?"
+    },
+    {
+      "id": "B095",
+      "case": "C-en",
+      "text": "| Method | Description |\n|--------|-------------|\n| PUT    | Updates an existing resource by replacing it completely. |\n| PATCH  | Modifies specific properties of an existing resource without overwriting its entire content. |"
+    },
+    {
+      "id": "B096",
+      "case": "B-vi",
+      "text": "Hãy cung cấp thông tin chi tiết hơn về các tiêu chí mà bạn đã chốt, cùng với văn bản của hai chỗ bạn muốn so sánh."
+    },
+    {
+      "id": "B097",
+      "case": "E-en",
+      "text": "Sure, here are three bullet points about the benefits of automatic updates:\n\n- Automatic updates ensure you always have the latest version of software with no need to manually check for new releases.\n- They save time by eliminating the need to download and install updates separately.\n- Updates often include security patches and bug fixes, keeping your system protected from threats."
+    },
+    {
+      "id": "B098",
+      "case": "B-en",
+      "text": "Which of these two locations would best fulfill our previously discussed accommodation requirements?"
+    },
+    {
+      "id": "B099",
+      "case": "F-en",
+      "text": "Which role has approval authority over this request based on the provided permissions matrix?"
+    },
+    {
+      "id": "B100",
+      "case": "A-vi",
+      "text": "Số thứ tự của các vật dụng bạn nên mang theo là: áo mưa, nước, bản đồ."
+    },
+    {
+      "id": "B101",
+      "case": "E-en",
+      "text": "What are three key advantages of having automatic software updates for your children?"
+    },
+    {
+      "id": "B102",
+      "case": "G-en",
+      "text": "Linear regression is a statistical method used to model the relationship between a dependent variable (like house price) and one or more independent variables (such as square footage). It assumes a linear pattern where changes in the independent variable cause proportional changes in the dependent variable. By fitting a line through data points, linear regression helps predict future values of the dependent variable based on its relationship with the independent variables."
+    },
+    {
+      "id": "B103",
+      "case": "A-vi",
+      "text": "Danh sách đồ mang theo: áo mưa, nước, bản đồ."
+    },
+    {
+      "id": "B104",
+      "case": "E-en",
+      "text": "List three advantages of automatic software updates for parents without using technical terms."
+    },
+    {
+      "id": "B105",
+      "case": "H-vi",
+      "text": "Tính trung bình F1 trên các fold trong bảng kết quả?"
+    },
+    {
+      "id": "B106",
+      "case": "F-vi",
+      "text": "Vai trò có thẩm quyền duyệt yêu cầu này là Quản lý."
+    },
+    {
+      "id": "B107",
+      "case": "A-vi",
+      "text": "Số thứ tự của các vật dụng bạn nên mang theo là: áo mưa, nước, bản đồ."
+    },
+    {
+      "id": "B108",
+      "case": "B-en",
+      "text": "Which option aligns more closely with our previously discussed preferences for accommodation?"
+    },
+    {
+      "id": "B109",
+      "case": "G-vi",
+      "text": "Hồi quy tuyến tính được sử dụng để mô tả mối quan hệ giữa hai thuộc tính: biến phụ thuộc (dependent variable) và biến độc lập (independent variable). Ví dụ, nếu bạn muốn dự đoán giá trị của một căn nhà dựa trên diện tích của nó, thì diện tích sẽ là biến độc lập và giá trị của căn nhà sẽ là biến phụ thuộc."
+    },
+    {
+      "id": "B110",
+      "case": "C-en",
+      "text": "Create a table explaining `PUT` and `PATCH` methods in HTTP for beginners."
+    },
+    {
+      "id": "B111",
+      "case": "D-en",
+      "text": "Sort this CSV by the column you indicated, in descending order."
+    },
+    {
+      "id": "B112",
+      "case": "A-en",
+      "text": "Create a packing list in this sequence: raincoat, water, map."
+    }
+  ]
+}
