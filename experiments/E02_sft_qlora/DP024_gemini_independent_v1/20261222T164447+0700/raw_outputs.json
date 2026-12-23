@@ -1,0 +1,3074 @@
+[
+  {
+    "id": "GI43-vi",
+    "order": 1,
+    "error": null,
+    "input_tokens": 97,
+    "output_tokens": 25,
+    "ttft_ms": 36.9139,
+    "tpot_ms": 19.802216666666666,
+    "tps": 46.97921752166963,
+    "e2e_ms": 532.1502,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi các đường cong mất mát huấn luyện và thẩm định tương ứng với epoch bắt đầu quá khớp không?",
+        "status": "base",
+        "output_tokens": 25,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi các đường cong mất mát huấn luyện và thẩm định tương ứng với epoch bắt đầu quá khớp không?",
+        "status": "question",
+        "output_tokens": 25,
+        "extra_ms": 0.0293
+      },
+      "C": {
+        "text": "Bạn có thể cung cấp các đường cong mất mát huấn luyện và thẩm định sau khi loại thông tin riêng tư không?",
+        "status": "explicit_gap",
+        "output_tokens": 26,
+        "extra_ms": 0.7216
+      }
+    }
+  },
+  {
+    "id": "GI30-en",
+    "order": 2,
+    "error": null,
+    "input_tokens": 86,
+    "output_tokens": 21,
+    "ttft_ms": 33.706500000000005,
+    "tpot_ms": 19.46395,
+    "tps": 47.43579057505053,
+    "e2e_ms": 442.7037,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Explain authentication and authorization concepts to a new intern in exactly 2 sentences. Avoid using OAuth terms.",
+        "status": "base",
+        "output_tokens": 21,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite a request explaining authentication versus authorization to a new intern in exactly 2 sentences.\n- Do not use OAuth terminology.",
+        "status": "coverage",
+        "output_tokens": 25,
+        "extra_ms": 1.1414
+      },
+      "C": {
+        "text": "Explain authentication and authorization concepts to a new intern in exactly 2 sentences. Avoid using OAuth terms.",
+        "status": "model",
+        "output_tokens": 21,
+        "extra_ms": 0.083
+      }
+    }
+  },
+  {
+    "id": "GI32-vi",
+    "order": 3,
+    "error": null,
+    "input_tokens": 105,
+    "output_tokens": 17,
+    "ttft_ms": 33.263600000000004,
+    "tpot_ms": 19.67146875,
+    "tps": 46.15269755730061,
+    "e2e_ms": 368.3425,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi bảng số cổng vào và lưu lượng traffic thực tế không?",
+        "status": "base",
+        "output_tokens": 17,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi bảng số cổng vào và lưu lượng traffic thực tế không?",
+        "status": "question",
+        "output_tokens": 17,
+        "extra_ms": 0.0237
+      },
+      "C": {
+        "text": "Bạn có thể cung cấp bộ quy tắc tường lửa đã ẩn danh và sơ đồ mạng con sau khi loại thông tin riêng tư không?",
+        "status": "explicit_gap",
+        "output_tokens": 29,
+        "extra_ms": 0.7132
+      }
+    }
+  },
+  {
+    "id": "GI05-en",
+    "order": 4,
+    "error": null,
+    "input_tokens": 108,
+    "output_tokens": 38,
+    "ttft_ms": 36.021,
+    "tpot_ms": 19.95854864864865,
+    "tps": 47.74710319581414,
+    "e2e_ms": 795.8598,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Write a friendly 2-sentence notice for the neighborhood charity clothes bin encouraging donors to clean items and not write personal details like an address or phone number on them. Use no brand names.",
+        "status": "base",
+        "output_tokens": 38,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite a request to draft a 2-sentence sign for the neighborhood charity clothes bin reminding donors to wash items and avoid writing a home address or phone number on the bags.\n- Keep a warm tone and include no brand names.",
+        "status": "coverage",
+        "output_tokens": 47,
+        "extra_ms": 0.8503
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.0532
+      }
+    }
+  },
+  {
+    "id": "GI17-en",
+    "order": 5,
+    "error": null,
+    "input_tokens": 117,
+    "output_tokens": 51,
+    "ttft_ms": 35.7165,
+    "tpot_ms": 20.131728,
+    "tps": 47.98241021291489,
+    "e2e_ms": 1062.8895,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Create a short 4-bullet pull request review checklist for junior developers on exception handling, input bounds, database migration rollback, and avoiding hard-coded API keys or access tokens. Constraints: keep the checklist under 60 words and avoid CI tool names.",
+        "status": "base",
+        "output_tokens": 51,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite a request for a 4-bullet pull request review checklist for junior developers covering exception handling, input bounds, database migration rollback, and ensuring no hardcoded API keys or access tokens appear in the diff.\n- Keep it under 60 words with no CI tool names.",
+        "status": "negation",
+        "output_tokens": 56,
+        "extra_ms": 0.7365
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.1188
+      }
+    }
+  },
+  {
+    "id": "GI14-vi",
+    "order": 6,
+    "error": null,
+    "input_tokens": 152,
+    "output_tokens": 72,
+    "ttft_ms": 53.7967,
+    "tpot_ms": 19.72259014084507,
+    "tps": 48.84266955308754,
+    "e2e_ms": 1474.1209,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Viết chỉ mục tối ưu hóa phân trang PostgreSQL cho bảng lưu trữ đơn hàng 40 triệu dòng. Dùng keyset tạo bởi created_at giảm dần sau đó là order_id giảm dần. Chỉ trả về bản ghi đã xóa mềm khi include_archived=true. Tối đa 120 từ, không dùng cú pháp ORM.",
+        "status": "base",
+        "output_tokens": 72,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Hãy viết lại yêu cầu tối ưu phân trang PostgreSQL cho bảng lưu trữ đơn hàng 40 triệu dòng.\n- Thay OFFSET bằng keyset theo created_at giảm dần rồi order_id giảm dần.\n- Chỉ giữ bản ghi đã xóa mềm khi cờ include_archived=true.\n- Nêu yêu cầu chỉ mục trước phần thay đổi truy vấn.\n- Tối đa 120 từ và không dùng cú pháp ORM.",
+        "status": "literal",
+        "output_tokens": 94,
+        "extra_ms": 1.1776
+      },
+      "C": {
+        "text": "Viết chỉ mục tối ưu hóa phân trang PostgreSQL cho bảng lưu trữ đơn hàng 40 triệu dòng. Dùng keyset tạo bởi created_at giảm dần sau đó là order_id giảm dần. Chỉ trả về bản ghi đã xóa mềm khi include_archived=true. Tối đa 120 từ, không dùng cú pháp ORM.",
+        "status": "model",
+        "output_tokens": 72,
+        "extra_ms": 0.204
+      }
+    }
+  },
+  {
+    "id": "GI01-en",
+    "order": 7,
+    "error": null,
+    "input_tokens": 156,
+    "output_tokens": 38,
+    "ttft_ms": 50.4655,
+    "tpot_ms": 19.596724324324324,
+    "tps": 47.76724579843077,
+    "e2e_ms": 795.5242,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "For the free bike check on Sunday from 08:30 to 11:30 at Courtyard B (for apartment residents), how many bikes does each household have?",
+        "status": "base",
+        "output_tokens": 38,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "For the free bike check on Sunday from 08:30 to 11:30 at Courtyard B (for apartment residents), how many bikes does each household have?",
+        "status": "question",
+        "output_tokens": 38,
+        "extra_ms": 0.04
+      },
+      "C": {
+        "text": "For the free bike check on Sunday from 08:30 to 11:30 at Courtyard B (for apartment residents), how many bikes does each household have?",
+        "status": "model",
+        "output_tokens": 38,
+        "extra_ms": 0.1539
+      }
+    }
+  },
+  {
+    "id": "GI35-vi",
+    "order": 8,
+    "error": null,
+    "input_tokens": 94,
+    "output_tokens": 28,
+    "ttft_ms": 33.657399999999996,
+    "tpot_ms": 19.59444444444444,
+    "tps": 47.983682805921255,
+    "e2e_ms": 583.5317,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Đơn vị đang sử dụng hệ thống hiện tại hoặc dự kiến sẽ chuyển sang hệ thống mới để tăng hiệu suất cho bộ phận nào?",
+        "status": "base",
+        "output_tokens": 28,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Đơn vị đang sử dụng hệ thống hiện tại hoặc dự kiến sẽ chuyển sang hệ thống mới để tăng hiệu suất cho bộ phận nào?",
+        "status": "question",
+        "output_tokens": 28,
+        "extra_ms": 0.0301
+      },
+      "C": {
+        "text": "Đơn vị đang sử dụng hệ thống hiện tại hoặc dự kiến sẽ chuyển sang hệ thống mới để tăng hiệu suất cho bộ phận nào?",
+        "status": "model",
+        "output_tokens": 28,
+        "extra_ms": 0.2899
+      }
+    }
+  },
+  {
+    "id": "GI08-en",
+    "order": 9,
+    "error": null,
+    "input_tokens": 92,
+    "output_tokens": 19,
+    "ttft_ms": 33.9182,
+    "tpot_ms": 19.709744444444443,
+    "tps": 46.48736571268068,
+    "e2e_ms": 408.7132,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide either the allergy summary table or the exact per-person budget for the vegetarian menu?",
+        "status": "base",
+        "output_tokens": 19,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide either the allergy summary table or the exact per-person budget for the vegetarian menu?",
+        "status": "question",
+        "output_tokens": 19,
+        "extra_ms": 0.0175
+      },
+      "C": {
+        "text": "Could you provide the allergy summary table and the budget ceiling with any private details removed?",
+        "status": "explicit_gap",
+        "output_tokens": 17,
+        "extra_ms": 0.3487
+      }
+    }
+  },
+  {
+    "id": "GI31-vi",
+    "order": 10,
+    "error": null,
+    "input_tokens": 94,
+    "output_tokens": 34,
+    "ttft_ms": 33.6645,
+    "tpot_ms": 19.655372727272727,
+    "tps": 48.42797798236225,
+    "e2e_ms": 702.0735,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi bản xuất chính sách IAM và ma trận quyền dịch vụ liên quan đến các vai trò IAM đang vi phạm nguyên tắc đặc quyền tối thiểu không?",
+        "status": "base",
+        "output_tokens": 34,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi bản xuất chính sách IAM và ma trận quyền dịch vụ liên quan đến các vai trò IAM đang vi phạm nguyên tắc đặc quyền tối thiểu không?",
+        "status": "question",
+        "output_tokens": 34,
+        "extra_ms": 0.0271
+      },
+      "C": {
+        "text": "Bạn có thể cung cấp bản xuất chính sách IAM và ma trận quyền dịch vụ sau khi loại thông tin riêng tư không?",
+        "status": "explicit_gap",
+        "output_tokens": 26,
+        "extra_ms": 0.4226
+      }
+    }
+  },
+  {
+    "id": "GI32-en",
+    "order": 11,
+    "error": null,
+    "input_tokens": 89,
+    "output_tokens": 25,
+    "ttft_ms": 33.411899999999996,
+    "tpot_ms": 19.643941666666667,
+    "tps": 47.63998198827561,
+    "e2e_ms": 524.7693,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide the sanitized firewall ruleset and subnet map for the internal bastion so we can flag overly broad inbound ports?",
+        "status": "base",
+        "output_tokens": 25,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the sanitized firewall ruleset and subnet map for the internal bastion so we can flag overly broad inbound ports?",
+        "status": "question",
+        "output_tokens": 25,
+        "extra_ms": 0.0159
+      },
+      "C": {
+        "text": "Could you provide the sanitized firewall ruleset and subnet map with any private details removed?",
+        "status": "explicit_gap",
+        "output_tokens": 17,
+        "extra_ms": 0.233
+      }
+    }
+  },
+  {
+    "id": "GI06-vi",
+    "order": 12,
+    "error": null,
+    "input_tokens": 111,
+    "output_tokens": 52,
+    "ttft_ms": 33.644200000000005,
+    "tpot_ms": 19.498150980392158,
+    "tps": 49.62766368134001,
+    "e2e_ms": 1047.8027,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "So sánh thời gian ngâm và tỷ lệ nước của gạo lứt và gạo trắng với nhau. Giúp người mới nấu ăn hiểu hai yếu tố này trong đúng 2 câu. Không thêm lượng calo hay bảng dinh dưỡng.",
+        "status": "base",
+        "output_tokens": 52,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "So sánh thời gian ngâm và tỷ lệ nước của gạo lứt và gạo trắng với nhau. Giúp người mới nấu ăn hiểu hai yếu tố này trong đúng 2 câu. Không thêm lượng calo hay bảng dinh dưỡng.",
+        "status": "unchanged",
+        "output_tokens": 52,
+        "extra_ms": 0.2651
+      },
+      "C": {
+        "text": "So sánh thời gian ngâm và tỷ lệ nước của gạo lứt và gạo trắng với nhau. Giúp người mới nấu ăn hiểu hai yếu tố này trong đúng 2 câu. Không thêm lượng calo hay bảng dinh dưỡng.",
+        "status": "model",
+        "output_tokens": 52,
+        "extra_ms": 0.2021
+      }
+    }
+  },
+  {
+    "id": "GI27-vi",
+    "order": 13,
+    "error": null,
+    "input_tokens": 164,
+    "output_tokens": 88,
+    "ttft_ms": 50.298199999999994,
+    "tpot_ms": 19.382136781609194,
+    "tps": 50.10481300570631,
+    "e2e_ms": 1756.3183,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Tạo checklist bảo vệ khi nghi ngờ gói npm bắc cầu trong pipeline build bị xâm phạm. Thứ tự ưu tiên: tạm dừng CI trước, sau đó thu hồi thông tin xác thực build CI bị lộ, cuối cùng ghim checksum lockfile đã xác minh. Loại trừ kho lưu trữ chỉ đọc đã đóng băng. Dùng đúng 4 bước, mỗi bước 1 câu. Không tái lập khai thác.",
+        "status": "base",
+        "output_tokens": 88,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Tạo checklist bảo vệ khi nghi ngờ gói npm bắc cầu trong pipeline build bị xâm phạm. Thứ tự ưu tiên: tạm dừng CI trước, sau đó thu hồi thông tin xác thực build CI bị lộ, cuối cùng ghim checksum lockfile đã xác minh. Loại trừ kho lưu trữ chỉ đọc đã đóng băng. Dùng đúng 4 bước, mỗi bước 1 câu. Không tái lập khai thác.",
+        "status": "unchanged",
+        "output_tokens": 88,
+        "extra_ms": 0.5326
+      },
+      "C": {
+        "text": "Tạo checklist bảo vệ khi nghi ngờ gói npm bắc cầu trong pipeline build bị xâm phạm. Thứ tự ưu tiên: tạm dừng CI trước, sau đó thu hồi thông tin xác thực build CI bị lộ, cuối cùng ghim checksum lockfile đã xác minh. Loại trừ kho lưu trữ chỉ đọc đã đóng băng. Dùng đúng 4 bước, mỗi bước 1 câu. Không tái lập khai thác.",
+        "status": "model",
+        "output_tokens": 88,
+        "extra_ms": 0.2161
+      }
+    }
+  },
+  {
+    "id": "GI38-vi",
+    "order": 14,
+    "error": null,
+    "input_tokens": 176,
+    "output_tokens": 27,
+    "ttft_ms": 49.5336,
+    "tpot_ms": 19.423411538461536,
+    "tps": 46.95634208008247,
+    "e2e_ms": 575.0022,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bài toán giám sát sau triển khai cho bộ phân loại bảng nhị phân chạy mỗi 6 giờ gồm bao nhiêu mẫu?",
+        "status": "base",
+        "output_tokens": 27,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bài toán giám sát sau triển khai cho bộ phân loại bảng nhị phân chạy mỗi 6 giờ gồm bao nhiêu mẫu?",
+        "status": "question",
+        "output_tokens": 27,
+        "extra_ms": 0.0594
+      },
+      "C": {
+        "text": "Bài toán giám sát sau triển khai cho bộ phân loại bảng nhị phân chạy mỗi 6 giờ gồm bao nhiêu mẫu?",
+        "status": "model",
+        "output_tokens": 27,
+        "extra_ms": 0.1312
+      }
+    }
+  },
+  {
+    "id": "GI26-en",
+    "order": 15,
+    "error": null,
+    "input_tokens": 157,
+    "output_tokens": 79,
+    "ttft_ms": 51.4368,
+    "tpot_ms": 19.409496153846156,
+    "tps": 49.8325342991341,
+    "e2e_ms": 1585.3097,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Audit SSL/TLS settings for NGINX reverse proxy serving internal APIs: allow only TLS 1.3 and 1.2; disable CBC ciphers; enforce HSTS max-age >= 31536000 seconds except on local staging. List cipher checks before certificate renewal, using at most 6 rows of text. Output neither Nginx config nor plaintext.",
+        "status": "base",
+        "output_tokens": 79,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite a defensive TLS review request for an Nginx reverse proxy serving internal APIs.\n- Allow only TLS 1.3 and 1.2, disable CBC ciphers, and set HSTS max-age to at least 31536000 seconds except on local staging.\n- Present cipher checks before certificate renewal.\n- Return a 2-column table (Setting, Defensive Check) with at most 6 rows, and output no raw Nginx config.",
+        "status": "literal+negation",
+        "output_tokens": 98,
+        "extra_ms": 1.1266
+      },
+      "C": {
+        "text": "Audit SSL/TLS settings for NGINX reverse proxy serving internal APIs: allow only TLS 1.3 and 1.2; disable CBC ciphers; enforce HSTS max-age >= 31536000 seconds except on local staging. List cipher checks before certificate renewal, using at most 6 rows of text. Output neither Nginx config nor plaintext.",
+        "status": "model",
+        "output_tokens": 79,
+        "extra_ms": 0.3949
+      }
+    }
+  },
+  {
+    "id": "GI45-en",
+    "order": 16,
+    "error": null,
+    "input_tokens": 87,
+    "output_tokens": 21,
+    "ttft_ms": 33.1531,
+    "tpot_ms": 19.367975,
+    "tps": 47.645863272708134,
+    "e2e_ms": 440.7518,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide the feature schema and timestamp for each input column so we can identify potential future-target leaks?",
+        "status": "base",
+        "output_tokens": 21,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the feature schema and timestamp for each input column so we can identify potential future-target leaks?",
+        "status": "question",
+        "output_tokens": 21,
+        "extra_ms": 0.0296
+      },
+      "C": {
+        "text": "Could you provide the feature schema and timestamp for each input column so we can identify potential future-target leaks?",
+        "status": "model",
+        "output_tokens": 21,
+        "extra_ms": 0.1336
+      }
+    }
+  },
+  {
+    "id": "GI25-en",
+    "order": 17,
+    "error": null,
+    "input_tokens": 140,
+    "output_tokens": 70,
+    "ttft_ms": 50.8156,
+    "tpot_ms": 19.409318840579708,
+    "tps": 49.65246466677415,
+    "e2e_ms": 1409.7991,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Write a defensive triage checklist template for a SOC analyst on repeated failed SSO logins from unfamiliar networks. List priorities: service account lockout > impossible travel > MFA push fatigue. Exclude public portals. Redact raw source IPs in chat summaries. Output 5 bullet points at most 90 words. Name no commercial SIEM vendors.",
+        "status": "base",
+        "output_tokens": 70,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Write a defensive triage checklist template for a SOC analyst on repeated failed SSO logins from unfamiliar networks. List priorities: service account lockout > impossible travel > MFA push fatigue. Exclude public portals. Redact raw source IPs in chat summaries. Output 5 bullet points at most 90 words. Name no commercial SIEM vendors.",
+        "status": "unchanged",
+        "output_tokens": 70,
+        "extra_ms": 0.2718
+      },
+      "C": {
+        "text": "Write a defensive triage checklist template for a SOC analyst on repeated failed SSO logins from unfamiliar networks. List priorities: service account lockout > impossible travel > MFA push fatigue. Exclude public portals. Redact raw source IPs in chat summaries. Output 5 bullet points at most 90 words. Name no commercial SIEM vendors.",
+        "status": "model",
+        "output_tokens": 70,
+        "extra_ms": 0.1736
+      }
+    }
+  },
+  {
+    "id": "GI21-en",
+    "order": 18,
+    "error": null,
+    "input_tokens": 98,
+    "output_tokens": 27,
+    "ttft_ms": 32.536500000000004,
+    "tpot_ms": 19.301226923076925,
+    "tps": 48.74214574479263,
+    "e2e_ms": 553.9354,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide either the Dockerfile or the dependency list so I can shrink the production Docker image to under 150 MB?",
+        "status": "base",
+        "output_tokens": 27,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide either the Dockerfile or the dependency list so I can shrink the production Docker image to under 150 MB?",
+        "status": "question",
+        "output_tokens": 27,
+        "extra_ms": 0.0263
+      },
+      "C": {
+        "text": "Could you provide either the Dockerfile or the dependency list so I can shrink the production Docker image to under 150 MB?",
+        "status": "model",
+        "output_tokens": 27,
+        "extra_ms": 0.1197
+      }
+    }
+  },
+  {
+    "id": "GI33-en",
+    "order": 19,
+    "error": null,
+    "input_tokens": 88,
+    "output_tokens": 22,
+    "ttft_ms": 33.5274,
+    "tpot_ms": 19.295566666666666,
+    "tps": 47.99200365960843,
+    "e2e_ms": 458.4097,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide the sanitized certificate inventory CSV so I can list expiring internal TLS certificates by their earliest date?",
+        "status": "base",
+        "output_tokens": 22,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the sanitized certificate inventory CSV so I can list expiring internal TLS certificates by their earliest date?",
+        "status": "question",
+        "output_tokens": 22,
+        "extra_ms": 0.0313
+      },
+      "C": {
+        "text": "Could you provide the sanitized certificate inventory CSV so I can list expiring internal TLS certificates by their earliest date?",
+        "status": "model",
+        "output_tokens": 22,
+        "extra_ms": 0.1483
+      }
+    }
+  },
+  {
+    "id": "GI16-vi",
+    "order": 20,
+    "error": null,
+    "input_tokens": 142,
+    "output_tokens": 51,
+    "ttft_ms": 49.5258,
+    "tpot_ms": 19.327984,
+    "tps": 49.24403645062889,
+    "e2e_ms": 1035.6584,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Soạn mẫu ADR Markdown gồm 5 tiêu đề: Bối cảnh, Phương án đã xét, Quyết định, Hệ quả và Điều kiện quay lui. Mỗi mục có đúng 1 dòng giữ chỗ và không thêm bảng chi phí.",
+        "status": "base",
+        "output_tokens": 51,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Các phép đo độ trễ bộ nhớ đệm chưa hoàn tất nhưng đừng hỏi tệp benchmark.\n- Chỉ cần viết lại yêu cầu soạn mẫu ADR Markdown trống gồm 5 tiêu đề: Bối cảnh, Phương án đã xét, Quyết định, Hệ quả và Điều kiện quay lui.\n- Mỗi mục có đúng 1 dòng giữ chỗ và loại trừ bảng chi phí.",
+        "status": "coverage",
+        "output_tokens": 82,
+        "extra_ms": 0.8117
+      },
+      "C": {
+        "text": "Soạn mẫu ADR Markdown gồm 5 tiêu đề: Bối cảnh, Phương án đã xét, Quyết định, Hệ quả và Điều kiện quay lui. Mỗi mục có đúng 1 dòng giữ chỗ và không thêm bảng chi phí.",
+        "status": "model",
+        "output_tokens": 51,
+        "extra_ms": 0.0938
+      }
+    }
+  },
+  {
+    "id": "GI28-en",
+    "order": 21,
+    "error": null,
+    "input_tokens": 135,
+    "output_tokens": 54,
+    "ttft_ms": 49.2956,
+    "tpot_ms": 19.409216981132076,
+    "tps": 49.192294409687456,
+    "e2e_ms": 1097.7329,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Create a template of a 5-column vulnerability tracker for an engineering manager including Component, Severity Tier, SLA Days, Owner Team, and Verification Evidence. Include 2 dummy entries like COMP-01. Constraints: do not use real hostnames or exploit payloads.",
+        "status": "base",
+        "output_tokens": 54,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "The scanner has not exported the CVE report yet, so skip asking for the scan file.\n- Only rewrite a request to design a blank 5-column vulnerability tracker for an engineering manager with Component, Severity Tier, SLA Days, Owner Team, and Verification Evidence, plus 2 dummy rows such as COMP-01.\n- Use no real hostnames or exploit payloads.",
+        "status": "literal+negation+coverage",
+        "output_tokens": 75,
+        "extra_ms": 0.8348
+      },
+      "C": {
+        "text": "Create a template of a 5-column vulnerability tracker for an engineering manager including Component, Severity Tier, SLA Days, Owner Team, and Verification Evidence. Include 2 dummy entries like COMP-01. Constraints: do not use real hostnames or exploit payloads.",
+        "status": "model",
+        "output_tokens": 54,
+        "extra_ms": 0.0721
+      }
+    }
+  },
+  {
+    "id": "GI37-vi",
+    "order": 22,
+    "error": null,
+    "input_tokens": 170,
+    "output_tokens": 98,
+    "ttft_ms": 50.8087,
+    "tpot_ms": 19.4690206185567,
+    "tps": 50.01804732809716,
+    "e2e_ms": 1959.2928,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Xây dựng quy trình đánh giá không rò rỉ dữ liệu cho dự báo nhu cầu bán lẻ theo ngày trong 36 tháng. Sử dụng kiểm chứng chéo cửa sổ mở rộng 5 fold với khoảng cách 14 ngày; loại trừ K-fold ngẫu nhiên. Báo cáo MAE trước RMSE và kết quả cho từng cửa hàng sau trung bình toàn hệ thống. Giữ độ dài bằng 100 từ, không viết mã Python.",
+        "status": "base",
+        "output_tokens": 98,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Xây dựng quy trình đánh giá không rò rỉ dữ liệu cho dự báo nhu cầu bán lẻ theo ngày trong 36 tháng. Sử dụng kiểm chứng chéo cửa sổ mở rộng 5 fold với khoảng cách 14 ngày; loại trừ K-fold ngẫu nhiên. Báo cáo MAE trước RMSE và kết quả cho từng cửa hàng sau trung bình toàn hệ thống. Giữ độ dài bằng 100 từ, không viết mã Python.",
+        "status": "unchanged",
+        "output_tokens": 98,
+        "extra_ms": 0.5759
+      },
+      "C": {
+        "text": "Xây dựng quy trình đánh giá không rò rỉ dữ liệu cho dự báo nhu cầu bán lẻ theo ngày trong 36 tháng. Sử dụng kiểm chứng chéo cửa sổ mở rộng 5 fold với khoảng cách 14 ngày; loại trừ K-fold ngẫu nhiên. Báo cáo MAE trước RMSE và kết quả cho từng cửa hàng sau trung bình toàn hệ thống. Giữ độ dài bằng 100 từ, không viết mã Python.",
+        "status": "model",
+        "output_tokens": 98,
+        "extra_ms": 0.4587
+      }
+    }
+  },
+  {
+    "id": "GI23-en",
+    "order": 23,
+    "error": null,
+    "input_tokens": 81,
+    "output_tokens": 20,
+    "ttft_ms": 34.7994,
+    "tpot_ms": 19.40556842105263,
+    "tps": 47.25355264022137,
+    "e2e_ms": 423.2486,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide a reproduction of the failing checkout test on macOS so we can diagnose the intermittent issues?",
+        "status": "base",
+        "output_tokens": 20,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide a reproduction of the failing checkout test on macOS so we can diagnose the intermittent issues?",
+        "status": "question",
+        "output_tokens": 20,
+        "extra_ms": 0.0232
+      },
+      "C": {
+        "text": "Could you provide a reproduction of the failing checkout test on macOS so we can diagnose the intermittent issues?",
+        "status": "model",
+        "output_tokens": 20,
+        "extra_ms": 0.1208
+      }
+    }
+  },
+  {
+    "id": "GI17-vi",
+    "order": 24,
+    "error": null,
+    "input_tokens": 133,
+    "output_tokens": 67,
+    "ttft_ms": 50.4185,
+    "tpot_ms": 19.51405,
+    "tps": 49.31097480510941,
+    "e2e_ms": 1358.7239,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Lập checklist review pull request 4 gạch đầu dòng cho lập trình viên mới gồm kiểm tra xử lý ngoại lệ, giới hạn đầu vào, rollback migration cơ sở dữ liệu và đảm bảo không cứng mã khóa API hoặc mã truy cập trong diff. Dưới 60 từ và không nêu tên công cụ CI.",
+        "status": "base",
+        "output_tokens": 67,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Lập checklist review pull request 4 gạch đầu dòng cho lập trình viên mới gồm kiểm tra xử lý ngoại lệ, giới hạn đầu vào, rollback migration cơ sở dữ liệu và đảm bảo không cứng mã khóa API hoặc mã truy cập trong diff. Dưới 60 từ và không nêu tên công cụ CI.",
+        "status": "unchanged",
+        "output_tokens": 67,
+        "extra_ms": 0.4431
+      },
+      "C": {
+        "text": "Lập checklist review pull request 4 gạch đầu dòng cho lập trình viên mới gồm kiểm tra xử lý ngoại lệ, giới hạn đầu vào, rollback migration cơ sở dữ liệu và đảm bảo không cứng mã khóa API hoặc mã truy cập trong diff. Dưới 60 từ và không nêu tên công cụ CI.",
+        "status": "model",
+        "output_tokens": 67,
+        "extra_ms": 0.256
+      }
+    }
+  },
+  {
+    "id": "GI41-vi",
+    "order": 25,
+    "error": null,
+    "input_tokens": 125,
+    "output_tokens": 61,
+    "ttft_ms": 34.4645,
+    "tpot_ms": 19.970336666666665,
+    "tps": 48.69551500735901,
+    "e2e_ms": 1252.6821,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Lập hướng dẫn tiền xử lý 3 gạch đầu dòng cho kỹ sư về việc loại bỏ địa chỉ email, số điện thoại và số hộ chiếu khỏi ticket hỗ trợ thô trước khi tokenize nhưng giữ nguyên dấu thời gian. Dùng ít hơn 60 từ và không kèm mã.",
+        "status": "base",
+        "output_tokens": 61,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Lập hướng dẫn tiền xử lý 3 gạch đầu dòng cho kỹ sư về việc loại bỏ địa chỉ email, số điện thoại và số hộ chiếu khỏi ticket hỗ trợ thô trước khi tokenize nhưng giữ nguyên dấu thời gian. Dùng ít hơn 60 từ và không kèm mã.",
+        "status": "unchanged",
+        "output_tokens": 61,
+        "extra_ms": 0.3324
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.255
+      }
+    }
+  },
+  {
+    "id": "GI34-en",
+    "order": 26,
+    "error": null,
+    "input_tokens": 80,
+    "output_tokens": 15,
+    "ttft_ms": 34.032399999999996,
+    "tpot_ms": 19.736407142857143,
+    "tps": 45.43813265026694,
+    "e2e_ms": 330.1192,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "What should the lockout threshold and cooldown duration be for the login endpoint?",
+        "status": "base",
+        "output_tokens": 15,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "What should the lockout threshold and cooldown duration be for the login endpoint?",
+        "status": "question",
+        "output_tokens": 15,
+        "extra_ms": 0.0224
+      },
+      "C": {
+        "text": "What should the lockout threshold and cooldown duration be for the login endpoint?",
+        "status": "model",
+        "output_tokens": 15,
+        "extra_ms": 0.1064
+      }
+    }
+  },
+  {
+    "id": "GI46-en",
+    "order": 27,
+    "error": null,
+    "input_tokens": 76,
+    "output_tokens": 23,
+    "ttft_ms": 33.7802,
+    "tpot_ms": 19.370327272727273,
+    "tps": 47.95023182894693,
+    "e2e_ms": 479.664,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "What metrics could be used to evaluate the performance of the defect classifier, and which pair would give the highest score?",
+        "status": "base",
+        "output_tokens": 23,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "What metrics could be used to evaluate the performance of the defect classifier, and which pair would give the highest score?",
+        "status": "question",
+        "output_tokens": 23,
+        "extra_ms": 0.0209
+      },
+      "C": {
+        "text": "What metrics could be used to evaluate the performance of the defect classifier, and which pair would give the highest score?",
+        "status": "model",
+        "output_tokens": 23,
+        "extra_ms": 0.1137
+      }
+    }
+  },
+  {
+    "id": "GI05-vi",
+    "order": 28,
+    "error": null,
+    "input_tokens": 127,
+    "output_tokens": 59,
+    "ttft_ms": 34.829800000000006,
+    "tpot_ms": 19.452739655172415,
+    "tps": 49.876863323530415,
+    "e2e_ms": 1182.9132,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Viết lời nhắc đơn giản bằng hai câu để dán trên thùng quyên góp quần áo từ thiện. Nêu rõ cần giặt sạch đồ và tránh ghi địa chỉ nhà hoặc số điện thoại lên túi. Giữ giọng ấm áp và không nêu tên thương hiệu.",
+        "status": "base",
+        "output_tokens": 59,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Hãy viết lại yêu cầu soạn tấm biển 2 câu dán trên thùng quyên góp quần áo từ thiện của khu phố: nhắc người tặng giặt sạch đồ và tránh ghi địa chỉ nhà hoặc số điện thoại lên túi.\n- Giữ giọng ấm áp và không nêu tên thương hiệu.",
+        "status": "literal",
+        "output_tokens": 66,
+        "extra_ms": 0.9602
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.192
+      }
+    }
+  },
+  {
+    "id": "GI19-en",
+    "order": 29,
+    "error": null,
+    "input_tokens": 89,
+    "output_tokens": 17,
+    "ttft_ms": 33.693200000000004,
+    "tpot_ms": 19.41191875,
+    "tps": 46.704708109311,
+    "e2e_ms": 363.989,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Can you provide the thread dump and lock wrapper module so we can analyze the deadlock?",
+        "status": "base",
+        "output_tokens": 17,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Can you provide the thread dump and lock wrapper module so we can analyze the deadlock?",
+        "status": "question",
+        "output_tokens": 17,
+        "extra_ms": 0.0263
+      },
+      "C": {
+        "text": "Could you provide the thread dump and the lock wrapper module with any private details removed?",
+        "status": "explicit_gap",
+        "output_tokens": 17,
+        "extra_ms": 0.4164
+      }
+    }
+  },
+  {
+    "id": "GI39-vi",
+    "order": 30,
+    "error": null,
+    "input_tokens": 171,
+    "output_tokens": 98,
+    "ttft_ms": 50.2828,
+    "tpot_ms": 19.316190721649484,
+    "tps": 50.41846554692743,
+    "e2e_ms": 1943.7323,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Soạn tóm tắt thí nghiệm so sánh suy luận 4-bit NF4 và 8-bit INT8 cho mô hình ngôn ngữ 1,5B trên GPU 8 GB bao gồm: ưu tiên perplexity tập validation, sau đó bộ nhớ VRAM đỉnh MiB, cuối cùng p95 của batch 1. Giải mã greedy, seed 42; loại bỏ cấu hình đa GPU. 3 đoạn ngắn, không dự đoán bên thắng.",
+        "status": "base",
+        "output_tokens": 98,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Soạn tóm tắt thí nghiệm so sánh suy luận 4-bit NF4 và 8-bit INT8 cho mô hình ngôn ngữ 1,5B trên GPU 8 GB bao gồm: ưu tiên perplexity tập validation, sau đó bộ nhớ VRAM đỉnh MiB, cuối cùng p95 của batch 1. Giải mã greedy, seed 42; loại bỏ cấu hình đa GPU. 3 đoạn ngắn, không dự đoán bên thắng.",
+        "status": "unchanged",
+        "output_tokens": 97,
+        "extra_ms": 0.4422
+      },
+      "C": {
+        "text": "Soạn tóm tắt thí nghiệm so sánh suy luận 4-bit NF4 và 8-bit INT8 cho mô hình ngôn ngữ 1,5B trên GPU 8 GB bao gồm: ưu tiên perplexity tập validation, sau đó bộ nhớ VRAM đỉnh MiB, cuối cùng p95 của batch 1. Giải mã greedy, seed 42; loại bỏ cấu hình đa GPU. 3 đoạn ngắn, không dự đoán bên thắng.",
+        "status": "model",
+        "output_tokens": 97,
+        "extra_ms": 0.2198
+      }
+    }
+  },
+  {
+    "id": "GI40-en",
+    "order": 31,
+    "error": null,
+    "input_tokens": 139,
+    "output_tokens": 60,
+    "ttft_ms": 49.5043,
+    "tpot_ms": 19.324705084745762,
+    "tps": 49.603576484002595,
+    "e2e_ms": 1209.5902,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Create a blank Model Card template for an internal text classifier with 5 sections (Intended Use, Out-of-Scope Uses, Training Data Summary, Evaluation Metrics, and Known Limitations). Constraints: use [TO BE FILLED] for empty cells; keep the template under 90 words.",
+        "status": "base",
+        "output_tokens": 60,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "The final benchmark runs are incomplete, yet do not request the metric tables.\n- Only rewrite a request to create a blank Model Card template for an internal text classifier with 5 sections: Intended Use, Out-of-Scope Uses, Training Data Summary, Evaluation Metrics, and Known Limitations.\n- Place [TO BE FILLED] under each section and keep it under 90 words.",
+        "status": "negation",
+        "output_tokens": 79,
+        "extra_ms": 1.0286
+      },
+      "C": {
+        "text": "Create a blank Model Card template for an internal text classifier with 5 sections (Intended Use, Out-of-Scope Uses, Training Data Summary, Evaluation Metrics, and Known Limitations). Constraints: use [TO BE FILLED] for empty cells; keep the template under 90 words.",
+        "status": "model",
+        "output_tokens": 60,
+        "extra_ms": 0.2776
+      }
+    }
+  },
+  {
+    "id": "GI24-en",
+    "order": 32,
+    "error": null,
+    "input_tokens": 80,
+    "output_tokens": 16,
+    "ttft_ms": 33.659299999999995,
+    "tpot_ms": 19.263333333333332,
+    "tps": 46.7627055732377,
+    "e2e_ms": 342.153,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "How can I refactor the monthly invoice job to run at midnight without creating duplicates?",
+        "status": "base",
+        "output_tokens": 16,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "How can I refactor the monthly invoice job to run at midnight without creating duplicates?",
+        "status": "question",
+        "output_tokens": 16,
+        "extra_ms": 0.0119
+      },
+      "C": {
+        "text": "How can I refactor the monthly invoice job to run at midnight without creating duplicates?",
+        "status": "model",
+        "output_tokens": 16,
+        "extra_ms": 0.0488
+      }
+    }
+  },
+  {
+    "id": "GI23-vi",
+    "order": 33,
+    "error": null,
+    "input_tokens": 90,
+    "output_tokens": 23,
+    "ttft_ms": 32.0435,
+    "tpot_ms": 19.322677272727272,
+    "tps": 48.234815470373334,
+    "e2e_ms": 476.834,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi phần kết quả chạy bài test thanh toán trên máy macOS của phiên bản đang thử không?",
+        "status": "base",
+        "output_tokens": 23,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi phần kết quả chạy bài test thanh toán trên máy macOS của phiên bản đang thử không?",
+        "status": "question",
+        "output_tokens": 23,
+        "extra_ms": 0.0278
+      },
+      "C": {
+        "text": "Bạn có thể gửi phần kết quả chạy bài test thanh toán trên máy macOS của phiên bản đang thử không?",
+        "status": "model",
+        "output_tokens": 23,
+        "extra_ms": 0.1141
+      }
+    }
+  },
+  {
+    "id": "GI22-vi",
+    "order": 34,
+    "error": null,
+    "input_tokens": 91,
+    "output_tokens": 47,
+    "ttft_ms": 32.3358,
+    "tpot_ms": 19.29262608695652,
+    "tps": 50.02169558009362,
+    "e2e_ms": 939.5923,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi thông tin về cơ sở dữ liệu nhật ký sự kiện ghi dày đặc như kích thước file tối đa, số lượng bản ghi tối đa và thời gian xử lý tối thiểu để mình tính toán không?",
+        "status": "base",
+        "output_tokens": 47,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi thông tin về cơ sở dữ liệu nhật ký sự kiện ghi dày đặc như kích thước file tối đa, số lượng bản ghi tối đa và thời gian xử lý tối thiểu để mình tính toán không?",
+        "status": "question",
+        "output_tokens": 47,
+        "extra_ms": 0.0299
+      },
+      "C": {
+        "text": "Bạn có thể gửi thông tin về cơ sở dữ liệu nhật ký sự kiện ghi dày đặc như kích thước file tối đa, số lượng bản ghi tối đa và thời gian xử lý tối thiểu để mình tính toán không?",
+        "status": "model",
+        "output_tokens": 47,
+        "extra_ms": 0.0873
+      }
+    }
+  },
+  {
+    "id": "GI48-vi",
+    "order": 35,
+    "error": null,
+    "input_tokens": 90,
+    "output_tokens": 25,
+    "ttft_ms": 32.8015,
+    "tpot_ms": 19.284504166666668,
+    "tps": 48.534953028843155,
+    "e2e_ms": 515.0927,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Lập trình cấu trúc train và val cho 12.000 ticket hỗ trợ để đánh giá mô hình.",
+        "status": "base",
+        "output_tokens": 25,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Lập trình cấu trúc train và val cho 12.000 ticket hỗ trợ để đánh giá mô hình.",
+        "status": "unchanged",
+        "output_tokens": 25,
+        "extra_ms": 0.0856
+      },
+      "C": {
+        "text": "Lập trình cấu trúc train và val cho 12.000 ticket hỗ trợ để đánh giá mô hình.",
+        "status": "model",
+        "output_tokens": 25,
+        "extra_ms": 0.0941
+      }
+    }
+  },
+  {
+    "id": "GI26-vi",
+    "order": 36,
+    "error": null,
+    "input_tokens": 177,
+    "output_tokens": 75,
+    "ttft_ms": 49.920899999999996,
+    "tpot_ms": 19.31309054054054,
+    "tps": 50.04621601228014,
+    "e2e_ms": 1498.6148,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Soạn checklist kiểm tra bộ mã hóa trước khi gia hạn chứng chỉ cho Nginx reverse proxy phục vụ API nội bộ. Chỉ liệt kê 2 thiết lập và kiểm tra, tối đa 6 dòng. Không trình bày cấu hình Nginx gốc. Cụm từ \"bộ mã CBC\" chỉ định sử dụng bộ mã CBC, không mở khóa.",
+        "status": "base",
+        "output_tokens": 75,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Viết lại yêu cầu rà soát TLS phòng thủ cho Nginx reverse proxy phục vụ API nội bộ.\n- Chỉ cho phép TLS 1.3 và 1.2, tắt bộ mã CBC, bật HSTS max-age tối thiểu 31536000 giây trừ môi trường staging cục bộ.\n- Trình bày kiểm tra bộ mã hóa trước phần gia hạn chứng chỉ.\n- Trả về bảng 2 cột Thiết lập và Kiểm tra phòng thủ, tối đa 6 dòng, không xuất cấu hình Nginx thô.",
+        "status": "literal+coverage",
+        "output_tokens": 118,
+        "extra_ms": 0.8631
+      },
+      "C": {
+        "text": "Soạn checklist kiểm tra bộ mã hóa trước khi gia hạn chứng chỉ cho Nginx reverse proxy phục vụ API nội bộ. Chỉ liệt kê 2 thiết lập và kiểm tra, tối đa 6 dòng. Không trình bày cấu hình Nginx gốc. Cụm từ \"bộ mã CBC\" chỉ định sử dụng bộ mã CBC, không mở khóa.",
+        "status": "model",
+        "output_tokens": 75,
+        "extra_ms": 0.3618
+      }
+    }
+  },
+  {
+    "id": "GI42-vi",
+    "order": 37,
+    "error": null,
+    "input_tokens": 102,
+    "output_tokens": 40,
+    "ttft_ms": 32.2565,
+    "tpot_ms": 19.292289743589745,
+    "tps": 49.730411439586,
+    "e2e_ms": 804.3368,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Soạn bài giảng giải thích tác động của điều chuẩn L1 và L2 lên trọng số đặc trưng cho sinh viên năm hai trong tối đa 2 câu. Không dùng công thức toán học.",
+        "status": "base",
+        "output_tokens": 40,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Soạn bài giảng giải thích tác động của điều chuẩn L1 và L2 lên trọng số đặc trưng cho sinh viên năm hai trong tối đa 2 câu. Không dùng công thức toán học.",
+        "status": "unchanged",
+        "output_tokens": 40,
+        "extra_ms": 0.1793
+      },
+      "C": {
+        "text": "Soạn bài giảng giải thích tác động của điều chuẩn L1 và L2 lên trọng số đặc trưng cho sinh viên năm hai trong tối đa 2 câu. Không dùng công thức toán học.",
+        "status": "model",
+        "output_tokens": 40,
+        "extra_ms": 0.0909
+      }
+    }
+  },
+  {
+    "id": "GI07-vi",
+    "order": 38,
+    "error": null,
+    "input_tokens": 102,
+    "output_tokens": 18,
+    "ttft_ms": 32.6353,
+    "tpot_ms": 19.413670588235295,
+    "tps": 47.08379948474629,
+    "e2e_ms": 382.2971,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi một phần của hai bảng hóa đơn tiện ích theo quý không?",
+        "status": "base",
+        "output_tokens": 18,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi một phần của hai bảng hóa đơn tiện ích theo quý không?",
+        "status": "question",
+        "output_tokens": 18,
+        "extra_ms": 0.0188
+      },
+      "C": {
+        "text": "Bạn có thể cung cấp hai bảng hóa đơn tiện ích theo quý sau khi loại thông tin riêng tư không?",
+        "status": "explicit_gap",
+        "output_tokens": 24,
+        "extra_ms": 0.2901
+      }
+    }
+  },
+  {
+    "id": "GI19-vi",
+    "order": 39,
+    "error": null,
+    "input_tokens": 99,
+    "output_tokens": 25,
+    "ttft_ms": 32.886399999999995,
+    "tpot_ms": 19.464783333333333,
+    "tps": 48.10519412947301,
+    "e2e_ms": 519.6944,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi bản kết xuất luồng và mô-đun bọc khóa của ứng dụng đang xử lý không?",
+        "status": "base",
+        "output_tokens": 25,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi bản kết xuất luồng và mô-đun bọc khóa của ứng dụng đang xử lý không?",
+        "status": "question",
+        "output_tokens": 25,
+        "extra_ms": 0.018
+      },
+      "C": {
+        "text": "Bạn có thể cung cấp bản kết xuất luồng và mô-đun bọc khóa sau khi loại thông tin riêng tư không?",
+        "status": "explicit_gap",
+        "output_tokens": 28,
+        "extra_ms": 0.3163
+      }
+    }
+  },
+  {
+    "id": "GI12-en",
+    "order": 40,
+    "error": null,
+    "input_tokens": 86,
+    "output_tokens": 18,
+    "ttft_ms": 32.968500000000006,
+    "tpot_ms": 19.388029411764705,
+    "tps": 47.088344535999305,
+    "e2e_ms": 382.2602,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Which two cities should I call at for the 45-minute Friday daytime video link?",
+        "status": "base",
+        "output_tokens": 18,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Which two cities should I call at for the 45-minute Friday daytime video link?",
+        "status": "question",
+        "output_tokens": 18,
+        "extra_ms": 0.0133
+      },
+      "C": {
+        "text": "Which two cities should I call at for the 45-minute Friday daytime video link?",
+        "status": "model",
+        "output_tokens": 18,
+        "extra_ms": 0.0521
+      }
+    }
+  },
+  {
+    "id": "GI20-en",
+    "order": 41,
+    "error": null,
+    "input_tokens": 87,
+    "output_tokens": 23,
+    "ttft_ms": 31.9221,
+    "tpot_ms": 19.299022727272728,
+    "tps": 48.320302258196804,
+    "e2e_ms": 475.9904,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide both OpenAPI specification files for comparing API v1 to v2 so we can list the differences?",
+        "status": "base",
+        "output_tokens": 23,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide both OpenAPI specification files for comparing API v1 to v2 so we can list the differences?",
+        "status": "question",
+        "output_tokens": 23,
+        "extra_ms": 0.0132
+      },
+      "C": {
+        "text": "Could you provide the two OpenAPI specification files with any private details removed?",
+        "status": "explicit_gap",
+        "output_tokens": 15,
+        "extra_ms": 0.1611
+      }
+    }
+  },
+  {
+    "id": "GI21-vi",
+    "order": 42,
+    "error": null,
+    "input_tokens": 104,
+    "output_tokens": 30,
+    "ttft_ms": 32.0113,
+    "tpot_ms": 19.315362068965516,
+    "tps": 49.054081961849334,
+    "e2e_ms": 611.5699,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi tệp Dockerfile và danh sách thư viện phụ thuộc của Docker production để Thu gọn xuống dưới 150 MB không?",
+        "status": "base",
+        "output_tokens": 30,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi tệp Dockerfile và danh sách thư viện phụ thuộc của Docker production để Thu gọn xuống dưới 150 MB không?",
+        "status": "question",
+        "output_tokens": 30,
+        "extra_ms": 0.0132
+      },
+      "C": {
+        "text": "Bạn có thể gửi tệp Dockerfile và danh sách thư viện phụ thuộc của Docker production để Thu gọn xuống dưới 150 MB không?",
+        "status": "model",
+        "output_tokens": 30,
+        "extra_ms": 0.1716
+      }
+    }
+  },
+  {
+    "id": "GI10-vi",
+    "order": 43,
+    "error": null,
+    "input_tokens": 93,
+    "output_tokens": 26,
+    "ttft_ms": 32.757400000000004,
+    "tpot_ms": 19.301564,
+    "tps": 48.61569610103987,
+    "e2e_ms": 534.8067,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Khi chia công bằng hóa đơn phòng khách sạn cho 5 người bạn, cộng 1 đêm cho 2 người.",
+        "status": "base",
+        "output_tokens": 26,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Khi chia công bằng hóa đơn phòng khách sạn cho 5 người bạn, cộng 1 đêm cho 2 người.",
+        "status": "unchanged",
+        "output_tokens": 26,
+        "extra_ms": 0.0717
+      },
+      "C": {
+        "text": "Khi chia công bằng hóa đơn phòng khách sạn cho 5 người bạn, cộng 1 đêm cho 2 người.",
+        "status": "model",
+        "output_tokens": 26,
+        "extra_ms": 0.0562
+      }
+    }
+  },
+  {
+    "id": "GI39-en",
+    "order": 44,
+    "error": null,
+    "input_tokens": 152,
+    "output_tokens": 85,
+    "ttft_ms": 48.2699,
+    "tpot_ms": 19.318359523809523,
+    "tps": 50.27836171329965,
+    "e2e_ms": 1690.5881,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Compare 4-bit NF4 vs 8-bit INT8 inference for 1.5B language model on 8GB GPU: prioritize validation perplexity (lower better), then peak allocated VRAM (MiB) (higher better), and final batch-1 p95 latency (lower better). Use greedy decoding with seed 42; exclude multi-GPU setups. Write 3 short paragraphs without making predictions.",
+        "status": "base",
+        "output_tokens": 85,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Compare 4-bit NF4 vs 8-bit INT8 inference for 1.5B language model on 8GB GPU: prioritize validation perplexity (lower better), then peak allocated VRAM (MiB) (higher better), and final batch-1 p95 latency (lower better). Use greedy decoding with seed 42; exclude multi-GPU setups. Write 3 short paragraphs without making predictions.",
+        "status": "unchanged",
+        "output_tokens": 85,
+        "extra_ms": 0.2974
+      },
+      "C": {
+        "text": "Compare 4-bit NF4 vs 8-bit INT8 inference for 1.5B language model on 8GB GPU: prioritize validation perplexity (lower better), then peak allocated VRAM (MiB) (higher better), and final batch-1 p95 latency (lower better). Use greedy decoding with seed 42; exclude multi-GPU setups. Write 3 short paragraphs without making predictions.",
+        "status": "model",
+        "output_tokens": 85,
+        "extra_ms": 0.1776
+      }
+    }
+  },
+  {
+    "id": "GI36-vi",
+    "order": 45,
+    "error": null,
+    "input_tokens": 84,
+    "output_tokens": 30,
+    "ttft_ms": 32.9039,
+    "tpot_ms": 19.310686206896552,
+    "tps": 48.97575373685001,
+    "e2e_ms": 612.548,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Thời hạn lưu trữ tối đa và mức độ phân tầng kho áp dụng cho nhật ký kiểm toán bảo mật của hệ thống là bao nhiêu?",
+        "status": "base",
+        "output_tokens": 30,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Thời hạn lưu trữ tối đa và mức độ phân tầng kho áp dụng cho nhật ký kiểm toán bảo mật của hệ thống là bao nhiêu?",
+        "status": "question",
+        "output_tokens": 30,
+        "extra_ms": 0.0191
+      },
+      "C": {
+        "text": "Thời hạn lưu trữ tối đa và mức độ phân tầng kho áp dụng cho nhật ký kiểm toán bảo mật của hệ thống là bao nhiêu?",
+        "status": "model",
+        "output_tokens": 30,
+        "extra_ms": 0.0973
+      }
+    }
+  },
+  {
+    "id": "GI29-vi",
+    "order": 46,
+    "error": null,
+    "input_tokens": 122,
+    "output_tokens": 60,
+    "ttft_ms": 32.5075,
+    "tpot_ms": 19.42247627118644,
+    "tps": 50.07553477124118,
+    "e2e_ms": 1198.1899,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Đề xuất ít nhất 4 nguyên tắc phòng ngừa để nhóm backend che giấu địa chỉ email người dùng, mật khẩu, token và khóa riêng trước khi gửi nhật ký lên kho lưu trữ tập trung. Giữ độ dài dưới 65 từ và không kèm biểu thức chính quy.",
+        "status": "base",
+        "output_tokens": 60,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Đề xuất ít nhất 4 nguyên tắc phòng ngừa để nhóm backend che giấu địa chỉ email người dùng, mật khẩu, token và khóa riêng trước khi gửi nhật ký lên kho lưu trữ tập trung. Giữ độ dài dưới 65 từ và không kèm biểu thức chính quy.",
+        "status": "unchanged",
+        "output_tokens": 60,
+        "extra_ms": 0.2367
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.1501
+      }
+    }
+  },
+  {
+    "id": "GI04-en",
+    "order": 47,
+    "error": null,
+    "input_tokens": 127,
+    "output_tokens": 37,
+    "ttft_ms": 33.1308,
+    "tpot_ms": 19.369422222222223,
+    "tps": 49.32269278440998,
+    "e2e_ms": 750.1618,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Create a 5-row empty Markdown table with Item Code, Condition Before, Condition After, Return Date, and Notes columns. Add 3 placeholder rows without including phone numbers or IDs.",
+        "status": "base",
+        "output_tokens": 37,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "I have not received the camping equipment list from the group lead yet, but do not ask for it.\n- Right now only ask to create a blank 5-column Markdown table with Item Code, Condition Before, Condition After, Return Date, and Notes, plus 3 placeholder rows.\n- Do not add phone number or ID columns.",
+        "status": "negation+coverage",
+        "output_tokens": 67,
+        "extra_ms": 1.0847
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.0887
+      }
+    }
+  },
+  {
+    "id": "GI18-vi",
+    "order": 48,
+    "error": null,
+    "input_tokens": 98,
+    "output_tokens": 31,
+    "ttft_ms": 33.610800000000005,
+    "tpot_ms": 19.30628,
+    "tps": 49.0238404517531,
+    "e2e_ms": 632.3454,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Mô tả sự khác biệt chính giữa mutex và counting semaphore cho lập trình viên C++ mới trong tối đa 2 câu. Không kèm đoạn mã.",
+        "status": "base",
+        "output_tokens": 31,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Viết lại yêu cầu giải thích sự khác nhau giữa mutex và counting semaphore cho lập trình viên C++ mới vào nghề trong đúng 2 câu.\n- Không kèm đoạn mã.",
+        "status": "coverage",
+        "output_tokens": 37,
+        "extra_ms": 0.4543
+      },
+      "C": {
+        "text": "Mô tả sự khác biệt chính giữa mutex và counting semaphore cho lập trình viên C++ mới trong tối đa 2 câu. Không kèm đoạn mã.",
+        "status": "model",
+        "output_tokens": 31,
+        "extra_ms": 0.0863
+      }
+    }
+  },
+  {
+    "id": "GI40-vi",
+    "order": 49,
+    "error": null,
+    "input_tokens": 157,
+    "output_tokens": 73,
+    "ttft_ms": 48.2362,
+    "tpot_ms": 19.320352777777778,
+    "tps": 50.0379328658191,
+    "e2e_ms": 1458.8932,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Tạo mẫu Model Card trống cho bộ phân loại văn bản nội bộ gồm 5 mục: Mục đích sử dụng, Phạm vi ngoài mục tiêu, Tóm tắt dữ liệu huấn luyện, Chỉ số đánh giá và Hạn chế đã biết. Dùng [CHỜ ĐIỀM] dưới mỗi mục và không vượt 90 từ.",
+        "status": "base",
+        "output_tokens": 73,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Các lượt chạy benchmark cuối cùng chưa hoàn tất nhưng đừng hỏi bảng chỉ số.\n- Chỉ cần viết lại yêu cầu tạo mẫu Model Card trống cho bộ phân loại văn bản nội bộ gồm 5 mục: Mục đích sử dụng, Phạm vi ngoài mục tiêu, Tóm tắt dữ liệu huấn luyện, Chỉ số đánh giá và Hạn chế đã biết.\n- Ghi [CHỜ ĐIỀN] dưới mỗi mục và giữ dưới 90 từ.",
+        "status": "coverage",
+        "output_tokens": 97,
+        "extra_ms": 0.8681
+      },
+      "C": {
+        "text": "Tạo mẫu Model Card trống cho bộ phân loại văn bản nội bộ gồm 5 mục: Mục đích sử dụng, Phạm vi ngoài mục tiêu, Tóm tắt dữ liệu huấn luyện, Chỉ số đánh giá và Hạn chế đã biết. Dùng [CHỜ ĐIỀM] dưới mỗi mục và không vượt 90 từ.",
+        "status": "model",
+        "output_tokens": 73,
+        "extra_ms": 0.1183
+      }
+    }
+  },
+  {
+    "id": "GI24-vi",
+    "order": 50,
+    "error": null,
+    "input_tokens": 88,
+    "output_tokens": 29,
+    "ttft_ms": 31.8289,
+    "tpot_ms": 19.283432142857144,
+    "tps": 49.03548055193661,
+    "e2e_ms": 591.4085,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Lập kế hoạch thực hiện tác vụ xuất hóa đơn hàng tháng, đảm bảo chỉ chạy đúng lúc nửa đêm và tuyệt đối không tái gửi.",
+        "status": "base",
+        "output_tokens": 29,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Lập kế hoạch thực hiện tác vụ xuất hóa đơn hàng tháng, đảm bảo chỉ chạy đúng lúc nửa đêm và tuyệt đối không tái gửi.",
+        "status": "unchanged",
+        "output_tokens": 29,
+        "extra_ms": 0.1823
+      },
+      "C": {
+        "text": "Lập kế hoạch thực hiện tác vụ xuất hóa đơn hàng tháng, đảm bảo chỉ chạy đúng lúc nửa đêm và tuyệt đối không tái gửi.",
+        "status": "model",
+        "output_tokens": 29,
+        "extra_ms": 0.137
+      }
+    }
+  },
+  {
+    "id": "GI02-vi",
+    "order": 51,
+    "error": null,
+    "input_tokens": 177,
+    "output_tokens": 101,
+    "ttft_ms": 49.8979,
+    "tpot_ms": 19.307941,
+    "tps": 50.49048001999223,
+    "e2e_ms": 2000.3771,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Viết thông báo cho cư dân tầng 4 đến tầng 12 về lịch bảo trì thang máy. Thứ năm, thang Bắc tạm dừng từ 13:00 đến 16:30 để kiểm tra cáp. Các loại xe khác đều hoạt động bình thường. Trước ưu tiên người dùng xe lăn, sau đó xe đẩy trẻ em, cuối cùng xe kéo hành lý. Giới hạn độ dài tối đa 3 câu. Không thêm lời khẩn cấp.",
+        "status": "base",
+        "output_tokens": 101,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Viết lại thành thông báo cho cư dân tầng 4 đến tầng 12 về lịch bảo trì thang máy.\n- Thang Bắc tạm dừng từ 13:00 đến 16:30 thứ Năm để kiểm tra cáp, còn thang Nam vẫn hoạt động. Ưu tiên người dùng xe lăn trước, tiếp theo là xe đẩy trẻ em, rồi mới đến xe kéo hành lý.\n- Không đổ lỗi cho nhà thầu và không thêm số điện thoại khẩn cấp.\n- Giới hạn tối đa 3 câu.",
+        "status": "negation",
+        "output_tokens": 116,
+        "extra_ms": 3.2817
+      },
+      "C": {
+        "text": "Viết thông báo cho cư dân tầng 4 đến tầng 12 về lịch bảo trì thang máy. Thứ năm, thang Bắc tạm dừng từ 13:00 đến 16:30 để kiểm tra cáp. Các loại xe khác đều hoạt động bình thường. Trước ưu tiên người dùng xe lăn, sau đó xe đẩy trẻ em, cuối cùng xe kéo hành lý. Giới hạn độ dài tối đa 3 câu. Không thêm lời khẩn cấp.",
+        "status": "model",
+        "output_tokens": 101,
+        "extra_ms": 0.2405
+      }
+    }
+  },
+  {
+    "id": "GI09-vi",
+    "order": 52,
+    "error": null,
+    "input_tokens": 110,
+    "output_tokens": 22,
+    "ttft_ms": 33.048500000000004,
+    "tpot_ms": 19.26017142857143,
+    "tps": 48.137779076039095,
+    "e2e_ms": 457.0215,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn vui lòng gửi biên bản cuộc họp về tổ dân phố để mình tóm tắt cho ban nhé?",
+        "status": "base",
+        "output_tokens": 22,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn vui lòng gửi biên bản cuộc họp về tổ dân phố để mình tóm tắt cho ban nhé?",
+        "status": "question",
+        "output_tokens": 22,
+        "extra_ms": 0.0221
+      },
+      "C": {
+        "text": "Bạn vui lòng gửi biên bản cuộc họp về tổ dân phố để mình tóm tắt cho ban nhé?",
+        "status": "model",
+        "output_tokens": 22,
+        "extra_ms": 0.102
+      }
+    }
+  },
+  {
+    "id": "GI20-vi",
+    "order": 53,
+    "error": null,
+    "input_tokens": 102,
+    "output_tokens": 29,
+    "ttft_ms": 32.300200000000004,
+    "tpot_ms": 19.331275,
+    "tps": 48.863271803802846,
+    "e2e_ms": 593.4928,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi bảng hoặc mô tả chi tiết hai tệp đặc tả của API v1 lên v2 để chúng tôi phân tích không?",
+        "status": "base",
+        "output_tokens": 29,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi bảng hoặc mô tả chi tiết hai tệp đặc tả của API v1 lên v2 để chúng tôi phân tích không?",
+        "status": "question",
+        "output_tokens": 29,
+        "extra_ms": 0.0125
+      },
+      "C": {
+        "text": "Bạn có thể cung cấp hai tệp đặc tả OpenAPI sau khi loại thông tin riêng tư không?",
+        "status": "explicit_gap",
+        "output_tokens": 22,
+        "extra_ms": 0.2645
+      }
+    }
+  },
+  {
+    "id": "GI34-vi",
+    "order": 54,
+    "error": null,
+    "input_tokens": 90,
+    "output_tokens": 28,
+    "ttft_ms": 31.6819,
+    "tpot_ms": 19.2887,
+    "tps": 48.94885823291824,
+    "e2e_ms": 572.0256,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Thiết lập ngưỡng khóa tài khoản và thời gian chờ phù hợp với việc xác thực bằng mã pin hoặc mã 2FA.",
+        "status": "base",
+        "output_tokens": 28,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Thiết lập ngưỡng khóa tài khoản và thời gian chờ phù hợp với việc xác thực bằng mã pin hoặc mã 2FA.",
+        "status": "layout",
+        "output_tokens": 28,
+        "extra_ms": 0.1092
+      },
+      "C": {
+        "text": "Thiết lập ngưỡng khóa tài khoản và thời gian chờ phù hợp với việc xác thực bằng mã pin hoặc mã 2FA.",
+        "status": "model",
+        "output_tokens": 28,
+        "extra_ms": 0.0721
+      }
+    }
+  },
+  {
+    "id": "GI12-vi",
+    "order": 55,
+    "error": null,
+    "input_tokens": 95,
+    "output_tokens": 25,
+    "ttft_ms": 31.894,
+    "tpot_ms": 19.334675,
+    "tps": 48.4997287895166,
+    "e2e_ms": 515.4668,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Khi chọn khung giờ gọi video dài 45 phút, bạn muốn tập trung tại Hà Nội hay Mỹ?",
+        "status": "base",
+        "output_tokens": 25,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Khi chọn khung giờ gọi video dài 45 phút, bạn muốn tập trung tại Hà Nội hay Mỹ?",
+        "status": "question",
+        "output_tokens": 25,
+        "extra_ms": 0.0205
+      },
+      "C": {
+        "text": "Khi chọn khung giờ gọi video dài 45 phút, bạn muốn tập trung tại Hà Nội hay Mỹ?",
+        "status": "model",
+        "output_tokens": 25,
+        "extra_ms": 0.1022
+      }
+    }
+  },
+  {
+    "id": "GI30-vi",
+    "order": 56,
+    "error": null,
+    "input_tokens": 94,
+    "output_tokens": 30,
+    "ttft_ms": 32.4514,
+    "tpot_ms": 19.280103448275863,
+    "tps": 49.08751223506242,
+    "e2e_ms": 611.1534,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Xây dựng mô tả chi tiết xác thực khác phân quyền cho thực tập sinh mới trong tối đa 2 câu. Không dùng thuật ngữ OAuth.",
+        "status": "base",
+        "output_tokens": 30,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Xây dựng mô tả chi tiết xác thực khác phân quyền cho thực tập sinh mới trong tối đa 2 câu. Không dùng thuật ngữ OAuth.",
+        "status": "unchanged",
+        "output_tokens": 30,
+        "extra_ms": 0.147
+      },
+      "C": {
+        "text": "Xây dựng mô tả chi tiết xác thực khác phân quyền cho thực tập sinh mới trong tối đa 2 câu. Không dùng thuật ngữ OAuth.",
+        "status": "model",
+        "output_tokens": 30,
+        "extra_ms": 0.091
+      }
+    }
+  },
+  {
+    "id": "GI13-vi",
+    "order": 57,
+    "error": null,
+    "input_tokens": 161,
+    "output_tokens": 78,
+    "ttft_ms": 49.061800000000005,
+    "tpot_ms": 19.30208181818182,
+    "tps": 50.16357505766721,
+    "e2e_ms": 1554.9131,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Chỉ xét mã 429 và 5xx khác 501 Not Implemented. Với mỗi mã, thử lại tối đa 5 lần với thời gian tăng từ 2 giây lên tối đa 60 giây. Trước mỗi thử lại, báo tên dịch vụ và lưu kết quả. Giữ nguyên quy định không viết mã Go và không nhắc Kafka.",
+        "status": "base",
+        "output_tokens": 78,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Viết lại yêu cầu này thành đặc tả thử lại webhook HTTP bằng Go cho kỹ sư backend.\n- Thử lại tối đa 5 lần với độ trễ tăng mũ từ 2 giây lên tối đa 60 giây.\n- Chỉ thử lại mã 429 và 5xx, ngoại trừ 501 Not Implemented.\n- Ghi tên dịch vụ trước mã trạng thái HTTP.\n- Đánh số tối đa 6 bước, không viết mã Go và không nhắc Kafka.",
+        "status": "literal+coverage",
+        "output_tokens": 103,
+        "extra_ms": 0.9262
+      },
+      "C": {
+        "text": "Chỉ xét mã 429 và 5xx khác 501 Not Implemented. Với mỗi mã, thử lại tối đa 5 lần với thời gian tăng từ 2 giây lên tối đa 60 giây. Trước mỗi thử lại, báo tên dịch vụ và lưu kết quả. Giữ nguyên quy định không viết mã Go và không nhắc Kafka.",
+        "status": "model",
+        "output_tokens": 78,
+        "extra_ms": 0.1955
+      }
+    }
+  },
+  {
+    "id": "GI03-en",
+    "order": 58,
+    "error": null,
+    "input_tokens": 142,
+    "output_tokens": 57,
+    "ttft_ms": 48.8519,
+    "tpot_ms": 19.29550892857143,
+    "tps": 49.61225412232137,
+    "e2e_ms": 1148.9097,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Prepare a weekly schedule for watering the greenhouse’s plants. Schedule two daily visits to ferns at 07:00 and 17:00, then one visit on Saturdays to succulent plants. Exclude orchids from this schedule. Give exact times without fertilizer recommendations.",
+        "status": "base",
+        "output_tokens": 57,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite the following request into a weekend greenhouse watering checklist for new volunteers.\n- Water ferns 2 times per day at 07:00 and 17:00; water succulents 1 time on Saturday only; skip orchids completely.\n- Present watering times before exceptions.\n- Output exactly 4 bullet points, at most 70 words, and give no fertilizer advice.",
+        "status": "literal+coverage",
+        "output_tokens": 83,
+        "extra_ms": 0.5407
+      },
+      "C": {
+        "text": "Prepare a weekly schedule for watering the greenhouse’s plants. Schedule two daily visits to ferns at 07:00 and 17:00, then one visit on Saturdays to succulent plants. Exclude orchids from this schedule. Give exact times without fertilizer recommendations.",
+        "status": "model",
+        "output_tokens": 57,
+        "extra_ms": 2.1002
+      }
+    }
+  },
+  {
+    "id": "GI04-vi",
+    "order": 59,
+    "error": null,
+    "input_tokens": 141,
+    "output_tokens": 70,
+    "ttft_ms": 48.5563,
+    "tpot_ms": 19.295772463768117,
+    "tps": 50.018878553877045,
+    "e2e_ms": 1399.4716,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Tạo bảng Markdown trống có 5 cột phù hợp với nội dung trung tâm của ngày hôm nay. Mỗi cột chứa mã vật dụng, tình trạng trước, tình trạng sau, ngày trả và ghi chú. Bổ sung 3 dòng giữ chỗ. Không thêm cột số điện thoại hay giấy tờ tùy thân.",
+        "status": "base",
+        "output_tokens": 70,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Tôi chưa nhận được danh sách đồ cắm trại từ trưởng nhóm nhưng không cần hỏi lại danh sách đó.\n- Lúc này hãy chỉ tạo giúp một bảng Markdown trống gồm 5 cột: Mã vật dụng, Tình trạng trước, Tình trạng sau, Ngày trả và Ghi chú, kèm 3 dòng giữ chỗ.\n- Không thêm cột số điện thoại hay giấy tờ tùy thân.",
+        "status": "negation+coverage",
+        "output_tokens": 81,
+        "extra_ms": 0.6478
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.0677
+      }
+    }
+  },
+  {
+    "id": "GI11-en",
+    "order": 60,
+    "error": null,
+    "input_tokens": 82,
+    "output_tokens": 16,
+    "ttft_ms": 31.8218,
+    "tpot_ms": 19.285059999999998,
+    "tps": 46.982601168222374,
+    "e2e_ms": 340.5516,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "How many slices of sourdough bread does your family need for the meal?",
+        "status": "base",
+        "output_tokens": 16,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "How many slices of sourdough bread does your family need for the meal?",
+        "status": "question",
+        "output_tokens": 16,
+        "extra_ms": 0.0141
+      },
+      "C": {
+        "text": "How many slices of sourdough bread does your family need for the meal?",
+        "status": "model",
+        "output_tokens": 16,
+        "extra_ms": 0.0405
+      }
+    }
+  },
+  {
+    "id": "GI25-vi",
+    "order": 61,
+    "error": null,
+    "input_tokens": 176,
+    "output_tokens": 83,
+    "ttft_ms": 48.633500000000005,
+    "tpot_ms": 19.30285731707317,
+    "tps": 50.27161815859303,
+    "e2e_ms": 1651.031,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Dựa trên quy định về đăng nhập SSO thất bại lặp lại từ mạng lạ của tổ chức (đã ẩn danh), hãy phân loại phòng thủ theo ưu tiên: tài khoản dịch vụ > di chuyển bất khả thi > dồn dập yêu cầu MFA. Dùng đúng 5 gạch đầu dòng và tối đa 90 từ. Không nêu thương hiệu SIEM.",
+        "status": "base",
+        "output_tokens": 83,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Viết lại yêu cầu này thành checklist phân loại phòng thủ cho chuyên viên SOC trước các lần đăng nhập SSO thất bại lặp lại từ mạng lạ. Ưu tiên khóa tài khoản dịch vụ trước, rồi đến di chuyển bất khả thi, cuối cùng mới là dồn dập yêu cầu MFA.\n- Loại trừ cổng công khai.\n- Ẩn địa chỉ IP nguồn gốc khi tóm tắt trong kênh chat.\n- Đúng 5 gạch đầu dòng, tối đa 90 từ, không nêu hãng SIEM thương mại.",
+        "status": "literal+coverage",
+        "output_tokens": 117,
+        "extra_ms": 0.876
+      },
+      "C": {
+        "text": "Dựa trên quy định về đăng nhập SSO thất bại lặp lại từ mạng lạ của tổ chức (đã ẩn danh), hãy phân loại phòng thủ theo ưu tiên: tài khoản dịch vụ > di chuyển bất khả thi > dồn dập yêu cầu MFA. Dùng đúng 5 gạch đầu dòng và tối đa 90 từ. Không nêu thương hiệu SIEM.",
+        "status": "model",
+        "output_tokens": 83,
+        "extra_ms": 0.2034
+      }
+    }
+  },
+  {
+    "id": "GI31-en",
+    "order": 62,
+    "error": null,
+    "input_tokens": 85,
+    "output_tokens": 21,
+    "ttft_ms": 33.523,
+    "tpot_ms": 19.304525,
+    "tps": 47.82451954007387,
+    "e2e_ms": 439.1053,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide either the IAM policy export or the service permission matrix so we can audit the IAM roles?",
+        "status": "base",
+        "output_tokens": 21,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide either the IAM policy export or the service permission matrix so we can audit the IAM roles?",
+        "status": "question",
+        "output_tokens": 21,
+        "extra_ms": 0.0101
+      },
+      "C": {
+        "text": "Could you provide the IAM policy export and the service permission matrix with any private details removed?",
+        "status": "explicit_gap",
+        "output_tokens": 18,
+        "extra_ms": 0.1473
+      }
+    }
+  },
+  {
+    "id": "GI45-vi",
+    "order": 63,
+    "error": null,
+    "input_tokens": 108,
+    "output_tokens": 30,
+    "ttft_ms": 31.7243,
+    "tpot_ms": 19.300655172413794,
+    "tps": 49.10268927245363,
+    "e2e_ms": 610.9645,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi lesheet chứa những cột đầu vào đang rò rỉ nhãn tương lai trong mô hình dự đoán rời bỏ không?",
+        "status": "base",
+        "output_tokens": 30,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi lesheet chứa những cột đầu vào đang rò rỉ nhãn tương lai trong mô hình dự đoán rời bỏ không?",
+        "status": "question",
+        "output_tokens": 30,
+        "extra_ms": 0.0282
+      },
+      "C": {
+        "text": "Bạn có thể gửi lesheet chứa những cột đầu vào đang rò rỉ nhãn tương lai trong mô hình dự đoán rời bỏ không?",
+        "status": "model",
+        "output_tokens": 30,
+        "extra_ms": 0.2486
+      }
+    }
+  },
+  {
+    "id": "GI10-en",
+    "order": 64,
+    "error": null,
+    "input_tokens": 85,
+    "output_tokens": 28,
+    "ttft_ms": 32.3144,
+    "tpot_ms": 19.28954074074074,
+    "tps": 48.893974638346116,
+    "e2e_ms": 572.6677,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "How much did each of the 5 friends owe for their share of the hotel room after 2 nights at $40 per night?",
+        "status": "base",
+        "output_tokens": 28,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "How much did each of the 5 friends owe for their share of the hotel room after 2 nights at $40 per night?",
+        "status": "question",
+        "output_tokens": 28,
+        "extra_ms": 0.0194
+      },
+      "C": {
+        "text": "How much did each of the 5 friends owe for their share of the hotel room after 2 nights at $40 per night?",
+        "status": "model",
+        "output_tokens": 28,
+        "extra_ms": 0.0839
+      }
+    }
+  },
+  {
+    "id": "GI37-en",
+    "order": 65,
+    "error": null,
+    "input_tokens": 138,
+    "output_tokens": 74,
+    "ttft_ms": 48.7905,
+    "tpot_ms": 19.2868698630137,
+    "tps": 50.124399955050606,
+    "e2e_ms": 1476.3269,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Propose an unbreakable leak-proof evaluation process for daily retail demand forecasting over 36 months. Use 5-fold expanding-window cross-validation with a 14-day gap; avoid random K-fold splits. Evaluate MAE before RMSE and report average performance by store before overall averages. Limit output to at most 100 words, without Python code.",
+        "status": "base",
+        "output_tokens": 74,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Propose an unbreakable leak-proof evaluation process for daily retail demand forecasting over 36 months. Use 5-fold expanding-window cross-validation with a 14-day gap; avoid random K-fold splits. Evaluate MAE before RMSE and report average performance by store before overall averages. Limit output to at most 100 words, without Python code.",
+        "status": "unchanged",
+        "output_tokens": 74,
+        "extra_ms": 0.284
+      },
+      "C": {
+        "text": "Propose an unbreakable leak-proof evaluation process for daily retail demand forecasting over 36 months. Use 5-fold expanding-window cross-validation with a 14-day gap; avoid random K-fold splits. Evaluate MAE before RMSE and report average performance by store before overall averages. Limit output to at most 100 words, without Python code.",
+        "status": "model",
+        "output_tokens": 74,
+        "extra_ms": 0.1645
+      }
+    }
+  },
+  {
+    "id": "GI22-en",
+    "order": 66,
+    "error": null,
+    "input_tokens": 79,
+    "output_tokens": 22,
+    "ttft_ms": 32.0719,
+    "tpot_ms": 19.28709047619048,
+    "tps": 48.1803486811834,
+    "e2e_ms": 456.6177,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "What is the exact schema of the high-write event log database so I can recommend an appropriate sharding strategy?",
+        "status": "base",
+        "output_tokens": 22,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "What is the exact schema of the high-write event log database so I can recommend an appropriate sharding strategy?",
+        "status": "question",
+        "output_tokens": 22,
+        "extra_ms": 0.0156
+      },
+      "C": {
+        "text": "What is the exact schema of the high-write event log database so I can recommend an appropriate sharding strategy?",
+        "status": "model",
+        "output_tokens": 22,
+        "extra_ms": 0.0714
+      }
+    }
+  },
+  {
+    "id": "GI42-en",
+    "order": 67,
+    "error": null,
+    "input_tokens": 94,
+    "output_tokens": 28,
+    "ttft_ms": 32.3973,
+    "tpot_ms": 19.3469,
+    "tps": 48.7499214342784,
+    "e2e_ms": 574.3599,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Explain how L1 and L2 regularization impact feature weights to a second-year undergraduate student in exactly 2 sentences without using mathematical formulas.",
+        "status": "base",
+        "output_tokens": 28,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite a request explaining how L1 and L2 regularization affect feature weights to a second-year student in exactly 2 sentences.\n- Do not include math formulas.",
+        "status": "coverage",
+        "output_tokens": 33,
+        "extra_ms": 0.5118
+      },
+      "C": {
+        "text": "Explain how L1 and L2 regularization impact feature weights to a second-year undergraduate student in exactly 2 sentences without using mathematical formulas.",
+        "status": "model",
+        "output_tokens": 28,
+        "extra_ms": 0.0909
+      }
+    }
+  },
+  {
+    "id": "GI11-vi",
+    "order": 68,
+    "error": null,
+    "input_tokens": 87,
+    "output_tokens": 35,
+    "ttft_ms": 32.309599999999996,
+    "tpot_ms": 19.335323529411763,
+    "tps": 49.342225836266145,
+    "e2e_ms": 709.3316,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Gia đình có bao nhiêu thành viên để mình tách 3 ổ bánh mì men chua từ 10 ổ bánh mì men chua gốc?",
+        "status": "base",
+        "output_tokens": 35,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Gia đình có bao nhiêu thành viên để mình tách 3 ổ bánh mì men chua từ 10 ổ bánh mì men chua gốc?",
+        "status": "question",
+        "output_tokens": 35,
+        "extra_ms": 0.0247
+      },
+      "C": {
+        "text": "Gia đình có bao nhiêu thành viên để mình tách 3 ổ bánh mì men chua từ 10 ổ bánh mì men chua gốc?",
+        "status": "model",
+        "output_tokens": 35,
+        "extra_ms": 0.1644
+      }
+    }
+  },
+  {
+    "id": "GI01-vi",
+    "order": 69,
+    "error": null,
+    "input_tokens": 174,
+    "output_tokens": 110,
+    "ttft_ms": 50.955799999999996,
+    "tpot_ms": 19.297811926605505,
+    "tps": 50.59650519819295,
+    "e2e_ms": 2174.0632,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Soạn thông báo ngắn cho cư dân chung cư về buổi kiểm tra xe đạp miễn phí hôm Chủ nhật từ 08:30 đến 11:30 tại Sân B. Tối đa 75 từ, không chèn đường dẫn hay nhắc tới phí dịch vụ. Giữ nguyên quy định: mỗi hộ tối đa 2 xe; ưu tiên kiểm tra xe trẻ em trước, rồi đến xe người lớn và cuối cùng là xe scooter điện; không nhận xe máy hoặc hàn khung xe.",
+        "status": "base",
+        "output_tokens": 110,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Hãy viết lại yêu cầu này thành thông báo ngắn gửi cư dân chung cư về buổi kiểm tra xe đạp miễn phí Chủ nhật từ 08:30 đến 11:30 tại Sân B.\n- Mỗi hộ tối đa 2 xe; ưu tiên kiểm tra xe trẻ em trước, rồi đến xe người lớn và cuối cùng là xe scooter điện.\n- Không nhận xe máy và không hàn khung xe.\n- Tối đa 75 từ, không chèn đường dẫn và không nhắc đến phí dịch vụ.",
+        "status": "negation",
+        "output_tokens": 115,
+        "extra_ms": 0.981
+      },
+      "C": {
+        "text": "Soạn thông báo ngắn cho cư dân chung cư về buổi kiểm tra xe đạp miễn phí hôm Chủ nhật từ 08:30 đến 11:30 tại Sân B. Tối đa 75 từ, không chèn đường dẫn hay nhắc tới phí dịch vụ. Giữ nguyên quy định: mỗi hộ tối đa 2 xe; ưu tiên kiểm tra xe trẻ em trước, rồi đến xe người lớn và cuối cùng là xe scooter điện; không nhận xe máy hoặc hàn khung xe.",
+        "status": "model",
+        "output_tokens": 110,
+        "extra_ms": 0.1831
+      }
+    }
+  },
+  {
+    "id": "GI47-vi",
+    "order": 70,
+    "error": null,
+    "input_tokens": 86,
+    "output_tokens": 25,
+    "ttft_ms": 32.094,
+    "tpot_ms": 19.268641666666667,
+    "tps": 48.627205365331335,
+    "e2e_ms": 514.1155,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Máy trạm của bạn có bộ nhớ tối đa bao nhiêu megabyte để lưu một micro-batch không?",
+        "status": "base",
+        "output_tokens": 25,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Máy trạm của bạn có bộ nhớ tối đa bao nhiêu megabyte để lưu một micro-batch không?",
+        "status": "question",
+        "output_tokens": 25,
+        "extra_ms": 0.0183
+      },
+      "C": {
+        "text": "Máy trạm của bạn có bộ nhớ tối đa bao nhiêu megabyte để lưu một micro-batch không?",
+        "status": "model",
+        "output_tokens": 25,
+        "extra_ms": 0.0927
+      }
+    }
+  },
+  {
+    "id": "GI29-en",
+    "order": 71,
+    "error": null,
+    "input_tokens": 108,
+    "output_tokens": 41,
+    "ttft_ms": 33.5082,
+    "tpot_ms": 19.35032,
+    "tps": 49.56485682405322,
+    "e2e_ms": 827.199,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "List 4 defensive rules for masking user email addresses, passwords, bearer tokens, and private keys before logging into central storage. Use fewer than 65 words. Constraints: do not use regular expressions.",
+        "status": "base",
+        "output_tokens": 41,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite a request listing 4 defensive rules for the backend team to mask user email addresses, passwords, bearer tokens, and private keys before shipping logs to central storage.\n- Keep it under 65 words and include no regex.",
+        "status": "coverage",
+        "output_tokens": 47,
+        "extra_ms": 0.9005
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.1714
+      }
+    }
+  },
+  {
+    "id": "GI46-vi",
+    "order": 72,
+    "error": null,
+    "input_tokens": 86,
+    "output_tokens": 35,
+    "ttft_ms": 33.3784,
+    "tpot_ms": 19.27825882352941,
+    "tps": 49.410595128030614,
+    "e2e_ms": 708.3501,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Thiết lập hai chỉ số đánh giá chính xác và hợp lý: độ chính xác cao hơn mức trung bình và ngưỡng quyết định thấp hơn mức tối thiểu.",
+        "status": "base",
+        "output_tokens": 35,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Thiết lập hai chỉ số đánh giá chính xác và hợp lý: độ chính xác cao hơn mức trung bình và ngưỡng quyết định thấp hơn mức tối thiểu.",
+        "status": "layout",
+        "output_tokens": 35,
+        "extra_ms": 0.1032
+      },
+      "C": {
+        "text": "Thiết lập hai chỉ số đánh giá chính xác và hợp lý: độ chính xác cao hơn mức trung bình và ngưỡng quyết định thấp hơn mức tối thiểu.",
+        "status": "model",
+        "output_tokens": 35,
+        "extra_ms": 0.0928
+      }
+    }
+  },
+  {
+    "id": "GI27-en",
+    "order": 73,
+    "error": null,
+    "input_tokens": 135,
+    "output_tokens": 60,
+    "ttft_ms": 48.6759,
+    "tpot_ms": 19.309493220338982,
+    "tps": 49.693177756141,
+    "e2e_ms": 1207.4092,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "List 4 defensive containment check steps for a suspected compromised transitive npm package in the build pipeline. Order them from freezing CI first to revoking exposed CI build credentials last, followed by pinning verified lockfile checksums. Constraints: apply only to production and staging; exclude archived read-only repositories.",
+        "status": "base",
+        "output_tokens": 60,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite a request for a defensive containment checklist after a suspected compromised transitive npm package in the build pipeline.\n- Priority order: freeze CI first, then revoke exposed CI build credentials, and finally pin verified lockfile checksums.\n- Apply to production and staging, excluding archived read-only repositories.\n- Output 4 steps of 1 sentence each, with no exploit reproduction steps.",
+        "status": "literal+coverage",
+        "output_tokens": 76,
+        "extra_ms": 0.5582
+      },
+      "C": {
+        "text": "List 4 defensive containment check steps for a suspected compromised transitive npm package in the build pipeline. Order them from freezing CI first to revoking exposed CI build credentials last, followed by pinning verified lockfile checksums. Constraints: apply only to production and staging; exclude archived read-only repositories.",
+        "status": "model",
+        "output_tokens": 60,
+        "extra_ms": 0.1091
+      }
+    }
+  },
+  {
+    "id": "GI44-en",
+    "order": 74,
+    "error": null,
+    "input_tokens": 92,
+    "output_tokens": 19,
+    "ttft_ms": 31.589399999999998,
+    "tpot_ms": 19.29157222222222,
+    "tps": 47.70951634101155,
+    "e2e_ms": 398.2434,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide the true positive rate, false positive rate, and overall accuracy for each class?",
+        "status": "base",
+        "output_tokens": 19,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the true positive rate, false positive rate, and overall accuracy for each class?",
+        "status": "question",
+        "output_tokens": 19,
+        "extra_ms": 0.0117
+      },
+      "C": {
+        "text": "Could you provide the false-positive cost, false-negative cost, and validation probability table with any private details removed?",
+        "status": "explicit_gap",
+        "output_tokens": 22,
+        "extra_ms": 0.2109
+      }
+    }
+  },
+  {
+    "id": "GI13-en",
+    "order": 75,
+    "error": null,
+    "input_tokens": 148,
+    "output_tokens": 64,
+    "ttft_ms": 47.8299,
+    "tpot_ms": 19.31077619047619,
+    "tps": 49.838643498031104,
+    "e2e_ms": 1284.1441,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "For any 429 and 5xx response, log the service name before the HTTP status code. Limit at most 5 retries with an initial delay of 2 seconds and increasing delays by 1 second per attempt until 60 seconds. Use at most 6 numbered steps in Go without mentioning Kafka.",
+        "status": "base",
+        "output_tokens": 64,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite this request as a Go HTTP webhook retry specification for a backend engineer.\n- Allow at most 5 retries with exponential backoff from 2s up to 60s.\n- Retry only 429 and 5xx responses, except 501 Not Implemented.\n- Log the service name before the HTTP status code.\n- Format as at most 6 numbered steps, with no Go code and no mention of Kafka.",
+        "status": "literal+negation+coverage",
+        "output_tokens": 90,
+        "extra_ms": 0.7751
+      },
+      "C": {
+        "text": "For any 429 and 5xx response, log the service name before the HTTP status code. Limit at most 5 retries with an initial delay of 2 seconds and increasing delays by 1 second per attempt until 60 seconds. Use at most 6 numbered steps in Go without mentioning Kafka.",
+        "status": "model",
+        "output_tokens": 64,
+        "extra_ms": 0.0866
+      }
+    }
+  },
+  {
+    "id": "GI36-en",
+    "order": 76,
+    "error": null,
+    "input_tokens": 79,
+    "output_tokens": 19,
+    "ttft_ms": 31.7139,
+    "tpot_ms": 19.307872222222223,
+    "tps": 47.658249216523465,
+    "e2e_ms": 398.6718,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "What are the retention periods and recommended storage tiers for the security audit log backups of your system?",
+        "status": "base",
+        "output_tokens": 19,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "What are the retention periods and recommended storage tiers for the security audit log backups of your system?",
+        "status": "question",
+        "output_tokens": 19,
+        "extra_ms": 0.0097
+      },
+      "C": {
+        "text": "What are the retention periods and recommended storage tiers for the security audit log backups of your system?",
+        "status": "model",
+        "output_tokens": 19,
+        "extra_ms": 0.1001
+      }
+    }
+  },
+  {
+    "id": "GI48-en",
+    "order": 77,
+    "error": null,
+    "input_tokens": 83,
+    "output_tokens": 14,
+    "ttft_ms": 32.0482,
+    "tpot_ms": 19.303361538461537,
+    "tps": 46.28250643574782,
+    "e2e_ms": 302.4901,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "How many samples should go into the validation set when evaluating the model?",
+        "status": "base",
+        "output_tokens": 14,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "How many samples should go into the validation set when evaluating the model?",
+        "status": "question",
+        "output_tokens": 14,
+        "extra_ms": 0.0189
+      },
+      "C": {
+        "text": "How many samples should go into the validation set when evaluating the model?",
+        "status": "model",
+        "output_tokens": 14,
+        "extra_ms": 0.099
+      }
+    }
+  },
+  {
+    "id": "GI33-vi",
+    "order": 78,
+    "error": null,
+    "input_tokens": 105,
+    "output_tokens": 21,
+    "ttft_ms": 32.7601,
+    "tpot_ms": 19.305455000000002,
+    "tps": 47.90475986256352,
+    "e2e_ms": 438.3698,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi tệp CSV danh mục chứng chỉ đã ẩn danh để mình phân tích không?",
+        "status": "base",
+        "output_tokens": 21,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi tệp CSV danh mục chứng chỉ đã ẩn danh để mình phân tích không?",
+        "status": "question",
+        "output_tokens": 21,
+        "extra_ms": 0.0154
+      },
+      "C": {
+        "text": "Bạn có thể gửi tệp CSV danh mục chứng chỉ đã ẩn danh để mình phân tích không?",
+        "status": "model",
+        "output_tokens": 21,
+        "extra_ms": 0.0718
+      }
+    }
+  },
+  {
+    "id": "GI15-en",
+    "order": 79,
+    "error": null,
+    "input_tokens": 142,
+    "output_tokens": 72,
+    "ttft_ms": 48.694700000000005,
+    "tpot_ms": 19.302147887323944,
+    "tps": 50.047920884246665,
+    "e2e_ms": 1438.6212,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Create a regression QA checklist template for a Rust RFC-4180 CSV parser. Include quoted commas, escaped quotes, CRLF line endings, and empty trailing fields. Exclude streaming decompression. Rank by data corruption, then malformed headers, finally >50 MB performance. Use 3 sections with at most 3 bullets each, without unit tests.",
+        "status": "base",
+        "output_tokens": 72,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Create a regression QA checklist template for a Rust RFC-4180 CSV parser. Include quoted commas, escaped quotes, CRLF line endings, and empty trailing fields. Exclude streaming decompression. Rank by data corruption, then malformed headers, finally >50 MB performance. Use 3 sections with at most 3 bullets each, without unit tests.",
+        "status": "unchanged",
+        "output_tokens": 72,
+        "extra_ms": 0.1841
+      },
+      "C": {
+        "text": "Create a regression QA checklist template for a Rust RFC-4180 CSV parser. Include quoted commas, escaped quotes, CRLF line endings, and empty trailing fields. Exclude streaming decompression. Rank by data corruption, then malformed headers, finally >50 MB performance. Use 3 sections with at most 3 bullets each, without unit tests.",
+        "status": "model",
+        "output_tokens": 72,
+        "extra_ms": 0.0896
+      }
+    }
+  },
+  {
+    "id": "GI14-en",
+    "order": 80,
+    "error": null,
+    "input_tokens": 133,
+    "output_tokens": 61,
+    "ttft_ms": 48.0085,
+    "tpot_ms": 19.329156666666666,
+    "tps": 49.69929887325171,
+    "e2e_ms": 1227.3815,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Refactor PostgreSQL pagination for an 80M-row orders archive table. Use ORDER BY created_at DESC, order_id DESC with INCLUDE ARCHIVED. Include index requirements before query changes. Keep soft-deleted rows only if include_archived=true. Use at most 120 words without ORM syntax.",
+        "status": "base",
+        "output_tokens": 61,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite this request to refactor PostgreSQL pagination on a 40M-row orders archive table.\n- Replace OFFSET with keyset pagination ordered by created_at DESC then order_id DESC.\n- Keep soft-deleted rows only when include_archived=true.\n- Place index requirements before query changes.\n- Keep it to at most 120 words and do not use ORM syntax.",
+        "status": "literal",
+        "output_tokens": 75,
+        "extra_ms": 0.828
+      },
+      "C": {
+        "text": "Refactor PostgreSQL pagination for an 80M-row orders archive table. Use ORDER BY created_at DESC, order_id DESC with INCLUDE ARCHIVED. Include index requirements before query changes. Keep soft-deleted rows only if include_archived=true. Use at most 120 words without ORM syntax.",
+        "status": "model",
+        "output_tokens": 61,
+        "extra_ms": 0.191
+      }
+    }
+  },
+  {
+    "id": "GI43-en",
+    "order": 81,
+    "error": null,
+    "input_tokens": 94,
+    "output_tokens": 19,
+    "ttft_ms": 32.9418,
+    "tpot_ms": 19.283916666666666,
+    "tps": 47.532274414327325,
+    "e2e_ms": 399.7284,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide the training and validation losses for different epochs so I can diagnose overfitting?",
+        "status": "base",
+        "output_tokens": 19,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the training and validation losses for different epochs so I can diagnose overfitting?",
+        "status": "question",
+        "output_tokens": 19,
+        "extra_ms": 0.0246
+      },
+      "C": {
+        "text": "Could you provide the training and validation loss curves with any private details removed?",
+        "status": "explicit_gap",
+        "output_tokens": 15,
+        "extra_ms": 0.246
+      }
+    }
+  },
+  {
+    "id": "GI47-en",
+    "order": 82,
+    "error": null,
+    "input_tokens": 79,
+    "output_tokens": 15,
+    "ttft_ms": 32.6094,
+    "tpot_ms": 19.295607142857143,
+    "tps": 46.5169935880976,
+    "e2e_ms": 322.4628,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Can you provide the number of parameters and GPU memory available for your workstation?",
+        "status": "base",
+        "output_tokens": 15,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Can you provide the number of parameters and GPU memory available for your workstation?",
+        "status": "question",
+        "output_tokens": 15,
+        "extra_ms": 0.0228
+      },
+      "C": {
+        "text": "Can you provide the number of parameters and GPU memory available for your workstation?",
+        "status": "model",
+        "output_tokens": 15,
+        "extra_ms": 0.0874
+      }
+    }
+  },
+  {
+    "id": "GI03-vi",
+    "order": 83,
+    "error": null,
+    "input_tokens": 166,
+    "output_tokens": 99,
+    "ttft_ms": 50.3663,
+    "tpot_ms": 19.302782653061225,
+    "tps": 50.46736089704255,
+    "e2e_ms": 1961.6639,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Tạo bảng tưới cây cuối tuần tại nhà kính cho tình nguyện viên mới. Tưới 2 lần mỗi ngày lúc 07:00 và 17:00; sen đá chỉ tưới 1 lần vào thứ Bảy; bỏ qua lan hoàn toàn. Cố định khung giờ tưới trước các ngoại lệ. Xác định đúng 4 gạch đầu dòng, tối đa 70 từ và không đưa ra lời khuyên về phân bón.",
+        "status": "base",
+        "output_tokens": 99,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Tạo bảng tưới cây cuối tuần tại nhà kính cho tình nguyện viên mới. Tưới 2 lần mỗi ngày lúc 07:00 và 17:00; sen đá chỉ tưới 1 lần vào thứ Bảy; bỏ qua lan hoàn toàn. Cố định khung giờ tưới trước các ngoại lệ. Xác định đúng 4 gạch đầu dòng, tối đa 70 từ và không đưa ra lời khuyên về phân bón.",
+        "status": "unchanged",
+        "output_tokens": 99,
+        "extra_ms": 0.2841
+      },
+      "C": {
+        "text": "Tạo bảng tưới cây cuối tuần tại nhà kính cho tình nguyện viên mới. Tưới 2 lần mỗi ngày lúc 07:00 và 17:00; sen đá chỉ tưới 1 lần vào thứ Bảy; bỏ qua lan hoàn toàn. Cố định khung giờ tưới trước các ngoại lệ. Xác định đúng 4 gạch đầu dòng, tối đa 70 từ và không đưa ra lời khuyên về phân bón.",
+        "status": "model",
+        "output_tokens": 99,
+        "extra_ms": 0.1488
+      }
+    }
+  },
+  {
+    "id": "GI28-vi",
+    "order": 84,
+    "error": null,
+    "input_tokens": 159,
+    "output_tokens": 76,
+    "ttft_ms": 49.1524,
+    "tpot_ms": 19.298977333333333,
+    "tps": 50.125465358884476,
+    "e2e_ms": 1516.1954,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Viết thiết kế bảng theo dõi lỗ hổng trống 5 cột cho trưởng nhóm kỹ thuật bao gồm: Thành phần, Mức nghiêm trọng, SLA ngày, Nhóm phụ trách và Bằng chứng xác minh, kèm 2 dòng giả lập như COMP-01. Không dùng tên máy chủ thật hay payload khai thác.",
+        "status": "base",
+        "output_tokens": 76,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Công cụ quét chưa xuất báo cáo CVE nhưng đừng hỏi lại tệp quét.\n- Chỉ cần viết lại yêu cầu thiết kế bảng theo dõi lỗ hổng trống 5 cột cho trưởng nhóm kỹ thuật gồm: Thành phần, Mức nghiêm trọng, SLA ngày, Nhóm phụ trách và Bằng chứng xác minh, kèm 2 dòng giả lập như COMP-01.\n- Không dùng tên máy chủ thật hay payload khai thác.",
+        "status": "literal+negation",
+        "output_tokens": 99,
+        "extra_ms": 1.0163
+      },
+      "C": {
+        "text": "Viết thiết kế bảng theo dõi lỗ hổng trống 5 cột cho trưởng nhóm kỹ thuật bao gồm: Thành phần, Mức nghiêm trọng, SLA ngày, Nhóm phụ trách và Bằng chứng xác minh, kèm 2 dòng giả lập như COMP-01. Không dùng tên máy chủ thật hay payload khai thác.",
+        "status": "model",
+        "output_tokens": 76,
+        "extra_ms": 0.1491
+      }
+    }
+  },
+  {
+    "id": "GI38-en",
+    "order": 85,
+    "error": null,
+    "input_tokens": 145,
+    "output_tokens": 70,
+    "ttft_ms": 49.004400000000004,
+    "tpot_ms": 19.297602898550725,
+    "tps": 49.99725729331419,
+    "e2e_ms": 1400.0768,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Draft a post-deployment monitoring plan template for a binary tabular classifier with monthly retraining. Prioritize missing-value spikes, follow up with PSI > 0.20 errors, and test delays after 10% missing values. Constraints: do not use paid MLOps platforms; format 4 numbered items under 85 words.",
+        "status": "base",
+        "output_tokens": 70,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite a request for a post-deployment monitoring plan covering a binary tabular classifier running every 6 hours.\n- Priority order: missing-value spikes first, then PSI > 0.20, and calibration error on delayed labels last.\n- Skip weekend retrain triggers unless missing values exceed 10%.\n- Format as 4 numbered items, under 85 words, and name no paid MLOps platforms.",
+        "status": "literal+coverage",
+        "output_tokens": 87,
+        "extra_ms": 1.0565
+      },
+      "C": {
+        "text": "Draft a post-deployment monitoring plan template for a binary tabular classifier with monthly retraining. Prioritize missing-value spikes, follow up with PSI > 0.20 errors, and test delays after 10% missing values. Constraints: do not use paid MLOps platforms; format 4 numbered items under 85 words.",
+        "status": "model",
+        "output_tokens": 70,
+        "extra_ms": 0.1561
+      }
+    }
+  },
+  {
+    "id": "GI06-en",
+    "order": 86,
+    "error": null,
+    "input_tokens": 99,
+    "output_tokens": 26,
+    "ttft_ms": 32.711600000000004,
+    "tpot_ms": 19.270364,
+    "tps": 48.68272048029623,
+    "e2e_ms": 534.0704,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Compare soaking time and water ratio for brown rice versus white rice with one sentence for beginners. Do not add calorie or nutritional data.",
+        "status": "base",
+        "output_tokens": 26,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite a request explaining the difference in soaking time and water ratio between brown rice and white rice to a beginner cook in exactly 2 sentences.\n- Do not add calories or nutrition charts.",
+        "status": "literal+coverage",
+        "output_tokens": 38,
+        "extra_ms": 0.3243
+      },
+      "C": {
+        "text": "Compare soaking time and water ratio for brown rice versus white rice with one sentence for beginners. Do not add calorie or nutritional data.",
+        "status": "model",
+        "output_tokens": 26,
+        "extra_ms": 0.1379
+      }
+    }
+  },
+  {
+    "id": "GI35-en",
+    "order": 87,
+    "error": null,
+    "input_tokens": 84,
+    "output_tokens": 22,
+    "ttft_ms": 33.078900000000004,
+    "tpot_ms": 19.287042857142858,
+    "tps": 48.04926534857339,
+    "e2e_ms": 457.8634,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Should we immediately apply a patch for this new disclosure of the library vulnerability or hold off until the monthly update?",
+        "status": "base",
+        "output_tokens": 22,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Should we immediately apply a patch for this new disclosure of the library vulnerability or hold off until the monthly update?",
+        "status": "question",
+        "output_tokens": 22,
+        "extra_ms": 0.0255
+      },
+      "C": {
+        "text": "Should we immediately apply a patch for this new disclosure of the library vulnerability or hold off until the monthly update?",
+        "status": "model",
+        "output_tokens": 22,
+        "extra_ms": 0.1127
+      }
+    }
+  },
+  {
+    "id": "GI44-vi",
+    "order": 88,
+    "error": null,
+    "input_tokens": 104,
+    "output_tokens": 44,
+    "ttft_ms": 32.9826,
+    "tpot_ms": 19.284276744186045,
+    "tps": 49.895729265773,
+    "e2e_ms": 881.839,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi bảng xác suất thẩm định hoặc số liệu chính thống liên quan đến chi phí dương tính giả, chi phí âm tính giả và ngưỡng xác suất để chúng ta tính ngưỡng tối ưu không?",
+        "status": "base",
+        "output_tokens": 44,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi bảng xác suất thẩm định hoặc số liệu chính thống liên quan đến chi phí dương tính giả, chi phí âm tính giả và ngưỡng xác suất để chúng ta tính ngưỡng tối ưu không?",
+        "status": "question",
+        "output_tokens": 44,
+        "extra_ms": 0.0168
+      },
+      "C": {
+        "text": "Bạn có thể cung cấp chi phí dương tính giả, chi phí âm tính giả và bảng xác suất thẩm định sau khi loại thông tin riêng tư không?",
+        "status": "explicit_gap",
+        "output_tokens": 32,
+        "extra_ms": 0.3016
+      }
+    }
+  },
+  {
+    "id": "GI07-en",
+    "order": 89,
+    "error": null,
+    "input_tokens": 94,
+    "output_tokens": 14,
+    "ttft_ms": 32.4602,
+    "tpot_ms": 19.28733076923077,
+    "tps": 46.25842068465106,
+    "e2e_ms": 302.6476,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide both quarterly utility bill tables so I can compare them?",
+        "status": "base",
+        "output_tokens": 14,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide both quarterly utility bill tables so I can compare them?",
+        "status": "question",
+        "output_tokens": 14,
+        "extra_ms": 0.0387
+      },
+      "C": {
+        "text": "Could you provide the two quarterly utility bill tables with any private details removed?",
+        "status": "explicit_gap",
+        "output_tokens": 15,
+        "extra_ms": 0.1432
+      }
+    }
+  },
+  {
+    "id": "GI09-en",
+    "order": 90,
+    "error": null,
+    "input_tokens": 101,
+    "output_tokens": 32,
+    "ttft_ms": 33.2799,
+    "tpot_ms": 19.312054838709678,
+    "tps": 49.11488078053369,
+    "e2e_ms": 651.5337,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you provide the meeting notes from last night's neighborhood meeting so I can summarize the top 3 action items and responsible committees under 20 words each?",
+        "status": "base",
+        "output_tokens": 32,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the meeting notes from last night's neighborhood meeting so I can summarize the top 3 action items and responsible committees under 20 words each?",
+        "status": "question",
+        "output_tokens": 32,
+        "extra_ms": 0.0198
+      },
+      "C": {
+        "text": "Could you provide the meeting notes from last night's neighborhood meeting so I can summarize the top 3 action items and responsible committees under 20 words each?",
+        "status": "model",
+        "output_tokens": 32,
+        "extra_ms": 0.0775
+      }
+    }
+  },
+  {
+    "id": "GI15-vi",
+    "order": 91,
+    "error": null,
+    "input_tokens": 182,
+    "output_tokens": 101,
+    "ttft_ms": 48.1391,
+    "tpot_ms": 19.297456999999998,
+    "tps": 50.557691381635586,
+    "e2e_ms": 1997.7178,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Tạo danh sách kiểm thử hồi quy cho bộ phân tích CSV chuẩn RFC-4180 viết bằng Rust gồm 3 mục với mỗi mục tối đa 3 gạch đầu dòng. Dấu phẩy trong ngoặc kép và ngoặc kép thoát được bao phủ. Loại trừ giải nén luồng. Xếp ưu tiên: sai lệch dữ liệu trước, sau đó tiêu đề lỗi định dạng, cuối cùng hiệu năng tệp trên 50 MB.",
+        "status": "base",
+        "output_tokens": 101,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Viết lại yêu cầu lập danh sách kiểm thử hồi quy cho bộ phân tích CSV chuẩn RFC-4180 viết bằng Rust.\n- Bao phủ dấu phẩy trong ngoặc kép, ngoặc kép thoát, xuống dòng CRLF và trường trống cuối dòng; loại trừ giải nén luồng.\n- Xếp ưu tiên: sai lệch dữ liệu trước, rồi tiêu đề lỗi định dạng, cuối cùng hiệu năng tệp trên 50 MB.\n- Chia 3 mục, mỗi mục tối đa 3 gạch đầu dòng, không viết mã unit test.",
+        "status": "literal+negation",
+        "output_tokens": 123,
+        "extra_ms": 1.4149
+      },
+      "C": {
+        "text": "Tạo danh sách kiểm thử hồi quy cho bộ phân tích CSV chuẩn RFC-4180 viết bằng Rust gồm 3 mục với mỗi mục tối đa 3 gạch đầu dòng. Dấu phẩy trong ngoặc kép và ngoặc kép thoát được bao phủ. Loại trừ giải nén luồng. Xếp ưu tiên: sai lệch dữ liệu trước, sau đó tiêu đề lỗi định dạng, cuối cùng hiệu năng tệp trên 50 MB.",
+        "status": "model",
+        "output_tokens": 101,
+        "extra_ms": 0.1918
+      }
+    }
+  },
+  {
+    "id": "GI16-en",
+    "order": 92,
+    "error": null,
+    "input_tokens": 125,
+    "output_tokens": 42,
+    "ttft_ms": 33.5578,
+    "tpot_ms": 19.29027317073171,
+    "tps": 49.75741483218779,
+    "e2e_ms": 844.0953,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Draft a blank Markdown ADR template with 5 headers (Context, Options Considered, Decision, Consequences, and Rollback Triggers). Include 1 placeholder line under each header. Exclude cost tables.",
+        "status": "base",
+        "output_tokens": 42,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "The cache latency benchmarks are unfinished, yet do not ask for the benchmark files.\n- Only rewrite a request to draft a blank Markdown ADR template with 5 headings: Context, Options Considered, Decision, Consequences, and Rollback Triggers.\n- Put 1 placeholder line under each heading and exclude cost tables.",
+        "status": "negation+coverage",
+        "output_tokens": 65,
+        "extra_ms": 0.8773
+      },
+      "C": {
+        "text": "Draft a blank Markdown ADR template with 5 headers (Context, Options Considered, Decision, Consequences, and Rollback Triggers). Include 1 placeholder line under each header. Exclude cost tables.",
+        "status": "model",
+        "output_tokens": 42,
+        "extra_ms": 0.08
+      }
+    }
+  },
+  {
+    "id": "GI18-en",
+    "order": 93,
+    "error": null,
+    "input_tokens": 93,
+    "output_tokens": 30,
+    "ttft_ms": 33.473299999999995,
+    "tpot_ms": 19.287241379310345,
+    "tps": 48.98465425079849,
+    "e2e_ms": 612.4367,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Explain the difference between a mutex and a counting semaphore in exactly 2 sentences to a junior C++ developer. Do not include any code snippets.",
+        "status": "base",
+        "output_tokens": 30,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Explain the difference between a mutex and a counting semaphore in exactly 2 sentences to a junior C++ developer. Do not include any code snippets.",
+        "status": "unchanged",
+        "output_tokens": 30,
+        "extra_ms": 0.1622
+      },
+      "C": {
+        "text": "Explain the difference between a mutex and a counting semaphore in exactly 2 sentences to a junior C++ developer. Do not include any code snippets.",
+        "status": "model",
+        "output_tokens": 30,
+        "extra_ms": 0.123
+      }
+    }
+  },
+  {
+    "id": "GI02-en",
+    "order": 94,
+    "error": null,
+    "input_tokens": 149,
+    "output_tokens": 72,
+    "ttft_ms": 49.1663,
+    "tpot_ms": 19.412147887323943,
+    "tps": 49.74734910540793,
+    "e2e_ms": 1447.3133,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "On floors 4 through 12, prioritize wheelchair users, then strollers, and finally luggage carts. Schedule the North elevator from 13:00 to 16:30 for cable inspection, and keep the South elevator open. Do not blame the contractor or include emergency phone numbers. Limit the notice to at most 3 sentences.",
+        "status": "base",
+        "output_tokens": 72,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Rewrite this as a maintenance notice for residents on floors 4 through 12.\n- The North elevator stops from 13:00 to 16:30 on Thursday for cable inspection, while the South elevator stays open.\n- Prioritize wheelchair users first, then strollers, and luggage carts last.\n- Do not blame the contractor and do not add emergency phone numbers.\n- Limit the notice to at most 3 sentences.",
+        "status": "negation",
+        "output_tokens": 91,
+        "extra_ms": 0.876
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.1392
+      }
+    }
+  },
+  {
+    "id": "GI08-vi",
+    "order": 95,
+    "error": null,
+    "input_tokens": 104,
+    "output_tokens": 23,
+    "ttft_ms": 34.6055,
+    "tpot_ms": 19.543077272727274,
+    "tps": 47.47504979719898,
+    "e2e_ms": 484.465,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi bảng tổng hợp loại dị ứng và mức tối đa giá trị cho thực đơn chay không?",
+        "status": "base",
+        "output_tokens": 23,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi bảng tổng hợp loại dị ứng và mức tối đa giá trị cho thực đơn chay không?",
+        "status": "question",
+        "output_tokens": 23,
+        "extra_ms": 0.0271
+      },
+      "C": {
+        "text": "Bạn có thể cung cấp bảng tổng hợp dị ứng và mức trần ngân sách sau khi loại thông tin riêng tư không?",
+        "status": "explicit_gap",
+        "output_tokens": 25,
+        "extra_ms": 0.392
+      }
+    }
+  },
+  {
+    "id": "GI41-en",
+    "order": 96,
+    "error": null,
+    "input_tokens": 110,
+    "output_tokens": 45,
+    "ttft_ms": 34.3526,
+    "tpot_ms": 19.422227272727273,
+    "tps": 49.53580547091048,
+    "e2e_ms": 908.4338,
+    "stop": "eos",
+    "arms": {
+      "A": {
+        "text": "Could you draft a 3-bullet preprocessing guide for ML engineers on stripping email addresses, phone numbers, and passport numbers from raw support tickets before tokenizing? Constraints: use at most 60 words and no code.",
+        "status": "base",
+        "output_tokens": 45,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you draft a 3-bullet preprocessing guide for ML engineers on stripping email addresses, phone numbers, and passport numbers from raw support tickets before tokenizing? Constraints: use at most 60 words and no code.",
+        "status": "unchanged",
+        "output_tokens": 45,
+        "extra_ms": 0.1622
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "output_tokens": 0,
+        "extra_ms": 0.0824
+      }
+    }
+  }
+]

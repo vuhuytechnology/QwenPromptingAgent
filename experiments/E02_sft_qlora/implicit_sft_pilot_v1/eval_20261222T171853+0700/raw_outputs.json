@@ -1,0 +1,3170 @@
+[
+  {
+    "id": "IMP025-missing-en",
+    "family_id": "IMP025",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "How much local currency can you exchange for foreign currency at the airport?",
+        "input_tokens": 75,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 32.4294,
+        "e2e_ms": 302.9909,
+        "tps": 46.20600816724198,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "How much will my flight cost me?",
+        "input_tokens": 75,
+        "output_tokens": 8,
+        "stop": "eos",
+        "ttft_ms": 31.8086,
+        "e2e_ms": 186.7867,
+        "tps": 42.8296018934967,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP025-missing-vi",
+    "family_id": "IMP025",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Bạn có thể gửi số lượng tiền mặt hiện tại và tổng chi phí chuyến bay để mình tính được mức giảm tiền mặt cần chuẩn bị không?",
+        "input_tokens": 80,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 32.71360000000001,
+        "e2e_ms": 597.4548,
+        "tps": 48.53923677573601,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Người đi du lịch cần chuẩn bị bao nhiêu tiền mặt nội địa trong suốt chuyến đi?",
+        "input_tokens": 80,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 34.1789,
+        "e2e_ms": 429.7421,
+        "tps": 46.53954080831271,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP025-sufficient-en",
+    "family_id": "IMP025",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Calculate the exact amount of cash needed for a 5-day trip if 40% must be paid in cash and each day costs $80. Round to the nearest $50. Exclude bank details.",
+        "input_tokens": 101,
+        "output_tokens": 43,
+        "stop": "eos",
+        "ttft_ms": 31.7918,
+        "e2e_ms": 859.9385,
+        "tps": 50.00357583710928,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Estimate cash exchange for a 5-day trip with $80/day spent on cash at 40%, rounded to the nearest $50. Exclude banks.",
+        "input_tokens": 101,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 31.837799999999998,
+        "e2e_ms": 688.8476,
+        "tps": 49.357796993123,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP025-sufficient-vi",
+    "family_id": "IMP025",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Tính toán phần tiền mặt cần đổi cho chuyến đi 5 ngày với mức chiết khấu 40%. Trả tiền mặt bằng cách trừ $50 nếu dư trên $50. Không nêu ngân hàng.",
+        "input_tokens": 108,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 32.3675,
+        "e2e_ms": 922.1734,
+        "tps": 49.88215882175738,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Tính tiền mặt cần đổi cho chuyến 5 ngày với mức trả tiền mặt 40%, làm tròn bội số $50. Không nêu ngân hàng.",
+        "input_tokens": 108,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 32.0413,
+        "e2e_ms": 732.5774,
+        "tps": 49.14156510970718,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP026-missing-en",
+    "family_id": "IMP026",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "How wide and deep is your terrace garden so I can calculate the required area in square meters?",
+        "input_tokens": 77,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 31.5326,
+        "e2e_ms": 398.1316,
+        "tps": 47.722913730032985,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "How wide and deep is your terrace?",
+        "input_tokens": 77,
+        "output_tokens": 8,
+        "stop": "eos",
+        "ttft_ms": 31.8502,
+        "e2e_ms": 187.1603,
+        "tps": 42.74410759119321,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP026-missing-vi",
+    "family_id": "IMP026",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Vì loại lưới che nắng nào sẽ được dùng và mật độ chống nắng như thế nào?",
+        "input_tokens": 81,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 31.9909,
+        "e2e_ms": 398.5326,
+        "tps": 47.6748953536047,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Vì loại lưới che nắng thường có độ dày 1mm và mật độ chống nắng 50%, bạn định dùng lưới che nắng cho khu vực nào?",
+        "input_tokens": 81,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 32.842,
+        "e2e_ms": 670.8661,
+        "tps": 49.19014390502069,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP026-sufficient-en",
+    "family_id": "IMP026",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Calculate the required area of a 4×6 m terrace roof with an additional 0.5 m overhang under 50% shading. Give the result in m² and provide 2 suggestions without mentioning vendors.",
+        "input_tokens": 107,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 32.0962,
+        "e2e_ms": 898.8267,
+        "tps": 50.06526842159896,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Calculate total usable area of 4×6 m terrace roof with 0.5 m overhang (50% shade) in m² and give 2 tips. Exclude vendor links.",
+        "input_tokens": 107,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 32.0496,
+        "e2e_ms": 785.7779,
+        "tps": 49.63234522121327,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP026-sufficient-vi",
+    "family_id": "IMP026",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Tính diện tích lưới che nắng 50% cho mái 4×6 m với rủ 0,5 m và 2 lưu ý. Không thêm liên kết mua hàng.",
+        "input_tokens": 106,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 32.1267,
+        "e2e_ms": 801.1678,
+        "tps": 49.92711888820294,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Tính m² lưới che nắng 50% cho mái 4×6 m kèm rủ 0,5 m. Giữ nguyên 2 lưu ý và không thêm link bán hàng.",
+        "input_tokens": 106,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 32.2041,
+        "e2e_ms": 824.326,
+        "tps": 49.73760381208405,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP027-missing-en",
+    "family_id": "IMP027",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What kind of Wi-Fi network does your office have?",
+        "input_tokens": 82,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 31.399,
+        "e2e_ms": 243.1469,
+        "tps": 45.240140836671166,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What are your current internet speeds and maximum range?",
+        "input_tokens": 82,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 31.9023,
+        "e2e_ms": 225.1388,
+        "tps": 44.41704406348439,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP027-missing-vi",
+    "family_id": "IMP027",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Phía sau của phòng cần có khoảng cách tối thiểu bao nhiêu mét với điểm đặt router Wi-Fi?",
+        "input_tokens": 82,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 32.4396,
+        "e2e_ms": 463.8201,
+        "tps": 47.43218329692913,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đặt router Wi-Fi ở đâu để giảm tối đa sóng yếu phía sau?",
+        "input_tokens": 82,
+        "output_tokens": 16,
+        "stop": "eos",
+        "ttft_ms": 33.5128,
+        "e2e_ms": 348.0787,
+        "tps": 45.96661617042353,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP027-sufficient-en",
+    "family_id": "IMP027",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Suggest 3 Wi-Fi placement tips for a 90 m² 1-floor concrete-wall apartment with fiber entering the living room and the bedroom weakest. Do not mention router brands.",
+        "input_tokens": 104,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 32.0013,
+        "e2e_ms": 766.9828,
+        "tps": 49.54478770579992,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Recommend 3 Wi-Fi placement tips for a 90 m² 1-floor concrete-wall apartment with fiber entering the living room and the bedroom weakest. Exclude router brands.",
+        "input_tokens": 104,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 32.888,
+        "e2e_ms": 714.5485,
+        "tps": 48.981979529731014,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP027-sufficient-vi",
+    "family_id": "IMP027",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đưa ra một gợi ý đặt Wi-Fi cho căn hộ diện tích 90 m² với 1 tầng và hệ thống chống nước. Tối thiểu 3 gạch đầu dòng và không nêu thương hiệu router.",
+        "input_tokens": 115,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 31.977,
+        "e2e_ms": 920.1032,
+        "tps": 49.9943919334266,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đặt Wi-Fi trong căn hộ 90 m² 1 tầng tường bê tông (cáp quang vào phòng khách, phòng ngủ yếu nhất) với 3 gạch đầu dòng. Không nêu hãng router.",
+        "input_tokens": 115,
+        "output_tokens": 48,
+        "stop": "eos",
+        "ttft_ms": 32.451699999999995,
+        "e2e_ms": 960.5759,
+        "tps": 49.97002319129597,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP028-missing-en",
+    "family_id": "IMP028",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Could you provide dimensions of the stacked firewood for estimation?",
+        "input_tokens": 77,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 31.547400000000003,
+        "e2e_ms": 262.5654,
+        "tps": 45.70289916340843,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "How many square feet of floor space are available for storage?",
+        "input_tokens": 77,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 31.8964,
+        "e2e_ms": 264.1968,
+        "tps": 45.42068639741284,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP028-missing-vi",
+    "family_id": "IMP028",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Bạn có thể gửi số lượng đống củi dự trữ và thời gian mùa lạnh của năm nay không?",
+        "input_tokens": 84,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 32.2504,
+        "e2e_ms": 496.3762,
+        "tps": 48.35042453687345,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Có bao nhiêu người dùng và thời gian sử dụng mỗi đốt không?",
+        "input_tokens": 84,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 33.428799999999995,
+        "e2e_ms": 386.52,
+        "tps": 46.56938838869917,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP028-sufficient-en",
+    "family_id": "IMP028",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Check whether 4 m³ seasoned hardwood lasts for 90 days with an average burn rate of 30 kg/day (≈500 kg/m³). Constraints: no stove brands.",
+        "input_tokens": 104,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 32.844,
+        "e2e_ms": 805.5094,
+        "tps": 49.65801764696973,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Check seasoning vs burn rate for 4 m³ of seasoned hardwood lasting ~90 days with 30 kg/day (500 kg/m³). Exclude stove brands.",
+        "input_tokens": 104,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 32.083800000000004,
+        "e2e_ms": 727.8528,
+        "tps": 49.46055026510855,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP028-sufficient-vi",
+    "family_id": "IMP028",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Kiểm tra khả năng đốt cháy 4 m³ củi khô (~500 kg/m³) trong 90 ngày với mức tiêu thụ 30 kg mỗi ngày. Không nêu hãng bếp.",
+        "input_tokens": 110,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 32.403800000000004,
+        "e2e_ms": 909.8261,
+        "tps": 49.460001202427584,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Kiểm tra 4 m³ củi khô (~500 kg/m³) trong 90 ngày với 30 kg mỗi ngày. Không nêu hãng bếp.",
+        "input_tokens": 110,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 32.9955,
+        "e2e_ms": 757.3966,
+        "tps": 48.85155280601999,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP029-missing-en",
+    "family_id": "IMP029",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "How much marine salt mix should I add to 1 liter of water for your weekly change?",
+        "input_tokens": 78,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 31.6092,
+        "e2e_ms": 397.6601,
+        "tps": 47.77949811912234,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "How much water do you use per week and what size container are you using?",
+        "input_tokens": 78,
+        "output_tokens": 16,
+        "stop": "eos",
+        "ttft_ms": 31.8596,
+        "e2e_ms": 341.0112,
+        "tps": 46.9192800705666,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP029-missing-vi",
+    "family_id": "IMP029",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Bạn có thể gửi số lượng người tham gia và đơn vị đo của muối biển để mình tính chưa?",
+        "input_tokens": 84,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 32.0926,
+        "e2e_ms": 478.4662,
+        "tps": 48.07027121247018,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Bạn có thể cung cấp số lượng người tham dự, độ ẩm hiện tại và mức lọc nước đang dùng không?",
+        "input_tokens": 84,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 33.4246,
+        "e2e_ms": 546.9675,
+        "tps": 47.534816968101396,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP029-sufficient-en",
+    "family_id": "IMP029",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Calculate the total mass of marine salts in grams per liter from 40 liters of seawater with a salinity of 35 ppt (38 g/L). Answer in 2 lines without using brand names.",
+        "input_tokens": 102,
+        "output_tokens": 44,
+        "stop": "eos",
+        "ttft_ms": 31.6971,
+        "e2e_ms": 878.1999,
+        "tps": 50.102488055396044,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Calculate marine salt grams per liter of 40 L at 35 ppt (38 g/L) in 2 lines. Exclude brand names.",
+        "input_tokens": 102,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 31.8316,
+        "e2e_ms": 630.993,
+        "tps": 49.12891268207412,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP029-sufficient-vi",
+    "family_id": "IMP029",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập bảng cộng tỷ lệ gam muối biển pha 40 L nước và độ mặn 35 ppt (tỷ lệ 38 g/L) cho 100 người. Không nêu tên hãng.",
+        "input_tokens": 107,
+        "output_tokens": 49,
+        "stop": "eos",
+        "ttft_ms": 32.1593,
+        "e2e_ms": 976.7816,
+        "tps": 50.164745118048906,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Tính lượng gam muối biển pha 40 L nước ở độ mặn 35 ppt (tỷ lệ 38 g/L) trong 2 dòng. Không nêu hãng.",
+        "input_tokens": 107,
+        "output_tokens": 43,
+        "stop": "eos",
+        "ttft_ms": 32.3575,
+        "e2e_ms": 863.5859,
+        "tps": 49.79238313177647,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP030-missing-en",
+    "family_id": "IMP030",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What will be the exact seating arrangement for the team workshop on next Friday?",
+        "input_tokens": 75,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 31.9781,
+        "e2e_ms": 322.7765,
+        "tps": 46.471784655946145,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "How many people will attend the team workshop on Friday?",
+        "input_tokens": 75,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 31.8782,
+        "e2e_ms": 244.8125,
+        "tps": 44.93234618330355,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP030-missing-vi",
+    "family_id": "IMP030",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Báo sơ đồ bàn ghế cho buổi workshop sắp举行于 thứ Sáu.",
+        "input_tokens": 81,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 31.5352,
+        "e2e_ms": 358.9289,
+        "tps": 47.36314072229904,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Báo cáo sơ đồ bàn ghế cho buổi workshop sắp diễn ra vào thứ Sáu, gồm bao nhiêu chỗ ngồi và vị trí nào dành cho trưởng nhóm?",
+        "input_tokens": 81,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 32.0326,
+        "e2e_ms": 689.0695,
+        "tps": 49.341902377046154,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP030-sufficient-en",
+    "family_id": "IMP030",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Design a seating plan for exactly 24 people in a 10 by 8 meter room with 4 cluster tables spaced at least 1 meter apart. Constraints: no furniture brands; use <=65 words.",
+        "input_tokens": 107,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 31.8613,
+        "e2e_ms": 897.9365,
+        "tps": 50.11490233440783,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Design a seating plan for 24 attendees in a 10×8 m room with 4 cluster tables, ensuring aisles are at least 1 m wide and no furniture brands. Use no more than 65 words.",
+        "input_tokens": 107,
+        "output_tokens": 48,
+        "stop": "eos",
+        "ttft_ms": 32.1612,
+        "e2e_ms": 961.3349,
+        "tps": 49.93057050149745,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP030-sufficient-vi",
+    "family_id": "IMP030",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Tính diện tích cần của 4 cụm bàn và lối đi dài nhất trong một phòng 10×8 m cho 24 người dùng. Tối đa 65 từ và không nêu hãng nội thất.",
+        "input_tokens": 111,
+        "output_tokens": 48,
+        "stop": "eos",
+        "ttft_ms": 31.7,
+        "e2e_ms": 954.8674,
+        "tps": 50.2687598298989,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Tính diện tích cần 10×8 m cho 24 người dùng 4 cụm bàn và 1 m lối đi. Không nêu hãng nội thất.",
+        "input_tokens": 111,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 32.3575,
+        "e2e_ms": 747.391,
+        "tps": 49.50554662820398,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP055-missing-en",
+    "family_id": "IMP055",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What is the maximum time out value in seconds for the distributed lock protecting the inventory decrement?",
+        "input_tokens": 75,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 32.0934,
+        "e2e_ms": 379.1405,
+        "tps": 47.47580382470351,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the maximum time between two inventory decrements?",
+        "input_tokens": 75,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 31.872300000000003,
+        "e2e_ms": 245.1624,
+        "tps": 44.86821796490816,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP055-missing-vi",
+    "family_id": "IMP055",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Thời hạn TTL tối đa bao nhiêu phút để đảm bảo cập nhật nhanh nhất khi người dùng thực hiện thao tác thêm vào kho?",
+        "input_tokens": 80,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 32.030300000000004,
+        "e2e_ms": 631.5082,
+        "tps": 49.08883210067581,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Thời hạn TTL của khóa phân tán bảo vệ thao tác trừ tồn kho cần bao nhiêu ngày?",
+        "input_tokens": 80,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 31.8601,
+        "e2e_ms": 457.2774,
+        "tps": 48.110840378291165,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP055-sufficient-en",
+    "family_id": "IMP055",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Explain setting a maximum TTL of 2 seconds on a distributed lock with 200 milliseconds skew and no automatic renewal. Use at most 3 bullet points without code.",
+        "input_tokens": 99,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 33.0204,
+        "e2e_ms": 747.5434,
+        "tps": 48.15773906906274,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Set distributed lock TTL for 2s max work, 200ms skew, no auto-renewal in 3 bullet points without code.",
+        "input_tokens": 99,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 32.3632,
+        "e2e_ms": 642.5986,
+        "tps": 48.24162393133131,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP055-sufficient-vi",
+    "family_id": "IMP055",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập đề xuất chọn TTL khóa phân tán cho tác vụ tối đa 2s, tính lệch đồng hồ 200 ms và không tự gia hạn. 3 gạch đầu dòng, không thêm mã.",
+        "input_tokens": 106,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 32.0886,
+        "e2e_ms": 900.7447,
+        "tps": 49.95866198269054,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Chọn TTL khóa phân tán tối đa 2s, lệch đồng hồ 200 ms, không tự gia hạn và ít nhất 3 gạch đầu dòng. Không thêm mã.",
+        "input_tokens": 106,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 32.187799999999996,
+        "e2e_ms": 806.214,
+        "tps": 49.614618451180455,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP056-missing-en",
+    "family_id": "IMP056",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What is the exact schema of the table containing the analytics data that needs to be written as Parquet?",
+        "input_tokens": 76,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 32.6599,
+        "e2e_ms": 439.9533,
+        "tps": 47.73233886414763,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What are the maximum write throughput and disk I/O limits of your cluster?",
+        "input_tokens": 76,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 33.369499999999995,
+        "e2e_ms": 327.8133,
+        "tps": 45.757752964873596,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP056-missing-vi",
+    "family_id": "IMP056",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đơn vị bạn đang xử lý bảng Parquet nào và số lượng dòng của mỗi bảng là bao nhiêu để tính kích thước row-group?",
+        "input_tokens": 81,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 32.0667,
+        "e2e_ms": 592.3604,
+        "tps": 48.956682452101795,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Tổng số lượng tệp cần ghi và khoảng thời gian xử lý mỗi tệp là bao nhiêu?",
+        "input_tokens": 81,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 32.5005,
+        "e2e_ms": 516.0876,
+        "tps": 48.441388632472474,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP056-sufficient-en",
+    "family_id": "IMP056",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Recommend a Parquet row-group size for processing up to 2 GB of data with 40 columns and time-based filters on region/date. Limit output to 55 words without Python Arrow code.",
+        "input_tokens": 101,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 32.6249,
+        "e2e_ms": 819.3344,
+        "tps": 50.040618336054244,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Choose Parquet row-group size for 2 GB files with 40 columns and selective date/region filters in at most 55 words without Python Arrow code.",
+        "input_tokens": 101,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 32.1305,
+        "e2e_ms": 688.717,
+        "tps": 49.36715661149645,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP056-sufficient-vi",
+    "family_id": "IMP056",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập trình chọn row-group Parquet cho tệp 2 GB, 40 cột, lọc chọn lọc theo ngày/vùng, tối đa 55 từ, không dùng mã PyArrow.",
+        "input_tokens": 106,
+        "output_tokens": 43,
+        "stop": "eos",
+        "ttft_ms": 32.4581,
+        "e2e_ms": 863.6244,
+        "tps": 49.790163409000485,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Chọn nhóm row-group Parquet cho tệp 2 GB, 40 cột, lọc chọn lọc theo ngày/vùng, tối đa 55 từ. Không mã PyArrow.",
+        "input_tokens": 106,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 32.7512,
+        "e2e_ms": 829.5405,
+        "tps": 49.42495272985467,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP057-missing-en",
+    "family_id": "IMP057",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What maximum size of log files should be rotated and how many backups should be kept?",
+        "input_tokens": 76,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 31.5579,
+        "e2e_ms": 358.2879,
+        "tps": 47.447876414470045,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the maximum number of files to keep before rotating?",
+        "input_tokens": 76,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 31.8047,
+        "e2e_ms": 263.4997,
+        "tps": 45.5408488131106,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP057-missing-vi",
+    "family_id": "IMP057",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Bạn có thể gửi thông tin về dung lượng tệp tối đa cho máy ảo ứng dụng và số bản lưu đang xoay vòng không?",
+        "input_tokens": 86,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 34.0027,
+        "e2e_ms": 604.0786,
+        "tps": 48.006997764860394,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Máy ảo có dung lượng tệp tối đa bao nhiêu MB? Bao nhiêu bản lưu xoay vòng log được lưu trữ trong máy ảo?",
+        "input_tokens": 86,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 32.8464,
+        "e2e_ms": 706.6233,
+        "tps": 48.11616033606591,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP057-sufficient-en",
+    "family_id": "IMP057",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Describe how to rotate logs when they grow to 2 GB per day on a 15 GB disk with 5 days of data kept locally. Use at most 3 lines without logrotate syntax.",
+        "input_tokens": 100,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 31.957700000000003,
+        "e2e_ms": 820.7269,
+        "tps": 49.955716085338494,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Configure log rotation with 2 GB/day limits, 15 GB disk space, 5 days of compression, and no logrotate syntax.",
+        "input_tokens": 100,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 31.8703,
+        "e2e_ms": 592.7411,
+        "tps": 48.925239029316515,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP057-sufficient-vi",
+    "family_id": "IMP057",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đề xuất cấu hình xoay log cho 2 GB/ngày, hạn chế tối đa 15 GB và giữ 5 ngày nén cục bộ. 3 dòng code, không viết cú pháp logrotate.",
+        "input_tokens": 105,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 32.47,
+        "e2e_ms": 903.156,
+        "tps": 49.82527935373291,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đề xuất cấu hình xoay log cho 2 GB/ngày, trần 15 GB, giữ 5 ngày nén cục bộ trong 3 dòng. Không viết cú pháp logrotate.",
+        "input_tokens": 105,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 32.211600000000004,
+        "e2e_ms": 826.6191,
+        "tps": 49.599628172153295,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP058-missing-en",
+    "family_id": "IMP058",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What specific time frame should be used for reducing DNS TTL during the transition period?",
+        "input_tokens": 75,
+        "output_tokens": 16,
+        "stop": "eos",
+        "ttft_ms": 31.5139,
+        "e2e_ms": 339.178,
+        "tps": 47.17287088195579,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the current TTL of your primary DNS server?",
+        "input_tokens": 75,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 32.3523,
+        "e2e_ms": 245.2202,
+        "tps": 44.8576422333886,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP058-missing-vi",
+    "family_id": "IMP058",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập lịch giảm thời gian lưu dữ liệu (TTL) của Domain Name System (DNS) trước khi thực hiện việc chuyển máy chủ để bảo vệ dữ liệu.",
+        "input_tokens": 78,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 31.5858,
+        "e2e_ms": 703.6259,
+        "tps": 49.74234177565096,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Báo lịch giảm TTL của DNS trước khi chuyển máy chủ sang tên miền web.",
+        "input_tokens": 78,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 32.3932,
+        "e2e_ms": 361.3528,
+        "tps": 47.04543592854407,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP058-sufficient-en",
+    "family_id": "IMP058",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Propose a DNS TTL cutover schedule that moves from 3600 seconds to 60 seconds on Friday night, allowing 2 minutes of rollback time after the Saturday switch. Include 3 steps without mentioning any registrars.",
+        "input_tokens": 106,
+        "output_tokens": 49,
+        "stop": "eos",
+        "ttft_ms": 31.5596,
+        "e2e_ms": 977.4723,
+        "tps": 50.129297781635344,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Propose a 3-step plan for rolling out a 60-second TTL change on June 1st (with 2 minutes of rollback) over 4 weeks. Include no registrar names.",
+        "input_tokens": 106,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 32.2827,
+        "e2e_ms": 804.9331,
+        "tps": 49.69357080731306,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP058-sufficient-vi",
+    "family_id": "IMP058",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập lịch 3 bước để hạ TTL của DNS từ 3600s xuống 60s trước khi chuyển sang Thứ Bảy (rollback chỉ 2 phút). Không nêu tên nhà đăng ký.",
+        "input_tokens": 106,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 31.996399999999998,
+        "e2e_ms": 898.6404,
+        "tps": 50.07564761165868,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Lập lịch 3 bước hạ DNS TTL từ 3600s xuống 60s trước khi chuyển thứ Bảy (rollback 2 phút). Không nêu nhà đăng ký.",
+        "input_tokens": 106,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 31.8104,
+        "e2e_ms": 804.3303,
+        "tps": 49.73081332382978,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP059-missing-en",
+    "family_id": "IMP059",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What is the target throughput of the distributed checkout service in transactions per second?",
+        "input_tokens": 75,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 32.170500000000004,
+        "e2e_ms": 321.0384,
+        "tps": 46.7233826233871,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the maximum throughput of your server farm?",
+        "input_tokens": 75,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 31.7142,
+        "e2e_ms": 225.3265,
+        "tps": 44.38004406938376,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP059-missing-vi",
+    "family_id": "IMP059",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập kế hoạch chọn tỷ lệ lấy mẫu trace head-based phù hợp với hệ thống thanh toán phân tán.",
+        "input_tokens": 80,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 31.541600000000003,
+        "e2e_ms": 474.7114,
+        "tps": 48.45049012937123,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Báo cáo chi tiết hệ thống thanh toán phân tán và số lượng điểm đầu vào để chọn tỷ lệ lấy mẫu trace head-based.",
+        "input_tokens": 80,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 32.0126,
+        "e2e_ms": 574.0942,
+        "tps": 48.77248367950765,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP059-sufficient-en",
+    "family_id": "IMP059",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Suggest an optimal head-based sampling rate for 500 req/s, 8 spans/trace, ensuring 100% errors are contained within a 50M span limit per month. Use exactly 3 bullet points without mentioning vendors.",
+        "input_tokens": 111,
+        "output_tokens": 52,
+        "stop": "eos",
+        "ttft_ms": 32.0471,
+        "e2e_ms": 1031.8967,
+        "tps": 50.392641046337296,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Pick head-based sampling rate for 500 req/s, 8 spans/trace, keep 100% errors within 50M spans/month, in 3 bullet points without vendor names.",
+        "input_tokens": 111,
+        "output_tokens": 43,
+        "stop": "eos",
+        "ttft_ms": 31.8528,
+        "e2e_ms": 862.9007,
+        "tps": 49.83192156409191,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP059-sufficient-vi",
+    "family_id": "IMP059",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập ra mẫu chọn sampling rate cho hệ thống xử lý 500 yêu cầu mỗi giây, có 8 vòng trỏ và tối đa 100% lỗi trong thời gian một tháng. Tối đa 50 megabyte lưu trữ mỗi tháng và 3 gạch đầu dòng. Không đề cập tên vendor.",
+        "input_tokens": 113,
+        "output_tokens": 70,
+        "stop": "eos",
+        "ttft_ms": 32.6452,
+        "e2e_ms": 1386.7291,
+        "tps": 50.47849648500201,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Chọn sampling rate cho 500 req/s, 8 span/trace, 100% lỗi và 50M span/tháng. Chỉ nêu 3 gạch đầu dòng. Không nêu vendor.",
+        "input_tokens": 113,
+        "output_tokens": 48,
+        "stop": "eos",
+        "ttft_ms": 31.973699999999997,
+        "e2e_ms": 959.2603,
+        "tps": 50.038555749675034,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP060-missing-en",
+    "family_id": "IMP060",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What is the maximum batch size that can be uploaded while the app remains offline?",
+        "input_tokens": 76,
+        "output_tokens": 16,
+        "stop": "eos",
+        "ttft_ms": 31.5368,
+        "e2e_ms": 339.5953,
+        "tps": 47.11490412264245,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the maximum file size of an uploaded image?",
+        "input_tokens": 76,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 31.9303,
+        "e2e_ms": 244.6472,
+        "tps": 44.96270547956404,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP060-missing-vi",
+    "family_id": "IMP060",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đơn vị bạn chọn kích thước batch tải lên đồng bộ ngoại tuyến tối đa bao nhiêu MB?",
+        "input_tokens": 81,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 31.8048,
+        "e2e_ms": 434.9514,
+        "tps": 48.281256250698355,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Bộ nhớ tối đa của máy tính và số lượng file cần kiểm tra trong một lần tải lên.",
+        "input_tokens": 81,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 32.087,
+        "e2e_ms": 438.7965,
+        "tps": 47.85817571471058,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP060-sufficient-en",
+    "family_id": "IMP060",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Suggest an offline sync batch size for processing 15 KB records on flaky 1 Mbps cellular links with retries for partial failures. Use exactly 2 sentences without library names.",
+        "input_tokens": 99,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 31.8847,
+        "e2e_ms": 744.6227,
+        "tps": 49.68959447516171,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Recommend offline sync batch size for 15 KB records on flaky 1 Mbps cellular links with retries of partial failures in 2 sentences without library names.",
+        "input_tokens": 99,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 32.9625,
+        "e2e_ms": 652.1003,
+        "tps": 49.0722056100879,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP060-sufficient-vi",
+    "family_id": "IMP060",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập yêu cầu chọn batch đồng bộ cho bản ghi 15 KB trên mạng 1 Mbps chập chờn có retry từng phần, gồm 2 câu. Không nêu thư viện.",
+        "input_tokens": 103,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 31.5586,
+        "e2e_ms": 822.8995,
+        "tps": 49.82382417293971,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Lựa chọn batch đồng bộ cho bản ghi 15 KB trên mạng 1 Mbps chập chờn với retry từng phần trong 2 câu. Không nêu thư viện.",
+        "input_tokens": 103,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 31.915100000000002,
+        "e2e_ms": 765.871,
+        "tps": 49.61671090823389,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP085-missing-en",
+    "family_id": "IMP085",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "How frequently should the engineering and security teams plan and conduct tabletop exercises?",
+        "input_tokens": 75,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 31.589599999999997,
+        "e2e_ms": 301.3354,
+        "tps": 46.45985835052901,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "How frequently do they need to review their current procedures?",
+        "input_tokens": 75,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 32.1353,
+        "e2e_ms": 245.3175,
+        "tps": 44.839850397953676,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP085-missing-vi",
+    "family_id": "IMP085",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lựa chọn tần suất diễn tập ứng phó sự cố tabletop phù hợp với đội kỹ thuật và bảo mật.",
+        "input_tokens": 84,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 31.689700000000002,
+        "e2e_ms": 475.0507,
+        "tps": 48.41588487291988,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Khi chọn tần suất diễn tập ứng phó sự cố tabletop, cần xem xét thời gian thực hiện, lịch trình công việc và khả năng tham gia của đội kỹ thuật và bảo mật.",
+        "input_tokens": 84,
+        "output_tokens": 42,
+        "stop": "eos",
+        "ttft_ms": 31.9583,
+        "e2e_ms": 844.2068,
+        "tps": 49.75084303988075,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP085-sufficient-en",
+    "family_id": "IMP085",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Outline a tabletop training schedule for a 40-person fintech-adjacent team under annual audit requirements, including 3 bullet points without mentioning external consultants.",
+        "input_tokens": 96,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 31.5053,
+        "e2e_ms": 646.8789,
+        "tps": 49.46830079014789,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Plan a tabletop cadence for a 40-person fintech-adjacent team within 3 bullet points under annual audit mandates. Exclude consultancy names.",
+        "input_tokens": 96,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 32.352000000000004,
+        "e2e_ms": 631.8067,
+        "tps": 49.06563985472139,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP085-sufficient-vi",
+    "family_id": "IMP085",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập kế hoạch chọn lịch diễn tập tabletop cho nhóm 40 người trong vòng 3 ngày, bao gồm 3 gạch đầu dòng và không đề cập đến hãng tư vấn.",
+        "input_tokens": 98,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 31.895200000000003,
+        "e2e_ms": 781.902,
+        "tps": 49.87837350460799,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Tổ chức bao gồm bao nhiêu thành viên và họ cần diễn tập trong thời gian bao lâu?",
+        "input_tokens": 98,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 32.2526,
+        "e2e_ms": 498.1837,
+        "tps": 48.17500050684115,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP086-missing-en",
+    "family_id": "IMP086",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What is the standard SLA for fixing vulnerabilities at your organization?",
+        "input_tokens": 77,
+        "output_tokens": 13,
+        "stop": "eos",
+        "ttft_ms": 31.6555,
+        "e2e_ms": 283.7399,
+        "tps": 45.81660880263932,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the SLA deadline after which no additional fixes will be issued?",
+        "input_tokens": 77,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 32.6749,
+        "e2e_ms": 324.4027,
+        "tps": 46.23882600237298,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP086-missing-vi",
+    "family_id": "IMP086",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Ngân hàng nào đặt ra quy định thời hạn tối đa cho giấy ngoại lệ hoãn vá lỗ hổng quá dài so với SLA?",
+        "input_tokens": 85,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 31.9413,
+        "e2e_ms": 629.5026,
+        "tps": 49.24522948753508,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Ngày giờ hiện tại và SLA quy định thời hạn tối đa bao lâu?",
+        "input_tokens": 85,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 31.8631,
+        "e2e_ms": 380.3787,
+        "tps": 47.3212616794789,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP086-sufficient-en",
+    "family_id": "IMP086",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Propose SLA waiver rules for high-severity issues with active compensating controls under CISO oversight (maximum 30 days). Use at most 3 lines without mentioning tool names.",
+        "input_tokens": 100,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 31.6745,
+        "e2e_ms": 765.2194,
+        "tps": 49.65896055431946,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Propose SLA waiver rules for high-severity issues with active compensating controls under CISO approval within 30 days. Include at most 3 lines. Name no tools.",
+        "input_tokens": 100,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 31.916300000000003,
+        "e2e_ms": 748.1196,
+        "tps": 49.45733275802425,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP086-sufficient-vi",
+    "family_id": "IMP086",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đề xuất quy tắc ngoại lệ SLA mức cao có bù trừ cho CISO duyệt trong tối đa 30 ngày. Sử dụng ít công cụ hơn 3 dòng.",
+        "input_tokens": 103,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 31.668100000000003,
+        "e2e_ms": 761.1107,
+        "tps": 49.9270342671572,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đề xuất quy tắc ngoại lệ SLA mức cao có bù trừ cho CISO trong tối đa 30 ngày. 3 dòng. Không nêu công cụ.",
+        "input_tokens": 103,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 31.8078,
+        "e2e_ms": 747.2241,
+        "tps": 49.51660418875676,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP087-missing-en",
+    "family_id": "IMP087",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What routing rules should be applied to alert notifications from the decoy honeytoken credentials?",
+        "input_tokens": 77,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 31.7521,
+        "e2e_ms": 359.4357,
+        "tps": 47.29635926537069,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What criteria should determine which alert to route where?",
+        "input_tokens": 77,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 32.484700000000004,
+        "e2e_ms": 226.2238,
+        "tps": 44.20401390127829,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP087-missing-vi",
+    "family_id": "IMP087",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đối với hệ thống bảo vệ chống truy cập không xác thực (Honeytoken), quy trình xử lý cảnh báo khi phát hiện chạm vào Honeytoken bao gồm những bước nào?",
+        "input_tokens": 83,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 31.7564,
+        "e2e_ms": 784.9866,
+        "tps": 49.68237674375588,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Khi phát hiện chạm vào honeytoken mồi nhử, cần lưu ý những thông tin nào để xác định mức độ nguy hiểm và quyết định cách định tuyến?",
+        "input_tokens": 83,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 31.9945,
+        "e2e_ms": 708.5128,
+        "tps": 49.3992486797698,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP087-sufficient-en",
+    "family_id": "IMP087",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Draft two sentences describing the request to send zero-noise decoy hits directly to 24/7 P1 on-call without delay. Use only words and no tool names.",
+        "input_tokens": 101,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 31.7196,
+        "e2e_ms": 725.8403,
+        "tps": 49.59768698431322,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Propose a 2-sentence plan for sending zero-noise decoy hits directly to 24/7 P1 on-call immediately, without naming tools.",
+        "input_tokens": 101,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 32.7233,
+        "e2e_ms": 670.5168,
+        "tps": 49.21576909034941,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP087-sufficient-vi",
+    "family_id": "IMP087",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Soạn lại yêu cầu gửi định tuyến cảnh báo honeytoken sạch nhiễu đến trực P1 24/7 kèm mở ticket ngay. 2 câu không nêu dụng công cụ.",
+        "input_tokens": 102,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 36.715900000000005,
+        "e2e_ms": 821.1139,
+        "tps": 48.7143135684343,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Định tuyến cảnh báo honeytoken sạch nhiễu thẳng đến trực P1 24/7 ngay lập tức, 2 câu. Không nêu công cụ.",
+        "input_tokens": 102,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 34.8476,
+        "e2e_ms": 722.7957,
+        "tps": 48.423088294520845,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP088-missing-en",
+    "family_id": "IMP088",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Is enabling multi-region replication for our encryption KMS keys necessary or recommended?",
+        "input_tokens": 77,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 32.3485,
+        "e2e_ms": 324.9593,
+        "tps": 46.159626759412646,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What are your current data center locations and how many replicas of each key do you need?",
+        "input_tokens": 77,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 33.1213,
+        "e2e_ms": 383.6879,
+        "tps": 46.913129134382395,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP088-missing-vi",
+    "family_id": "IMP088",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Bạn có thể gửi thông tin về sao chép khóa mã hóa KMS tại đơn vị mình để lập kế hoạch được không?",
+        "input_tokens": 84,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 32.054,
+        "e2e_ms": 571.6285,
+        "tps": 48.982862121115375,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đơn vị đang sử dụng sao chép khóa mã hóa KMS ở mức nào? Có khả năng mở rộng đến 1000 tài khoản trên cùng một thời điểm hay chưa?",
+        "input_tokens": 84,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 32.5121,
+        "e2e_ms": 827.4642,
+        "tps": 49.548971423778816,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP088-sufficient-en",
+    "family_id": "IMP088",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Explain why KMS replication within 2 regions under 15 minutes of recovery time objective (RPO) is critical to your organization without mentioning any specific cloud vendors.",
+        "input_tokens": 96,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 33.6885,
+        "e2e_ms": 726.901,
+        "tps": 48.1496104696513,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Evaluate KMS replication for 2 regions within the same jurisdiction (no cloud vendors) in 3 bullet points under 15-minute recovery time objective.",
+        "input_tokens": 96,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 32.6954,
+        "e2e_ms": 653.3297,
+        "tps": 47.44924346773153,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP088-sufficient-vi",
+    "family_id": "IMP088",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đánh giá sao chép KMS cho 2 vùng cùng pháp lý và thời hạn thực thi 15 phút. Không nêu tên hãng cloud.",
+        "input_tokens": 104,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 32.1573,
+        "e2e_ms": 690.638,
+        "tps": 49.229842551380024,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đánh giá sao chép KMS cho 2 vùng cùng pháp lý (RTO 15 phút) trong 3 gạch đầu dòng. Không nêu hãng cloud.",
+        "input_tokens": 104,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 32.6939,
+        "e2e_ms": 796.5636,
+        "tps": 48.96030900734104,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP089-missing-en",
+    "family_id": "IMP089",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Which SAST findings with specific severities should halt the CI build?",
+        "input_tokens": 77,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 31.6832,
+        "e2e_ms": 301.8967,
+        "tps": 46.37347808041625,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Which CI build failure severity level must be fixed before merging?",
+        "input_tokens": 77,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 31.900299999999998,
+        "e2e_ms": 265.0392,
+        "tps": 45.27632138943975,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP089-missing-vi",
+    "family_id": "IMP089",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Trong tình huống này, có những mức cảnh báo nào của SAST được đánh dấu để làm trượt build PR trên CI không?",
+        "input_tokens": 82,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 32.025,
+        "e2e_ms": 589.5205,
+        "tps": 49.192521718922414,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Báo cáo trạng thái SAST hiện tại và trạng thái của build PR đang được CI kiểm tra để xác định mức độ nghiêm trọng cần xử lý.",
+        "input_tokens": 82,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 32.096399999999996,
+        "e2e_ms": 631.4347,
+        "tps": 49.09454611854559,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP089-sufficient-en",
+    "family_id": "IMP089",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Draft a security audit policy bullet warning of Medium-level findings without requiring diffs. Include 3 bullet points about SAST PR gating blocking High-Confidence and High findings only. Use no tool names.",
+        "input_tokens": 95,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 33.722300000000004,
+        "e2e_ms": 806.31,
+        "tps": 49.60871128970248,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Recommend SAST PR gating to block only High (Critical) findings in new diffs. Warn of Medium findings without specifying tools. Include 3 bullet points.",
+        "input_tokens": 95,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 31.868299999999998,
+        "e2e_ms": 631.5427,
+        "tps": 49.08615046931902,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP089-sufficient-vi",
+    "family_id": "IMP089",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Soạn yêu cầu chặn cổng SAST cao cấp (Critical/High) trên diff mới, cảnh báo Medium. 3 gạch đầu dòng, không nêu tên công cụ.",
+        "input_tokens": 102,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 32.2627,
+        "e2e_ms": 782.2543,
+        "tps": 49.855910028235066,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Chỉ ra các cổng SAST cần chặn Critical/High tin cậy cao trên diff mới. Cảnh báo Medium và dùng 3 gạch đầu dòng. Không nêu tên công cụ.",
+        "input_tokens": 102,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 31.8197,
+        "e2e_ms": 823.9389,
+        "tps": 49.76097135357974,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP090-missing-en",
+    "family_id": "IMP090",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "When might the endpoint security agent automatically isolate a host from the network?",
+        "input_tokens": 78,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 32.0617,
+        "e2e_ms": 305.1422,
+        "tps": 45.880248618512944,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the exact IP address of the endpoint that the agent will monitor?",
+        "input_tokens": 78,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 33.298399999999994,
+        "e2e_ms": 326.5752,
+        "tps": 45.931228090804204,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP090-missing-vi",
+    "family_id": "IMP090",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Quy định chính thức về thời điểm và điều kiện cho phép agent EDR tự động cô lập máy khỏi mạng là gì?",
+        "input_tokens": 80,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 31.5929,
+        "e2e_ms": 533.5016,
+        "tps": 48.734624226056674,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Agent EDR được tự động cô lập máy khỏi mạng khi nào?",
+        "input_tokens": 80,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 31.7301,
+        "e2e_ms": 302.3846,
+        "tps": 46.29865409812537,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP090-sufficient-en",
+    "family_id": "IMP090",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Draft a proposal to allow automatic isolation of laptops with confirmation from humans on servers for confirmed ransomware attacks. Use exactly 3 lines without mentioning vendors.",
+        "input_tokens": 96,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 31.9085,
+        "e2e_ms": 609.839,
+        "tps": 49.19331167734435,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Propose EDR auto-isolation policy (3 lines) with laptop auto-cutoff for confirmed ransomware vs server manual approval. Name no vendors.",
+        "input_tokens": 96,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 31.9319,
+        "e2e_ms": 613.3814,
+        "tps": 48.90921048470006,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP090-sufficient-vi",
+    "family_id": "IMP090",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Mô tả yêu cầu tự cô lập EDR chi tiết hơn: khi xác nhận ransomware, tự động cắt tự động laptop; server phải người duyệt; 3 dòng không nêu hãng.",
+        "input_tokens": 99,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 32.153600000000004,
+        "e2e_ms": 805.066,
+        "tps": 49.68536741087066,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Tạo bản tự cô lập EDR (cắt tự động laptop khi xác nhận ransomware) cho laptop và server. Bố trí 3 dòng, không nêu hãng.",
+        "input_tokens": 99,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 31.808,
+        "e2e_ms": 746.2011,
+        "tps": 49.584488685422734,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP115-missing-en",
+    "family_id": "IMP115",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What is the exact duration of the censoring horizon for the subscription survival-analysis model?",
+        "input_tokens": 74,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 31.4504,
+        "e2e_ms": 358.122,
+        "tps": 47.46985664103294,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the maximum time window over which we can observe data?",
+        "input_tokens": 74,
+        "output_tokens": 13,
+        "stop": "eos",
+        "ttft_ms": 31.7193,
+        "e2e_ms": 283.0627,
+        "tps": 45.92622058646371,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP115-missing-vi",
+    "family_id": "IMP115",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Mô tả một mốc thời gian cụ thể để thực hiện kiểm duyệt (censoring) trong quá trình xây dựng mô hình sống còn thuê bao.",
+        "input_tokens": 86,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 31.9282,
+        "e2e_ms": 686.7194,
+        "tps": 49.5107608726359,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Mô hình sống còn thuê bao cần kiểm duyệt trong khoảng thời gian nào và mức độ nghiêm trọng của lỗi nào được ưu tiên xử lý trước?",
+        "input_tokens": 86,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 31.9399,
+        "e2e_ms": 650.1982,
+        "tps": 49.215762209123305,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP115-sufficient-en",
+    "family_id": "IMP115",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Explain why setting a 24-month historical period with a 6-month median churn threshold makes sense. Include at most 3 bullet points without R or Python code.",
+        "input_tokens": 95,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 31.9563,
+        "e2e_ms": 710.3613,
+        "tps": 49.270702106097275,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Recommend a 24-month horizon with 6-month median churn, 3 bullet points without R/Python code.",
+        "input_tokens": 95,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 32.002,
+        "e2e_ms": 498.2848,
+        "tps": 48.16522599124035,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP115-sufficient-vi",
+    "family_id": "IMP115",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đề xuất yêu cầu đặt mốc censoring (24 tháng lịch sử, trung vị rời bỏ 6 tháng). 3 gạch đầu dòng, không dùng mã R/Python.",
+        "input_tokens": 101,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 31.8549,
+        "e2e_ms": 803.846,
+        "tps": 49.76077507383255,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đặt mốc censoring (24 tháng lịch sử, trung vị rời bỏ 6 tháng) trong 3 gạch đầu dòng. Không dùng mã R/Python.",
+        "input_tokens": 101,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 32.2107,
+        "e2e_ms": 748.3245,
+        "tps": 49.443790761895414,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP116-missing-en",
+    "family_id": "IMP116",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What specific criteria should determine when to switch from collaborative filtering to popularity/content recommendation?",
+        "input_tokens": 77,
+        "output_tokens": 16,
+        "stop": "eos",
+        "ttft_ms": 31.3078,
+        "e2e_ms": 338.9916,
+        "tps": 47.19880964602073,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What are the current data sources and how many items per category do you have?",
+        "input_tokens": 77,
+        "output_tokens": 16,
+        "stop": "eos",
+        "ttft_ms": 32.1322,
+        "e2e_ms": 341.3225,
+        "tps": 46.876487779153145,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP116-missing-vi",
+    "family_id": "IMP116",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Khi chọn ngưỡng chuyển từ gợi ý cộng tác sang gợi ý phổ biến/nội dung, cần xem xét mức độ quan tâm và kỹ năng của người dùng mới.",
+        "input_tokens": 85,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 31.5392,
+        "e2e_ms": 743.7299,
+        "tps": 49.74924364342485,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Ngưỡng nào phù hợp với người dùng mới và mục đích của bài viết là gì?",
+        "input_tokens": 85,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 32.9946,
+        "e2e_ms": 381.2331,
+        "tps": 47.21520770363329,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP116-sufficient-en",
+    "family_id": "IMP116",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Explain how setting a cold-start threshold after 5 interactions and adding 15% per week affects model performance over time. Use 2 sentences without code.",
+        "input_tokens": 97,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 31.7257,
+        "e2e_ms": 667.7805,
+        "tps": 49.417435819105236,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Suggest an initial cold-start threshold after 5 interactions with 15% item addition per week. Include 2 sentences without code.",
+        "input_tokens": 97,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 31.974800000000002,
+        "e2e_ms": 573.7713,
+        "tps": 48.79993126181111,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP116-sufficient-vi",
+    "family_id": "IMP116",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đặt yêu cầu đặt ngưỡng cold-start (CF ổn định ở 5 tương tác, 15% mục mới/tuần) cho nhóm trưởng. 2 câu đối với người dùng, không dùng mã.",
+        "input_tokens": 99,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 31.5052,
+        "e2e_ms": 896.1212,
+        "tps": 50.216421617968635,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đặt ngưỡng cold-start (CF ổn định ở 5 tương tác, 15% mục mới/tuần) trong 2 câu. Không thêm mã.",
+        "input_tokens": 99,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 32.1094,
+        "e2e_ms": 708.1192,
+        "tps": 49.426706690060094,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP117-missing-en",
+    "family_id": "IMP117",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What lower OCR confidence threshold triggers receipt review manually?",
+        "input_tokens": 75,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 31.4811,
+        "e2e_ms": 223.903,
+        "tps": 44.662197469439896,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the minimum OCR confidence threshold for receipt processing?",
+        "input_tokens": 75,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 31.779,
+        "e2e_ms": 244.2836,
+        "tps": 45.02962949620851,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP117-missing-vi",
+    "family_id": "IMP117",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lựa chọn ngưỡng độ tin cậy tối thiểu cho Ocr để chuyển hóa đơn sang xử lý thủ công.",
+        "input_tokens": 81,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 32.0571,
+        "e2e_ms": 496.8363,
+        "tps": 48.30564916452361,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Độ tin cậy tối thiểu bao nhiêu? Ảnh hưởng gì nếu sai?",
+        "input_tokens": 81,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 32.1549,
+        "e2e_ms": 399.3202,
+        "tps": 47.58086367782045,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP117-sufficient-en",
+    "family_id": "IMP117",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Explain OCR cutoff policy on 1000 daily receipts (max 100 manual reviews/day) with 3 bullet points without mentioning vendors.",
+        "input_tokens": 100,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 31.4645,
+        "e2e_ms": 647.3144,
+        "tps": 49.435019520653334,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Recommend OCR cutoff for 1000 daily receipts (max 100 manual reviews/day) with 3 bullet points. Exclude vendors.",
+        "input_tokens": 100,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 32.2994,
+        "e2e_ms": 613.0405,
+        "tps": 48.93640795347127,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP117-sufficient-vi",
+    "family_id": "IMP117",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Soạn điều khoản đặt ngưỡng OCR tại công ty của bạn (mỗi ngày tối đa 100 đơn và tổng thuế tối thiểu 1000) cho khách hàng. 3 gạch đầu dòng, không nêu thương hiệu.",
+        "input_tokens": 106,
+        "output_tokens": 52,
+        "stop": "eos",
+        "ttft_ms": 32.5296,
+        "e2e_ms": 1040.6977,
+        "tps": 49.966479218701075,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đặt ngưỡng OCR (1000 hóa đơn/ngày, duyệt tối đa 100, chặt ở tổng thuế). 3 gạch đầu dòng, không nêu hãng.",
+        "input_tokens": 106,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 31.8977,
+        "e2e_ms": 805.6298,
+        "tps": 49.6505963409,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP118-missing-en",
+    "family_id": "IMP118",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What duration should be used for the end-of-speech silence in voice activity detection?",
+        "input_tokens": 76,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 33.2584,
+        "e2e_ms": 380.7282,
+        "tps": 44.6512761597381,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What is the default speech activity detection threshold?",
+        "input_tokens": 76,
+        "output_tokens": 9,
+        "stop": "eos",
+        "ttft_ms": 32.7098,
+        "e2e_ms": 217.8522,
+        "tps": 41.31241272752811,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP118-missing-vi",
+    "family_id": "IMP118",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Báo thời lượng tối đa để VAD phát hiện kết thúc một cuộc trò chuyện.",
+        "input_tokens": 81,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 32.1663,
+        "e2e_ms": 379.735,
+        "tps": 47.40147734604395,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Vậy là khoảng bao nhiêu giây bạn muốn chờ trước khi nhận tín hiệu im lặng?",
+        "input_tokens": 81,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 31.99,
+        "e2e_ms": 419.0358,
+        "tps": 47.72861889127373,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP118-sufficient-en",
+    "family_id": "IMP118",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Suggest an appropriate VAD silence timeout for short smart-speaker commands prioritizing fast reply. Use exactly 2 lines without SDK names.",
+        "input_tokens": 91,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 31.7332,
+        "e2e_ms": 572.5961,
+        "tps": 48.90008856155325,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Recommend VAD silence timeout for short smart-speaker commands (2 lines) without SDK names.",
+        "input_tokens": 91,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 32.1021,
+        "e2e_ms": 403.367,
+        "tps": 47.10350623625631,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP118-sufficient-vi",
+    "family_id": "IMP118",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập ra yêu cầu chọn timeout im lặng VAD cho phép dùng trong lệnh ngắn ưu tiên phản hồi nhanh, 2 dòng. Không nêu SDK.",
+        "input_tokens": 94,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 31.8474,
+        "e2e_ms": 688.5676,
+        "tps": 49.37786791013693,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đề xuất thời lượng im lặng VAD cho phép phản hồi nhanh trong 2 dòng. Không nêu SDK.",
+        "input_tokens": 94,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 32.664,
+        "e2e_ms": 534.7328,
+        "tps": 48.622414783607816,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP119-missing-en",
+    "family_id": "IMP119",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What is the exact number of layers for the GraphSAGE model to train on?",
+        "input_tokens": 76,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 31.9738,
+        "e2e_ms": 360.1987,
+        "tps": 47.19617255698036,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "How many layers will your GraphSAGE model have?",
+        "input_tokens": 76,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 32.0642,
+        "e2e_ms": 245.3912,
+        "tps": 44.82638334218994,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP119-missing-vi",
+    "family_id": "IMP119",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập kế hoạch chọn một láng giềng mẫu khác nhau cho từng tầng trong mô hình GraphSAGE.",
+        "input_tokens": 81,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 31.4051,
+        "e2e_ms": 511.8205,
+        "tps": 48.84524945757351,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Báo tổng số láng giềng cần lấy mẫu cho mỗi tầng trong mô hình GraphSAGE.",
+        "input_tokens": 81,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 32.4664,
+        "e2e_ms": 458.3416,
+        "tps": 47.99913427016007,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP119-sufficient-en",
+    "family_id": "IMP119",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Explain how to set GraphSAGE fanout to 2, average degree to 40, and use at most 12 GB of VRAM. Constraints: no PyG code.",
+        "input_tokens": 103,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 31.7626,
+        "e2e_ms": 803.3092,
+        "tps": 49.79402700728436,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Set GraphSAGE fanout for 2 layers, avg degree 40, on 12 GB VRAM, max 50 words. Exclude PyG code.",
+        "input_tokens": 103,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 31.7378,
+        "e2e_ms": 727.7688,
+        "tps": 49.46625906469197,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP119-sufficient-vi",
+    "family_id": "IMP119",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Lập kế hoạch viết hướng dẫn chọn fanout GraphSAGE cho 2 tầng với bậc trung bình 40, tối đa 50 từ và ít nhất 12 GB VRAM. Không dùng Python.",
+        "input_tokens": 105,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 31.7661,
+        "e2e_ms": 915.8321,
+        "tps": 50.22754716721548,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Lập kế hoạch chọn fanout GraphSAGE cho 2 tầng (bậc trung bình 40, VRAM 12 GB, tối đa 50 từ). Không dùng PyG.",
+        "input_tokens": 105,
+        "output_tokens": 44,
+        "stop": "eos",
+        "ttft_ms": 32.1002,
+        "e2e_ms": 882.4848,
+        "tps": 49.85921570547164,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP120-missing-en",
+    "family_id": "IMP120",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "What are the endpoints requiring cache sharing and their shortest common prefix?",
+        "input_tokens": 75,
+        "output_tokens": 13,
+        "stop": "eos",
+        "ttft_ms": 31.9524,
+        "e2e_ms": 283.1814,
+        "tps": 45.90696987867141,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "What are the maximum cache hit rates and average response times?",
+        "input_tokens": 75,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 31.7665,
+        "e2e_ms": 263.9984,
+        "tps": 45.454820938308714,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP120-missing-vi",
+    "family_id": "IMP120",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đơn vị cần độ dài tối thiểu của prefix dùng chung nào để trigger prompt caching?",
+        "input_tokens": 80,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 31.5891,
+        "e2e_ms": 398.1474,
+        "tps": 47.72101990368391,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Khi nào người dùng cần refresh prompt cache? Khi nào họ không cần update và khi nào họ muốn refresh?",
+        "input_tokens": 80,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 32.1336,
+        "e2e_ms": 497.0443,
+        "tps": 48.285434517607385,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP120-sufficient-en",
+    "family_id": "IMP120",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "E02_v1": {
+        "text": "Evaluate prompt caching for 1200-token shared system docs reused 50 times in 5 minutes under current policies without mentioning individual providers.",
+        "input_tokens": 98,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 31.4882,
+        "e2e_ms": 607.9163,
+        "tps": 49.34889885334544,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Evaluate prompt caching for 1200-token shared system docs reused 50 times in 5 min without mentioning providers. Use 2 sentences.",
+        "input_tokens": 98,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 32.728699999999996,
+        "e2e_ms": 632.1977,
+        "tps": 49.035293864561666,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "IMP120-sufficient-vi",
+    "family_id": "IMP120",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "E02_v1": {
+        "text": "Đánh giá prompt caching cho prefix 1200 token lặp 50 lần/5 phút trong tối đa 2 câu. Không nêu tên nhà cung cấp.",
+        "input_tokens": 102,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 31.9452,
+        "e2e_ms": 764.5336,
+        "tps": 49.70350550976438,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "CAND": {
+        "text": "Đánh giá prompt caching cho prefix 1200 token lặp 50 lần/5 phút trong tối đa 2 câu. Không nêu tên nhà cung cấp.",
+        "input_tokens": 102,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 31.7619,
+        "e2e_ms": 766.2343,
+        "tps": 49.593185791865494,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  }
+]

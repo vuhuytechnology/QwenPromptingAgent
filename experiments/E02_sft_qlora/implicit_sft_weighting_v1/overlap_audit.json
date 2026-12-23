@@ -1,0 +1,80 @@
+{
+  "checked_at": "2026-12-23T09:52:14.662506+07:00",
+  "sources": [
+    {
+      "path": "data/splits/e02-long-v1/train.jsonl",
+      "rows": 23742,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "data/interim/e02-remedial-v2/train.jsonl",
+      "rows": 288,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E00_original_model/development.json",
+      "rows": 8,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E01_prompt_engineering/pilot_validation.json",
+      "rows": 16,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E02_sft_qlora/DP018_pilot_v1/development.json",
+      "rows": 0,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E02_sft_qlora/E02_v2_20261222T113845+0700/fresh.json",
+      "rows": 16,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E03_rag/validation_faiss_v1/cases.json",
+      "rows": 56,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E02_sft_qlora/DP024_bilingual_v1/cases.json",
+      "rows": 48,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E02_sft_qlora/DP024_bilingual_v1/clarify_v1/cases.json",
+      "rows": 24,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E02_sft_qlora/DP024_gemini_independent_v1/cases.json",
+      "rows": 96,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E02_sft_qlora/DP024_gemini_followup_v1/cases.json",
+      "rows": 48,
+      "norm_hits": 0,
+      "raw_hits": 0
+    },
+    {
+      "path": "experiments/E02_sft_qlora/implicit_sft_pilot_v1/data/all_120_families.jsonl",
+      "rows": 480,
+      "norm_hits": 0,
+      "raw_hits": 0
+    }
+  ],
+  "total_texts_checked": 24822,
+  "total_exact_overlaps": 0,
+  "mold_overlap_vs_pilot_120": 0
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-22T17:12:54.528390+07:00",
+  "families": 120,
+  "records": 480,
+  "unique_molds": 120,
+  "mold_leakage": 0,
+  "number_parity_issues": 0,
+  "max_prefix_tokens": 129,
+  "max_target_tokens": 59,
+  "target_tokens_by_split": {
+    "train": 10048,
+    "validation": 2009,
+    "eval": 3053
+  },
+  "issues": [],
+  "fixes_note": "All 120 families verified on VI-EN numeric parity, negations, roundtrip EOS."
+}

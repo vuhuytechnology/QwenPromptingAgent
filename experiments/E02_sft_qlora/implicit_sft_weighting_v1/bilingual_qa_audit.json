@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-23T09:52:14.661512+07:00",
+  "families": 24,
+  "records": 96,
+  "domain_counts": {
+    "general": 6,
+    "software_engineering": 6,
+    "cybersecurity": 6,
+    "machine_learning": 6
+  },
+  "mold_overlap_vs_pilot_120": 0,
+  "number_parity_issues": 0,
+  "max_prefix_tokens": 117,
+  "max_target_tokens": 51
+}

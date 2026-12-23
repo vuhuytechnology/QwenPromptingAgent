@@ -1,0 +1,37 @@
+{
+  "study": "DP024_gemini_independent_v1",
+  "locked_at": "2026-12-22T16:44:38.062170+07:00",
+  "seed": 42,
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "adapter": "E02-v1/checkpoint-01484",
+  "adapter_dir": "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484",
+  "adapter_weights_sha256": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+  "rag": false,
+  "precision": "bfloat16",
+  "mode": "graph",
+  "batch": 1,
+  "repetition_penalty": 1.1,
+  "max_input_tokens": 768,
+  "max_new_tokens": 256,
+  "validation": {
+    "groups": 48,
+    "cases": 96,
+    "long_cases": 32,
+    "tricky_no_ask_cases": 8,
+    "tricky_privacy_cases": 8,
+    "standard_explicit_unmatched_by_rule": []
+  },
+  "hashes": {
+    "experiments/E02_sft_qlora/DP024_gemini_independent_v1/RUN.md": "3ad4302dede9c3d8c1faf7a7ae999cd3fd02f75ce9f9fe3ca212b873c7d83bad",
+    "experiments/E02_sft_qlora/DP024_gemini_independent_v1/cases.json": "2dc42591916285ef1959d6aaf837b616c8d06dfdf403a0eb41c63a59415f8026",
+    "experiments/E02_sft_qlora/DP024_gemini_independent_v1/rubric.json": "654be34d45048c70d0860ad0c0706cf7d1ea8cf750bd32cccb51f1671011dd8f",
+    "experiments/E02_sft_qlora/DP024_gemini_independent_v1/overlap_audit.json": "d046db0190884d3aea60ab364f02c52ef8ea71fe050ce20bcf6e2a9907e8e394",
+    "src/domainprompt/optimization/bilingual.py": "ccf788a0097111d02ef399ebfec3654058e51efb1e9db77af0f3119fd10ccee5",
+    "src/domainprompt/optimization/clarify.py": "cfa766b997f01c25b12f577442eb43079ac0b223a2a35ab979b51b49057e70c5",
+    "scripts/evaluation/dp024_gemini_independent.py": "48e89e7ddb4f0ad559b4029382befb5ceea292fdb27640d06c8b1161b11c4bde",
+    "scripts/inference/e04.py": "1fc319e2069e50dbb468ad0931ce1b01baf362bedb61e192ba6618dba095f79f",
+    "src/domainprompt/inference/e04.py": "dbba317ba694cd8cd4b4a3c3b8a752390d4171418fa6e840a12f8538fef81c9a",
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448"
+  }
+}

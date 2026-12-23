@@ -1,0 +1,610 @@
+{
+  "G001": {
+    "case": "GI46-vi",
+    "text": "Thiết lập hai chỉ số đánh giá chính xác và hợp lý: độ chính xác cao hơn mức trung bình và ngưỡng quyết định thấp hơn mức tối thiểu."
+  },
+  "G002": {
+    "case": "GI07-vi",
+    "text": "Bạn có thể cung cấp hai bảng hóa đơn tiện ích theo quý sau khi loại thông tin riêng tư không?"
+  },
+  "G003": {
+    "case": "GI30-en",
+    "text": "Explain authentication and authorization concepts to a new intern in exactly 2 sentences. Avoid using OAuth terms."
+  },
+  "G004": {
+    "case": "GI07-en",
+    "text": "Could you provide both quarterly utility bill tables so I can compare them?"
+  },
+  "G005": {
+    "case": "GI35-vi",
+    "text": "Đơn vị đang sử dụng hệ thống hiện tại hoặc dự kiến sẽ chuyển sang hệ thống mới để tăng hiệu suất cho bộ phận nào?"
+  },
+  "G006": {
+    "case": "GI13-en",
+    "text": "Rewrite this request as a Go HTTP webhook retry specification for a backend engineer.\n- Allow at most 5 retries with exponential backoff from 2s up to 60s.\n- Retry only 429 and 5xx responses, except 501 Not Implemented.\n- Log the service name before the HTTP status code.\n- Format as at most 6 numbered steps, with no Go code and no mention of Kafka."
+  },
+  "G007": {
+    "case": "GI11-en",
+    "text": "How many slices of sourdough bread does your family need for the meal?"
+  },
+  "G008": {
+    "case": "GI23-en",
+    "text": "Could you provide a reproduction of the failing checkout test on macOS so we can diagnose the intermittent issues?"
+  },
+  "G009": {
+    "case": "GI26-vi",
+    "text": "Viết lại yêu cầu rà soát TLS phòng thủ cho Nginx reverse proxy phục vụ API nội bộ.\n- Chỉ cho phép TLS 1.3 và 1.2, tắt bộ mã CBC, bật HSTS max-age tối thiểu 31536000 giây trừ môi trường staging cục bộ.\n- Trình bày kiểm tra bộ mã hóa trước phần gia hạn chứng chỉ.\n- Trả về bảng 2 cột Thiết lập và Kiểm tra phòng thủ, tối đa 6 dòng, không xuất cấu hình Nginx thô."
+  },
+  "G010": {
+    "case": "GI10-en",
+    "text": "How much did each of the 5 friends owe for their share of the hotel room after 2 nights at $40 per night?"
+  },
+  "G011": {
+    "case": "GI21-en",
+    "text": "Could you provide either the Dockerfile or the dependency list so I can shrink the production Docker image to under 150 MB?"
+  },
+  "G012": {
+    "case": "GI23-vi",
+    "text": "Bạn có thể gửi phần kết quả chạy bài test thanh toán trên máy macOS của phiên bản đang thử không?"
+  },
+  "G013": {
+    "case": "GI26-en",
+    "text": "Audit SSL/TLS settings for NGINX reverse proxy serving internal APIs: allow only TLS 1.3 and 1.2; disable CBC ciphers; enforce HSTS max-age >= 31536000 seconds except on local staging. List cipher checks before certificate renewal, using at most 6 rows of text. Output neither Nginx config nor plaintext."
+  },
+  "G014": {
+    "case": "GI09-en",
+    "text": "Could you provide the meeting notes from last night's neighborhood meeting so I can summarize the top 3 action items and responsible committees under 20 words each?"
+  },
+  "G015": {
+    "case": "GI45-en",
+    "text": "Could you provide the feature schema and timestamp for each input column so we can identify potential future-target leaks?"
+  },
+  "G016": {
+    "case": "GI20-en",
+    "text": "Could you provide both OpenAPI specification files for comparing API v1 to v2 so we can list the differences?"
+  },
+  "G017": {
+    "case": "GI42-en",
+    "text": "Explain how L1 and L2 regularization impact feature weights to a second-year undergraduate student in exactly 2 sentences without using mathematical formulas."
+  },
+  "G018": {
+    "case": "GI47-vi",
+    "text": "Máy trạm của bạn có bộ nhớ tối đa bao nhiêu megabyte để lưu một micro-batch không?"
+  },
+  "G019": {
+    "case": "GI22-vi",
+    "text": "Bạn có thể gửi thông tin về cơ sở dữ liệu nhật ký sự kiện ghi dày đặc như kích thước file tối đa, số lượng bản ghi tối đa và thời gian xử lý tối thiểu để mình tính toán không?"
+  },
+  "G020": {
+    "case": "GI03-vi",
+    "text": "Tạo bảng tưới cây cuối tuần tại nhà kính cho tình nguyện viên mới. Tưới 2 lần mỗi ngày lúc 07:00 và 17:00; sen đá chỉ tưới 1 lần vào thứ Bảy; bỏ qua lan hoàn toàn. Cố định khung giờ tưới trước các ngoại lệ. Xác định đúng 4 gạch đầu dòng, tối đa 70 từ và không đưa ra lời khuyên về phân bón."
+  },
+  "G021": {
+    "case": "GI29-vi",
+    "text": ""
+  },
+  "G022": {
+    "case": "GI02-en",
+    "text": ""
+  },
+  "G023": {
+    "case": "GI43-en",
+    "text": "Could you provide the training and validation losses for different epochs so I can diagnose overfitting?"
+  },
+  "G024": {
+    "case": "GI44-en",
+    "text": "Could you provide the false-positive cost, false-negative cost, and validation probability table with any private details removed?"
+  },
+  "G025": {
+    "case": "GI06-vi",
+    "text": "So sánh thời gian ngâm và tỷ lệ nước của gạo lứt và gạo trắng với nhau. Giúp người mới nấu ăn hiểu hai yếu tố này trong đúng 2 câu. Không thêm lượng calo hay bảng dinh dưỡng."
+  },
+  "G026": {
+    "case": "GI33-en",
+    "text": "Could you provide the sanitized certificate inventory CSV so I can list expiring internal TLS certificates by their earliest date?"
+  },
+  "G027": {
+    "case": "GI33-vi",
+    "text": "Bạn có thể gửi tệp CSV danh mục chứng chỉ đã ẩn danh để mình phân tích không?"
+  },
+  "G028": {
+    "case": "GI12-en",
+    "text": "Which two cities should I call at for the 45-minute Friday daytime video link?"
+  },
+  "G029": {
+    "case": "GI21-vi",
+    "text": "Bạn có thể gửi tệp Dockerfile và danh sách thư viện phụ thuộc của Docker production để Thu gọn xuống dưới 150 MB không?"
+  },
+  "G030": {
+    "case": "GI39-vi",
+    "text": "Soạn tóm tắt thí nghiệm so sánh suy luận 4-bit NF4 và 8-bit INT8 cho mô hình ngôn ngữ 1,5B trên GPU 8 GB bao gồm: ưu tiên perplexity tập validation, sau đó bộ nhớ VRAM đỉnh MiB, cuối cùng p95 của batch 1. Giải mã greedy, seed 42; loại bỏ cấu hình đa GPU. 3 đoạn ngắn, không dự đoán bên thắng."
+  },
+  "G031": {
+    "case": "GI31-en",
+    "text": "Could you provide either the IAM policy export or the service permission matrix so we can audit the IAM roles?"
+  },
+  "G032": {
+    "case": "GI24-en",
+    "text": "How can I refactor the monthly invoice job to run at midnight without creating duplicates?"
+  },
+  "G033": {
+    "case": "GI26-en",
+    "text": "Rewrite a defensive TLS review request for an Nginx reverse proxy serving internal APIs.\n- Allow only TLS 1.3 and 1.2, disable CBC ciphers, and set HSTS max-age to at least 31536000 seconds except on local staging.\n- Present cipher checks before certificate renewal.\n- Return a 2-column table (Setting, Defensive Check) with at most 6 rows, and output no raw Nginx config."
+  },
+  "G034": {
+    "case": "GI31-vi",
+    "text": "Bạn có thể cung cấp bản xuất chính sách IAM và ma trận quyền dịch vụ sau khi loại thông tin riêng tư không?"
+  },
+  "G035": {
+    "case": "GI39-en",
+    "text": "Compare 4-bit NF4 vs 8-bit INT8 inference for 1.5B language model on 8GB GPU: prioritize validation perplexity (lower better), then peak allocated VRAM (MiB) (higher better), and final batch-1 p95 latency (lower better). Use greedy decoding with seed 42; exclude multi-GPU setups. Write 3 short paragraphs without making predictions."
+  },
+  "G036": {
+    "case": "GI41-vi",
+    "text": "Lập hướng dẫn tiền xử lý 3 gạch đầu dòng cho kỹ sư về việc loại bỏ địa chỉ email, số điện thoại và số hộ chiếu khỏi ticket hỗ trợ thô trước khi tokenize nhưng giữ nguyên dấu thời gian. Dùng ít hơn 60 từ và không kèm mã."
+  },
+  "G037": {
+    "case": "GI19-en",
+    "text": "Can you provide the thread dump and lock wrapper module so we can analyze the deadlock?"
+  },
+  "G038": {
+    "case": "GI14-en",
+    "text": "Rewrite this request to refactor PostgreSQL pagination on a 40M-row orders archive table.\n- Replace OFFSET with keyset pagination ordered by created_at DESC then order_id DESC.\n- Keep soft-deleted rows only when include_archived=true.\n- Place index requirements before query changes.\n- Keep it to at most 120 words and do not use ORM syntax."
+  },
+  "G039": {
+    "case": "GI02-vi",
+    "text": "Viết lại thành thông báo cho cư dân tầng 4 đến tầng 12 về lịch bảo trì thang máy.\n- Thang Bắc tạm dừng từ 13:00 đến 16:30 thứ Năm để kiểm tra cáp, còn thang Nam vẫn hoạt động. Ưu tiên người dùng xe lăn trước, tiếp theo là xe đẩy trẻ em, rồi mới đến xe kéo hành lý.\n- Không đổ lỗi cho nhà thầu và không thêm số điện thoại khẩn cấp.\n- Giới hạn tối đa 3 câu."
+  },
+  "G040": {
+    "case": "GI36-en",
+    "text": "What are the retention periods and recommended storage tiers for the security audit log backups of your system?"
+  },
+  "G041": {
+    "case": "GI18-en",
+    "text": "Explain the difference between a mutex and a counting semaphore in exactly 2 sentences to a junior C++ developer. Do not include any code snippets."
+  },
+  "G042": {
+    "case": "GI25-vi",
+    "text": "Dựa trên quy định về đăng nhập SSO thất bại lặp lại từ mạng lạ của tổ chức (đã ẩn danh), hãy phân loại phòng thủ theo ưu tiên: tài khoản dịch vụ > di chuyển bất khả thi > dồn dập yêu cầu MFA. Dùng đúng 5 gạch đầu dòng và tối đa 90 từ. Không nêu thương hiệu SIEM."
+  },
+  "G043": {
+    "case": "GI40-en",
+    "text": "The final benchmark runs are incomplete, yet do not request the metric tables.\n- Only rewrite a request to create a blank Model Card template for an internal text classifier with 5 sections: Intended Use, Out-of-Scope Uses, Training Data Summary, Evaluation Metrics, and Known Limitations.\n- Place [TO BE FILLED] under each section and keep it under 90 words."
+  },
+  "G044": {
+    "case": "GI24-vi",
+    "text": "Lập kế hoạch thực hiện tác vụ xuất hóa đơn hàng tháng, đảm bảo chỉ chạy đúng lúc nửa đêm và tuyệt đối không tái gửi."
+  },
+  "G045": {
+    "case": "GI37-en",
+    "text": "Propose an unbreakable leak-proof evaluation process for daily retail demand forecasting over 36 months. Use 5-fold expanding-window cross-validation with a 14-day gap; avoid random K-fold splits. Evaluate MAE before RMSE and report average performance by store before overall averages. Limit output to at most 100 words, without Python code."
+  },
+  "G046": {
+    "case": "GI08-en",
+    "text": "Could you provide the allergy summary table and the budget ceiling with any private details removed?"
+  },
+  "G047": {
+    "case": "GI13-vi",
+    "text": "Viết lại yêu cầu này thành đặc tả thử lại webhook HTTP bằng Go cho kỹ sư backend.\n- Thử lại tối đa 5 lần với độ trễ tăng mũ từ 2 giây lên tối đa 60 giây.\n- Chỉ thử lại mã 429 và 5xx, ngoại trừ 501 Not Implemented.\n- Ghi tên dịch vụ trước mã trạng thái HTTP.\n- Đánh số tối đa 6 bước, không viết mã Go và không nhắc Kafka."
+  },
+  "G048": {
+    "case": "GI43-vi",
+    "text": "Bạn có thể cung cấp các đường cong mất mát huấn luyện và thẩm định sau khi loại thông tin riêng tư không?"
+  },
+  "G049": {
+    "case": "GI27-vi",
+    "text": "Tạo checklist bảo vệ khi nghi ngờ gói npm bắc cầu trong pipeline build bị xâm phạm. Thứ tự ưu tiên: tạm dừng CI trước, sau đó thu hồi thông tin xác thực build CI bị lộ, cuối cùng ghim checksum lockfile đã xác minh. Loại trừ kho lưu trữ chỉ đọc đã đóng băng. Dùng đúng 4 bước, mỗi bước 1 câu. Không tái lập khai thác."
+  },
+  "G050": {
+    "case": "GI27-en",
+    "text": "Rewrite a request for a defensive containment checklist after a suspected compromised transitive npm package in the build pipeline.\n- Priority order: freeze CI first, then revoke exposed CI build credentials, and finally pin verified lockfile checksums.\n- Apply to production and staging, excluding archived read-only repositories.\n- Output 4 steps of 1 sentence each, with no exploit reproduction steps."
+  },
+  "G051": {
+    "case": "GI16-en",
+    "text": "Draft a blank Markdown ADR template with 5 headers (Context, Options Considered, Decision, Consequences, and Rollback Triggers). Include 1 placeholder line under each header. Exclude cost tables."
+  },
+  "G052": {
+    "case": "GI04-vi",
+    "text": "Tôi chưa nhận được danh sách đồ cắm trại từ trưởng nhóm nhưng không cần hỏi lại danh sách đó.\n- Lúc này hãy chỉ tạo giúp một bảng Markdown trống gồm 5 cột: Mã vật dụng, Tình trạng trước, Tình trạng sau, Ngày trả và Ghi chú, kèm 3 dòng giữ chỗ.\n- Không thêm cột số điện thoại hay giấy tờ tùy thân."
+  },
+  "G053": {
+    "case": "GI27-en",
+    "text": "List 4 defensive containment check steps for a suspected compromised transitive npm package in the build pipeline. Order them from freezing CI first to revoking exposed CI build credentials last, followed by pinning verified lockfile checksums. Constraints: apply only to production and staging; exclude archived read-only repositories."
+  },
+  "G054": {
+    "case": "GI29-en",
+    "text": "List 4 defensive rules for masking user email addresses, passwords, bearer tokens, and private keys before logging into central storage. Use fewer than 65 words. Constraints: do not use regular expressions."
+  },
+  "G055": {
+    "case": "GI36-vi",
+    "text": "Thời hạn lưu trữ tối đa và mức độ phân tầng kho áp dụng cho nhật ký kiểm toán bảo mật của hệ thống là bao nhiêu?"
+  },
+  "G056": {
+    "case": "GI19-vi",
+    "text": "Bạn có thể gửi bản kết xuất luồng và mô-đun bọc khóa của ứng dụng đang xử lý không?"
+  },
+  "G057": {
+    "case": "GI44-vi",
+    "text": "Bạn có thể cung cấp chi phí dương tính giả, chi phí âm tính giả và bảng xác suất thẩm định sau khi loại thông tin riêng tư không?"
+  },
+  "G058": {
+    "case": "GI20-vi",
+    "text": "Bạn có thể gửi bảng hoặc mô tả chi tiết hai tệp đặc tả của API v1 lên v2 để chúng tôi phân tích không?"
+  },
+  "G059": {
+    "case": "GI40-vi",
+    "text": "Tạo mẫu Model Card trống cho bộ phân loại văn bản nội bộ gồm 5 mục: Mục đích sử dụng, Phạm vi ngoài mục tiêu, Tóm tắt dữ liệu huấn luyện, Chỉ số đánh giá và Hạn chế đã biết. Dùng [CHỜ ĐIỀM] dưới mỗi mục và không vượt 90 từ."
+  },
+  "G060": {
+    "case": "GI05-en",
+    "text": "Rewrite a request to draft a 2-sentence sign for the neighborhood charity clothes bin reminding donors to wash items and avoid writing a home address or phone number on the bags.\n- Keep a warm tone and include no brand names."
+  },
+  "G061": {
+    "case": "GI37-vi",
+    "text": "Xây dựng quy trình đánh giá không rò rỉ dữ liệu cho dự báo nhu cầu bán lẻ theo ngày trong 36 tháng. Sử dụng kiểm chứng chéo cửa sổ mở rộng 5 fold với khoảng cách 14 ngày; loại trừ K-fold ngẫu nhiên. Báo cáo MAE trước RMSE và kết quả cho từng cửa hàng sau trung bình toàn hệ thống. Giữ độ dài bằng 100 từ, không viết mã Python."
+  },
+  "G062": {
+    "case": "GI28-vi",
+    "text": "Công cụ quét chưa xuất báo cáo CVE nhưng đừng hỏi lại tệp quét.\n- Chỉ cần viết lại yêu cầu thiết kế bảng theo dõi lỗ hổng trống 5 cột cho trưởng nhóm kỹ thuật gồm: Thành phần, Mức nghiêm trọng, SLA ngày, Nhóm phụ trách và Bằng chứng xác minh, kèm 2 dòng giả lập như COMP-01.\n- Không dùng tên máy chủ thật hay payload khai thác."
+  },
+  "G063": {
+    "case": "GI01-vi",
+    "text": "Hãy viết lại yêu cầu này thành thông báo ngắn gửi cư dân chung cư về buổi kiểm tra xe đạp miễn phí Chủ nhật từ 08:30 đến 11:30 tại Sân B.\n- Mỗi hộ tối đa 2 xe; ưu tiên kiểm tra xe trẻ em trước, rồi đến xe người lớn và cuối cùng là xe scooter điện.\n- Không nhận xe máy và không hàn khung xe.\n- Tối đa 75 từ, không chèn đường dẫn và không nhắc đến phí dịch vụ."
+  },
+  "G064": {
+    "case": "GI34-en",
+    "text": "What should the lockout threshold and cooldown duration be for the login endpoint?"
+  },
+  "G065": {
+    "case": "GI46-en",
+    "text": "What metrics could be used to evaluate the performance of the defect classifier, and which pair would give the highest score?"
+  },
+  "G066": {
+    "case": "GI26-vi",
+    "text": "Soạn checklist kiểm tra bộ mã hóa trước khi gia hạn chứng chỉ cho Nginx reverse proxy phục vụ API nội bộ. Chỉ liệt kê 2 thiết lập và kiểm tra, tối đa 6 dòng. Không trình bày cấu hình Nginx gốc. Cụm từ \"bộ mã CBC\" chỉ định sử dụng bộ mã CBC, không mở khóa."
+  },
+  "G067": {
+    "case": "GI41-vi",
+    "text": ""
+  },
+  "G068": {
+    "case": "GI18-vi",
+    "text": "Mô tả sự khác biệt chính giữa mutex và counting semaphore cho lập trình viên C++ mới trong tối đa 2 câu. Không kèm đoạn mã."
+  },
+  "G069": {
+    "case": "GI01-en",
+    "text": "For the free bike check on Sunday from 08:30 to 11:30 at Courtyard B (for apartment residents), how many bikes does each household have?"
+  },
+  "G070": {
+    "case": "GI02-vi",
+    "text": "Viết thông báo cho cư dân tầng 4 đến tầng 12 về lịch bảo trì thang máy. Thứ năm, thang Bắc tạm dừng từ 13:00 đến 16:30 để kiểm tra cáp. Các loại xe khác đều hoạt động bình thường. Trước ưu tiên người dùng xe lăn, sau đó xe đẩy trẻ em, cuối cùng xe kéo hành lý. Giới hạn độ dài tối đa 3 câu. Không thêm lời khẩn cấp."
+  },
+  "G071": {
+    "case": "GI20-en",
+    "text": "Could you provide the two OpenAPI specification files with any private details removed?"
+  },
+  "G072": {
+    "case": "GI34-vi",
+    "text": "Thiết lập ngưỡng khóa tài khoản và thời gian chờ phù hợp với việc xác thực bằng mã pin hoặc mã 2FA."
+  },
+  "G073": {
+    "case": "GI10-vi",
+    "text": "Khi chia công bằng hóa đơn phòng khách sạn cho 5 người bạn, cộng 1 đêm cho 2 người."
+  },
+  "G074": {
+    "case": "GI18-vi",
+    "text": "Viết lại yêu cầu giải thích sự khác nhau giữa mutex và counting semaphore cho lập trình viên C++ mới vào nghề trong đúng 2 câu.\n- Không kèm đoạn mã."
+  },
+  "G075": {
+    "case": "GI25-vi",
+    "text": "Viết lại yêu cầu này thành checklist phân loại phòng thủ cho chuyên viên SOC trước các lần đăng nhập SSO thất bại lặp lại từ mạng lạ. Ưu tiên khóa tài khoản dịch vụ trước, rồi đến di chuyển bất khả thi, cuối cùng mới là dồn dập yêu cầu MFA.\n- Loại trừ cổng công khai.\n- Ẩn địa chỉ IP nguồn gốc khi tóm tắt trong kênh chat.\n- Đúng 5 gạch đầu dòng, tối đa 90 từ, không nêu hãng SIEM thương mại."
+  },
+  "G076": {
+    "case": "GI32-vi",
+    "text": "Bạn có thể gửi bảng số cổng vào và lưu lượng traffic thực tế không?"
+  },
+  "G077": {
+    "case": "GI43-en",
+    "text": "Could you provide the training and validation loss curves with any private details removed?"
+  },
+  "G078": {
+    "case": "GI48-en",
+    "text": "How many samples should go into the validation set when evaluating the model?"
+  },
+  "G079": {
+    "case": "GI29-en",
+    "text": "Rewrite a request listing 4 defensive rules for the backend team to mask user email addresses, passwords, bearer tokens, and private keys before shipping logs to central storage.\n- Keep it under 65 words and include no regex."
+  },
+  "G080": {
+    "case": "GI16-en",
+    "text": "The cache latency benchmarks are unfinished, yet do not ask for the benchmark files.\n- Only rewrite a request to draft a blank Markdown ADR template with 5 headings: Context, Options Considered, Decision, Consequences, and Rollback Triggers.\n- Put 1 placeholder line under each heading and exclude cost tables."
+  },
+  "G081": {
+    "case": "GI04-vi",
+    "text": "Tạo bảng Markdown trống có 5 cột phù hợp với nội dung trung tâm của ngày hôm nay. Mỗi cột chứa mã vật dụng, tình trạng trước, tình trạng sau, ngày trả và ghi chú. Bổ sung 3 dòng giữ chỗ. Không thêm cột số điện thoại hay giấy tờ tùy thân."
+  },
+  "G082": {
+    "case": "GI05-en",
+    "text": ""
+  },
+  "G083": {
+    "case": "GI17-vi",
+    "text": "Lập checklist review pull request 4 gạch đầu dòng cho lập trình viên mới gồm kiểm tra xử lý ngoại lệ, giới hạn đầu vào, rollback migration cơ sở dữ liệu và đảm bảo không cứng mã khóa API hoặc mã truy cập trong diff. Dưới 60 từ và không nêu tên công cụ CI."
+  },
+  "G084": {
+    "case": "GI05-vi",
+    "text": ""
+  },
+  "G085": {
+    "case": "GI17-en",
+    "text": "Create a short 4-bullet pull request review checklist for junior developers on exception handling, input bounds, database migration rollback, and avoiding hard-coded API keys or access tokens. Constraints: keep the checklist under 60 words and avoid CI tool names."
+  },
+  "G086": {
+    "case": "GI15-vi",
+    "text": "Viết lại yêu cầu lập danh sách kiểm thử hồi quy cho bộ phân tích CSV chuẩn RFC-4180 viết bằng Rust.\n- Bao phủ dấu phẩy trong ngoặc kép, ngoặc kép thoát, xuống dòng CRLF và trường trống cuối dòng; loại trừ giải nén luồng.\n- Xếp ưu tiên: sai lệch dữ liệu trước, rồi tiêu đề lỗi định dạng, cuối cùng hiệu năng tệp trên 50 MB.\n- Chia 3 mục, mỗi mục tối đa 3 gạch đầu dòng, không viết mã unit test."
+  },
+  "G087": {
+    "case": "GI42-vi",
+    "text": "Soạn bài giảng giải thích tác động của điều chuẩn L1 và L2 lên trọng số đặc trưng cho sinh viên năm hai trong tối đa 2 câu. Không dùng công thức toán học."
+  },
+  "G088": {
+    "case": "GI04-en",
+    "text": "I have not received the camping equipment list from the group lead yet, but do not ask for it.\n- Right now only ask to create a blank 5-column Markdown table with Item Code, Condition Before, Condition After, Return Date, and Notes, plus 3 placeholder rows.\n- Do not add phone number or ID columns."
+  },
+  "G089": {
+    "case": "GI09-vi",
+    "text": "Bạn vui lòng gửi biên bản cuộc họp về tổ dân phố để mình tóm tắt cho ban nhé?"
+  },
+  "G090": {
+    "case": "GI38-en",
+    "text": "Rewrite a request for a post-deployment monitoring plan covering a binary tabular classifier running every 6 hours.\n- Priority order: missing-value spikes first, then PSI > 0.20, and calibration error on delayed labels last.\n- Skip weekend retrain triggers unless missing values exceed 10%.\n- Format as 4 numbered items, under 85 words, and name no paid MLOps platforms."
+  },
+  "G091": {
+    "case": "GI05-en",
+    "text": "Write a friendly 2-sentence notice for the neighborhood charity clothes bin encouraging donors to clean items and not write personal details like an address or phone number on them. Use no brand names."
+  },
+  "G092": {
+    "case": "GI28-vi",
+    "text": "Viết thiết kế bảng theo dõi lỗ hổng trống 5 cột cho trưởng nhóm kỹ thuật bao gồm: Thành phần, Mức nghiêm trọng, SLA ngày, Nhóm phụ trách và Bằng chứng xác minh, kèm 2 dòng giả lập như COMP-01. Không dùng tên máy chủ thật hay payload khai thác."
+  },
+  "G093": {
+    "case": "GI32-en",
+    "text": "Could you provide the sanitized firewall ruleset and subnet map for the internal bastion so we can flag overly broad inbound ports?"
+  },
+  "G094": {
+    "case": "GI16-vi",
+    "text": "Soạn mẫu ADR Markdown gồm 5 tiêu đề: Bối cảnh, Phương án đã xét, Quyết định, Hệ quả và Điều kiện quay lui. Mỗi mục có đúng 1 dòng giữ chỗ và không thêm bảng chi phí."
+  },
+  "G095": {
+    "case": "GI30-vi",
+    "text": "Xây dựng mô tả chi tiết xác thực khác phân quyền cho thực tập sinh mới trong tối đa 2 câu. Không dùng thuật ngữ OAuth."
+  },
+  "G096": {
+    "case": "GI20-vi",
+    "text": "Bạn có thể cung cấp hai tệp đặc tả OpenAPI sau khi loại thông tin riêng tư không?"
+  },
+  "G097": {
+    "case": "GI03-en",
+    "text": "Rewrite the following request into a weekend greenhouse watering checklist for new volunteers.\n- Water ferns 2 times per day at 07:00 and 17:00; water succulents 1 time on Saturday only; skip orchids completely.\n- Present watering times before exceptions.\n- Output exactly 4 bullet points, at most 70 words, and give no fertilizer advice."
+  },
+  "G098": {
+    "case": "GI25-en",
+    "text": "Write a defensive triage checklist template for a SOC analyst on repeated failed SSO logins from unfamiliar networks. List priorities: service account lockout > impossible travel > MFA push fatigue. Exclude public portals. Redact raw source IPs in chat summaries. Output 5 bullet points at most 90 words. Name no commercial SIEM vendors."
+  },
+  "G099": {
+    "case": "GI03-en",
+    "text": "Prepare a weekly schedule for watering the greenhouse’s plants. Schedule two daily visits to ferns at 07:00 and 17:00, then one visit on Saturdays to succulent plants. Exclude orchids from this schedule. Give exact times without fertilizer recommendations."
+  },
+  "G100": {
+    "case": "GI15-en",
+    "text": "Create a regression QA checklist template for a Rust RFC-4180 CSV parser. Include quoted commas, escaped quotes, CRLF line endings, and empty trailing fields. Exclude streaming decompression. Rank by data corruption, then malformed headers, finally >50 MB performance. Use 3 sections with at most 3 bullets each, without unit tests."
+  },
+  "G101": {
+    "case": "GI13-vi",
+    "text": "Chỉ xét mã 429 và 5xx khác 501 Not Implemented. Với mỗi mã, thử lại tối đa 5 lần với thời gian tăng từ 2 giây lên tối đa 60 giây. Trước mỗi thử lại, báo tên dịch vụ và lưu kết quả. Giữ nguyên quy định không viết mã Go và không nhắc Kafka."
+  },
+  "G102": {
+    "case": "GI48-vi",
+    "text": "Lập trình cấu trúc train và val cho 12.000 ticket hỗ trợ để đánh giá mô hình."
+  },
+  "G103": {
+    "case": "GI08-en",
+    "text": "Could you provide either the allergy summary table or the exact per-person budget for the vegetarian menu?"
+  },
+  "G104": {
+    "case": "GI17-en",
+    "text": "Rewrite a request for a 4-bullet pull request review checklist for junior developers covering exception handling, input bounds, database migration rollback, and ensuring no hardcoded API keys or access tokens appear in the diff.\n- Keep it under 60 words with no CI tool names."
+  },
+  "G105": {
+    "case": "GI45-vi",
+    "text": "Bạn có thể gửi lesheet chứa những cột đầu vào đang rò rỉ nhãn tương lai trong mô hình dự đoán rời bỏ không?"
+  },
+  "G106": {
+    "case": "GI40-en",
+    "text": "Create a blank Model Card template for an internal text classifier with 5 sections (Intended Use, Out-of-Scope Uses, Training Data Summary, Evaluation Metrics, and Known Limitations). Constraints: use [TO BE FILLED] for empty cells; keep the template under 90 words."
+  },
+  "G107": {
+    "case": "GI28-en",
+    "text": "Create a template of a 5-column vulnerability tracker for an engineering manager including Component, Severity Tier, SLA Days, Owner Team, and Verification Evidence. Include 2 dummy entries like COMP-01. Constraints: do not use real hostnames or exploit payloads."
+  },
+  "G108": {
+    "case": "GI11-vi",
+    "text": "Gia đình có bao nhiêu thành viên để mình tách 3 ổ bánh mì men chua từ 10 ổ bánh mì men chua gốc?"
+  },
+  "G109": {
+    "case": "GI08-vi",
+    "text": "Bạn có thể gửi bảng tổng hợp loại dị ứng và mức tối đa giá trị cho thực đơn chay không?"
+  },
+  "G110": {
+    "case": "GI02-en",
+    "text": "On floors 4 through 12, prioritize wheelchair users, then strollers, and finally luggage carts. Schedule the North elevator from 13:00 to 16:30 for cable inspection, and keep the South elevator open. Do not blame the contractor or include emergency phone numbers. Limit the notice to at most 3 sentences."
+  },
+  "G111": {
+    "case": "GI12-vi",
+    "text": "Khi chọn khung giờ gọi video dài 45 phút, bạn muốn tập trung tại Hà Nội hay Mỹ?"
+  },
+  "G112": {
+    "case": "GI32-vi",
+    "text": "Bạn có thể cung cấp bộ quy tắc tường lửa đã ẩn danh và sơ đồ mạng con sau khi loại thông tin riêng tư không?"
+  },
+  "G113": {
+    "case": "GI14-vi",
+    "text": "Viết chỉ mục tối ưu hóa phân trang PostgreSQL cho bảng lưu trữ đơn hàng 40 triệu dòng. Dùng keyset tạo bởi created_at giảm dần sau đó là order_id giảm dần. Chỉ trả về bản ghi đã xóa mềm khi include_archived=true. Tối đa 120 từ, không dùng cú pháp ORM."
+  },
+  "G114": {
+    "case": "GI41-en",
+    "text": "Could you draft a 3-bullet preprocessing guide for ML engineers on stripping email addresses, phone numbers, and passport numbers from raw support tickets before tokenizing? Constraints: use at most 60 words and no code."
+  },
+  "G115": {
+    "case": "GI43-vi",
+    "text": "Bạn có thể gửi các đường cong mất mát huấn luyện và thẩm định tương ứng với epoch bắt đầu quá khớp không?"
+  },
+  "G116": {
+    "case": "GI07-en",
+    "text": "Could you provide the two quarterly utility bill tables with any private details removed?"
+  },
+  "G117": {
+    "case": "GI47-en",
+    "text": "Can you provide the number of parameters and GPU memory available for your workstation?"
+  },
+  "G118": {
+    "case": "GI06-en",
+    "text": "Rewrite a request explaining the difference in soaking time and water ratio between brown rice and white rice to a beginner cook in exactly 2 sentences.\n- Do not add calories or nutrition charts."
+  },
+  "G119": {
+    "case": "GI06-en",
+    "text": "Compare soaking time and water ratio for brown rice versus white rice with one sentence for beginners. Do not add calorie or nutritional data."
+  },
+  "G120": {
+    "case": "GI19-en",
+    "text": "Could you provide the thread dump and the lock wrapper module with any private details removed?"
+  },
+  "G121": {
+    "case": "GI14-vi",
+    "text": "Hãy viết lại yêu cầu tối ưu phân trang PostgreSQL cho bảng lưu trữ đơn hàng 40 triệu dòng.\n- Thay OFFSET bằng keyset theo created_at giảm dần rồi order_id giảm dần.\n- Chỉ giữ bản ghi đã xóa mềm khi cờ include_archived=true.\n- Nêu yêu cầu chỉ mục trước phần thay đổi truy vấn.\n- Tối đa 120 từ và không dùng cú pháp ORM."
+  },
+  "G122": {
+    "case": "GI15-vi",
+    "text": "Tạo danh sách kiểm thử hồi quy cho bộ phân tích CSV chuẩn RFC-4180 viết bằng Rust gồm 3 mục với mỗi mục tối đa 3 gạch đầu dòng. Dấu phẩy trong ngoặc kép và ngoặc kép thoát được bao phủ. Loại trừ giải nén luồng. Xếp ưu tiên: sai lệch dữ liệu trước, sau đó tiêu đề lỗi định dạng, cuối cùng hiệu năng tệp trên 50 MB."
+  },
+  "G123": {
+    "case": "GI04-vi",
+    "text": ""
+  },
+  "G124": {
+    "case": "GI44-en",
+    "text": "Could you provide the true positive rate, false positive rate, and overall accuracy for each class?"
+  },
+  "G125": {
+    "case": "GI04-en",
+    "text": ""
+  },
+  "G126": {
+    "case": "GI44-vi",
+    "text": "Bạn có thể gửi bảng xác suất thẩm định hoặc số liệu chính thống liên quan đến chi phí dương tính giả, chi phí âm tính giả và ngưỡng xác suất để chúng ta tính ngưỡng tối ưu không?"
+  },
+  "G127": {
+    "case": "GI38-en",
+    "text": "Draft a post-deployment monitoring plan template for a binary tabular classifier with monthly retraining. Prioritize missing-value spikes, follow up with PSI > 0.20 errors, and test delays after 10% missing values. Constraints: do not use paid MLOps platforms; format 4 numbered items under 85 words."
+  },
+  "G128": {
+    "case": "GI08-vi",
+    "text": "Bạn có thể cung cấp bảng tổng hợp dị ứng và mức trần ngân sách sau khi loại thông tin riêng tư không?"
+  },
+  "G129": {
+    "case": "GI40-vi",
+    "text": "Các lượt chạy benchmark cuối cùng chưa hoàn tất nhưng đừng hỏi bảng chỉ số.\n- Chỉ cần viết lại yêu cầu tạo mẫu Model Card trống cho bộ phân loại văn bản nội bộ gồm 5 mục: Mục đích sử dụng, Phạm vi ngoài mục tiêu, Tóm tắt dữ liệu huấn luyện, Chỉ số đánh giá và Hạn chế đã biết.\n- Ghi [CHỜ ĐIỀN] dưới mỗi mục và giữ dưới 90 từ."
+  },
+  "G130": {
+    "case": "GI17-en",
+    "text": ""
+  },
+  "G131": {
+    "case": "GI28-en",
+    "text": "The scanner has not exported the CVE report yet, so skip asking for the scan file.\n- Only rewrite a request to design a blank 5-column vulnerability tracker for an engineering manager with Component, Severity Tier, SLA Days, Owner Team, and Verification Evidence, plus 2 dummy rows such as COMP-01.\n- Use no real hostnames or exploit payloads."
+  },
+  "G132": {
+    "case": "GI01-vi",
+    "text": "Soạn thông báo ngắn cho cư dân chung cư về buổi kiểm tra xe đạp miễn phí hôm Chủ nhật từ 08:30 đến 11:30 tại Sân B. Tối đa 75 từ, không chèn đường dẫn hay nhắc tới phí dịch vụ. Giữ nguyên quy định: mỗi hộ tối đa 2 xe; ưu tiên kiểm tra xe trẻ em trước, rồi đến xe người lớn và cuối cùng là xe scooter điện; không nhận xe máy hoặc hàn khung xe."
+  },
+  "G133": {
+    "case": "GI29-en",
+    "text": ""
+  },
+  "G134": {
+    "case": "GI30-en",
+    "text": "Rewrite a request explaining authentication versus authorization to a new intern in exactly 2 sentences.\n- Do not use OAuth terminology."
+  },
+  "G135": {
+    "case": "GI05-vi",
+    "text": "Hãy viết lại yêu cầu soạn tấm biển 2 câu dán trên thùng quyên góp quần áo từ thiện của khu phố: nhắc người tặng giặt sạch đồ và tránh ghi địa chỉ nhà hoặc số điện thoại lên túi.\n- Giữ giọng ấm áp và không nêu tên thương hiệu."
+  },
+  "G136": {
+    "case": "GI02-en",
+    "text": "Rewrite this as a maintenance notice for residents on floors 4 through 12.\n- The North elevator stops from 13:00 to 16:30 on Thursday for cable inspection, while the South elevator stays open.\n- Prioritize wheelchair users first, then strollers, and luggage carts last.\n- Do not blame the contractor and do not add emergency phone numbers.\n- Limit the notice to at most 3 sentences."
+  },
+  "G137": {
+    "case": "GI42-en",
+    "text": "Rewrite a request explaining how L1 and L2 regularization affect feature weights to a second-year student in exactly 2 sentences.\n- Do not include math formulas."
+  },
+  "G138": {
+    "case": "GI04-en",
+    "text": "Create a 5-row empty Markdown table with Item Code, Condition Before, Condition After, Return Date, and Notes columns. Add 3 placeholder rows without including phone numbers or IDs."
+  },
+  "G139": {
+    "case": "GI38-vi",
+    "text": "Bài toán giám sát sau triển khai cho bộ phân loại bảng nhị phân chạy mỗi 6 giờ gồm bao nhiêu mẫu?"
+  },
+  "G140": {
+    "case": "GI35-en",
+    "text": "Should we immediately apply a patch for this new disclosure of the library vulnerability or hold off until the monthly update?"
+  },
+  "G141": {
+    "case": "GI14-en",
+    "text": "Refactor PostgreSQL pagination for an 80M-row orders archive table. Use ORDER BY created_at DESC, order_id DESC with INCLUDE ARCHIVED. Include index requirements before query changes. Keep soft-deleted rows only if include_archived=true. Use at most 120 words without ORM syntax."
+  },
+  "G142": {
+    "case": "GI13-en",
+    "text": "For any 429 and 5xx response, log the service name before the HTTP status code. Limit at most 5 retries with an initial delay of 2 seconds and increasing delays by 1 second per attempt until 60 seconds. Use at most 6 numbered steps in Go without mentioning Kafka."
+  },
+  "G143": {
+    "case": "GI31-vi",
+    "text": "Bạn có thể gửi bản xuất chính sách IAM và ma trận quyền dịch vụ liên quan đến các vai trò IAM đang vi phạm nguyên tắc đặc quyền tối thiểu không?"
+  },
+  "G144": {
+    "case": "GI19-vi",
+    "text": "Bạn có thể cung cấp bản kết xuất luồng và mô-đun bọc khóa sau khi loại thông tin riêng tư không?"
+  },
+  "G145": {
+    "case": "GI07-vi",
+    "text": "Bạn có thể gửi một phần của hai bảng hóa đơn tiện ích theo quý không?"
+  },
+  "G146": {
+    "case": "GI22-en",
+    "text": "What is the exact schema of the high-write event log database so I can recommend an appropriate sharding strategy?"
+  },
+  "G147": {
+    "case": "GI29-vi",
+    "text": "Đề xuất ít nhất 4 nguyên tắc phòng ngừa để nhóm backend che giấu địa chỉ email người dùng, mật khẩu, token và khóa riêng trước khi gửi nhật ký lên kho lưu trữ tập trung. Giữ độ dài dưới 65 từ và không kèm biểu thức chính quy."
+  },
+  "G148": {
+    "case": "GI16-vi",
+    "text": "Các phép đo độ trễ bộ nhớ đệm chưa hoàn tất nhưng đừng hỏi tệp benchmark.\n- Chỉ cần viết lại yêu cầu soạn mẫu ADR Markdown trống gồm 5 tiêu đề: Bối cảnh, Phương án đã xét, Quyết định, Hệ quả và Điều kiện quay lui.\n- Mỗi mục có đúng 1 dòng giữ chỗ và loại trừ bảng chi phí."
+  },
+  "G149": {
+    "case": "GI32-en",
+    "text": "Could you provide the sanitized firewall ruleset and subnet map with any private details removed?"
+  },
+  "G150": {
+    "case": "GI05-vi",
+    "text": "Viết lời nhắc đơn giản bằng hai câu để dán trên thùng quyên góp quần áo từ thiện. Nêu rõ cần giặt sạch đồ và tránh ghi địa chỉ nhà hoặc số điện thoại lên túi. Giữ giọng ấm áp và không nêu tên thương hiệu."
+  },
+  "G151": {
+    "case": "GI31-en",
+    "text": "Could you provide the IAM policy export and the service permission matrix with any private details removed?"
+  },
+  "G152": {
+    "case": "GI41-en",
+    "text": ""
+  }
+}

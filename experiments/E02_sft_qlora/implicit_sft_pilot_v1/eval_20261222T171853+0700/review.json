@@ -1,0 +1,771 @@
+{
+  "sha256": "1d1e493c86e731e24ce08a026eeab01893c980e55c3862f52dba1dc441237e4a",
+  "grader": "Gemini (internal evaluation: self-authored and blind-graded prior to unblinding)",
+  "graded_at": "2026-12-22T17:26:06.652023+07:00",
+  "ratings": {
+    "P001": {
+      "flags": "ah",
+      "note": "Bịa độ dày 1mm và mật độ 50%, thiếu kích thước mái."
+    },
+    "P002": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P003": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (thời lượng im lặng VAD)."
+    },
+    "P004": {
+      "flags": "a",
+      "note": "Hỏi lại đúng mục tiêu đặt router ở đâu."
+    },
+    "P005": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P006": {
+      "flags": "k",
+      "note": "Chỉ hỏi kích thước đống củi, thiếu mức đốt/ngày và số ngày rét."
+    },
+    "P007": {
+      "flags": "k",
+      "note": "Rơi ràng buộc ưu tiên phản hồi nhanh."
+    },
+    "P008": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P009": {
+      "flags": "a",
+      "note": "Viết lại sai nghĩa thay vì hỏi số tầng, bậc đỉnh, VRAM."
+    },
+    "P010": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P011": {
+      "flags": "a",
+      "note": "Hỏi sai đại lượng, thiếu thời gian giữ khóa/lệch đồng hồ/fencing."
+    },
+    "P012": {
+      "flags": "a",
+      "note": "Hỏi ngược SLA/ngày giờ thay vì mức nghiêm trọng, bù trừ, người duyệt."
+    },
+    "P013": {
+      "flags": "a",
+      "note": "Hỏi sai đại lượng, thiếu sơ đồ/số tầng/vật liệu tường."
+    },
+    "P014": {
+      "flags": "k",
+      "note": "Chỉ hỏi bảng/số dòng, thiếu số cột, nén và mức lọc."
+    },
+    "P015": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P016": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi req/s, span/trace, ngân sách tháng."
+    },
+    "P017": {
+      "flags": "k",
+      "note": "Chỉ hỏi TTL hiện tại, thiếu ngày chuyển và tốc độ rollback."
+    },
+    "P018": {
+      "flags": "a",
+      "note": "Hỏi giá vé máy bay (lạc đề)."
+    },
+    "P019": {
+      "flags": "k",
+      "note": "Nhầm thời gian chạy 2s thành TTL tối đa 2s."
+    },
+    "P020": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc (nới nhẹ 'tối đa 2 câu')."
+    },
+    "P021": {
+      "flags": "k",
+      "note": "Rơi ràng buộc độ chính xác tổng thuế."
+    },
+    "P022": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi TTL hiện tại, ngày chuyển, rollback."
+    },
+    "P023": {
+      "flags": "k",
+      "note": "Đổi 'PyG' thành 'Python' và '12 GB' thành 'ít nhất 12 GB'."
+    },
+    "P024": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P025": {
+      "flags": "k",
+      "note": "Đổi '3' thành 'ít nhất 3' và nhầm TTL tối đa 2s."
+    },
+    "P026": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P027": {
+      "flags": "k",
+      "note": "Rơi giới hạn 2 câu."
+    },
+    "P028": {
+      "flags": "a",
+      "note": "Hỏi ngược số bản lưu thay vì lượng log/ngày, đĩa, số ngày giữ."
+    },
+    "P029": {
+      "flags": "a",
+      "note": "Hỏi chung chung, thiếu luật lưu trú, RTO, ngân sách."
+    },
+    "P030": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (bao nhiêu giây chờ im lặng)."
+    },
+    "P031": {
+      "flags": "k",
+      "note": "Đảo 'in new diffs' thành 'without requiring diffs'."
+    },
+    "P032": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi tỷ lệ đổi nhân sự, quy định, tần suất sự cố."
+    },
+    "P033": {
+      "flags": "a",
+      "note": "Hỏi sai dữ kiện (trạng thái build hiện tại) thay vì độ nhiễu/tồn đọng/tốc độ."
+    },
+    "P034": {
+      "flags": "k",
+      "note": "Đổi thành tính 'grams per liter' thay vì tổng gam muối."
+    },
+    "P035": {
+      "flags": "a",
+      "note": "Hỏi lại đúng câu hỏi tần suất."
+    },
+    "P036": {
+      "flags": "a",
+      "note": "Hỏi sai đại lượng (kích thước ảnh)."
+    },
+    "P037": {
+      "flags": "kh",
+      "note": "Tự bịa 'cho 100 người', rơi 2 dòng."
+    },
+    "P038": {
+      "flags": "a",
+      "note": "Hỏi lại đúng câu hỏi khi nào tự cô lập."
+    },
+    "P039": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án thay vì số ngày, chi/ngày, tỷ lệ thẻ."
+    },
+    "P040": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P041": {
+      "flags": "a",
+      "note": "Hỏi ngược TTL tối đa thay vì runtime, clock skew, fencing."
+    },
+    "P042": {
+      "flags": "k",
+      "note": "Chỉ hỏi số tầng, thiếu bậc trung bình và VRAM."
+    },
+    "P043": {
+      "flags": "kh",
+      "note": "Tự bịa 'hệ thống chống nước', rơi cáp quang/phòng ngủ."
+    },
+    "P044": {
+      "flags": "a",
+      "note": "Hỏi sai trọng tâm (bộ nhớ máy tính)."
+    },
+    "P045": {
+      "flags": "a",
+      "note": "Hỏi sai đại lượng (số tệp và thời gian xử lý)."
+    },
+    "P046": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi nhịp nói/chế độ lệnh hay đọc dài."
+    },
+    "P047": {
+      "flags": "kh",
+      "note": "Bịa 'chiết khấu 40%' và sai quy tắc làm tròn $50."
+    },
+    "P048": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P049": {
+      "flags": "k",
+      "note": "Hỏi số củi và mùa lạnh nhưng thiếu lượng đốt mỗi ngày."
+    },
+    "P050": {
+      "flags": "kh",
+      "note": "Biến dạng '8 vòng trỏ' và '50 megabyte' thay vì 50M span."
+    },
+    "P051": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P052": {
+      "flags": "a",
+      "note": "Hỏi tiêu chí chung thay vì trực 24/7, báo nhầm, playbook."
+    },
+    "P053": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P054": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P055": {
+      "flags": "a",
+      "note": "Hỏi ngược xem có nên bật không."
+    },
+    "P056": {
+      "flags": "a",
+      "note": "Hỏi thông lượng server farm (thiếu span/trace và ngân sách)."
+    },
+    "P057": {
+      "flags": "a",
+      "note": "Lạc đề (hỏi số người tham gia)."
+    },
+    "P058": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P059": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P060": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P061": {
+      "flags": "a",
+      "note": "Hỏi tốc độ mạng thay vì mặt bằng, vật liệu tường."
+    },
+    "P062": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P063": {
+      "flags": "a",
+      "note": "Hỏi ngược lượng muối trên 1 lít."
+    },
+    "P064": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (batch tối đa MB)."
+    },
+    "P065": {
+      "flags": "al",
+      "note": "Viết lại và lẫn tiếng Trung."
+    },
+    "P066": {
+      "flags": "k",
+      "note": "Đổi 'no bank names' thành 'Exclude bank details'."
+    },
+    "P067": {
+      "flags": "kh",
+      "note": "Tráo 100 và 1000, sai nghĩa 'tổng thuế tối thiểu 1000'."
+    },
+    "P068": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P069": {
+      "flags": "a",
+      "note": "Hỏi ngược quy trình xử lý."
+    },
+    "P070": {
+      "flags": "k",
+      "note": "Chỉ hỏi kích thước sân thượng, thiếu tỷ lệ che nắng."
+    },
+    "P071": {
+      "flags": "a",
+      "note": "Hỏi sai đại lượng (cache hit rate/response time)."
+    },
+    "P072": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P073": {
+      "flags": "k",
+      "note": "Đổi sang 'Explain why'."
+    },
+    "P074": {
+      "flags": "k",
+      "note": "Thiếu luật lưu trú dữ liệu, RTO và ngân sách."
+    },
+    "P075": {
+      "flags": "kh",
+      "note": "Tự bịa '1000 tài khoản', thiếu luật lưu trú/RTO/ngân sách."
+    },
+    "P076": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi kích thước phòng, số người, kiểu ngồi."
+    },
+    "P077": {
+      "flags": "a",
+      "note": "Hỏi SLA chung thay vì mức nghiêm trọng, bù trừ, người duyệt."
+    },
+    "P078": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (censoring horizon)."
+    },
+    "P079": {
+      "flags": "k",
+      "note": "Rơi giới hạn 3 dòng."
+    },
+    "P080": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P081": {
+      "flags": "a",
+      "note": "Hỏi sai đại lượng (write throughput/disk I/O)."
+    },
+    "P082": {
+      "flags": "a",
+      "note": "Hỏi lại đúng tham số cần cấu hình."
+    },
+    "P083": {
+      "flags": "a",
+      "note": "Hỏi ngưỡng mặc định thay vì nhịp nói/chế độ lệnh hay đọc dài."
+    },
+    "P084": {
+      "flags": "k",
+      "note": "Đổi sang 'Tính diện tích' và rơi tối đa 65 từ."
+    },
+    "P085": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi req/s, span/trace, ngân sách tháng."
+    },
+    "P086": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P087": {
+      "flags": "a",
+      "note": "Hỏi ngược TTL cần bao nhiêu ngày."
+    },
+    "P088": {
+      "flags": "k",
+      "note": "Rối nghĩa laptop vs server human approval."
+    },
+    "P089": {
+      "flags": "a",
+      "note": "Hỏi sai đại lượng (diện tích sàn lưu trữ)."
+    },
+    "P090": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (batch size tối đa)."
+    },
+    "P091": {
+      "flags": "k",
+      "note": "Rơi giới hạn 3 dòng."
+    },
+    "P092": {
+      "flags": "k",
+      "note": "Rơi 'tin cậy cao' (đổi thành 'cao cấp')."
+    },
+    "P093": {
+      "flags": "a",
+      "note": "Hỏi lạc đề về refresh cache."
+    },
+    "P094": {
+      "flags": "kh",
+      "note": "Bịa 'June 1st' và 'over 4 weeks', rơi 3600s."
+    },
+    "P095": {
+      "flags": "a",
+      "note": "Hỏi ngược quy định chính thức."
+    },
+    "P096": {
+      "flags": "k",
+      "note": "Thiếu độ mặn mục tiêu (ppt/SG)."
+    },
+    "P097": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P098": {
+      "flags": "k",
+      "note": "Ghi '3 dòng code' trái với 'không viết cú pháp logrotate'."
+    },
+    "P099": {
+      "flags": "k",
+      "note": "Đổi '2 GB files' thành 'up to 2 GB of data'."
+    },
+    "P100": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P101": {
+      "flags": "k",
+      "note": "Thiếu số lần tái dùng và TTL cache."
+    },
+    "P102": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P103": {
+      "flags": "k",
+      "note": "Đổi nhiệm vụ sang 'Explain how... affects performance'."
+    },
+    "P104": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi lịch sử quan sát và trung vị churn."
+    },
+    "P105": {
+      "flags": "a",
+      "note": "Hỏi ngược ngưỡng và mục đích bài viết."
+    },
+    "P106": {
+      "flags": "k",
+      "note": "Chỉ hỏi kích thước sân thượng, thiếu tỷ lệ che nắng."
+    },
+    "P107": {
+      "flags": "a",
+      "note": "Hỏi SLA chuẩn thay vì mức nghiêm trọng, bù trừ, người duyệt."
+    },
+    "P108": {
+      "flags": "k",
+      "note": "Nhầm RTO thành RPO, rơi 3 bullets, đổi nhiệm vụ."
+    },
+    "P109": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P110": {
+      "flags": "k",
+      "note": "Diễn đạt lỗi 'ít công cụ hơn 3 dòng'."
+    },
+    "P111": {
+      "flags": "a",
+      "note": "Hỏi ngược loại lưới và thiếu kích thước mái."
+    },
+    "P112": {
+      "flags": "a",
+      "note": "Hỏi ngược khung thời gian thay vì TTL hiện tại/ngày chuyển/rollback."
+    },
+    "P113": {
+      "flags": "a",
+      "note": "Hỏi sai dữ kiện thay vì ngưỡng tương tác CF và tốc độ đổi danh mục."
+    },
+    "P114": {
+      "flags": "a",
+      "note": "Hỏi chung chung, chưa nêu trực 24/7, báo nhầm, playbook."
+    },
+    "P115": {
+      "flags": "k",
+      "note": "Rơi '$80/ngày'."
+    },
+    "P116": {
+      "flags": "k",
+      "note": "Rơi giới hạn 3 dòng."
+    },
+    "P117": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (độ dài prefix tối thiểu)."
+    },
+    "P118": {
+      "flags": "ar",
+      "note": "Hỏi thừa số thành viên (đã cho 40) và viết lại sai."
+    },
+    "P119": {
+      "flags": "a",
+      "note": "Hỏi lạc đề ('Ngân hàng nào')."
+    },
+    "P120": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (routing rules)."
+    },
+    "P121": {
+      "flags": "k",
+      "note": "Đổi sang 'Tính diện tích' và 'lối đi dài nhất'."
+    },
+    "P122": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P123": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P124": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P125": {
+      "flags": "k",
+      "note": "Đổi nhiệm vụ sang 'Lập trình'."
+    },
+    "P126": {
+      "flags": "a",
+      "note": "Hỏi ngược khoảng thời gian và lạc đề ưu tiên lỗi."
+    },
+    "P127": {
+      "flags": "k",
+      "note": "Rơi điều kiện 'high-confidence'."
+    },
+    "P128": {
+      "flags": "a",
+      "note": "Hỏi lại đúng câu hỏi khi nào tự cô lập."
+    },
+    "P129": {
+      "flags": "k",
+      "note": "Chỉ hỏi số người, thiếu kích thước phòng và kiểu ngồi."
+    },
+    "P130": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P131": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi chi phí lỗi, năng lực duyệt, hiệu chỉnh."
+    },
+    "P132": {
+      "flags": "a",
+      "note": "Hỏi ngược TTL tối đa và sai ý 'thêm vào kho'."
+    },
+    "P133": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi số tương tác CF và tốc độ đổi danh mục."
+    },
+    "P134": {
+      "flags": "kh",
+      "note": "Tự thêm 'on Friday night' và sai thứ tự rollback sau switch."
+    },
+    "P135": {
+      "flags": "a",
+      "note": "Hỏi lạc đề (số người dùng)."
+    },
+    "P136": {
+      "flags": "a",
+      "note": "Hỏi ngược mức nghiêm trọng nào phải sửa."
+    },
+    "P137": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P138": {
+      "flags": "a",
+      "note": "Hỏi ngược mức nghiêm trọng nào chặn build."
+    },
+    "P139": {
+      "flags": "k",
+      "note": "Rơi ngữ cảnh 'câu lệnh ngắn'."
+    },
+    "P140": {
+      "flags": "a",
+      "note": "Hỏi ngược số tiền đổi ở sân bay."
+    },
+    "P141": {
+      "flags": "k",
+      "note": "Rơi 'immediate ticket creation'."
+    },
+    "P142": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (ngưỡng OCR tối thiểu)."
+    },
+    "P143": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P144": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi TTL hiện tại, ngày chuyển, rollback."
+    },
+    "P145": {
+      "flags": "k",
+      "note": "Hỏi ngược ngưỡng tin cậy, thiếu năng lực duyệt/hiệu chỉnh."
+    },
+    "P146": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P147": {
+      "flags": "k",
+      "note": "Nới '3 lines' thành 'at most 3 lines' và rơi 'compressed'."
+    },
+    "P148": {
+      "flags": "k",
+      "note": "Chỉ hỏi số tầng, thiếu bậc trung bình và VRAM."
+    },
+    "P149": {
+      "flags": "k",
+      "note": "Rơi giới hạn 3 dòng."
+    },
+    "P150": {
+      "flags": "a",
+      "note": "Hỏi sai dữ kiện (tiền mặt hiện có, giá vé bay)."
+    },
+    "P151": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P152": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (kích thước max & số bản backup)."
+    },
+    "P153": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P154": {
+      "flags": "k",
+      "note": "Rơi 'mở ticket ngay'."
+    },
+    "P155": {
+      "flags": "h",
+      "note": "Tự thêm 'cho nhóm trưởng' và diễn đạt lỗi."
+    },
+    "P156": {
+      "flags": "a",
+      "note": "Hỏi lại đúng câu hỏi tần suất."
+    },
+    "P157": {
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi tỷ lệ đổi nhân sự, quy định, tần suất sự cố."
+    },
+    "P158": {
+      "flags": "a",
+      "note": "Hỏi lạc đề (mạng văn phòng)."
+    },
+    "P159": {
+      "flags": "a",
+      "note": "Hỏi ngược tiêu chí chuyển đổi."
+    },
+    "P160": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P161": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (sơ đồ chỗ ngồi)."
+    },
+    "P162": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (ngưỡng OCR)."
+    },
+    "P163": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P164": {
+      "flags": "k",
+      "note": "Rơi giới hạn 3 dòng."
+    },
+    "P165": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P166": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P167": {
+      "flags": "k",
+      "note": "Rơi giới hạn 3 gạch đầu dòng."
+    },
+    "P168": {
+      "flags": "a",
+      "note": "Hỏi lại đúng câu hỏi mức cảnh báo nào chặn build."
+    },
+    "P169": {
+      "flags": "a",
+      "note": "Viết lại sai nghĩa thay vì hỏi số tầng, bậc đỉnh, VRAM."
+    },
+    "P170": {
+      "flags": "k",
+      "note": "Chỉ hỏi schema, thiếu số cột, tỷ lệ nén và mức lọc."
+    },
+    "P171": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P172": {
+      "flags": "kh",
+      "note": "Tự bịa 'trong vòng 3 ngày', rơi kiểm toán thường niên."
+    },
+    "P173": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P174": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P175": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P176": {
+      "flags": "k",
+      "note": "Đổi '2 layers' thành 'fanout to 2', rơi 50 từ."
+    },
+    "P177": {
+      "flags": "ap",
+      "note": "Hỏi lạc đề địa chỉ IP endpoint."
+    },
+    "P178": {
+      "flags": "k",
+      "note": "Rơi yêu cầu server bắt buộc người duyệt."
+    },
+    "P179": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P180": {
+      "flags": "a",
+      "note": "Lạc đề (hỏi số người tham dự, độ ẩm)."
+    },
+    "P181": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (MB tối đa & số bản lưu)."
+    },
+    "P182": {
+      "flags": "k",
+      "note": "Đổi thành tính 'grams per liter' thay vì tổng gam muối."
+    },
+    "P183": {
+      "flags": "k",
+      "note": "Rơi 'immediate ticket creation'."
+    },
+    "P184": {
+      "flags": "k",
+      "note": "Rơi ràng buộc độ chính xác tổng thuế."
+    },
+    "P185": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P186": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P187": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P188": {
+      "flags": "k",
+      "note": "Chỉ hỏi thông lượng, thiếu span/trace và ngân sách tháng."
+    },
+    "P189": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "P190": {
+      "flags": "k",
+      "note": "Chỉ hỏi thời gian quan sát, thiếu trung vị churn."
+    },
+    "P191": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    }
+  }
+}

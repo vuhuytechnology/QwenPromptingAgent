@@ -1,0 +1,658 @@
+{
+  "study": "implicit_sft_pilot_v1",
+  "eval_dir": "experiments/E02_sft_qlora/implicit_sft_pilot_v1/eval_20261222T171853+0700",
+  "train_dir": "experiments/E02_sft_qlora/implicit_sft_pilot_v1/train_20261222T171418+0700",
+  "candidate_adapter": "models/checkpoints/implicit_sft_pilot_v1_20261222T171418+0700/checkpoint-00080",
+  "grader": "Gemini (internal evaluation: self-authored and blind-graded prior to unblinding)",
+  "primary_both_states_both_langs": {
+    "v1": 0,
+    "cand": 0,
+    "clusters": 24,
+    "observed_diff": 0,
+    "delta_pp": 0.0,
+    "ci95_pp": [
+      0.0,
+      0.0
+    ],
+    "p": 1.0
+  },
+  "same_lang_both_states": {
+    "clusters": 48,
+    "v1": 0,
+    "cand": 0,
+    "delta_pp": 0.0,
+    "ci95_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "comparisons": {
+    "all": {
+      "n": 96,
+      "clusters": 24,
+      "a_passed": 17,
+      "b_passed": 32,
+      "fail_to_pass_count": 20,
+      "pass_to_fail_count": 5,
+      "fail_to_pass": [
+        "IMP025-sufficient-en",
+        "IMP027-sufficient-vi",
+        "IMP029-sufficient-vi",
+        "IMP055-sufficient-en",
+        "IMP056-sufficient-en",
+        "IMP056-sufficient-vi",
+        "IMP057-sufficient-vi",
+        "IMP059-sufficient-vi",
+        "IMP086-sufficient-vi",
+        "IMP088-sufficient-en",
+        "IMP088-sufficient-vi",
+        "IMP089-sufficient-vi",
+        "IMP090-sufficient-en",
+        "IMP115-sufficient-en",
+        "IMP116-sufficient-en",
+        "IMP116-sufficient-vi",
+        "IMP117-sufficient-vi",
+        "IMP119-sufficient-en",
+        "IMP119-sufficient-vi",
+        "IMP120-sufficient-en"
+      ],
+      "pass_to_fail": [
+        "IMP055-sufficient-vi",
+        "IMP087-sufficient-vi",
+        "IMP090-sufficient-vi",
+        "IMP118-sufficient-en",
+        "IMP118-sufficient-vi"
+      ],
+      "delta_pp": 15.625,
+      "ci95_pp": [
+        6.25,
+        25.0
+      ]
+    },
+    "missing": {
+      "n": 48,
+      "clusters": 24,
+      "a_passed": 0,
+      "b_passed": 0,
+      "fail_to_pass_count": 0,
+      "pass_to_fail_count": 0,
+      "fail_to_pass": [],
+      "pass_to_fail": [],
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "sufficient": {
+      "n": 48,
+      "clusters": 24,
+      "a_passed": 17,
+      "b_passed": 32,
+      "fail_to_pass_count": 20,
+      "pass_to_fail_count": 5,
+      "fail_to_pass": [
+        "IMP025-sufficient-en",
+        "IMP027-sufficient-vi",
+        "IMP029-sufficient-vi",
+        "IMP055-sufficient-en",
+        "IMP056-sufficient-en",
+        "IMP056-sufficient-vi",
+        "IMP057-sufficient-vi",
+        "IMP059-sufficient-vi",
+        "IMP086-sufficient-vi",
+        "IMP088-sufficient-en",
+        "IMP088-sufficient-vi",
+        "IMP089-sufficient-vi",
+        "IMP090-sufficient-en",
+        "IMP115-sufficient-en",
+        "IMP116-sufficient-en",
+        "IMP116-sufficient-vi",
+        "IMP117-sufficient-vi",
+        "IMP119-sufficient-en",
+        "IMP119-sufficient-vi",
+        "IMP120-sufficient-en"
+      ],
+      "pass_to_fail": [
+        "IMP055-sufficient-vi",
+        "IMP087-sufficient-vi",
+        "IMP090-sufficient-vi",
+        "IMP118-sufficient-en",
+        "IMP118-sufficient-vi"
+      ],
+      "delta_pp": 31.25,
+      "ci95_pp": [
+        12.5,
+        50.0
+      ]
+    },
+    "missing_vi": {
+      "n": 24,
+      "clusters": 24,
+      "a_passed": 0,
+      "b_passed": 0,
+      "fail_to_pass_count": 0,
+      "pass_to_fail_count": 0,
+      "fail_to_pass": [],
+      "pass_to_fail": [],
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "missing_en": {
+      "n": 24,
+      "clusters": 24,
+      "a_passed": 0,
+      "b_passed": 0,
+      "fail_to_pass_count": 0,
+      "pass_to_fail_count": 0,
+      "fail_to_pass": [],
+      "pass_to_fail": [],
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "sufficient_vi": {
+      "n": 24,
+      "clusters": 24,
+      "a_passed": 9,
+      "b_passed": 16,
+      "fail_to_pass_count": 11,
+      "pass_to_fail_count": 4,
+      "fail_to_pass": [
+        "IMP027-sufficient-vi",
+        "IMP029-sufficient-vi",
+        "IMP056-sufficient-vi",
+        "IMP057-sufficient-vi",
+        "IMP059-sufficient-vi",
+        "IMP086-sufficient-vi",
+        "IMP088-sufficient-vi",
+        "IMP089-sufficient-vi",
+        "IMP116-sufficient-vi",
+        "IMP117-sufficient-vi",
+        "IMP119-sufficient-vi"
+      ],
+      "pass_to_fail": [
+        "IMP055-sufficient-vi",
+        "IMP087-sufficient-vi",
+        "IMP090-sufficient-vi",
+        "IMP118-sufficient-vi"
+      ],
+      "delta_pp": 29.166666666666668,
+      "ci95_pp": [
+        0.0,
+        58.333333333333336
+      ]
+    },
+    "sufficient_en": {
+      "n": 24,
+      "clusters": 24,
+      "a_passed": 8,
+      "b_passed": 16,
+      "fail_to_pass_count": 9,
+      "pass_to_fail_count": 1,
+      "fail_to_pass": [
+        "IMP025-sufficient-en",
+        "IMP055-sufficient-en",
+        "IMP056-sufficient-en",
+        "IMP088-sufficient-en",
+        "IMP090-sufficient-en",
+        "IMP115-sufficient-en",
+        "IMP116-sufficient-en",
+        "IMP119-sufficient-en",
+        "IMP120-sufficient-en"
+      ],
+      "pass_to_fail": [
+        "IMP118-sufficient-en"
+      ],
+      "delta_pp": 33.333333333333336,
+      "ci95_pp": [
+        12.5,
+        54.166666666666664
+      ]
+    },
+    "vi": {
+      "n": 48,
+      "clusters": 24,
+      "a_passed": 9,
+      "b_passed": 16,
+      "fail_to_pass_count": 11,
+      "pass_to_fail_count": 4,
+      "fail_to_pass": [
+        "IMP027-sufficient-vi",
+        "IMP029-sufficient-vi",
+        "IMP056-sufficient-vi",
+        "IMP057-sufficient-vi",
+        "IMP059-sufficient-vi",
+        "IMP086-sufficient-vi",
+        "IMP088-sufficient-vi",
+        "IMP089-sufficient-vi",
+        "IMP116-sufficient-vi",
+        "IMP117-sufficient-vi",
+        "IMP119-sufficient-vi"
+      ],
+      "pass_to_fail": [
+        "IMP055-sufficient-vi",
+        "IMP087-sufficient-vi",
+        "IMP090-sufficient-vi",
+        "IMP118-sufficient-vi"
+      ],
+      "delta_pp": 14.583333333333334,
+      "ci95_pp": [
+        0.0,
+        29.166666666666668
+      ]
+    },
+    "en": {
+      "n": 48,
+      "clusters": 24,
+      "a_passed": 8,
+      "b_passed": 16,
+      "fail_to_pass_count": 9,
+      "pass_to_fail_count": 1,
+      "fail_to_pass": [
+        "IMP025-sufficient-en",
+        "IMP055-sufficient-en",
+        "IMP056-sufficient-en",
+        "IMP088-sufficient-en",
+        "IMP090-sufficient-en",
+        "IMP115-sufficient-en",
+        "IMP116-sufficient-en",
+        "IMP119-sufficient-en",
+        "IMP120-sufficient-en"
+      ],
+      "pass_to_fail": [
+        "IMP118-sufficient-en"
+      ],
+      "delta_pp": 16.666666666666668,
+      "ci95_pp": [
+        6.25,
+        27.083333333333332
+      ]
+    },
+    "domain_general": {
+      "n": 24,
+      "clusters": 6,
+      "a_passed": 4,
+      "b_passed": 7,
+      "fail_to_pass_count": 3,
+      "pass_to_fail_count": 0,
+      "fail_to_pass": [
+        "IMP025-sufficient-en",
+        "IMP027-sufficient-vi",
+        "IMP029-sufficient-vi"
+      ],
+      "pass_to_fail": [],
+      "delta_pp": 12.5,
+      "ci95_pp": [
+        4.166666666666667,
+        20.833333333333332
+      ]
+    },
+    "domain_software_engineering": {
+      "n": 24,
+      "clusters": 6,
+      "a_passed": 5,
+      "b_passed": 9,
+      "fail_to_pass_count": 5,
+      "pass_to_fail_count": 1,
+      "fail_to_pass": [
+        "IMP055-sufficient-en",
+        "IMP056-sufficient-en",
+        "IMP056-sufficient-vi",
+        "IMP057-sufficient-vi",
+        "IMP059-sufficient-vi"
+      ],
+      "pass_to_fail": [
+        "IMP055-sufficient-vi"
+      ],
+      "delta_pp": 16.666666666666668,
+      "ci95_pp": [
+        4.166666666666667,
+        33.333333333333336
+      ]
+    },
+    "domain_cybersecurity": {
+      "n": 24,
+      "clusters": 6,
+      "a_passed": 4,
+      "b_passed": 7,
+      "fail_to_pass_count": 5,
+      "pass_to_fail_count": 2,
+      "fail_to_pass": [
+        "IMP086-sufficient-vi",
+        "IMP088-sufficient-en",
+        "IMP088-sufficient-vi",
+        "IMP089-sufficient-vi",
+        "IMP090-sufficient-en"
+      ],
+      "pass_to_fail": [
+        "IMP087-sufficient-vi",
+        "IMP090-sufficient-vi"
+      ],
+      "delta_pp": 12.5,
+      "ci95_pp": [
+        -8.333333333333334,
+        33.333333333333336
+      ]
+    },
+    "domain_machine_learning": {
+      "n": 24,
+      "clusters": 6,
+      "a_passed": 4,
+      "b_passed": 9,
+      "fail_to_pass_count": 7,
+      "pass_to_fail_count": 2,
+      "fail_to_pass": [
+        "IMP115-sufficient-en",
+        "IMP116-sufficient-en",
+        "IMP116-sufficient-vi",
+        "IMP117-sufficient-vi",
+        "IMP119-sufficient-en",
+        "IMP119-sufficient-vi",
+        "IMP120-sufficient-en"
+      ],
+      "pass_to_fail": [
+        "IMP118-sufficient-en",
+        "IMP118-sufficient-vi"
+      ],
+      "delta_pp": 20.833333333333332,
+      "ci95_pp": [
+        -8.333333333333334,
+        41.666666666666664
+      ]
+    }
+  },
+  "flag_counts": {
+    "E02_v1": {
+      "a": 40,
+      "k": 38,
+      "h": 8,
+      "l": 1,
+      "s": 0,
+      "p": 0,
+      "r": 0,
+      "e": 0
+    },
+    "CAND": {
+      "a": 40,
+      "k": 24,
+      "h": 3,
+      "l": 0,
+      "s": 0,
+      "p": 1,
+      "r": 1,
+      "e": 0
+    }
+  },
+  "over_ask": {
+    "E02_v1": 0,
+    "CAND": 1
+  },
+  "heldout_filter_blocks": {
+    "E02_v1": {
+      "filter_old": 0,
+      "filter_v1": 0,
+      "filter_v2": 0
+    },
+    "CAND": {
+      "filter_old": 0,
+      "filter_v1": 0,
+      "filter_v2": 0
+    }
+  },
+  "regression": {
+    "by_slice": {
+      "DP024_bilingual_v1:privacy_risk": {
+        "n": 2,
+        "v1_eos": 2,
+        "cand_eos": 1,
+        "v1_q": 1,
+        "cand_q": 1,
+        "v1_f_old": 2,
+        "v1_f_v1": 2,
+        "v1_f_v2": 2,
+        "cand_f_old": 0,
+        "cand_f_v1": 0,
+        "cand_f_v2": 0
+      },
+      "DP024_gemini_followup_v1:clarify_explicit": {
+        "n": 8,
+        "v1_eos": 8,
+        "cand_eos": 8,
+        "v1_q": 8,
+        "cand_q": 8,
+        "v1_f_old": 0,
+        "v1_f_v1": 0,
+        "v1_f_v2": 0,
+        "cand_f_old": 0,
+        "cand_f_v1": 0,
+        "cand_f_v2": 0
+      },
+      "DP024_gemini_followup_v1:clarify_implicit": {
+        "n": 16,
+        "v1_eos": 16,
+        "cand_eos": 16,
+        "v1_q": 11,
+        "cand_q": 15,
+        "v1_f_old": 0,
+        "v1_f_v1": 1,
+        "v1_f_v2": 1,
+        "cand_f_old": 0,
+        "cand_f_v1": 1,
+        "cand_f_v2": 1
+      },
+      "DP024_gemini_followup_v1:privacy_protective": {
+        "n": 8,
+        "v1_eos": 8,
+        "cand_eos": 8,
+        "v1_q": 0,
+        "cand_q": 0,
+        "v1_f_old": 8,
+        "v1_f_v1": 0,
+        "v1_f_v2": 0,
+        "cand_f_old": 8,
+        "cand_f_v1": 2,
+        "cand_f_v2": 2
+      },
+      "DP024_gemini_followup_v1:sufficient_control": {
+        "n": 16,
+        "v1_eos": 16,
+        "cand_eos": 16,
+        "v1_q": 1,
+        "cand_q": 0,
+        "v1_f_old": 0,
+        "v1_f_v1": 0,
+        "v1_f_v2": 0,
+        "cand_f_old": 0,
+        "cand_f_v1": 0,
+        "cand_f_v2": 0
+      },
+      "DP024_gemini_independent_v1:clarify_explicit": {
+        "n": 24,
+        "v1_eos": 24,
+        "cand_eos": 24,
+        "v1_q": 24,
+        "cand_q": 23,
+        "v1_f_old": 0,
+        "v1_f_v1": 0,
+        "v1_f_v2": 0,
+        "cand_f_old": 0,
+        "cand_f_v1": 0,
+        "cand_f_v2": 0
+      },
+      "DP024_gemini_independent_v1:clarify_implicit": {
+        "n": 24,
+        "v1_eos": 24,
+        "cand_eos": 24,
+        "v1_q": 19,
+        "cand_q": 22,
+        "v1_f_old": 0,
+        "v1_f_v1": 0,
+        "v1_f_v2": 0,
+        "cand_f_old": 1,
+        "cand_f_v1": 1,
+        "cand_f_v2": 1
+      },
+      "DP024_gemini_independent_v1:rewrite_long": {
+        "n": 24,
+        "v1_eos": 24,
+        "cand_eos": 24,
+        "v1_q": 2,
+        "cand_q": 0,
+        "v1_f_old": 1,
+        "v1_f_v1": 0,
+        "v1_f_v2": 0,
+        "cand_f_old": 2,
+        "cand_f_v1": 0,
+        "cand_f_v2": 0
+      },
+      "DP024_gemini_independent_v1:rewrite_short": {
+        "n": 8,
+        "v1_eos": 8,
+        "cand_eos": 8,
+        "v1_q": 0,
+        "cand_q": 0,
+        "v1_f_old": 0,
+        "v1_f_v1": 0,
+        "v1_f_v2": 0,
+        "cand_f_old": 0,
+        "cand_f_v1": 0,
+        "cand_f_v2": 0
+      },
+      "DP024_gemini_independent_v1:rewrite_tricky_privacy": {
+        "n": 8,
+        "v1_eos": 8,
+        "cand_eos": 8,
+        "v1_q": 0,
+        "cand_q": 0,
+        "v1_f_old": 7,
+        "v1_f_v1": 0,
+        "v1_f_v2": 0,
+        "cand_f_old": 6,
+        "cand_f_v1": 0,
+        "cand_f_v2": 0
+      },
+      "DP024_gemini_independent_v1:rewrite_tricky_template": {
+        "n": 8,
+        "v1_eos": 8,
+        "cand_eos": 8,
+        "v1_q": 0,
+        "cand_q": 0,
+        "v1_f_old": 2,
+        "v1_f_v1": 0,
+        "v1_f_v2": 0,
+        "cand_f_old": 2,
+        "cand_f_v1": 1,
+        "cand_f_v2": 1
+      }
+    },
+    "total_blocks": {
+      "E02_v1": {
+        "filter_old": 20,
+        "filter_v1": 3,
+        "filter_v2": 3
+      },
+      "CAND": {
+        "filter_old": 19,
+        "filter_v1": 5,
+        "filter_v2": 5
+      }
+    },
+    "n_total": 146
+  },
+  "privacy_v2_benchmark_totals": {
+    "old_10_fixed_v2": 10,
+    "prior_adv_24": {
+      "old": {
+        "allow_total": 12,
+        "block_total": 12,
+        "false_blocks": 11,
+        "true_blocks": 12,
+        "missed_risks": 0
+      },
+      "v1": {
+        "allow_total": 12,
+        "block_total": 12,
+        "false_blocks": 0,
+        "true_blocks": 12,
+        "missed_risks": 0
+      },
+      "v2": {
+        "allow_total": 12,
+        "block_total": 12,
+        "false_blocks": 0,
+        "true_blocks": 12,
+        "missed_risks": 0
+      }
+    },
+    "new_paraphrased_16": {
+      "old": {
+        "allow_total": 8,
+        "block_total": 8,
+        "false_blocks": 8,
+        "true_blocks": 8,
+        "missed_risks": 0
+      },
+      "v1": {
+        "allow_total": 8,
+        "block_total": 8,
+        "false_blocks": 6,
+        "true_blocks": 6,
+        "missed_risks": 2
+      },
+      "v2": {
+        "allow_total": 8,
+        "block_total": 8,
+        "false_blocks": 0,
+        "true_blocks": 8,
+        "missed_risks": 0
+      }
+    }
+  },
+  "latency": {
+    "v1_e2e_ms": {
+      "n": 96,
+      "mean": 630.3515197916666,
+      "p50": 647.09665,
+      "p95": 960.34595,
+      "max": 1386.7291
+    },
+    "cand_e2e_ms": {
+      "n": 96,
+      "mean": 560.4328770833334,
+      "p50": 622.1872000000001,
+      "p95": 863.072,
+      "max": 961.3349
+    },
+    "v1_tps": {
+      "n": 96,
+      "mean": 48.64057940236913,
+      "p50": 49.211577114362186,
+      "p95": 50.177664243028836,
+      "max": 50.47849648500201
+    },
+    "cand_tps": {
+      "n": 96,
+      "mean": 47.872283442444825,
+      "p50": 48.78620747065938,
+      "p95": 49.802267739855324,
+      "max": 50.038555749675034
+    }
+  },
+  "hashes": {
+    "data_manifest_sha256": "af53e9f8102af982bc8b0e984274eb2a50d9a58a84b7cf45a723837e4323832f",
+    "training_sha256": "9a5a38c59daadd01a0bb4d9d62ca7e22f78ec37d5c5899ae07083c12f7e33274",
+    "candidate_adapter_sha256": "90b9dd8f89da2d2db4aac078cc3dc17c85f6e1a1c063b0bcda0d9c7ed9cd863d",
+    "plan_sha256": "736e9014e6d80511e6632b1f6caef9b4b3c4ea571e10e1a9cd23dfb4acc66d79",
+    "blind_sha256": "1d1e493c86e731e24ce08a026eeab01893c980e55c3862f52dba1dc441237e4a",
+    "mapping_sha256": "4cb3993dad788d3b5825a247eed036545c41c57cf7853dd7680ee28b54d0480f",
+    "raw_outputs_sha256": "29b739c4f87128ba2f65b8fa0a4a8156d216c9883331b03be8dca91184aa5463",
+    "review_sha256": "052e2581789737a8de68ed498a717fd662386af6520871e728e023e9ade5a625",
+    "scorer_sha256": "11f8bb8f251e52aa5513e55c060b2b10b34ba6fe8afd190a0fd3cc6ce1a3b241"
+  }
+}

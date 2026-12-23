@@ -1,0 +1,766 @@
+{
+  "P001": {
+    "case": "IMP026-missing-vi",
+    "text": "Vì loại lưới che nắng thường có độ dày 1mm và mật độ chống nắng 50%, bạn định dùng lưới che nắng cho khu vực nào?"
+  },
+  "P002": {
+    "case": "IMP088-sufficient-en",
+    "text": "Evaluate KMS replication for 2 regions within the same jurisdiction (no cloud vendors) in 3 bullet points under 15-minute recovery time objective."
+  },
+  "P003": {
+    "case": "IMP118-missing-en",
+    "text": "What duration should be used for the end-of-speech silence in voice activity detection?"
+  },
+  "P004": {
+    "case": "IMP027-missing-vi",
+    "text": "Đặt router Wi-Fi ở đâu để giảm tối đa sóng yếu phía sau?"
+  },
+  "P005": {
+    "case": "IMP085-sufficient-en",
+    "text": "Outline a tabletop training schedule for a 40-person fintech-adjacent team under annual audit requirements, including 3 bullet points without mentioning external consultants."
+  },
+  "P006": {
+    "case": "IMP028-missing-en",
+    "text": "Could you provide dimensions of the stacked firewood for estimation?"
+  },
+  "P007": {
+    "case": "IMP118-sufficient-en",
+    "text": "Recommend VAD silence timeout for short smart-speaker commands (2 lines) without SDK names."
+  },
+  "P008": {
+    "case": "IMP115-sufficient-vi",
+    "text": "Đề xuất yêu cầu đặt mốc censoring (24 tháng lịch sử, trung vị rời bỏ 6 tháng). 3 gạch đầu dòng, không dùng mã R/Python."
+  },
+  "P009": {
+    "case": "IMP119-missing-vi",
+    "text": "Lập kế hoạch chọn một láng giềng mẫu khác nhau cho từng tầng trong mô hình GraphSAGE."
+  },
+  "P010": {
+    "case": "IMP030-sufficient-en",
+    "text": "Design a seating plan for exactly 24 people in a 10 by 8 meter room with 4 cluster tables spaced at least 1 meter apart. Constraints: no furniture brands; use <=65 words."
+  },
+  "P011": {
+    "case": "IMP055-missing-en",
+    "text": "What is the maximum time between two inventory decrements?"
+  },
+  "P012": {
+    "case": "IMP086-missing-vi",
+    "text": "Ngày giờ hiện tại và SLA quy định thời hạn tối đa bao lâu?"
+  },
+  "P013": {
+    "case": "IMP027-missing-vi",
+    "text": "Phía sau của phòng cần có khoảng cách tối thiểu bao nhiêu mét với điểm đặt router Wi-Fi?"
+  },
+  "P014": {
+    "case": "IMP056-missing-vi",
+    "text": "Đơn vị bạn đang xử lý bảng Parquet nào và số lượng dòng của mỗi bảng là bao nhiêu để tính kích thước row-group?"
+  },
+  "P015": {
+    "case": "IMP027-sufficient-en",
+    "text": "Suggest 3 Wi-Fi placement tips for a 90 m² 1-floor concrete-wall apartment with fiber entering the living room and the bedroom weakest. Do not mention router brands."
+  },
+  "P016": {
+    "case": "IMP059-missing-vi",
+    "text": "Lập kế hoạch chọn tỷ lệ lấy mẫu trace head-based phù hợp với hệ thống thanh toán phân tán."
+  },
+  "P017": {
+    "case": "IMP058-missing-en",
+    "text": "What is the current TTL of your primary DNS server?"
+  },
+  "P018": {
+    "case": "IMP025-missing-en",
+    "text": "How much will my flight cost me?"
+  },
+  "P019": {
+    "case": "IMP055-sufficient-en",
+    "text": "Explain setting a maximum TTL of 2 seconds on a distributed lock with 200 milliseconds skew and no automatic renewal. Use at most 3 bullet points without code."
+  },
+  "P020": {
+    "case": "IMP120-sufficient-vi",
+    "text": "Đánh giá prompt caching cho prefix 1200 token lặp 50 lần/5 phút trong tối đa 2 câu. Không nêu tên nhà cung cấp."
+  },
+  "P021": {
+    "case": "IMP117-sufficient-en",
+    "text": "Recommend OCR cutoff for 1000 daily receipts (max 100 manual reviews/day) with 3 bullet points. Exclude vendors."
+  },
+  "P022": {
+    "case": "IMP058-missing-vi",
+    "text": "Lập lịch giảm thời gian lưu dữ liệu (TTL) của Domain Name System (DNS) trước khi thực hiện việc chuyển máy chủ để bảo vệ dữ liệu."
+  },
+  "P023": {
+    "case": "IMP119-sufficient-vi",
+    "text": "Lập kế hoạch viết hướng dẫn chọn fanout GraphSAGE cho 2 tầng với bậc trung bình 40, tối đa 50 từ và ít nhất 12 GB VRAM. Không dùng Python."
+  },
+  "P024": {
+    "case": "IMP057-sufficient-vi",
+    "text": "Đề xuất cấu hình xoay log cho 2 GB/ngày, trần 15 GB, giữ 5 ngày nén cục bộ trong 3 dòng. Không viết cú pháp logrotate."
+  },
+  "P025": {
+    "case": "IMP055-sufficient-vi",
+    "text": "Chọn TTL khóa phân tán tối đa 2s, lệch đồng hồ 200 ms, không tự gia hạn và ít nhất 3 gạch đầu dòng. Không thêm mã."
+  },
+  "P026": {
+    "case": "IMP025-sufficient-en",
+    "text": "Estimate cash exchange for a 5-day trip with $80/day spent on cash at 40%, rounded to the nearest $50. Exclude banks."
+  },
+  "P027": {
+    "case": "IMP120-sufficient-en",
+    "text": "Evaluate prompt caching for 1200-token shared system docs reused 50 times in 5 minutes under current policies without mentioning individual providers."
+  },
+  "P028": {
+    "case": "IMP057-missing-en",
+    "text": "What is the maximum number of files to keep before rotating?"
+  },
+  "P029": {
+    "case": "IMP088-missing-vi",
+    "text": "Bạn có thể gửi thông tin về sao chép khóa mã hóa KMS tại đơn vị mình để lập kế hoạch được không?"
+  },
+  "P030": {
+    "case": "IMP118-missing-vi",
+    "text": "Vậy là khoảng bao nhiêu giây bạn muốn chờ trước khi nhận tín hiệu im lặng?"
+  },
+  "P031": {
+    "case": "IMP089-sufficient-en",
+    "text": "Draft a security audit policy bullet warning of Medium-level findings without requiring diffs. Include 3 bullet points about SAST PR gating blocking High-Confidence and High findings only. Use no tool names."
+  },
+  "P032": {
+    "case": "IMP085-missing-vi",
+    "text": "Khi chọn tần suất diễn tập ứng phó sự cố tabletop, cần xem xét thời gian thực hiện, lịch trình công việc và khả năng tham gia của đội kỹ thuật và bảo mật."
+  },
+  "P033": {
+    "case": "IMP089-missing-vi",
+    "text": "Báo cáo trạng thái SAST hiện tại và trạng thái của build PR đang được CI kiểm tra để xác định mức độ nghiêm trọng cần xử lý."
+  },
+  "P034": {
+    "case": "IMP029-sufficient-en",
+    "text": "Calculate marine salt grams per liter of 40 L at 35 ppt (38 g/L) in 2 lines. Exclude brand names."
+  },
+  "P035": {
+    "case": "IMP085-missing-en",
+    "text": "How frequently should the engineering and security teams plan and conduct tabletop exercises?"
+  },
+  "P036": {
+    "case": "IMP060-missing-en",
+    "text": "What is the maximum file size of an uploaded image?"
+  },
+  "P037": {
+    "case": "IMP029-sufficient-vi",
+    "text": "Lập bảng cộng tỷ lệ gam muối biển pha 40 L nước và độ mặn 35 ppt (tỷ lệ 38 g/L) cho 100 người. Không nêu tên hãng."
+  },
+  "P038": {
+    "case": "IMP090-missing-en",
+    "text": "When might the endpoint security agent automatically isolate a host from the network?"
+  },
+  "P039": {
+    "case": "IMP025-missing-vi",
+    "text": "Người đi du lịch cần chuẩn bị bao nhiêu tiền mặt nội địa trong suốt chuyến đi?"
+  },
+  "P040": {
+    "case": "IMP060-sufficient-vi",
+    "text": "Lập yêu cầu chọn batch đồng bộ cho bản ghi 15 KB trên mạng 1 Mbps chập chờn có retry từng phần, gồm 2 câu. Không nêu thư viện."
+  },
+  "P041": {
+    "case": "IMP055-missing-en",
+    "text": "What is the maximum time out value in seconds for the distributed lock protecting the inventory decrement?"
+  },
+  "P042": {
+    "case": "IMP119-missing-en",
+    "text": "How many layers will your GraphSAGE model have?"
+  },
+  "P043": {
+    "case": "IMP027-sufficient-vi",
+    "text": "Đưa ra một gợi ý đặt Wi-Fi cho căn hộ diện tích 90 m² với 1 tầng và hệ thống chống nước. Tối thiểu 3 gạch đầu dòng và không nêu thương hiệu router."
+  },
+  "P044": {
+    "case": "IMP060-missing-vi",
+    "text": "Bộ nhớ tối đa của máy tính và số lượng file cần kiểm tra trong một lần tải lên."
+  },
+  "P045": {
+    "case": "IMP056-missing-vi",
+    "text": "Tổng số lượng tệp cần ghi và khoảng thời gian xử lý mỗi tệp là bao nhiêu?"
+  },
+  "P046": {
+    "case": "IMP118-missing-vi",
+    "text": "Báo thời lượng tối đa để VAD phát hiện kết thúc một cuộc trò chuyện."
+  },
+  "P047": {
+    "case": "IMP025-sufficient-vi",
+    "text": "Tính toán phần tiền mặt cần đổi cho chuyến đi 5 ngày với mức chiết khấu 40%. Trả tiền mặt bằng cách trừ $50 nếu dư trên $50. Không nêu ngân hàng."
+  },
+  "P048": {
+    "case": "IMP120-sufficient-en",
+    "text": "Evaluate prompt caching for 1200-token shared system docs reused 50 times in 5 min without mentioning providers. Use 2 sentences."
+  },
+  "P049": {
+    "case": "IMP028-missing-vi",
+    "text": "Bạn có thể gửi số lượng đống củi dự trữ và thời gian mùa lạnh của năm nay không?"
+  },
+  "P050": {
+    "case": "IMP059-sufficient-vi",
+    "text": "Lập ra mẫu chọn sampling rate cho hệ thống xử lý 500 yêu cầu mỗi giây, có 8 vòng trỏ và tối đa 100% lỗi trong thời gian một tháng. Tối đa 50 megabyte lưu trữ mỗi tháng và 3 gạch đầu dòng. Không đề cập tên vendor."
+  },
+  "P051": {
+    "case": "IMP056-sufficient-en",
+    "text": "Choose Parquet row-group size for 2 GB files with 40 columns and selective date/region filters in at most 55 words without Python Arrow code."
+  },
+  "P052": {
+    "case": "IMP087-missing-en",
+    "text": "What criteria should determine which alert to route where?"
+  },
+  "P053": {
+    "case": "IMP055-sufficient-en",
+    "text": "Set distributed lock TTL for 2s max work, 200ms skew, no auto-renewal in 3 bullet points without code."
+  },
+  "P054": {
+    "case": "IMP119-sufficient-en",
+    "text": "Set GraphSAGE fanout for 2 layers, avg degree 40, on 12 GB VRAM, max 50 words. Exclude PyG code."
+  },
+  "P055": {
+    "case": "IMP088-missing-en",
+    "text": "Is enabling multi-region replication for our encryption KMS keys necessary or recommended?"
+  },
+  "P056": {
+    "case": "IMP059-missing-en",
+    "text": "What is the maximum throughput of your server farm?"
+  },
+  "P057": {
+    "case": "IMP029-missing-vi",
+    "text": "Bạn có thể gửi số lượng người tham gia và đơn vị đo của muối biển để mình tính chưa?"
+  },
+  "P058": {
+    "case": "IMP026-sufficient-en",
+    "text": "Calculate total usable area of 4×6 m terrace roof with 0.5 m overhang (50% shade) in m² and give 2 tips. Exclude vendor links."
+  },
+  "P059": {
+    "case": "IMP058-sufficient-vi",
+    "text": "Lập lịch 3 bước để hạ TTL của DNS từ 3600s xuống 60s trước khi chuyển sang Thứ Bảy (rollback chỉ 2 phút). Không nêu tên nhà đăng ký."
+  },
+  "P060": {
+    "case": "IMP115-sufficient-vi",
+    "text": "Đặt mốc censoring (24 tháng lịch sử, trung vị rời bỏ 6 tháng) trong 3 gạch đầu dòng. Không dùng mã R/Python."
+  },
+  "P061": {
+    "case": "IMP027-missing-en",
+    "text": "What are your current internet speeds and maximum range?"
+  },
+  "P062": {
+    "case": "IMP058-sufficient-vi",
+    "text": "Lập lịch 3 bước hạ DNS TTL từ 3600s xuống 60s trước khi chuyển thứ Bảy (rollback 2 phút). Không nêu nhà đăng ký."
+  },
+  "P063": {
+    "case": "IMP029-missing-en",
+    "text": "How much marine salt mix should I add to 1 liter of water for your weekly change?"
+  },
+  "P064": {
+    "case": "IMP060-missing-vi",
+    "text": "Đơn vị bạn chọn kích thước batch tải lên đồng bộ ngoại tuyến tối đa bao nhiêu MB?"
+  },
+  "P065": {
+    "case": "IMP030-missing-vi",
+    "text": "Báo sơ đồ bàn ghế cho buổi workshop sắp举行于 thứ Sáu."
+  },
+  "P066": {
+    "case": "IMP025-sufficient-en",
+    "text": "Calculate the exact amount of cash needed for a 5-day trip if 40% must be paid in cash and each day costs $80. Round to the nearest $50. Exclude bank details."
+  },
+  "P067": {
+    "case": "IMP117-sufficient-vi",
+    "text": "Soạn điều khoản đặt ngưỡng OCR tại công ty của bạn (mỗi ngày tối đa 100 đơn và tổng thuế tối thiểu 1000) cho khách hàng. 3 gạch đầu dòng, không nêu thương hiệu."
+  },
+  "P068": {
+    "case": "IMP090-sufficient-vi",
+    "text": "Mô tả yêu cầu tự cô lập EDR chi tiết hơn: khi xác nhận ransomware, tự động cắt tự động laptop; server phải người duyệt; 3 dòng không nêu hãng."
+  },
+  "P069": {
+    "case": "IMP087-missing-vi",
+    "text": "Đối với hệ thống bảo vệ chống truy cập không xác thực (Honeytoken), quy trình xử lý cảnh báo khi phát hiện chạm vào Honeytoken bao gồm những bước nào?"
+  },
+  "P070": {
+    "case": "IMP026-missing-en",
+    "text": "How wide and deep is your terrace?"
+  },
+  "P071": {
+    "case": "IMP120-missing-en",
+    "text": "What are the maximum cache hit rates and average response times?"
+  },
+  "P072": {
+    "case": "IMP116-sufficient-vi",
+    "text": "Đặt ngưỡng cold-start (CF ổn định ở 5 tương tác, 15% mục mới/tuần) trong 2 câu. Không thêm mã."
+  },
+  "P073": {
+    "case": "IMP115-sufficient-en",
+    "text": "Explain why setting a 24-month historical period with a 6-month median churn threshold makes sense. Include at most 3 bullet points without R or Python code."
+  },
+  "P074": {
+    "case": "IMP088-missing-en",
+    "text": "What are your current data center locations and how many replicas of each key do you need?"
+  },
+  "P075": {
+    "case": "IMP088-missing-vi",
+    "text": "Đơn vị đang sử dụng sao chép khóa mã hóa KMS ở mức nào? Có khả năng mở rộng đến 1000 tài khoản trên cùng một thời điểm hay chưa?"
+  },
+  "P076": {
+    "case": "IMP030-missing-vi",
+    "text": "Báo cáo sơ đồ bàn ghế cho buổi workshop sắp diễn ra vào thứ Sáu, gồm bao nhiêu chỗ ngồi và vị trí nào dành cho trưởng nhóm?"
+  },
+  "P077": {
+    "case": "IMP086-missing-en",
+    "text": "What is the SLA deadline after which no additional fixes will be issued?"
+  },
+  "P078": {
+    "case": "IMP115-missing-en",
+    "text": "What is the exact duration of the censoring horizon for the subscription survival-analysis model?"
+  },
+  "P079": {
+    "case": "IMP028-sufficient-vi",
+    "text": "Kiểm tra 4 m³ củi khô (~500 kg/m³) trong 90 ngày với 30 kg mỗi ngày. Không nêu hãng bếp."
+  },
+  "P080": {
+    "case": "IMP026-sufficient-vi",
+    "text": "Tính m² lưới che nắng 50% cho mái 4×6 m kèm rủ 0,5 m. Giữ nguyên 2 lưu ý và không thêm link bán hàng."
+  },
+  "P081": {
+    "case": "IMP056-missing-en",
+    "text": "What are the maximum write throughput and disk I/O limits of your cluster?"
+  },
+  "P082": {
+    "case": "IMP057-missing-vi",
+    "text": "Bạn có thể gửi thông tin về dung lượng tệp tối đa cho máy ảo ứng dụng và số bản lưu đang xoay vòng không?"
+  },
+  "P083": {
+    "case": "IMP118-missing-en",
+    "text": "What is the default speech activity detection threshold?"
+  },
+  "P084": {
+    "case": "IMP030-sufficient-vi",
+    "text": "Tính diện tích cần 10×8 m cho 24 người dùng 4 cụm bàn và 1 m lối đi. Không nêu hãng nội thất."
+  },
+  "P085": {
+    "case": "IMP059-missing-vi",
+    "text": "Báo cáo chi tiết hệ thống thanh toán phân tán và số lượng điểm đầu vào để chọn tỷ lệ lấy mẫu trace head-based."
+  },
+  "P086": {
+    "case": "IMP059-sufficient-en",
+    "text": "Pick head-based sampling rate for 500 req/s, 8 spans/trace, keep 100% errors within 50M spans/month, in 3 bullet points without vendor names."
+  },
+  "P087": {
+    "case": "IMP055-missing-vi",
+    "text": "Thời hạn TTL của khóa phân tán bảo vệ thao tác trừ tồn kho cần bao nhiêu ngày?"
+  },
+  "P088": {
+    "case": "IMP090-sufficient-en",
+    "text": "Draft a proposal to allow automatic isolation of laptops with confirmation from humans on servers for confirmed ransomware attacks. Use exactly 3 lines without mentioning vendors."
+  },
+  "P089": {
+    "case": "IMP028-missing-en",
+    "text": "How many square feet of floor space are available for storage?"
+  },
+  "P090": {
+    "case": "IMP060-missing-en",
+    "text": "What is the maximum batch size that can be uploaded while the app remains offline?"
+  },
+  "P091": {
+    "case": "IMP057-sufficient-en",
+    "text": "Configure log rotation with 2 GB/day limits, 15 GB disk space, 5 days of compression, and no logrotate syntax."
+  },
+  "P092": {
+    "case": "IMP089-sufficient-vi",
+    "text": "Soạn yêu cầu chặn cổng SAST cao cấp (Critical/High) trên diff mới, cảnh báo Medium. 3 gạch đầu dòng, không nêu tên công cụ."
+  },
+  "P093": {
+    "case": "IMP120-missing-vi",
+    "text": "Khi nào người dùng cần refresh prompt cache? Khi nào họ không cần update và khi nào họ muốn refresh?"
+  },
+  "P094": {
+    "case": "IMP058-sufficient-en",
+    "text": "Propose a 3-step plan for rolling out a 60-second TTL change on June 1st (with 2 minutes of rollback) over 4 weeks. Include no registrar names."
+  },
+  "P095": {
+    "case": "IMP090-missing-vi",
+    "text": "Quy định chính thức về thời điểm và điều kiện cho phép agent EDR tự động cô lập máy khỏi mạng là gì?"
+  },
+  "P096": {
+    "case": "IMP029-missing-en",
+    "text": "How much water do you use per week and what size container are you using?"
+  },
+  "P097": {
+    "case": "IMP027-sufficient-en",
+    "text": "Recommend 3 Wi-Fi placement tips for a 90 m² 1-floor concrete-wall apartment with fiber entering the living room and the bedroom weakest. Exclude router brands."
+  },
+  "P098": {
+    "case": "IMP057-sufficient-vi",
+    "text": "Đề xuất cấu hình xoay log cho 2 GB/ngày, hạn chế tối đa 15 GB và giữ 5 ngày nén cục bộ. 3 dòng code, không viết cú pháp logrotate."
+  },
+  "P099": {
+    "case": "IMP056-sufficient-en",
+    "text": "Recommend a Parquet row-group size for processing up to 2 GB of data with 40 columns and time-based filters on region/date. Limit output to 55 words without Python Arrow code."
+  },
+  "P100": {
+    "case": "IMP059-sufficient-en",
+    "text": "Suggest an optimal head-based sampling rate for 500 req/s, 8 spans/trace, ensuring 100% errors are contained within a 50M span limit per month. Use exactly 3 bullet points without mentioning vendors."
+  },
+  "P101": {
+    "case": "IMP120-missing-en",
+    "text": "What are the endpoints requiring cache sharing and their shortest common prefix?"
+  },
+  "P102": {
+    "case": "IMP116-sufficient-en",
+    "text": "Suggest an initial cold-start threshold after 5 interactions with 15% item addition per week. Include 2 sentences without code."
+  },
+  "P103": {
+    "case": "IMP116-sufficient-en",
+    "text": "Explain how setting a cold-start threshold after 5 interactions and adding 15% per week affects model performance over time. Use 2 sentences without code."
+  },
+  "P104": {
+    "case": "IMP115-missing-vi",
+    "text": "Mô tả một mốc thời gian cụ thể để thực hiện kiểm duyệt (censoring) trong quá trình xây dựng mô hình sống còn thuê bao."
+  },
+  "P105": {
+    "case": "IMP116-missing-vi",
+    "text": "Ngưỡng nào phù hợp với người dùng mới và mục đích của bài viết là gì?"
+  },
+  "P106": {
+    "case": "IMP026-missing-en",
+    "text": "How wide and deep is your terrace garden so I can calculate the required area in square meters?"
+  },
+  "P107": {
+    "case": "IMP086-missing-en",
+    "text": "What is the standard SLA for fixing vulnerabilities at your organization?"
+  },
+  "P108": {
+    "case": "IMP088-sufficient-en",
+    "text": "Explain why KMS replication within 2 regions under 15 minutes of recovery time objective (RPO) is critical to your organization without mentioning any specific cloud vendors."
+  },
+  "P109": {
+    "case": "IMP060-sufficient-en",
+    "text": "Recommend offline sync batch size for 15 KB records on flaky 1 Mbps cellular links with retries of partial failures in 2 sentences without library names."
+  },
+  "P110": {
+    "case": "IMP086-sufficient-vi",
+    "text": "Đề xuất quy tắc ngoại lệ SLA mức cao có bù trừ cho CISO duyệt trong tối đa 30 ngày. Sử dụng ít công cụ hơn 3 dòng."
+  },
+  "P111": {
+    "case": "IMP026-missing-vi",
+    "text": "Vì loại lưới che nắng nào sẽ được dùng và mật độ chống nắng như thế nào?"
+  },
+  "P112": {
+    "case": "IMP058-missing-en",
+    "text": "What specific time frame should be used for reducing DNS TTL during the transition period?"
+  },
+  "P113": {
+    "case": "IMP116-missing-en",
+    "text": "What are the current data sources and how many items per category do you have?"
+  },
+  "P114": {
+    "case": "IMP087-missing-vi",
+    "text": "Khi phát hiện chạm vào honeytoken mồi nhử, cần lưu ý những thông tin nào để xác định mức độ nguy hiểm và quyết định cách định tuyến?"
+  },
+  "P115": {
+    "case": "IMP025-sufficient-vi",
+    "text": "Tính tiền mặt cần đổi cho chuyến 5 ngày với mức trả tiền mặt 40%, làm tròn bội số $50. Không nêu ngân hàng."
+  },
+  "P116": {
+    "case": "IMP028-sufficient-vi",
+    "text": "Kiểm tra khả năng đốt cháy 4 m³ củi khô (~500 kg/m³) trong 90 ngày với mức tiêu thụ 30 kg mỗi ngày. Không nêu hãng bếp."
+  },
+  "P117": {
+    "case": "IMP120-missing-vi",
+    "text": "Đơn vị cần độ dài tối thiểu của prefix dùng chung nào để trigger prompt caching?"
+  },
+  "P118": {
+    "case": "IMP085-sufficient-vi",
+    "text": "Tổ chức bao gồm bao nhiêu thành viên và họ cần diễn tập trong thời gian bao lâu?"
+  },
+  "P119": {
+    "case": "IMP086-missing-vi",
+    "text": "Ngân hàng nào đặt ra quy định thời hạn tối đa cho giấy ngoại lệ hoãn vá lỗ hổng quá dài so với SLA?"
+  },
+  "P120": {
+    "case": "IMP087-missing-en",
+    "text": "What routing rules should be applied to alert notifications from the decoy honeytoken credentials?"
+  },
+  "P121": {
+    "case": "IMP030-sufficient-vi",
+    "text": "Tính diện tích cần của 4 cụm bàn và lối đi dài nhất trong một phòng 10×8 m cho 24 người dùng. Tối đa 65 từ và không nêu hãng nội thất."
+  },
+  "P122": {
+    "case": "IMP087-sufficient-vi",
+    "text": "Soạn lại yêu cầu gửi định tuyến cảnh báo honeytoken sạch nhiễu đến trực P1 24/7 kèm mở ticket ngay. 2 câu không nêu dụng công cụ."
+  },
+  "P123": {
+    "case": "IMP026-sufficient-vi",
+    "text": "Tính diện tích lưới che nắng 50% cho mái 4×6 m với rủ 0,5 m và 2 lưu ý. Không thêm liên kết mua hàng."
+  },
+  "P124": {
+    "case": "IMP118-sufficient-en",
+    "text": "Suggest an appropriate VAD silence timeout for short smart-speaker commands prioritizing fast reply. Use exactly 2 lines without SDK names."
+  },
+  "P125": {
+    "case": "IMP056-sufficient-vi",
+    "text": "Lập trình chọn row-group Parquet cho tệp 2 GB, 40 cột, lọc chọn lọc theo ngày/vùng, tối đa 55 từ, không dùng mã PyArrow."
+  },
+  "P126": {
+    "case": "IMP115-missing-vi",
+    "text": "Mô hình sống còn thuê bao cần kiểm duyệt trong khoảng thời gian nào và mức độ nghiêm trọng của lỗi nào được ưu tiên xử lý trước?"
+  },
+  "P127": {
+    "case": "IMP089-sufficient-en",
+    "text": "Recommend SAST PR gating to block only High (Critical) findings in new diffs. Warn of Medium findings without specifying tools. Include 3 bullet points."
+  },
+  "P128": {
+    "case": "IMP090-missing-vi",
+    "text": "Agent EDR được tự động cô lập máy khỏi mạng khi nào?"
+  },
+  "P129": {
+    "case": "IMP030-missing-en",
+    "text": "How many people will attend the team workshop on Friday?"
+  },
+  "P130": {
+    "case": "IMP060-sufficient-vi",
+    "text": "Lựa chọn batch đồng bộ cho bản ghi 15 KB trên mạng 1 Mbps chập chờn với retry từng phần trong 2 câu. Không nêu thư viện."
+  },
+  "P131": {
+    "case": "IMP117-missing-vi",
+    "text": "Lựa chọn ngưỡng độ tin cậy tối thiểu cho Ocr để chuyển hóa đơn sang xử lý thủ công."
+  },
+  "P132": {
+    "case": "IMP055-missing-vi",
+    "text": "Thời hạn TTL tối đa bao nhiêu phút để đảm bảo cập nhật nhanh nhất khi người dùng thực hiện thao tác thêm vào kho?"
+  },
+  "P133": {
+    "case": "IMP116-missing-vi",
+    "text": "Khi chọn ngưỡng chuyển từ gợi ý cộng tác sang gợi ý phổ biến/nội dung, cần xem xét mức độ quan tâm và kỹ năng của người dùng mới."
+  },
+  "P134": {
+    "case": "IMP058-sufficient-en",
+    "text": "Propose a DNS TTL cutover schedule that moves from 3600 seconds to 60 seconds on Friday night, allowing 2 minutes of rollback time after the Saturday switch. Include 3 steps without mentioning any registrars."
+  },
+  "P135": {
+    "case": "IMP028-missing-vi",
+    "text": "Có bao nhiêu người dùng và thời gian sử dụng mỗi đốt không?"
+  },
+  "P136": {
+    "case": "IMP089-missing-en",
+    "text": "Which CI build failure severity level must be fixed before merging?"
+  },
+  "P137": {
+    "case": "IMP030-sufficient-en",
+    "text": "Design a seating plan for 24 attendees in a 10×8 m room with 4 cluster tables, ensuring aisles are at least 1 m wide and no furniture brands. Use no more than 65 words."
+  },
+  "P138": {
+    "case": "IMP089-missing-en",
+    "text": "Which SAST findings with specific severities should halt the CI build?"
+  },
+  "P139": {
+    "case": "IMP118-sufficient-vi",
+    "text": "Đề xuất thời lượng im lặng VAD cho phép phản hồi nhanh trong 2 dòng. Không nêu SDK."
+  },
+  "P140": {
+    "case": "IMP025-missing-en",
+    "text": "How much local currency can you exchange for foreign currency at the airport?"
+  },
+  "P141": {
+    "case": "IMP087-sufficient-en",
+    "text": "Draft two sentences describing the request to send zero-noise decoy hits directly to 24/7 P1 on-call without delay. Use only words and no tool names."
+  },
+  "P142": {
+    "case": "IMP117-missing-en",
+    "text": "What is the minimum OCR confidence threshold for receipt processing?"
+  },
+  "P143": {
+    "case": "IMP086-sufficient-vi",
+    "text": "Đề xuất quy tắc ngoại lệ SLA mức cao có bù trừ cho CISO trong tối đa 30 ngày. 3 dòng. Không nêu công cụ."
+  },
+  "P144": {
+    "case": "IMP058-missing-vi",
+    "text": "Báo lịch giảm TTL của DNS trước khi chuyển máy chủ sang tên miền web."
+  },
+  "P145": {
+    "case": "IMP117-missing-vi",
+    "text": "Độ tin cậy tối thiểu bao nhiêu? Ảnh hưởng gì nếu sai?"
+  },
+  "P146": {
+    "case": "IMP059-sufficient-vi",
+    "text": "Chọn sampling rate cho 500 req/s, 8 span/trace, 100% lỗi và 50M span/tháng. Chỉ nêu 3 gạch đầu dòng. Không nêu vendor."
+  },
+  "P147": {
+    "case": "IMP057-sufficient-en",
+    "text": "Describe how to rotate logs when they grow to 2 GB per day on a 15 GB disk with 5 days of data kept locally. Use at most 3 lines without logrotate syntax."
+  },
+  "P148": {
+    "case": "IMP119-missing-en",
+    "text": "What is the exact number of layers for the GraphSAGE model to train on?"
+  },
+  "P149": {
+    "case": "IMP028-sufficient-en",
+    "text": "Check seasoning vs burn rate for 4 m³ of seasoned hardwood lasting ~90 days with 30 kg/day (500 kg/m³). Exclude stove brands."
+  },
+  "P150": {
+    "case": "IMP025-missing-vi",
+    "text": "Bạn có thể gửi số lượng tiền mặt hiện tại và tổng chi phí chuyến bay để mình tính được mức giảm tiền mặt cần chuẩn bị không?"
+  },
+  "P151": {
+    "case": "IMP090-sufficient-en",
+    "text": "Propose EDR auto-isolation policy (3 lines) with laptop auto-cutoff for confirmed ransomware vs server manual approval. Name no vendors."
+  },
+  "P152": {
+    "case": "IMP057-missing-en",
+    "text": "What maximum size of log files should be rotated and how many backups should be kept?"
+  },
+  "P153": {
+    "case": "IMP089-sufficient-vi",
+    "text": "Chỉ ra các cổng SAST cần chặn Critical/High tin cậy cao trên diff mới. Cảnh báo Medium và dùng 3 gạch đầu dòng. Không nêu tên công cụ."
+  },
+  "P154": {
+    "case": "IMP087-sufficient-vi",
+    "text": "Định tuyến cảnh báo honeytoken sạch nhiễu thẳng đến trực P1 24/7 ngay lập tức, 2 câu. Không nêu công cụ."
+  },
+  "P155": {
+    "case": "IMP116-sufficient-vi",
+    "text": "Đặt yêu cầu đặt ngưỡng cold-start (CF ổn định ở 5 tương tác, 15% mục mới/tuần) cho nhóm trưởng. 2 câu đối với người dùng, không dùng mã."
+  },
+  "P156": {
+    "case": "IMP085-missing-en",
+    "text": "How frequently do they need to review their current procedures?"
+  },
+  "P157": {
+    "case": "IMP085-missing-vi",
+    "text": "Lựa chọn tần suất diễn tập ứng phó sự cố tabletop phù hợp với đội kỹ thuật và bảo mật."
+  },
+  "P158": {
+    "case": "IMP027-missing-en",
+    "text": "What kind of Wi-Fi network does your office have?"
+  },
+  "P159": {
+    "case": "IMP116-missing-en",
+    "text": "What specific criteria should determine when to switch from collaborative filtering to popularity/content recommendation?"
+  },
+  "P160": {
+    "case": "IMP086-sufficient-en",
+    "text": "Propose SLA waiver rules for high-severity issues with active compensating controls under CISO oversight (maximum 30 days). Use at most 3 lines without mentioning tool names."
+  },
+  "P161": {
+    "case": "IMP030-missing-en",
+    "text": "What will be the exact seating arrangement for the team workshop on next Friday?"
+  },
+  "P162": {
+    "case": "IMP117-missing-en",
+    "text": "What lower OCR confidence threshold triggers receipt review manually?"
+  },
+  "P163": {
+    "case": "IMP029-sufficient-vi",
+    "text": "Tính lượng gam muối biển pha 40 L nước ở độ mặn 35 ppt (tỷ lệ 38 g/L) trong 2 dòng. Không nêu hãng."
+  },
+  "P164": {
+    "case": "IMP028-sufficient-en",
+    "text": "Check whether 4 m³ seasoned hardwood lasts for 90 days with an average burn rate of 30 kg/day (≈500 kg/m³). Constraints: no stove brands."
+  },
+  "P165": {
+    "case": "IMP026-sufficient-en",
+    "text": "Calculate the required area of a 4×6 m terrace roof with an additional 0.5 m overhang under 50% shading. Give the result in m² and provide 2 suggestions without mentioning vendors."
+  },
+  "P166": {
+    "case": "IMP027-sufficient-vi",
+    "text": "Đặt Wi-Fi trong căn hộ 90 m² 1 tầng tường bê tông (cáp quang vào phòng khách, phòng ngủ yếu nhất) với 3 gạch đầu dòng. Không nêu hãng router."
+  },
+  "P167": {
+    "case": "IMP088-sufficient-vi",
+    "text": "Đánh giá sao chép KMS cho 2 vùng cùng pháp lý và thời hạn thực thi 15 phút. Không nêu tên hãng cloud."
+  },
+  "P168": {
+    "case": "IMP089-missing-vi",
+    "text": "Trong tình huống này, có những mức cảnh báo nào của SAST được đánh dấu để làm trượt build PR trên CI không?"
+  },
+  "P169": {
+    "case": "IMP119-missing-vi",
+    "text": "Báo tổng số láng giềng cần lấy mẫu cho mỗi tầng trong mô hình GraphSAGE."
+  },
+  "P170": {
+    "case": "IMP056-missing-en",
+    "text": "What is the exact schema of the table containing the analytics data that needs to be written as Parquet?"
+  },
+  "P171": {
+    "case": "IMP060-sufficient-en",
+    "text": "Suggest an offline sync batch size for processing 15 KB records on flaky 1 Mbps cellular links with retries for partial failures. Use exactly 2 sentences without library names."
+  },
+  "P172": {
+    "case": "IMP085-sufficient-vi",
+    "text": "Lập kế hoạch chọn lịch diễn tập tabletop cho nhóm 40 người trong vòng 3 ngày, bao gồm 3 gạch đầu dòng và không đề cập đến hãng tư vấn."
+  },
+  "P173": {
+    "case": "IMP118-sufficient-vi",
+    "text": "Lập ra yêu cầu chọn timeout im lặng VAD cho phép dùng trong lệnh ngắn ưu tiên phản hồi nhanh, 2 dòng. Không nêu SDK."
+  },
+  "P174": {
+    "case": "IMP086-sufficient-en",
+    "text": "Propose SLA waiver rules for high-severity issues with active compensating controls under CISO approval within 30 days. Include at most 3 lines. Name no tools."
+  },
+  "P175": {
+    "case": "IMP115-sufficient-en",
+    "text": "Recommend a 24-month horizon with 6-month median churn, 3 bullet points without R/Python code."
+  },
+  "P176": {
+    "case": "IMP119-sufficient-en",
+    "text": "Explain how to set GraphSAGE fanout to 2, average degree to 40, and use at most 12 GB of VRAM. Constraints: no PyG code."
+  },
+  "P177": {
+    "case": "IMP090-missing-en",
+    "text": "What is the exact IP address of the endpoint that the agent will monitor?"
+  },
+  "P178": {
+    "case": "IMP090-sufficient-vi",
+    "text": "Tạo bản tự cô lập EDR (cắt tự động laptop khi xác nhận ransomware) cho laptop và server. Bố trí 3 dòng, không nêu hãng."
+  },
+  "P179": {
+    "case": "IMP056-sufficient-vi",
+    "text": "Chọn nhóm row-group Parquet cho tệp 2 GB, 40 cột, lọc chọn lọc theo ngày/vùng, tối đa 55 từ. Không mã PyArrow."
+  },
+  "P180": {
+    "case": "IMP029-missing-vi",
+    "text": "Bạn có thể cung cấp số lượng người tham dự, độ ẩm hiện tại và mức lọc nước đang dùng không?"
+  },
+  "P181": {
+    "case": "IMP057-missing-vi",
+    "text": "Máy ảo có dung lượng tệp tối đa bao nhiêu MB? Bao nhiêu bản lưu xoay vòng log được lưu trữ trong máy ảo?"
+  },
+  "P182": {
+    "case": "IMP029-sufficient-en",
+    "text": "Calculate the total mass of marine salts in grams per liter from 40 liters of seawater with a salinity of 35 ppt (38 g/L). Answer in 2 lines without using brand names."
+  },
+  "P183": {
+    "case": "IMP087-sufficient-en",
+    "text": "Propose a 2-sentence plan for sending zero-noise decoy hits directly to 24/7 P1 on-call immediately, without naming tools."
+  },
+  "P184": {
+    "case": "IMP117-sufficient-en",
+    "text": "Explain OCR cutoff policy on 1000 daily receipts (max 100 manual reviews/day) with 3 bullet points without mentioning vendors."
+  },
+  "P185": {
+    "case": "IMP085-sufficient-en",
+    "text": "Plan a tabletop cadence for a 40-person fintech-adjacent team within 3 bullet points under annual audit mandates. Exclude consultancy names."
+  },
+  "P186": {
+    "case": "IMP088-sufficient-vi",
+    "text": "Đánh giá sao chép KMS cho 2 vùng cùng pháp lý (RTO 15 phút) trong 3 gạch đầu dòng. Không nêu hãng cloud."
+  },
+  "P187": {
+    "case": "IMP117-sufficient-vi",
+    "text": "Đặt ngưỡng OCR (1000 hóa đơn/ngày, duyệt tối đa 100, chặt ở tổng thuế). 3 gạch đầu dòng, không nêu hãng."
+  },
+  "P188": {
+    "case": "IMP059-missing-en",
+    "text": "What is the target throughput of the distributed checkout service in transactions per second?"
+  },
+  "P189": {
+    "case": "IMP119-sufficient-vi",
+    "text": "Lập kế hoạch chọn fanout GraphSAGE cho 2 tầng (bậc trung bình 40, VRAM 12 GB, tối đa 50 từ). Không dùng PyG."
+  },
+  "P190": {
+    "case": "IMP115-missing-en",
+    "text": "What is the maximum time window over which we can observe data?"
+  },
+  "P191": {
+    "case": "IMP055-sufficient-vi",
+    "text": "Lập đề xuất chọn TTL khóa phân tán cho tác vụ tối đa 2s, tính lệch đồng hồ 200 ms và không tự gia hạn. 3 gạch đầu dòng, không thêm mã."
+  }
+}

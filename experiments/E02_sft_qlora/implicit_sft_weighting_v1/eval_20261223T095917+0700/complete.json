@@ -1,0 +1,17 @@
+{
+  "ended": "2026-12-23T10:08:16.693364+07:00",
+  "eval_prompts": 96,
+  "eval_arm_outputs": 288,
+  "unique_blind_items": 261,
+  "regression_prompts": 242,
+  "peak_mib_A": 2997.17333984375,
+  "peak_mib_B": 3005.29833984375,
+  "peak_mib_C": 3013.423828125,
+  "hashes": {
+    "plan.json": "1736448ea306722f41416f39a057386fbfe43beccd4483ff140b4cf9eaa3cac2",
+    "blind.json": "ee600f77ffa65e1cab80b8795d828a535cea82c501cf9c3c51eac65786947d9f",
+    "mapping.json": "865f11702870423b06684e6dd1d1c60b69a3d0a6df2352d8484740726e9b6de5",
+    "raw_outputs.json": "4b22b3ce44b2eb96f783715650ca1e0a15eff69fc12c526ddaa4d0f03d64d368",
+    "regression_outputs.json": "12bbc11d9383e7feaa75b58d0f7aee66e33200d1fc93ba83b02d986804ef087b"
+  }
+}

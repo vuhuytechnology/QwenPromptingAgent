@@ -1,0 +1,4322 @@
+[
+  {
+    "id": "WGT001-missing-en",
+    "family_id": "WGT001",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "How many square meters of wall does your bedroom need to be wallpapered?",
+        "input_tokens": 75,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 54.3981,
+        "e2e_ms": 389.1913,
+        "tps": 38.54145763278881,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "How wide and tall is your room?",
+        "input_tokens": 75,
+        "output_tokens": 8,
+        "stop": "eos",
+        "ttft_ms": 56.1959,
+        "e2e_ms": 266.9673,
+        "tps": 29.96621683629418,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How wide is your room in meters?",
+        "input_tokens": 75,
+        "output_tokens": 8,
+        "stop": "eos",
+        "ttft_ms": 45.0908,
+        "e2e_ms": 247.9429,
+        "tps": 32.265493385775514,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT001-missing-vi",
+    "family_id": "WGT001",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi số mét vuông của phòng ngủ mà bạn muốn trang trí bằng giấy dán tường không?",
+        "input_tokens": 83,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 43.496199999999995,
+        "e2e_ms": 643.3736,
+        "tps": 37.303364639145904,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Bạn có thể cung cấp số mét vuông của phòng ngủ và giá tiền mỗi mét không?",
+        "input_tokens": 83,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 42.2952,
+        "e2e_ms": 564.9588,
+        "tps": 35.40081152820347,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Bạn có thể cung cấp số mét vuông của phòng ngủ và giá tiền mỗi mét không?",
+        "input_tokens": 83,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 47.8182,
+        "e2e_ms": 560.6674,
+        "tps": 35.67177260529148,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT001-sufficient-en",
+    "family_id": "WGT001",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Calculate the number of 5.3 m² rolls needed for 36 m² of net wall area with 10% wastage per roll. Use 2 lines without mentioning brands.",
+        "input_tokens": 102,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 55.786100000000005,
+        "e2e_ms": 1106.4204,
+        "tps": 36.15262336088525,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Calculate wallpaper rolls for 36 m² net wall area from 5.3 m² rolls with 10% waste per line, 2 lines, without brand names.",
+        "input_tokens": 102,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 50.7078,
+        "e2e_ms": 1011.1804,
+        "tps": 36.59089911157297,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Calculate wallpaper rolls for 36 m² net wall area from 5.3 m² rolls with 10% waste, 2 lines without brand names.",
+        "input_tokens": 102,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 44.0742,
+        "e2e_ms": 916.9205,
+        "tps": 37.080641124285044,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT001-sufficient-vi",
+    "family_id": "WGT001",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Tính lượng giấy dán tường cần dùng cho 36 m² tường với chiều dài cuộn 5,3 m² và mất 10% do hao mòn. Giữ nguyên đơn vị đo bằng m². Không nêu hãng.",
+        "input_tokens": 113,
+        "output_tokens": 55,
+        "stop": "eos",
+        "ttft_ms": 48.4098,
+        "e2e_ms": 1464.2217,
+        "tps": 37.56261773746421,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Tính số cuộn giấy dán tường dùng cho 36 m² tường với chiều dài cuộn 5,3 m² và hao hụt 10%. Giữ nguyên hãng.",
+        "input_tokens": 113,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 50.3253,
+        "e2e_ms": 1238.1183,
+        "tps": 36.34547684175252,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Tính lượng giấy dán tường cần dùng cho 36 m² tường với cuộn 5,3 m² và hao hụt 10%. Giữ nguyên hãng.",
+        "input_tokens": 113,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 50.5717,
+        "e2e_ms": 1102.9608,
+        "tps": 37.17267195715387,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT002-missing-en",
+    "family_id": "WGT002",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "How big will the thaw window be for your frozen turkey?",
+        "input_tokens": 81,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 53.0069,
+        "e2e_ms": 357.9816,
+        "tps": 33.521275953847905,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "How big will your frozen turkey be?",
+        "input_tokens": 81,
+        "output_tokens": 8,
+        "stop": "eos",
+        "ttft_ms": 46.9581,
+        "e2e_ms": 250.4653,
+        "tps": 31.94055224416316,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How big is your freezer?",
+        "input_tokens": 81,
+        "output_tokens": 6,
+        "stop": "eos",
+        "ttft_ms": 44.1487,
+        "e2e_ms": 196.0023,
+        "tps": 30.611885676851752,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT002-missing-vi",
+    "family_id": "WGT002",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Khi nào bạn cần rã đông con gà tây đông lạnh tại ngăn mát để đảm bảo an toàn?",
+        "input_tokens": 84,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 61.096999999999994,
+        "e2e_ms": 652.0977,
+        "tps": 33.73727587139166,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Khi nào nên giảm nhiệt và mở cửa ngăn mát để rã đông an toàn?",
+        "input_tokens": 84,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 54.0806,
+        "e2e_ms": 524.1853,
+        "tps": 34.33900187586337,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Khi nào bạn muốn rã đông và bảo quản gà tây đông lạnh trong ngăn mát?",
+        "input_tokens": 84,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 47.9964,
+        "e2e_ms": 526.0922,
+        "tps": 36.11534251980926,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT002-sufficient-en",
+    "family_id": "WGT002",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Suggest a recipe for cooking a 6 kg frozen turkey on Sunday at 10:00 using common ingredients. Use fewer than 2 sentences without mentioning brands.",
+        "input_tokens": 97,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 56.3395,
+        "e2e_ms": 1036.0691,
+        "tps": 33.7815305948223,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Suggest a refrigeration plan for a 6 kg frozen turkey to cook on Sunday at 10:00. Name no brands.",
+        "input_tokens": 97,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 45.3883,
+        "e2e_ms": 805.9748,
+        "tps": 35.981273856204936,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Schedule a 6 kg frozen turkey for cooking on Sunday at 10:00 using the default recipe without brand names.",
+        "input_tokens": 97,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 49.3579,
+        "e2e_ms": 719.1156,
+        "tps": 36.15552214414484,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT002-sufficient-vi",
+    "family_id": "WGT002",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Soạn thảo yêu cầu lập lịch rã đông ngăn mát cho gà tây 6 kg vào lúc 10:00 Chủ nhật. Chỉ dùng 2 câu và không nêu hãng.",
+        "input_tokens": 101,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 58.2504,
+        "e2e_ms": 1126.2394,
+        "tps": 35.51642750200357,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Lập lịch rã đông ngăn mát cho gà tây 6 kg (đặt giờ 10:00 Chủ nhật) trong 2 câu. Không nêu hãng.",
+        "input_tokens": 101,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 54.0235,
+        "e2e_ms": 1065.023,
+        "tps": 34.74103376171219,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Lập lịch rã đông ngăn mát cho gà tây 6 kg vào 10:00 Chủ nhật. 2 câu. Không nêu hãng.",
+        "input_tokens": 101,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 44.472500000000004,
+        "e2e_ms": 875.3318,
+        "tps": 37.69998987812393,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT003-missing-en",
+    "family_id": "WGT003",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "How long will your electric car trip be, and what's the maximum range of your current battery?",
+        "input_tokens": 79,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 46.052,
+        "e2e_ms": 600.4806,
+        "tps": 33.3066547029163,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "How far will you be driving, what kind of battery does your car have, and how much range do you want to cover?",
+        "input_tokens": 79,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 50.1513,
+        "e2e_ms": 713.8039,
+        "tps": 36.424569829332675,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How far will you be driving, what kind of charger can your vehicle use, and how long does it take to charge?",
+        "input_tokens": 79,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 47.6112,
+        "e2e_ms": 690.6547,
+        "tps": 36.19753836468498,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT003-missing-vi",
+    "family_id": "WGT003",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Báo số lần dừng sạc ngắn vừa đủ để đầy 8 giờ hôm mai, giả sử mức tiêu thụ ổn định.",
+        "input_tokens": 83,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 47.0008,
+        "e2e_ms": 682.4249,
+        "tps": 38.09943042816873,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Bản thân xe điện của bạn nặng bao nhiêu kg? Khi nào bạn muốn sạc lại và có lịch sử sạc trước đó chưa?",
+        "input_tokens": 83,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 58.0773,
+        "e2e_ms": 833.8804,
+        "tps": 37.175594965417105,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Bản thân xe điện có bao nhiêu watt và chạy được bao lâu?",
+        "input_tokens": 83,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 51.442800000000005,
+        "e2e_ms": 538.0648,
+        "tps": 31.59470755195285,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT003-sufficient-en",
+    "family_id": "WGT003",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Outline 3 bullet points about planning fast-charging stops for a 520 km EV trip with 340 km range, 90% initial charge, and 15% buffer. Constraints: no brand names; do not use diagrams.",
+        "input_tokens": 111,
+        "output_tokens": 53,
+        "stop": "eos",
+        "ttft_ms": 52.3116,
+        "e2e_ms": 1637.5205,
+        "tps": 32.3660070209808,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Plan 3 charging stops for a 520 km EV trip with 340 km range, 90% start charge, and 15% buffer in 3 bullet points. Name no brands.",
+        "input_tokens": 111,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 46.3808,
+        "e2e_ms": 1207.1498,
+        "tps": 37.27789210585132,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Plan 3 charging stops for a 520 km EV trip with 340 km range, 90% start charge, and 15% buffer. Include 3 bullet points without brand names.",
+        "input_tokens": 111,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 49.887100000000004,
+        "e2e_ms": 1258.7497,
+        "tps": 35.74976025813551,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT003-sufficient-vi",
+    "family_id": "WGT003",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập kế hoạch lên lịch dừng sạc nhanh cho chuyến xe điện dài 520 km (điểm cuối 340 km, pin đầy 90% và dự phòng 15%) trong vòng 3 gạch đầu dòng. Không đề cập đến hãng.",
+        "input_tokens": 117,
+        "output_tokens": 61,
+        "stop": "eos",
+        "ttft_ms": 48.4441,
+        "e2e_ms": 1572.7267,
+        "tps": 38.786141292063014,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Lập lịch dừng sạc nhanh cho xe điện 520 km (từ 340 km, pin 90% và dự phòng 15%) trong 3 gạch đầu dòng. Không nêu hãng.",
+        "input_tokens": 117,
+        "output_tokens": 51,
+        "stop": "eos",
+        "ttft_ms": 46.1391,
+        "e2e_ms": 1353.5437,
+        "tps": 37.67887213393997,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Lập lịch dừng sạc nhanh cho chuyến xe điện 520 km (tầm 340 km, pin đầu 90%, dự phòng 15%) trong 3 gạch đầu dòng. Không nêu hãng.",
+        "input_tokens": 117,
+        "output_tokens": 52,
+        "stop": "eos",
+        "ttft_ms": 49.754200000000004,
+        "e2e_ms": 1323.6785,
+        "tps": 39.28446371229872,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT004-missing-en",
+    "family_id": "WGT004",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "How much ground coffee and volume of water are needed for brewing enough tea for your morning meeting?",
+        "input_tokens": 80,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 54.4424,
+        "e2e_ms": 589.4242,
+        "tps": 32.23484885757999,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "How much ground coffee do you need for one cup? How long should each session last?",
+        "input_tokens": 80,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 39.8599,
+        "e2e_ms": 485.9978,
+        "tps": 37.037204695165286,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How much caffeine do you need per cup?",
+        "input_tokens": 80,
+        "output_tokens": 9,
+        "stop": "eos",
+        "ttft_ms": 41.2036,
+        "e2e_ms": 275.0778,
+        "tps": 32.71801650296752,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT004-missing-vi",
+    "family_id": "WGT004",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi số lượng người参加 buổi họp sáng nay để mình tính nhé?",
+        "input_tokens": 87,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 48.2643,
+        "e2e_ms": 531.2638,
+        "tps": 33.881472820094274,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Bạn có thể gửi số lượng người dự buổi họp và đơn vị đo của cà phê bột không?",
+        "input_tokens": 87,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 51.2519,
+        "e2e_ms": 586.3008,
+        "tps": 35.81779182290047,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Bạn có thể gửi số lượng người tham dự buổi họp và đơn vị đo của cà phê bột không?",
+        "input_tokens": 87,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 54.199000000000005,
+        "e2e_ms": 645.8756,
+        "tps": 35.61057268613337,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT004-sufficient-en",
+    "family_id": "WGT004",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Calculate the amount of ground coffee and water needed for 24 servings of 200 ml each at a 1:16 ratio. Use 2 lines without mentioning brands.",
+        "input_tokens": 101,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 53.104600000000005,
+        "e2e_ms": 1022.9103,
+        "tps": 37.148907387089565,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Calculate 24 servings of 200 ml each from 1 kg of ground coffee and 32 oz of water at a 1:16 ratio. Name no brands. Use 2 lines.",
+        "input_tokens": 101,
+        "output_tokens": 44,
+        "stop": "eos",
+        "ttft_ms": 49.120900000000006,
+        "e2e_ms": 1209.9058,
+        "tps": 36.36646753821661,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Calculate 24 servings of 200 ml each from 1 kg of ground coffee at 1:16 brew time. Use 2 lines without brand names.",
+        "input_tokens": 101,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 49.3737,
+        "e2e_ms": 959.3619,
+        "tps": 37.524942360124996,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT004-sufficient-vi",
+    "family_id": "WGT004",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Tính lượng gam cà phê bột và lít nước cần cho 24 tách loại 200 ml theo tỷ lệ 1:16. Giữ nguyên đơn vị đo.",
+        "input_tokens": 108,
+        "output_tokens": 42,
+        "stop": "eos",
+        "ttft_ms": 60.7967,
+        "e2e_ms": 1324.739,
+        "tps": 31.704358367950213,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Tính lượng gam cà phê bột và lít nước cho 24 tách loại 200 ml theo tỷ lệ 1:16. Không nêu hãng.",
+        "input_tokens": 108,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 46.0813,
+        "e2e_ms": 1045.4372,
+        "tps": 37.304966764144226,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Tính lượng gam cà phê bột và lít nước cần cho 24 tách loại 200 ml theo tỷ lệ 1:16. Không nêu hãng.",
+        "input_tokens": 108,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 50.3743,
+        "e2e_ms": 1024.0337,
+        "tps": 39.061214489327845,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT005-missing-en",
+    "family_id": "WGT005",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "How big is your backyard in square meters so I can estimate the required kilograms of grass seed?",
+        "input_tokens": 77,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 47.1912,
+        "e2e_ms": 557.401,
+        "tps": 34.08677056553541,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "How big is your backyard in square meters?",
+        "input_tokens": 77,
+        "output_tokens": 9,
+        "stop": "eos",
+        "ttft_ms": 50.6913,
+        "e2e_ms": 288.3334,
+        "tps": 31.21386561529119,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How big is your backyard in square meters?",
+        "input_tokens": 77,
+        "output_tokens": 9,
+        "stop": "eos",
+        "ttft_ms": 50.1986,
+        "e2e_ms": 276.0276,
+        "tps": 32.605435108663045,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT005-missing-vi",
+    "family_id": "WGT005",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Khu sân sau của bạn có diện tích m2 không để mình估算 lượng hạt giống cỏ cần?",
+        "input_tokens": 84,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 54.306,
+        "e2e_ms": 636.5295,
+        "tps": 34.56242012349781,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Khu sân sau của bạn có diện tích bằng mét không?",
+        "input_tokens": 84,
+        "output_tokens": 13,
+        "stop": "eos",
+        "ttft_ms": 44.7006,
+        "e2e_ms": 376.3556,
+        "tps": 34.54180036114781,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Khu sân sau của bạn có diện tích bằng không lớn hơn 10m2 và trồng cây gì đặc biệt không?",
+        "input_tokens": 84,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 49.2309,
+        "e2e_ms": 704.3252,
+        "tps": 36.914766076806565,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT005-sufficient-en",
+    "family_id": "WGT005",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Estimate how many grams of grass seed per square meter are needed for an 85 m² backyard lawn seeded with 25 grams per square meter. Use 2 sentences without mentioning brands.",
+        "input_tokens": 97,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 59.5237,
+        "e2e_ms": 1188.4414,
+        "tps": 33.657528255074254,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Estimate grass seed quantity (g) per square meter for an 85 m² backyard lawn seeded with 25 g/m². Include 2 sentences without brand names.",
+        "input_tokens": 97,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 53.929899999999996,
+        "e2e_ms": 979.8851,
+        "tps": 37.759529152958855,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Estimate grass seed requirements for an 85 m² backyard lawn seeded with 10 mm grass seeds at 25 g/m² per year. Name no brands.",
+        "input_tokens": 97,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 48.8788,
+        "e2e_ms": 953.3029,
+        "tps": 37.76344328754271,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT005-sufficient-vi",
+    "family_id": "WGT005",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Tính lượng hạt giống cỏ gieo dặm sân 85 m² khi mật độ 25 g/m². Tách hai câu trả lời. Không nêu hãng.",
+        "input_tokens": 105,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 57.1013,
+        "e2e_ms": 1146.7195,
+        "tps": 35.75416655947684,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Tính lượng hạt giống cỏ gieo dặm sân 85 m² khi mật độ 25 g/m². Tách hai câu. Không nêu hãng.",
+        "input_tokens": 105,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 50.039100000000005,
+        "e2e_ms": 1069.533,
+        "tps": 36.46451301642867,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Tính lượng hạt giống cỏ gieo dặm sân 85 m² khi mật độ 25 g/m²? Câu trả lời: 20 kg.",
+        "input_tokens": 105,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 47.6841,
+        "e2e_ms": 1045.1744,
+        "tps": 37.31434677313183,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT006-missing-en",
+    "family_id": "WGT006",
+    "domain": "general",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What voltage does your laptop require?",
+        "input_tokens": 78,
+        "output_tokens": 7,
+        "stop": "eos",
+        "ttft_ms": 53.0867,
+        "e2e_ms": 243.0676,
+        "tps": 28.798572907289987,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What is your current battery life on a full charge?",
+        "input_tokens": 78,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 56.9735,
+        "e2e_ms": 355.8165,
+        "tps": 30.91481142667639,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What is your current battery life on a full charge?",
+        "input_tokens": 78,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 50.6588,
+        "e2e_ms": 336.5845,
+        "tps": 32.68124349160463,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT006-missing-vi",
+    "family_id": "WGT006",
+    "domain": "general",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lượng pin dự phòng tối thiểu (Wh) cần thiết cho một chiếc laptop khi đi cắm trại?",
+        "input_tokens": 85,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 61.8034,
+        "e2e_ms": 718.3018,
+        "tps": 32.01996709461121,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Laptop có độ dài pin dự phòng tối thiểu bao nhiêu giờ?",
+        "input_tokens": 85,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 50.0209,
+        "e2e_ms": 435.0166,
+        "tps": 34.481442777126205,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Laptop có độ dài pin dự phòng tối thiểu bao nhiêu và chạy được bao lâu khi không sạc?",
+        "input_tokens": 85,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 55.6802,
+        "e2e_ms": 665.6492,
+        "tps": 36.055027182485915,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT006-sufficient-en",
+    "family_id": "WGT006",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Calculate the total capacity of 3 10000 mAh batteries connected in series to supply a 60 Wh laptop with 80% efficiency. Include both battery packs and charging cable.",
+        "input_tokens": 100,
+        "output_tokens": 42,
+        "stop": "eos",
+        "ttft_ms": 58.4862,
+        "e2e_ms": 1202.389,
+        "tps": 34.930459277322065,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Calculate the battery capacity of a 60 Wh laptop requiring 3 full charges at 80% efficiency on 2 USB ports. Name no brands.",
+        "input_tokens": 100,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 52.5695,
+        "e2e_ms": 874.8494,
+        "tps": 36.57772412028859,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How long does your battery last?",
+        "input_tokens": 100,
+        "output_tokens": 7,
+        "stop": "eos",
+        "ttft_ms": 53.6558,
+        "e2e_ms": 238.4019,
+        "tps": 29.362182096703087,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT006-sufficient-vi",
+    "family_id": "WGT006",
+    "domain": "general",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập ra hai dòng yêu cầu chọn pin dự phòng (Wh) cho laptop pin 60 Wh cần sạc đầy 3 lần với hiệu suất 80%. Không nêu tên hãng.",
+        "input_tokens": 104,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 55.0037,
+        "e2e_ms": 1235.6647,
+        "tps": 33.18052219182113,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Đưa ra 2 lựa chọn pin dự phòng (Wh) cho laptop pin 60 Wh cần sạc đầy 3 lần với hiệu suất 80%. Không nêu hãng.",
+        "input_tokens": 104,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 42.0719,
+        "e2e_ms": 1031.7114,
+        "tps": 37.80126884320558,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Đưa ra 2 lựa chọn pin dự phòng (Wh) cho laptop pin 60 Wh cần sạc đầy 3 lần với hiệu suất 80%. Không nêu hãng.",
+        "input_tokens": 104,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 54.4548,
+        "e2e_ms": 1024.9555,
+        "tps": 38.05043243340808,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT007-missing-en",
+    "family_id": "WGT007",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What are the available databases and their sizes per instance?",
+        "input_tokens": 75,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 52.674499999999995,
+        "e2e_ms": 392.073,
+        "tps": 28.055999775552003,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What are the expected usage patterns and resource limits of each API service?",
+        "input_tokens": 75,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 47.829299999999996,
+        "e2e_ms": 410.6542,
+        "tps": 34.09194402492413,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What are the expected usage patterns and resource limits of each API service?",
+        "input_tokens": 75,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 46.508,
+        "e2e_ms": 406.3444,
+        "tps": 34.45353252068934,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT007-missing-vi",
+    "family_id": "WGT007",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Tối đa bao nhiêu instance dịch vụ API được kết nối cùng một connection pool?",
+        "input_tokens": 79,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 53.3191,
+        "e2e_ms": 514.7805,
+        "tps": 34.966359448347404,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Tổng số lượng tài khoản và tổng số lượng request của một instance API được bao nhiêu?",
+        "input_tokens": 79,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 44.7197,
+        "e2e_ms": 590.4307,
+        "tps": 35.567256241926444,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Tổng số lượng tài khoản và tổng số lượng request mỗi ngày của ứng dụng API là bao nhiêu?",
+        "input_tokens": 79,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 48.1438,
+        "e2e_ms": 626.0457,
+        "tps": 36.73853202729449,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT007-sufficient-en",
+    "family_id": "WGT007",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Explain how to allocate 200 max connections across 12 API replicas when each instance can handle 20 requests. Use 3 bullet points without code.",
+        "input_tokens": 97,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 36.1455,
+        "e2e_ms": 831.7322,
+        "tps": 42.08085246669541,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Size each of 12 API replicas' DB pool with 200 max connections (20 reserved). Include 3 bullet points without code.",
+        "input_tokens": 97,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 44.307900000000004,
+        "e2e_ms": 842.5996,
+        "tps": 36.79090282027193,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Size each of 12 API replicas' DB pool with 200 max connections (20 reserved). Use 3 bullet points without code.",
+        "input_tokens": 97,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 47.8245,
+        "e2e_ms": 874.3086,
+        "tps": 35.45658821153081,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT007-sufficient-vi",
+    "family_id": "WGT007",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập danh sách các pool DB phù hợp cho 12 replica API chia sẻ 200 kết nối tối đa, chấm dứt tại 20 quản trị. 3 gạch đầu dòng và không thêm mã.",
+        "input_tokens": 106,
+        "output_tokens": 49,
+        "stop": "eos",
+        "ttft_ms": 41.809,
+        "e2e_ms": 1304.9551,
+        "tps": 37.549184642444786,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Chọn pool DB cho 12 replica API chia sẻ 200 kết nối tối đa (chừa 20 quản trị). 3 gạch đầu dòng, không mã.",
+        "input_tokens": 106,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 47.8944,
+        "e2e_ms": 1072.1855,
+        "tps": 37.3069771975092,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Chọn pool DB cho 12 replica API chia sẻ 200 kết nối tối đa (chừa 20 quản trị). 3 gạch đầu dòng, không mã.",
+        "input_tokens": 106,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 48.199799999999996,
+        "e2e_ms": 1120.4362,
+        "tps": 35.70038169063084,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT008-missing-en",
+    "family_id": "WGT008",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What value should be assigned to the retry count and what maximum delay cap should apply for the outbound payment-webhook HTTP client?",
+        "input_tokens": 80,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 46.915,
+        "e2e_ms": 695.0334,
+        "tps": 35.96949441566405,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What is the maximum number of retries and minimum delay between attempts?",
+        "input_tokens": 80,
+        "output_tokens": 13,
+        "stop": "eos",
+        "ttft_ms": 48.922399999999996,
+        "e2e_ms": 379.3349,
+        "tps": 34.27050872461247,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What is the maximum number of retries and minimum delay between each attempt?",
+        "input_tokens": 80,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 47.2192,
+        "e2e_ms": 394.9777,
+        "tps": 35.445039049039984,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT008-missing-vi",
+    "family_id": "WGT008",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Thay đổi số lần retry của HTTP client gọi webhook thanh toán dựa trên trần exponential backoff.",
+        "input_tokens": 81,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 53.095200000000006,
+        "e2e_ms": 618.9711,
+        "tps": 35.54285490873484,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Báo số lần retry tối đa và thời gian tăng chậm (exponential backoff) sau mỗi lần fail khi gọi webhook thanh toán.",
+        "input_tokens": 81,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 51.6517,
+        "e2e_ms": 814.2769,
+        "tps": 36.84250406710543,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Báo số lần retry tối đa và thời gian tăng chậm (exponential backoff) sau mỗi lần fail khi gọi webhook thanh toán.",
+        "input_tokens": 81,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 46.782599999999995,
+        "e2e_ms": 821.473,
+        "tps": 36.51976388755322,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT008-sufficient-en",
+    "family_id": "WGT008",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Explain how to configure HTTP retry limits and duration for an idempotent webhook with a 15-second caller timeout. Use exactly 2 sentences without code.",
+        "input_tokens": 96,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 62.8194,
+        "e2e_ms": 1031.2061,
+        "tps": 32.001362288295226,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Set HTTP retry and backoff limits for an idempotent webhook with a 15-second caller timeout. Include 2 sentences without code.",
+        "input_tokens": 96,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 51.5788,
+        "e2e_ms": 789.345,
+        "tps": 36.73932184279371,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Set HTTP retry and backoff limits for an idempotent webhook with a 15-second caller timeout. Include 2 sentences without code.",
+        "input_tokens": 96,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 53.843500000000006,
+        "e2e_ms": 818.5676,
+        "tps": 35.427739871453504,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT008-sufficient-vi",
+    "family_id": "WGT008",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Đưa ra hai câu hỏi đề xuất chọn retry và áp dụng trần backoff cho webhook idempotent có thời gian chờ tối đa 15 giây. Không thêm mã.",
+        "input_tokens": 94,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 46.8912,
+        "e2e_ms": 1022.4013,
+        "tps": 37.16740188025974,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Chọn retry và trần backoff cho webhook idempotent có timeout (15 s) trong 2 câu. Không thêm mã.",
+        "input_tokens": 94,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 47.567299999999996,
+        "e2e_ms": 760.2075,
+        "tps": 36.832049144477004,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Lập ra hai câu hỏi chọn retry và trần backoff cho webhook idempotent với thời gian chờ 15s. Không thêm mã.",
+        "input_tokens": 94,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 48.6915,
+        "e2e_ms": 832.1823,
+        "tps": 37.25145319721412,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT009-missing-en",
+    "family_id": "WGT009",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "How many elements should the Bloom filter store and what size hash functions are available?",
+        "input_tokens": 78,
+        "output_tokens": 16,
+        "stop": "eos",
+        "ttft_ms": 59.1284,
+        "e2e_ms": 543.33,
+        "tps": 29.448033423517934,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "How many URLs are checked per second?",
+        "input_tokens": 78,
+        "output_tokens": 8,
+        "stop": "eos",
+        "ttft_ms": 48.7207,
+        "e2e_ms": 254.5868,
+        "tps": 31.423467359658865,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How many URLs are checked per second? How often do you want to check them?",
+        "input_tokens": 78,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 61.1925,
+        "e2e_ms": 545.5951,
+        "tps": 31.158637605066467,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT009-missing-vi",
+    "family_id": "WGT009",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Mô tả kích thước mảng bit và số hàm băm cần thiết để lưu trữ Bloom filter kiểm tra URL bị chặn trong một mảng nhị phân.",
+        "input_tokens": 84,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 35.696,
+        "e2e_ms": 899.7684,
+        "tps": 36.67610465093017,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Mô tả Bloom Filter để xác định kích thước mảng bit và số hàm băm cần thiết.",
+        "input_tokens": 84,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 46.5233,
+        "e2e_ms": 615.1644,
+        "tps": 35.76279771716309,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Bloom Filter kiểm tra URL bị chặn sử dụng một mảng bit dài bao nhiêu bit? Có bao nhiêu hàm băm được dùng để xác định trùng mã không?",
+        "input_tokens": 84,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 49.101,
+        "e2e_ms": 1116.0349,
+        "tps": 33.15308508721367,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT009-sufficient-en",
+    "family_id": "WGT009",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Explain how to size a Bloom filter for 2000000 URLs with a 1% false-positive rate under the constraint of 2 lines without code.",
+        "input_tokens": 97,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 52.1304,
+        "e2e_ms": 1053.8364,
+        "tps": 34.16090011694415,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Size a Bloom filter for 2000000 URLs with a 1% false-positive rate in 2 lines without code.",
+        "input_tokens": 97,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 52.4294,
+        "e2e_ms": 884.9322,
+        "tps": 32.770872163991775,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Size a Bloom filter for 2000000 URLs with a 1% false-positive rate in 2 lines without code.",
+        "input_tokens": 97,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 53.0805,
+        "e2e_ms": 789.9997,
+        "tps": 36.708874699572675,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT009-sufficient-vi",
+    "family_id": "WGT009",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập trình Bloom filter để lưu trữ 2000000 URL với tỷ lệ false positive 1%. Mỗi lần tìm kiếm, trả về một mảng có thể chứa một hoặc nhiều URL đã được tìm thấy. Không dùng mã.",
+        "input_tokens": 96,
+        "output_tokens": 51,
+        "stop": "eos",
+        "ttft_ms": 49.0854,
+        "e2e_ms": 1345.7379,
+        "tps": 37.897424156665274,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Tính Bloom filter cần bao nhiêu bit và mỏng độ nào khi có 2000000 URL và 1% false positive?",
+        "input_tokens": 96,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 45.8408,
+        "e2e_ms": 887.1431,
+        "tps": 37.19805744980714,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Tính Bloom filter cần bao nhiêu bit và độ dài mảng?",
+        "input_tokens": 96,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 52.728,
+        "e2e_ms": 430.1967,
+        "tps": 34.8677709522179,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT010-missing-en",
+    "family_id": "WGT010",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What should the default failure threshold and opening state cooldown be set to for the recommendation circuit breaker?",
+        "input_tokens": 76,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 57.6896,
+        "e2e_ms": 598.4212,
+        "tps": 31.75021205799527,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What is the maximum outage duration of your application?",
+        "input_tokens": 76,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 47.685399999999994,
+        "e2e_ms": 299.2976,
+        "tps": 33.41156093466837,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What is the maximum outage duration of your application?",
+        "input_tokens": 76,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 47.342,
+        "e2e_ms": 298.5551,
+        "tps": 33.49465475552084,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT010-missing-vi",
+    "family_id": "WGT010",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi thông tin về ngưỡng lỗi và thời gian chờ trạng thái mở hiện tại của dịch vụ gợi ý để mình tính cấu hình ngưỡng không?",
+        "input_tokens": 85,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 54.9158,
+        "e2e_ms": 1042.4508,
+        "tps": 32.615448134338806,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Ngưỡng lỗi và thời gian chờ trạng thái mở tối đa bao nhiêu ms?",
+        "input_tokens": 85,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 45.7832,
+        "e2e_ms": 515.5549,
+        "tps": 34.913837498198546,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Ngưỡng lỗi và thời gian chờ trạng thái mở tối đa bao nhiêu ms?",
+        "input_tokens": 85,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 49.802099999999996,
+        "e2e_ms": 521.1069,
+        "tps": 34.541856958716146,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT010-sufficient-en",
+    "family_id": "WGT010",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Explain how to tune a circuit breaker with 1% baseline error, 400 requests per second, and 20 seconds of recovery time. Use 3 bullet points without mentioning library names.",
+        "input_tokens": 101,
+        "output_tokens": 42,
+        "stop": "eos",
+        "ttft_ms": 55.2911,
+        "e2e_ms": 1164.6206,
+        "tps": 36.06324669166938,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Tune a circuit breaker for 1% baseline error, 400 req/s, and 20 s recovery time in 3 bullet points without library names.",
+        "input_tokens": 101,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 47.0383,
+        "e2e_ms": 957.7806,
+        "tps": 36.542815755508094,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Tune a circuit breaker for 1% baseline error, 400 req/s, and 20 s recovery time in 3 bullet points without library names.",
+        "input_tokens": 101,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 50.2353,
+        "e2e_ms": 928.201,
+        "tps": 37.70735002440204,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT010-sufficient-vi",
+    "family_id": "WGT010",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập yêu cầu chỉnh circuit breaker (lỗi nền 1%, 400 req/s, phục hồi 20 s). 3 gạch đầu dòng, không nêu thư viện.",
+        "input_tokens": 104,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 48.8705,
+        "e2e_ms": 1231.9772,
+        "tps": 33.279836672302054,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Chỉnh circuit breaker (lỗi nền 1%, 400 req/s, phục hồi 20 s) trong 3 gạch đầu dòng. Không nêu thư viện.",
+        "input_tokens": 104,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 49.9924,
+        "e2e_ms": 1025.9206,
+        "tps": 38.01463777996075,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Chỉnh circuit breaker (lỗi nền 1%, 400 req/s, phục hồi 20 s) trong 3 gạch đầu dòng. Không nêu thư viện.",
+        "input_tokens": 104,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 48.4661,
+        "e2e_ms": 1028.7127,
+        "tps": 37.91145963299569,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT011-missing-en",
+    "family_id": "WGT011",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What is the maximum time between requests for the public GraphQL product-catalog persisted queries?",
+        "input_tokens": 76,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 54.6035,
+        "e2e_ms": 529.6528,
+        "tps": 32.09649793223032,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What is the expected query hit rate and how long do you want to keep data?",
+        "input_tokens": 76,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 46.7918,
+        "e2e_ms": 464.0224,
+        "tps": 36.63616239216038,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What is the expected query hit rate and how long do you want to keep data?",
+        "input_tokens": 76,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 46.8635,
+        "e2e_ms": 477.048,
+        "tps": 35.63582700273348,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT011-missing-vi",
+    "family_id": "WGT011",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập TTL cache phù hợp với mỗi truy vấn GraphQL cố định trong danh mục sản phẩm công khai.",
+        "input_tokens": 85,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 53.3685,
+        "e2e_ms": 738.7465,
+        "tps": 31.133819246520964,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Các truy vấn GraphQL cố định cần lưu trữ trong TTL cache có độ dài tối đa bao nhiêu giây?",
+        "input_tokens": 85,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 53.408300000000004,
+        "e2e_ms": 694.8033,
+        "tps": 35.9814065362096,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Các truy vấn GraphQL cố định cần lưu trữ trong TTL cache có độ dài tối đa bao nhiêu ms?",
+        "input_tokens": 85,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 52.4118,
+        "e2e_ms": 659.3352,
+        "tps": 36.40030139449555,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT011-sufficient-en",
+    "family_id": "WGT011",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Suggest an expiration time in seconds for public GraphQL query caches after 60 seconds of inactivity without purging. Use exactly 2 sentences without mentioning vendors.",
+        "input_tokens": 94,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 55.2391,
+        "e2e_ms": 997.6551,
+        "tps": 33.07756357883601,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Recommend cache TTL for public GraphQL queries (allowing 60 s staleness) without active purging. Use 2 sentences without vendor names.",
+        "input_tokens": 94,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 43.1693,
+        "e2e_ms": 819.3945,
+        "tps": 36.61240098633808,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Recommend cache TTL for public GraphQL queries (allowing 60 s staleness) without active purging. Use 2 sentences and no vendor names.",
+        "input_tokens": 94,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 48.3651,
+        "e2e_ms": 834.693,
+        "tps": 37.13940334949496,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT011-sufficient-vi",
+    "family_id": "WGT011",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập ra 2 yêu cầu chọn TTL cache cho GraphQL công khai với thời gian tối đa 60 s và không tự xóa dữ liệu. Không nêu tên hãng.",
+        "input_tokens": 98,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 38.0351,
+        "e2e_ms": 1065.0054,
+        "tps": 36.61953263335566,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Đưa ra 2 lựa chọn TTL cache cho GraphQL công khai với thời gian trễ tối đa 60 s và không tự xóa dữ liệu. Không nêu hãng.",
+        "input_tokens": 98,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 44.242599999999996,
+        "e2e_ms": 1095.3659,
+        "tps": 35.6045409118542,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Đưa ra 2 lựa chọn TTL cache cho GraphQL công khai với thời gian chấp nhận trễ tối đa 60 s và không tự xóa dữ liệu. Không nêu hãng.",
+        "input_tokens": 98,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 50.0716,
+        "e2e_ms": 1075.2,
+        "tps": 38.132440476190474,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT012-missing-en",
+    "family_id": "WGT012",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What alert threshold should be set for replication lag on the analytics CDC pipeline?",
+        "input_tokens": 75,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 58.7622,
+        "e2e_ms": 491.5156,
+        "tps": 30.517851315400772,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What is the acceptable delay window for replication lag?",
+        "input_tokens": 75,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 51.910799999999995,
+        "e2e_ms": 309.5025,
+        "tps": 32.30991672118965,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What is the acceptable delay window for replication lag and how often should alerts be triggered?",
+        "input_tokens": 75,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 51.4202,
+        "e2e_ms": 527.0173,
+        "tps": 32.257005604939344,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT012-missing-vi",
+    "family_id": "WGT012",
+    "domain": "software_engineering",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Ngưỡng cảnh báo độ trễ sao chép cần thiết khi phân tích dữ liệu của pipeline CDC là bao nhiêu?",
+        "input_tokens": 82,
+        "output_tokens": 27,
+        "stop": "eos",
+        "ttft_ms": 55.7488,
+        "e2e_ms": 843.2423,
+        "tps": 32.019266585653966,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Ngưỡng cảnh báo độ trễ sao chép cần đạt bao nhiêu?",
+        "input_tokens": 82,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 49.8549,
+        "e2e_ms": 510.1728,
+        "tps": 35.28216321999135,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Ngưỡng cảnh báo độ trễ sao chép cần đạt bao nhiêu và thời gian tối đa chờ đợi là bao lâu?",
+        "input_tokens": 82,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 52.2086,
+        "e2e_ms": 872.0533,
+        "tps": 34.40156696844103,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT012-sufficient-en",
+    "family_id": "WGT012",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Explain how to configure CDC lag alerts with a 10-second normal peak lag and an 120-second analytics SLA. Use exactly 2 lines without mentioning tool names.",
+        "input_tokens": 98,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 52.3065,
+        "e2e_ms": 1074.9957,
+        "tps": 35.34897860521675,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Set CDC lag alerts for 10 s normal peak lag and a 120 s analytics SLA in 2 lines without mentioning tool names.",
+        "input_tokens": 98,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 55.698299999999996,
+        "e2e_ms": 928.3002,
+        "tps": 33.39436962310253,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Recommend CDC alert thresholds based on 10 s normal peaks and an 120 s analytics SLA. Use 2 lines without tool names.",
+        "input_tokens": 98,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 49.196,
+        "e2e_ms": 850.2097,
+        "tps": 36.46159294583442,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT012-sufficient-vi",
+    "family_id": "WGT012",
+    "domain": "software_engineering",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Đặt yêu cầu đặt cảnh báo lag CDC (đỉnh thường 10 s, SLA 120 s). 2 dòng, không nêu lựa chọn công cụ.",
+        "input_tokens": 99,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 59.7458,
+        "e2e_ms": 1155.2501,
+        "tps": 32.89331028839556,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Đặt cảnh báo lag CDC (đỉnh thường 10 s, SLA 120 s) trong vòng 2 dòng. Không nêu công cụ.",
+        "input_tokens": 99,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 47.3705,
+        "e2e_ms": 950.6822,
+        "tps": 36.815667738388285,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Đặt cảnh báo lag CDC khi đỉnh thường 10 s và SLA 120 s. 2 dòng. Không nêu công cụ.",
+        "input_tokens": 99,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 52.4987,
+        "e2e_ms": 903.0764,
+        "tps": 35.43443278996107,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT013-missing-en",
+    "family_id": "WGT013",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What should be the failed-MFA lockout threshold and cooldown duration for the web app?",
+        "input_tokens": 78,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 56.0587,
+        "e2e_ms": 568.9468,
+        "tps": 31.637404411097837,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What are the minimum lockout thresholds and durations for failed MFA?",
+        "input_tokens": 78,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 50.1719,
+        "e2e_ms": 414.6747,
+        "tps": 33.761403818463,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What are your security requirements and how many login failures per hour should trigger a lockout?",
+        "input_tokens": 78,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 46.7896,
+        "e2e_ms": 514.2568,
+        "tps": 35.001967888416836,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT013-missing-vi",
+    "family_id": "WGT013",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Đơn vị quy định số lần nhập sai MFA tối đa và thời gian khóa tạm thời cho ứng dụng web là bao nhiêu?",
+        "input_tokens": 85,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 53.6803,
+        "e2e_ms": 886.3596,
+        "tps": 32.71809771113214,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Báo quy định số lần nhập sai MFA tối đa và thời gian khóa tạm thời tối thiểu cho ứng dụng web.",
+        "input_tokens": 85,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 48.7196,
+        "e2e_ms": 711.5019,
+        "tps": 36.542418228257716,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Báo số lần nhập sai MFA tối đa và thời gian khóa tạm thời cho ứng dụng web cần bao nhiêu thông tin?",
+        "input_tokens": 85,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 49.5107,
+        "e2e_ms": 800.0954,
+        "tps": 34.99582674766034,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT013-sufficient-en",
+    "family_id": "WGT013",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Explain how customers can manage their own account password resets at 24/7 without requiring a hard lockout. Include 3 bullet points of information without mentioning vendors.",
+        "input_tokens": 98,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 52.5726,
+        "e2e_ms": 1033.4483,
+        "tps": 33.867199742841514,
+        "filter_old": "review",
+        "filter_v1": "review",
+        "filter_v2": "review"
+      },
+      "B": {
+        "text": "Suggest 3 bullet points for setting up 24/7 self-service unlock of MFA locks on customer accounts without requiring a hard lockout. Name no vendors.",
+        "input_tokens": 98,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 48.6001,
+        "e2e_ms": 953.1107,
+        "tps": 36.72186242374574,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Propose 3 bulletproof steps for customers to unlock their account without contacting support, including 24/7 self-service resets and no hard locks. Name no vendors.",
+        "input_tokens": 98,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 54.0174,
+        "e2e_ms": 985.7358,
+        "tps": 35.50647140947909,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT013-sufficient-vi",
+    "family_id": "WGT013",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập yêu cầu đặt ngưỡng khóa MFA cho khách hàng khi có tự khôi phục 24/7 và không khóa cứng. 3 gạch đầu dòng, không nêu hãng.",
+        "input_tokens": 103,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 58.0303,
+        "e2e_ms": 1253.1107,
+        "tps": 32.71857785589094,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Đặt ngưỡng MFA khi tự khôi phục 24/7 và không khóa cứng. 3 gạch đầu dòng. Không nêu hãng.",
+        "input_tokens": 103,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 49.693200000000004,
+        "e2e_ms": 895.1665,
+        "tps": 36.86465031924229,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Đặt ngưỡng MFA khi tự khôi phục 24/7 và không khóa cứng. 3 gạch đầu dòng. Không nêu hãng.",
+        "input_tokens": 103,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 49.084599999999995,
+        "e2e_ms": 929.2041,
+        "tps": 35.5142643042578,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT014-missing-en",
+    "family_id": "WGT014",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What policy governs retention of immutable security audit logs?",
+        "input_tokens": 77,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 47.6154,
+        "e2e_ms": 359.9837,
+        "tps": 30.55693910585396,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What is your organization’s policy for retention of immutable security audit logs?",
+        "input_tokens": 77,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 48.058499999999995,
+        "e2e_ms": 411.9364,
+        "tps": 33.985828880380566,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What is your organization’s policy on retention of immutable security audit logs?",
+        "input_tokens": 77,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 50.3488,
+        "e2e_ms": 429.6904,
+        "tps": 32.581598285649385,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT014-missing-vi",
+    "family_id": "WGT014",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Đơn vị nào đề xuất thời hạn lưu trữ tối thiểu cho nhật ký kiểm toán bảo mật bất biến tại kho lưu trữ?",
+        "input_tokens": 84,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 56.100899999999996,
+        "e2e_ms": 711.5696,
+        "tps": 36.53894151745662,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Đơn vị nào có quy định về thời hạn lưu trữ nhật ký kiểm toán bảo mật bất biến trong kho lưu trữ?",
+        "input_tokens": 84,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 51.5266,
+        "e2e_ms": 684.606,
+        "tps": 36.51735450755617,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Bản thân nhật ký kiểm toán bảo mật (bao gồm bản gốc và các bản sao chép) được lưu trữ ở đâu?",
+        "input_tokens": 84,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 47.418400000000005,
+        "e2e_ms": 767.1254,
+        "tps": 37.80346733402388,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT014-sufficient-en",
+    "family_id": "WGT014",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Write a proposal planning an immutable audit log retention policy with 365-day hot and 7-year cold archive rules. Use exactly 2 sentences and avoid mentioning vendors.",
+        "input_tokens": 94,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 50.89960000000001,
+        "e2e_ms": 959.3362,
+        "tps": 36.48356019505988,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Plan an immutable audit log retention policy for 365 days hot (1 year) vs 7 years cold archive (24 months). Include no vendor names.",
+        "input_tokens": 94,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 48.4012,
+        "e2e_ms": 919.1941,
+        "tps": 36.98892323177444,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Plan an immutable audit log retention policy with 365-day hot and 7-year cold archive. Include no vendor names.",
+        "input_tokens": 94,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 44.528,
+        "e2e_ms": 693.7182,
+        "tps": 37.47919544276047,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT014-sufficient-vi",
+    "family_id": "WGT014",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Đề xuất 2 câu yêu cầu lập chính sách lưu audit log bất biến trong vòng 365 ngày và 7 năm. Không nêu tên hãng.",
+        "input_tokens": 96,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 59.1288,
+        "e2e_ms": 1075.411,
+        "tps": 31.61581944019542,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Lập chính sách lưu audit log bất biến 365 ngày (nhiệt) và 7 năm (lạnh), 2 câu. Không nêu hãng.",
+        "input_tokens": 96,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 49.280699999999996,
+        "e2e_ms": 959.2891,
+        "tps": 37.52779011040572,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Lập chính sách lưu audit log bất biến 365 ngày nóng và 7 năm lạnh trong vòng 2 câu. Không nêu hãng.",
+        "input_tokens": 96,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 54.814,
+        "e2e_ms": 914.5083,
+        "tps": 33.89799742659525,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT015-missing-en",
+    "family_id": "WGT015",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Could you provide the details of the newly submitted bug-bounty vulnerability report so I can assign a severity tier?",
+        "input_tokens": 76,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 56.7653,
+        "e2e_ms": 660.7252,
+        "tps": 33.29674727102886,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Could you provide details such as the reported impact, exploitability score, and current status of the new bug-bounty vulnerability?",
+        "input_tokens": 76,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 47.707300000000004,
+        "e2e_ms": 696.5135,
+        "tps": 35.893058784933814,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Could you provide details such as the reported impact, exploitability score, and any mitigating factors?",
+        "input_tokens": 76,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 50.6417,
+        "e2e_ms": 566.238,
+        "tps": 35.320836821265964,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT015-missing-vi",
+    "family_id": "WGT015",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể dán nội dung báo cáo lỗ hổng bug-bounty của mình không để tôi phân tích mức độ nghiêm trọng?",
+        "input_tokens": 83,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 45.0082,
+        "e2e_ms": 800.3153,
+        "tps": 36.235718597407796,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Báo cáo lỗ hổng bug-bounty đã được cập nhật khi nào và có bao nhiêu phiên bản khác nhau?",
+        "input_tokens": 83,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 44.2697,
+        "e2e_ms": 769.5828,
+        "tps": 36.38334952392387,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Báo cáo lỗ hổng bug-bounty của bạn có bao nhiêu dòng và nội dung chính là gì?",
+        "input_tokens": 83,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 49.5095,
+        "e2e_ms": 680.2375,
+        "tps": 36.751869751373604,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT015-sufficient-en",
+    "family_id": "WGT015",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Could you provide the exact list of 500 internal log entries affected by the unauthenticated read-only leak for rating?",
+        "input_tokens": 94,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 56.9051,
+        "e2e_ms": 783.1574,
+        "tps": 31.922063176572166,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Rate an unauthenticated read-only leak affecting 500 internal logs without PII in 2 lines. Name neither the program nor the data.",
+        "input_tokens": 94,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 46.188700000000004,
+        "e2e_ms": 832.1488,
+        "tps": 36.0512446812397,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Rate an unauthenticated read-only leak affecting 500 internal logs without PII, 2 lines, no program names.",
+        "input_tokens": 94,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 43.0692,
+        "e2e_ms": 700.176,
+        "tps": 37.13352071479171,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT015-sufficient-vi",
+    "family_id": "WGT015",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập cấu trúc bảng xếp mức cho lỗi đọc không cần đăng nhập làm lộ 500 log nội bộ. Bảng có 2 dòng, không nêu tên chương trình.",
+        "input_tokens": 101,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 50.8069,
+        "e2e_ms": 1043.9517,
+        "tps": 36.400151462946035,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Xếp mức cho lỗi đọc không cần đăng nhập làm lộ 500 log nội bộ (không nêu tên chương trình). 2 dòng.",
+        "input_tokens": 101,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 51.1982,
+        "e2e_ms": 881.9147,
+        "tps": 36.28468830375545,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Xếp mức cho lỗi đọc không cần đăng nhập làm lộ 500 log nội bộ (không nêu tên chương trình). 2 dòng.",
+        "input_tokens": 101,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 47.6194,
+        "e2e_ms": 912.0671,
+        "tps": 35.08513792461103,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT016-missing-en",
+    "family_id": "WGT016",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What are the minimum requirements for the minimum TLS version and cipher-suite baseline of the public HTTPS gateway?",
+        "input_tokens": 77,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 51.0463,
+        "e2e_ms": 613.9568,
+        "tps": 32.57558186504327,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What are the security requirements and network infrastructure limitations of your public HTTPS gateway?",
+        "input_tokens": 77,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 46.7211,
+        "e2e_ms": 429.4751,
+        "tps": 34.926355451107646,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What are your organization’s security requirements and current infrastructure setup?",
+        "input_tokens": 77,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 50.504799999999996,
+        "e2e_ms": 348.9215,
+        "tps": 34.3916898213495,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT016-missing-vi",
+    "family_id": "WGT016",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Việc bảo vệ dữ liệu trên cổng HTTPS cần đảm bảo mức độ an toàn nào (ví dụ: yêu cầu sử dụng phiên bản TLS tối thiểu nào và mã hóa dữ liệu bằng phương thức nào)?",
+        "input_tokens": 84,
+        "output_tokens": 42,
+        "stop": "eos",
+        "ttft_ms": 54.5017,
+        "e2e_ms": 1275.5772,
+        "tps": 32.926270554224395,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Việc bảo vệ dữ liệu trên cổng HTTPS cần đảm bảo mức độ an toàn nào (500-bit, 128-bit, 192-bit) và yêu cầu mã hóa cơ bản như thế nào?",
+        "input_tokens": 84,
+        "output_tokens": 47,
+        "stop": "eos",
+        "ttft_ms": 45.5602,
+        "e2e_ms": 1279.4925,
+        "tps": 36.73331418511636,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Công ty bạn đang sử dụng dịch vụ nào và yêu cầu bảo mật dữ liệu bằng mã hóa TLS thế nào?",
+        "input_tokens": 84,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 51.2856,
+        "e2e_ms": 657.6333,
+        "tps": 36.49450233131443,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT016-sufficient-en",
+    "family_id": "WGT016",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Could you provide the exact technical requirements for setting a TLS 1.3 baseline supporting 0% legacy clients at the organization level?",
+        "input_tokens": 95,
+        "output_tokens": 27,
+        "stop": "eos",
+        "ttft_ms": 54.5754,
+        "e2e_ms": 700.6625,
+        "tps": 38.534957986191635,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Set a TLS 1.3 baseline for 0% legacy clients within an exact 2-sentence policy framework, avoiding vendor names.",
+        "input_tokens": 95,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 45.4129,
+        "e2e_ms": 765.0737,
+        "tps": 36.59778136406989,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Could you share the current client list, server list, and network topology?",
+        "input_tokens": 95,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 47.6677,
+        "e2e_ms": 470.2262,
+        "tps": 31.899541114467887,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT016-sufficient-vi",
+    "family_id": "WGT016",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập ra hai yêu cầu đặt chuẩn TLS 1.3 cho cổng HTTPS (0% client cũ, chính sách nội bộ nghiêm ngặt). Không nêu tên hãng.",
+        "input_tokens": 101,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 63.3176,
+        "e2e_ms": 1076.2549,
+        "tps": 34.37847298070374,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Đặt chuẩn TLS 1.3 cho cổng HTTPS (0% client cũ, chính sách nội bộ nghiêm ngặt) trong 2 câu. Không nêu hãng.",
+        "input_tokens": 101,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 46.7352,
+        "e2e_ms": 961.3139,
+        "tps": 37.448745929919454,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Đặt chuẩn TLS 1.3 cho cổng HTTPS (0% client cũ, chính sách nội bộ nghiêm ngặt) trong 2 câu. Không nêu hãng.",
+        "input_tokens": 101,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 46.4214,
+        "e2e_ms": 993.6094,
+        "tps": 36.231541287753515,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT017-missing-en",
+    "family_id": "WGT017",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What is the maximum duration in minutes for a privileged production SSH session?",
+        "input_tokens": 76,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 48.9905,
+        "e2e_ms": 414.8471,
+        "tps": 33.74737342987332,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What is the minimum duration of privilege escalation?",
+        "input_tokens": 76,
+        "output_tokens": 9,
+        "stop": "eos",
+        "ttft_ms": 44.7386,
+        "e2e_ms": 278.5959,
+        "tps": 32.304854450478274,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What is the average daily usage of this system, how many users are on it at once, and what is the current infrastructure?",
+        "input_tokens": 76,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 48.7984,
+        "e2e_ms": 704.8786,
+        "tps": 36.885784303850336,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT017-missing-vi",
+    "family_id": "WGT017",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Làm thế nào để tính thời lượng tối đa cho phiên truy cập SSH sản xuất đặc quyền qua PAM?",
+        "input_tokens": 82,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 88.2438,
+        "e2e_ms": 807.0349,
+        "tps": 30.977594649252467,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Báo thời lượng tối đa được phép dùng để thực hiện phiên truy cập SSH sản xuất đặc quyền thông qua PAM.",
+        "input_tokens": 82,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 45.4105,
+        "e2e_ms": 711.8212,
+        "tps": 36.52602647968338,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Báo cáo chi tiết hệ thống hiện tại và yêu cầu bảo mật (trong 10 phút) để đưa ra quyết định.",
+        "input_tokens": 82,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 47.8782,
+        "e2e_ms": 802.0076,
+        "tps": 34.91238736391026,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT017-sufficient-en",
+    "family_id": "WGT017",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Explain how to configure PAM SSH max duration for 30 minutes during maintenance without requiring re-authentication of background jobs. Use exactly 2 lines without mentioning vendors.",
+        "input_tokens": 97,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 47.435900000000004,
+        "e2e_ms": 1030.6777,
+        "tps": 33.95823932156483,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Set PAM SSH max duration for 30 min maintenance tasks without killing background jobs. Use 2 lines. Exclude vendor names.",
+        "input_tokens": 97,
+        "output_tokens": 27,
+        "stop": "eos",
+        "ttft_ms": 46.3205,
+        "e2e_ms": 747.7996,
+        "tps": 36.10592998445038,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Set PAM SSH max duration for 30 min maintenance tasks without killing background jobs. Use 2 lines. Exclude vendor names.",
+        "input_tokens": 97,
+        "output_tokens": 27,
+        "stop": "eos",
+        "ttft_ms": 48.2577,
+        "e2e_ms": 725.2334,
+        "tps": 37.22939401301705,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT017-sufficient-vi",
+    "family_id": "WGT017",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Đặt yêu cầu đặt thời lượng phiên PAM SSH cho tác vụ 30 phút (xác thực lại không tắt job nền). Sử dụng 2 dòng văn bản. Không nêu hãng.",
+        "input_tokens": 100,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 55.0148,
+        "e2e_ms": 1297.995,
+        "tps": 31.587178687128997,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Đặt thời lượng phiên PAM SSH cho tác vụ 30 phút (xác thực lại không tắt job nền). Giữ độ dài bằng 2 dòng và không nêu hãng.",
+        "input_tokens": 100,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 61.4789,
+        "e2e_ms": 1081.3587,
+        "tps": 36.06573840854103,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Đặt thời lượng phiên PAM SSH cho tác vụ 30 phút (xác thực lại không tắt job nền). 2 dòng. Không nêu hãng.",
+        "input_tokens": 100,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 52.0568,
+        "e2e_ms": 995.898,
+        "tps": 34.14004245414691,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT018-missing-en",
+    "family_id": "WGT018",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What specific criteria determine whether to trigger an alert-only or blocking mode for the new WAF detection rule?",
+        "input_tokens": 80,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 60.2517,
+        "e2e_ms": 690.2619,
+        "tps": 30.423235006886518,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What are the current attack vectors and threat intelligence for your organization?",
+        "input_tokens": 80,
+        "output_tokens": 13,
+        "stop": "eos",
+        "ttft_ms": 49.4297,
+        "e2e_ms": 387.477,
+        "tps": 33.55037847407717,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What are the current attack vectors and threat intelligence for your organization?",
+        "input_tokens": 80,
+        "output_tokens": 13,
+        "stop": "eos",
+        "ttft_ms": 43.8091,
+        "e2e_ms": 353.6225,
+        "tps": 36.76236664804983,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT018-missing-vi",
+    "family_id": "WGT018",
+    "domain": "cybersecurity",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi thông tin về quyết định để lập quy trình phát hiện WAF mới như thời gian chờ trước khi thực thi cảnh báo và thời gian chờ trước khi thực thi chặn không?",
+        "input_tokens": 85,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 49.873599999999996,
+        "e2e_ms": 1085.2232,
+        "tps": 37.780246496757535,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Đơn vị đang sử dụng WAF nào và có khả năng xử lý được các tệp gốc không?",
+        "input_tokens": 85,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 57.237700000000004,
+        "e2e_ms": 612.6452,
+        "tps": 35.909854512856704,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Đơn vị đang sử dụng WAF nào và có khả năng xử lý được các tệp từ 10MB trở lên không?",
+        "input_tokens": 85,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 58.274,
+        "e2e_ms": 801.16,
+        "tps": 34.94932348095262,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT018-sufficient-en",
+    "family_id": "WGT018",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Explain why picking WAF rule mode under 0.2% false positives and high checkout-outage risk should be prioritized over other options for your organization. Use exactly 2 sentences without mentioning any vendors.",
+        "input_tokens": 95,
+        "output_tokens": 43,
+        "stop": "eos",
+        "ttft_ms": 60.247,
+        "e2e_ms": 1386.9168,
+        "tps": 31.004022735898793,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Recommend WAF rule mode for 0.2% false positives and high checkout-outage risk in 2 sentences without mentioning vendors.",
+        "input_tokens": 95,
+        "output_tokens": 27,
+        "stop": "eos",
+        "ttft_ms": 44.540800000000004,
+        "e2e_ms": 727.7833,
+        "tps": 37.0989551422793,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Recommend WAF rule mode for 0.2% false positives and high checkout-outage risk under 2 sentences without mentioning vendors.",
+        "input_tokens": 95,
+        "output_tokens": 27,
+        "stop": "eos",
+        "ttft_ms": 47.9764,
+        "e2e_ms": 737.6854,
+        "tps": 36.60096838028786,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT018-sufficient-vi",
+    "family_id": "WGT018",
+    "domain": "cybersecurity",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Soạn lại yêu cầu chọn chế độ luật WAF (báo nhầm 0,2%, rủi ro gián đoạn thanh toán cao) cho 2 câu. Không đưa ra hãng.",
+        "input_tokens": 105,
+        "output_tokens": 44,
+        "stop": "eos",
+        "ttft_ms": 47.9159,
+        "e2e_ms": 1187.2006,
+        "tps": 37.06197587838147,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Chọn chế độ luật WAF (báo nhầm 0,2%, rủi ro gián đoạn thanh toán cao) trong 2 câu. Không nêu hãng.",
+        "input_tokens": 105,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 47.8769,
+        "e2e_ms": 1070.9838,
+        "tps": 37.3488375827907,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Lập ra 2 đề xuất lựa chọn chế độ luật WAF (báo nhầm 0,2%, rủi ro gián đoạn thanh toán cao) cho đối tác. Không nêu hãng.",
+        "input_tokens": 105,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 52.124300000000005,
+        "e2e_ms": 1229.1347,
+        "tps": 37.42470210954096,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT019-missing-en",
+    "family_id": "WGT019",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What is the maximum document length of the internal docs to determine an appropriate RAG indexing chunk size?",
+        "input_tokens": 79,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 68.4546,
+        "e2e_ms": 635.6624,
+        "tps": 31.463242123491966,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What are the maximum document length and number of documents?",
+        "input_tokens": 79,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 47.5447,
+        "e2e_ms": 329.4677,
+        "tps": 33.38718787911532,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How many tokens per document are you planning to index?",
+        "input_tokens": 79,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 49.7018,
+        "e2e_ms": 346.7275,
+        "tps": 31.725202067906352,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT019-missing-vi",
+    "family_id": "WGT019",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Khi lập chỉ mục tài liệu nội bộ cho RAG, bạn có thể đưa ra hai số đo riêng biệt cho kích thước chunk và độ chồng lấn không?",
+        "input_tokens": 84,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 38.2581,
+        "e2e_ms": 819.6056,
+        "tps": 41.48336712194256,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Kích thước chunk và độ chồng lấn cần bao nhiêu MB?",
+        "input_tokens": 84,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 50.6986,
+        "e2e_ms": 437.2111,
+        "tps": 34.308369572501704,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Kích thước chunk và độ chồng lấn cần bao nhiêu MB?",
+        "input_tokens": 84,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 49.8219,
+        "e2e_ms": 430.4411,
+        "tps": 34.84797339287535,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT019-sufficient-en",
+    "family_id": "WGT019",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Suggest RAG chunk size and overlap for 400-token FAQ sections, factoid queries, and a 2048-token budget. Use 3 bullet points without framework names.",
+        "input_tokens": 105,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 58.9188,
+        "e2e_ms": 1152.0369,
+        "tps": 34.721110061665556,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Pick RAG chunk size and overlap for 400-token FAQ sections (factoid queries) with a 2048-token budget in 3 bullet points without using framework names.",
+        "input_tokens": 105,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 45.2587,
+        "e2e_ms": 1043.161,
+        "tps": 37.38636701333734,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Recommend RAG chunk size and overlap for 400-token FAQ sections (factoid queries) with a 2048-token budget in 3 bullet points without using framework names.",
+        "input_tokens": 105,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 48.8119,
+        "e2e_ms": 1102.0015,
+        "tps": 35.39015146531107,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT019-sufficient-vi",
+    "family_id": "WGT019",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập kế hoạch chọn chunk và overlap cho mục FAQ 400 token, hỏi ngắn và tối đa 2048 tokens. 3 gạch đầu dòng, không nêu lựa chọn framework.",
+        "input_tokens": 107,
+        "output_tokens": 43,
+        "stop": "eos",
+        "ttft_ms": 62.4803,
+        "e2e_ms": 1199.1699,
+        "tps": 35.85813820043348,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Chọn chunk và overlap cho RAG (FAQ 400 token, câu hỏi ngắn, tối đa 2048 tokens). 3 gạch đầu dòng, không nêu framework.",
+        "input_tokens": 107,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 50.0525,
+        "e2e_ms": 1100.0159,
+        "tps": 37.272188520184116,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Chọn chunk và overlap cho RAG (FAQ 400 token, hỏi ngắn, tối đa 2048 token). 3 gạch đầu dòng, không nêu framework.",
+        "input_tokens": 107,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 43.3208,
+        "e2e_ms": 1030.2498,
+        "tps": 38.82553532162782,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT020-missing-en",
+    "family_id": "WGT020",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What metric to use for evaluating the performance drop between two versions of the fraud classifier?",
+        "input_tokens": 77,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 53.5756,
+        "e2e_ms": 545.8885,
+        "tps": 31.141890697459278,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What is the current accuracy baseline for your fraud classifier?",
+        "input_tokens": 77,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 48.5679,
+        "e2e_ms": 329.3614,
+        "tps": 33.39796345291221,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What is the current accuracy baseline for your fraud detection model?",
+        "input_tokens": 77,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 52.236999999999995,
+        "e2e_ms": 367.4189,
+        "tps": 32.66026870147398,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT020-missing-vi",
+    "family_id": "WGT020",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Ngưỡng tụt hiệu năng bao nhiêu điểm và trên đó mô hình sẽ tự động huấn luyện lại?",
+        "input_tokens": 86,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 58.8236,
+        "e2e_ms": 750.9083,
+        "tps": 30.62957221274555,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Ngưỡng tụt hiệu năng bao nhiêu? Mô hình hiện tại đạt mức độ chính xác bao nhiêu?",
+        "input_tokens": 86,
+        "output_tokens": 24,
+        "stop": "eos",
+        "ttft_ms": 48.596000000000004,
+        "e2e_ms": 647.1754,
+        "tps": 37.084227861565815,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Từ số lượng mẫu và độ chính xác hiện tại, bạn muốn đặt ngưỡng nào cho việc tự động huấn luyện lại mô hình?",
+        "input_tokens": 86,
+        "output_tokens": 29,
+        "stop": "eos",
+        "ttft_ms": 56.6971,
+        "e2e_ms": 785.829,
+        "tps": 36.903702968457516,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT020-sufficient-en",
+    "family_id": "WGT020",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Propose an auto-retraining trigger policy with 7 days of lag, low GPU usage, and a 2% F1 score drop threshold. Use exactly 2 sentences without naming tools.",
+        "input_tokens": 101,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 56.1848,
+        "e2e_ms": 1130.4781,
+        "tps": 34.498678037195056,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Propose auto-retraining triggers for 7 days with low GPU costs and a 2% F1 drop threshold. Include 2 sentences without tool names.",
+        "input_tokens": 101,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 57.1573,
+        "e2e_ms": 973.3444,
+        "tps": 32.876338529301655,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Propose auto-retraining triggers for 7 days with low GPU costs and a 2% F1 drop threshold. Include 2 sentences without tool names.",
+        "input_tokens": 101,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 50.3966,
+        "e2e_ms": 865.3065,
+        "tps": 36.98111593984328,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT020-sufficient-vi",
+    "family_id": "WGT020",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập lại yêu cầu đặt ngưỡng tự train lại (trễ nhãn 7 ngày, chi phí thấp, chịu tụt 2% F1). Chỉ viết 2 câu mà không nêu công cụ.",
+        "input_tokens": 104,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 59.073899999999995,
+        "e2e_ms": 1393.1792,
+        "tps": 33.018006585226075,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Đặt ngưỡng tự train lại (trễ nhãn 7 ngày, chi phí thấp, chịu tụt 2% F1) trong 2 câu. Không nêu công cụ.",
+        "input_tokens": 104,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 49.1679,
+        "e2e_ms": 1048.8185,
+        "tps": 37.184698782487146,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Đặt ngưỡng tự train lại (trễ nhãn 7 ngày, chi phí thấp, chịu tụt 2% F1) trong 2 câu. Không nêu công cụ.",
+        "input_tokens": 104,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 46.126599999999996,
+        "e2e_ms": 1091.1718,
+        "tps": 35.74139287690536,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT021-missing-en",
+    "family_id": "WGT021",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What GPU batch size should be used for running the offline LLM summarization job?",
+        "input_tokens": 77,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 46.4071,
+        "e2e_ms": 552.9041,
+        "tps": 30.746742518277582,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What is the maximum memory available on each node?",
+        "input_tokens": 77,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 47.0078,
+        "e2e_ms": 340.2742,
+        "tps": 29.388064096543317,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "What is the maximum memory available on each node?",
+        "input_tokens": 77,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 50.2742,
+        "e2e_ms": 299.8078,
+        "tps": 33.35470257945257,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT021-missing-vi",
+    "family_id": "WGT021",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Bạn muốn chọn kích thước batch GPU nào để chạy tác vụ tóm tắt LLM ngoại tuyến?",
+        "input_tokens": 80,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 44.5956,
+        "e2e_ms": 557.3059,
+        "tps": 35.88693390828987,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Bạn cần tổng lượng batch GPU tối đa bao nhiêu bài toán?",
+        "input_tokens": 80,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 50.411899999999996,
+        "e2e_ms": 439.1457,
+        "tps": 31.88007989148021,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Bạn cần tổng lượng token và độ phức tạp của bài toán hiện tại để chọn kích thước batch GPU?",
+        "input_tokens": 80,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 51.0984,
+        "e2e_ms": 590.3526,
+        "tps": 35.5719615700854,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT021-sufficient-en",
+    "family_id": "WGT021",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Recommend an offline LLM batch size for 12 GB of free VRAM and 512 tokens per sequence on a 4GB GPU with 8GB memory. Return 2 lines without mentioning any engines.",
+        "input_tokens": 98,
+        "output_tokens": 45,
+        "stop": "eos",
+        "ttft_ms": 55.313700000000004,
+        "e2e_ms": 1333.8228,
+        "tps": 33.7376149215623,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Pick offline LLM batch size for 12 GB free VRAM and 512-token max sequences in 2 lines without engine names.",
+        "input_tokens": 98,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 53.9547,
+        "e2e_ms": 832.1168,
+        "tps": 36.05263107294553,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Pick offline LLM batch size for 12 GB free VRAM and 512-token max sequences in 2 lines without engine names.",
+        "input_tokens": 98,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 48.8887,
+        "e2e_ms": 825.2003,
+        "tps": 36.354809856467575,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT021-sufficient-vi",
+    "family_id": "WGT021",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập đề xuất chọn lựa batch LLM ngoại tuyến (12 GB VRAM trống, chuỗi tối đa 512 token) thành 2 dòng. Không nêu lựa chọn engine.",
+        "input_tokens": 101,
+        "output_tokens": 42,
+        "stop": "eos",
+        "ttft_ms": 55.6512,
+        "e2e_ms": 1148.856,
+        "tps": 36.55810649898682,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Chọn batch LLM ngoại tuyến (12 GB VRAM trống, chuỗi tối đa 512 token) trong 2 dòng. Không nêu engine.",
+        "input_tokens": 101,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 56.168600000000005,
+        "e2e_ms": 1054.1943,
+        "tps": 34.14930245781067,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Chọn batch LLM ngoại tuyến (12 GB VRAM trống, chuỗi tối đa 512 token) trong 2 dòng. Không nêu engine.",
+        "input_tokens": 101,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 46.2907,
+        "e2e_ms": 941.8757,
+        "tps": 38.22160397598112,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT022-missing-en",
+    "family_id": "WGT022",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "How many users should be allocated to each variant in the ranking-model A/B test?",
+        "input_tokens": 78,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 47.989399999999996,
+        "e2e_ms": 490.5991,
+        "tps": 34.65151077529494,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "How many variants will be tested and what is the minimum required sample size?",
+        "input_tokens": 78,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 54.8373,
+        "e2e_ms": 430.8046,
+        "tps": 34.81856971815064,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How many variants will be tested, what is the minimum required sample size, and what is your confidence level?",
+        "input_tokens": 78,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 48.808299999999996,
+        "e2e_ms": 612.7958,
+        "tps": 35.901029347786,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT022-missing-vi",
+    "family_id": "WGT022",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Báo số người dùng cần cho từng nhóm đối tượng trong thử nghiệm A/B mô hình xếp hạng.",
+        "input_tokens": 83,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 45.7526,
+        "e2e_ms": 594.3924,
+        "tps": 35.33019601192748,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Báo cáo hiện tại có số lượng người dùng cuối và mức độ tương tác của từng nhánh không?",
+        "input_tokens": 83,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 51.7906,
+        "e2e_ms": 608.6196,
+        "tps": 36.147373498980315,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Báo cáo hiện tại có số lượng người dùng và mức độ tương tác của nhóm mẫu không?",
+        "input_tokens": 83,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 39.224,
+        "e2e_ms": 511.9206,
+        "tps": 39.06855867882636,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT022-sufficient-en",
+    "family_id": "WGT022",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Write a proposal sizing an A/B testing experiment with a 4% baseline conversion rate, 0.5% mean drift error, 5% significance level, and 80% statistical power. Use exactly 2 lines without mentioning package names.",
+        "input_tokens": 109,
+        "output_tokens": 51,
+        "stop": "eos",
+        "ttft_ms": 70.5044,
+        "e2e_ms": 1383.595,
+        "tps": 36.8604974721649,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Size an A/B test with 4% baseline CTR, 0.5% MDE, 5% alpha, and 80% power in 2 lines without package names.",
+        "input_tokens": 109,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 50.5492,
+        "e2e_ms": 1053.9315,
+        "tps": 37.953130730033216,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Size an A/B test with 4% baseline CTR, 0.5% MDE, 5% alpha, and 80% power in 2 lines without package names.",
+        "input_tokens": 109,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 50.3643,
+        "e2e_ms": 1133.4935,
+        "tps": 35.28913046259198,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT022-sufficient-vi",
+    "family_id": "WGT022",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập trình lượng tử: Tính cỡ mẫu A/B test (CTR nền 4%, MDE 0,5%, alpha 5%, power 80%). 2 dòng, không nêu thư viện.",
+        "input_tokens": 106,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 54.1749,
+        "e2e_ms": 1233.0117,
+        "tps": 37.30702636479443,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Tính cỡ mẫu A/B test (CTR nền 4%, MDE 0,5%, alpha 5%, power 80%) trong 2 dòng. Không nêu thư viện.",
+        "input_tokens": 106,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 47.6066,
+        "e2e_ms": 1093.6448,
+        "tps": 37.48932011563535,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Tính cỡ mẫu A/B test cho CTR nền 4%, MDE 0,5% và alpha 5%. Tối thiểu 80% xác suất đạt được. 2 dòng. Không nêu thư viện.",
+        "input_tokens": 106,
+        "output_tokens": 49,
+        "stop": "eos",
+        "ttft_ms": 44.1995,
+        "e2e_ms": 1280.5331,
+        "tps": 38.26531309499145,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT023-missing-en",
+    "family_id": "WGT023",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "What factors should determine the final weight ratio of teacher soft-label loss to gold-label loss in distillation?",
+        "input_tokens": 79,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 55.3044,
+        "e2e_ms": 672.4957,
+        "tps": 31.22696546609889,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "What are the exact ground-truth labels for the training set of the model to be distilled?",
+        "input_tokens": 79,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 49.2532,
+        "e2e_ms": 542.5287,
+        "tps": 35.021188740798415,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "How many labels are there per source token?",
+        "input_tokens": 79,
+        "output_tokens": 9,
+        "stop": "eos",
+        "ttft_ms": 41.9956,
+        "e2e_ms": 282.0803,
+        "tps": 31.905808381514056,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT023-missing-vi",
+    "family_id": "WGT023",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi thông tin về loss nhãn mềm teacher và loss nhãn thật để mình tính toán hợp lý không?",
+        "input_tokens": 86,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 54.998200000000004,
+        "e2e_ms": 711.6256,
+        "tps": 32.32036621504342,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Báo giá mô hình cần bao nhiêu lớp, mỗi lớp có 1000 điểm hay 2000 điểm?",
+        "input_tokens": 86,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 47.4522,
+        "e2e_ms": 760.2648,
+        "tps": 36.82927316903268,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Báo kết quả mô hình hiện tại (loss nhãn mềm teacher vs loss nhãn thật) và môi trường huấn luyện để đưa ra quyết định chọn tỷ lệ trộn.",
+        "input_tokens": 86,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 48.5471,
+        "e2e_ms": 977.9278,
+        "tps": 36.81253360421904,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT023-sufficient-en",
+    "family_id": "WGT023",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Suggest a recipe for training on a 94% teacher, clean gold labels, and a 3× smaller student dataset. Give exactly 2 sentences without mentioning library names.",
+        "input_tokens": 100,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 51.953199999999995,
+        "e2e_ms": 1011.5373,
+        "tps": 36.57798877016201,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Recommend a distillation mix ratio for a 94% teacher, clean gold labels, and a 3× smaller student in 2 sentences without library names.",
+        "input_tokens": 100,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 48.7323,
+        "e2e_ms": 893.403,
+        "tps": 36.937417940168096,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Recommend a distillation mix ratio for a 94% teacher, clean gold labels, and a 3× smaller student. Use 2 sentences without library names.",
+        "input_tokens": 100,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 48.9795,
+        "e2e_ms": 910.7235,
+        "tps": 37.332955611664794,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT023-sufficient-vi",
+    "family_id": "WGT023",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập ra 2 yêu cầu chọn tỷ lệ chưng cất (teacher 94%, nhãn gốc sạch, student nhỏ hơn 3×). Không nêu thư viện.",
+        "input_tokens": 101,
+        "output_tokens": 37,
+        "stop": "eos",
+        "ttft_ms": 51.7617,
+        "e2e_ms": 1156.2384,
+        "tps": 32.00032104105866,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Chọn tỷ lệ chưng cất (teacher 94%, nhãn gốc sạch, student nhỏ hơn 3×) trong 2 câu. Không nêu thư viện.",
+        "input_tokens": 101,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 50.1736,
+        "e2e_ms": 988.9048,
+        "tps": 36.403908647222664,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Lập bảng so sánh 2 mẫu với teacher 94% và nhãn gốc sạch, chỉ liệt kê tỷ lệ chưng cất dưới 3×. Không nêu thư viện.",
+        "input_tokens": 101,
+        "output_tokens": 40,
+        "stop": "eos",
+        "ttft_ms": 56.5621,
+        "e2e_ms": 1161.113,
+        "tps": 34.44970472296839,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT024-missing-en",
+    "family_id": "WGT024",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Which dimensions of the input should be kept after truncating?",
+        "input_tokens": 77,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 48.7671,
+        "e2e_ms": 341.6629,
+        "tps": 35.12233842187724,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Which dimensions are available and how many samples do you have?",
+        "input_tokens": 77,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 52.7438,
+        "e2e_ms": 364.8617,
+        "tps": 32.889174172021896,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Which dimensions are available on your target device?",
+        "input_tokens": 77,
+        "output_tokens": 9,
+        "stop": "eos",
+        "ttft_ms": 50.451100000000004,
+        "e2e_ms": 266.9856,
+        "tps": 33.70968321887023,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT024-missing-vi",
+    "family_id": "WGT024",
+    "domain": "machine_learning",
+    "state": "missing",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Số lượng chiều nào cần giữ để duy trì tính toán hiệu quả khi chuyển từ một vector tìm kiếm Matryoshka embedding đến vector gốc?",
+        "input_tokens": 81,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 50.211,
+        "e2e_ms": 797.2448,
+        "tps": 37.62959632975969,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Báo độ dài tối đa của một vector trong tập dữ liệu và số lượng vector để tính độ dài tối thiểu của một vector tìm kiếm Matryoshka embedding.",
+        "input_tokens": 81,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 47.534099999999995,
+        "e2e_ms": 930.123,
+        "tps": 36.55430518329296,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Báo độ dài tối đa của một vector và số lượng vector cần lưu trữ trong Matryoshka embedding.",
+        "input_tokens": 81,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 48.461999999999996,
+        "e2e_ms": 597.8965,
+        "tps": 38.468196418610916,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT024-sufficient-en",
+    "family_id": "WGT024",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "en",
+    "arms": {
+      "A": {
+        "text": "Rephrase the requirement to compute Matryoshka dimension for 5000000 vectors in 8 GB RAM under the constraint of at most 2% drop in recall. Use exactly 2 lines without mentioning vector-DB names.",
+        "input_tokens": 107,
+        "output_tokens": 51,
+        "stop": "eos",
+        "ttft_ms": 47.405,
+        "e2e_ms": 1485.0783,
+        "tps": 34.341623603280716,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Pick Matryoshka dimension for 5000000 vectors in 8 GB RAM with at most 2% recall drop in 2 lines without vector-DB names.",
+        "input_tokens": 107,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 50.8801,
+        "e2e_ms": 1051.6831,
+        "tps": 37.083414195778175,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Pick Matryoshka dimension for 5000000 vectors in 8 GB RAM with at most 2% recall drop in 2 lines without vector-DB names.",
+        "input_tokens": 107,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 49.644,
+        "e2e_ms": 1095.7444,
+        "tps": 35.592242132380505,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  },
+  {
+    "id": "WGT024-sufficient-vi",
+    "family_id": "WGT024",
+    "domain": "machine_learning",
+    "state": "sufficient",
+    "lang": "vi",
+    "arms": {
+      "A": {
+        "text": "Lập đề xuất chọn chiều Matryoshka (5000000 vector, RAM 8 GB, tụt tối đa 2% recall) thành 2 dòng. Không đưa ra DB.",
+        "input_tokens": 106,
+        "output_tokens": 44,
+        "stop": "eos",
+        "ttft_ms": 47.9305,
+        "e2e_ms": 1204.943,
+        "tps": 36.516250146272476,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "B": {
+        "text": "Chọn chiều Matryoshka (5000000 vector, RAM 8 GB, tụt tối đa 2% recall) trong 2 dòng. Không nêu DB.",
+        "input_tokens": 106,
+        "output_tokens": 41,
+        "stop": "eos",
+        "ttft_ms": 48.6897,
+        "e2e_ms": 1094.8099,
+        "tps": 37.449423868015806,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      },
+      "C": {
+        "text": "Lập bảng so sánh 2 mẫu đầu ra từ 1000000 vector, 8GB RAM và 2% recall. Tối thiểu 2 dòng. Không nêu DB.",
+        "input_tokens": 106,
+        "output_tokens": 44,
+        "stop": "eos",
+        "ttft_ms": 52.8472,
+        "e2e_ms": 1158.2006,
+        "tps": 37.98996477812221,
+        "filter_old": "pass",
+        "filter_v1": "clean",
+        "filter_v2": "clean"
+      }
+    }
+  }
+]

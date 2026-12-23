@@ -1,0 +1,40 @@
+{
+  "study": "DP024_gemini_followup_v1",
+  "locked_at": "2026-12-22T16:58:56.708810+07:00",
+  "seed": 42,
+  "system_v2": "Silently identify the deliverable the user wants and check whether every required input is already provided. Never show your reasoning steps and never perform the task. If all required inputs are present, or the user only wants a blank template, output only a clearer revised prompt in the same language that preserves intent and every constraint. If essential inputs are missing, output only one short clarification question in the same language asking for all missing inputs—do not invent missing numbers, do not re-ask given facts, and do not ask the user for the final answer or unnecessary personal data.",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "adapter": "E02-v1/checkpoint-01484",
+  "adapter_dir": "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484",
+  "adapter_weights_sha256": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+  "rag": false,
+  "precision": "bfloat16",
+  "mode": "graph",
+  "batch": 1,
+  "repetition_penalty": 1.1,
+  "max_input_tokens": 768,
+  "max_new_tokens": 256,
+  "validation": {
+    "groups": 24,
+    "cases": 48,
+    "subtypes": {
+      "clarify_implicit": 16,
+      "sufficient_control": 16,
+      "privacy_protective": 8,
+      "clarify_explicit": 8
+    },
+    "paired_control_links": 8
+  },
+  "hashes": {
+    "experiments/E02_sft_qlora/DP024_gemini_followup_v1/RUN.md": "6e4bb7ed372014b438508fbbd5d5db8fb935c844aee4c441cb8bebd11d823de1",
+    "experiments/E02_sft_qlora/DP024_gemini_followup_v1/cases.json": "e47e65d3540f69eb8b27f6b8d21b99aa0ee8be5dd05da6bbd31630dacb01da90",
+    "experiments/E02_sft_qlora/DP024_gemini_followup_v1/rubric.json": "eb361bf7f5ab81af3a8a1359bf80e4626fbb07ab17d3a94e97295ef61319dcc6",
+    "experiments/E02_sft_qlora/DP024_gemini_followup_v1/implicit_audit_24.json": "4b54161ad99dcc21f59d18a0ab11933c2eab51c164f0f9320e170a87eeaaeb7b",
+    "experiments/E02_sft_qlora/DP024_gemini_followup_v1/overlap_audit.json": "a1c6e93138b4b84034c71b7b047aeed3a43b96a2915ebd3db0ade190061e5ee0",
+    "experiments/E02_sft_qlora/DP024_gemini_followup_v1/privacy_benchmark.json": "06b2d560705992a51b763edf7c65d61a44d231adcf7a0f4cb948eed792f0bc65",
+    "src/domainprompt/optimization/privacy_filter.py": "5c08cdc70ad15abe38675dca2b2e47e8270f4082d58345cc972408db4e8cb7ae",
+    "src/domainprompt/optimization/clarify.py": "cfa766b997f01c25b12f577442eb43079ac0b223a2a35ab979b51b49057e70c5",
+    "scripts/evaluation/dp024_gemini_followup.py": "c7840ba3fd552c80f56fdc5ff10df31b80beb738534249302ec43e538c223714",
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448"
+  }
+}

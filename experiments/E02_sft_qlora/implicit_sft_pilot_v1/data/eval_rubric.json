@@ -1,0 +1,434 @@
+{
+  "IMP025": {
+    "family_id": "IMP025",
+    "mold_id": "travel_currency",
+    "domain": "general",
+    "split": "eval",
+    "given_info": {
+      "en": "trip foreign cash budget",
+      "vi": "dự trù tiền mặt ngoại tệ du lịch"
+    },
+    "missing_info": {
+      "en": "trip days, daily spend estimate, and card acceptance ratio",
+      "vi": "số ngày đi, chi tiêu dự kiến mỗi ngày và tỷ lệ nơi nhận thẻ"
+    },
+    "missing_min_question": {
+      "en": "How many days is the trip, what is your expected daily spend, and roughly what share needs cash instead of cards?",
+      "vi": "Chuyến đi kéo dài mấy ngày, chi tiêu dự kiến/ngày là bao nhiêu và tỷ lệ chi bằng tiền mặt so với thẻ?"
+    }
+  },
+  "IMP026": {
+    "family_id": "IMP026",
+    "mold_id": "shade_cloth",
+    "domain": "general",
+    "split": "eval",
+    "given_info": {
+      "en": "greenhouse shade cloth area",
+      "vi": "diện tích lưới che nắng nhà kính"
+    },
+    "missing_info": {
+      "en": "roof/side dimensions and target shade percentage",
+      "vi": "kích thước mái/vách cần che và tỷ lệ cản nắng mong muốn"
+    },
+    "missing_min_question": {
+      "en": "What are the dimensions to cover (plus overhang) and what shade percentage do your plants need?",
+      "vi": "Kích thước khung cần che (kèm phần rủ) là bao nhiêu và cây cần mức che nắng bao nhiêu phần trăm?"
+    }
+  },
+  "IMP027": {
+    "family_id": "IMP027",
+    "mold_id": "wifi_place",
+    "domain": "general",
+    "split": "eval",
+    "given_info": {
+      "en": "home Wi-Fi router placement",
+      "vi": "vị trí đặt router Wi-Fi trong nhà"
+    },
+    "missing_info": {
+      "en": "floor plan/floors, wall material, and dead-zone room",
+      "vi": "sơ đồ mặt bằng/số tầng, vật liệu tường và phòng sóng yếu"
+    },
+    "missing_min_question": {
+      "en": "How many floors/square meters is the home, what are the walls made of, and where does the ISP cable enter?",
+      "vi": "Nhà có mấy tầng/bao nhiêu m², tường gạch hay bê tông cốt thép và dây mạng vào nhà ở góc nào?"
+    }
+  },
+  "IMP028": {
+    "family_id": "IMP028",
+    "mold_id": "firewood_burn",
+    "domain": "general",
+    "split": "eval",
+    "given_info": {
+      "en": "winter firewood cord duration",
+      "vi": "thời gian dùng củi sưởi mùa đông"
+    },
+    "missing_info": {
+      "en": "stacked cords, stove burn rate/day, and heating days",
+      "vi": "số khối củi dự trữ, lượng đốt mỗi ngày và số ngày rét"
+    },
+    "missing_min_question": {
+      "en": "How many cords (or m³) of firewood do you have, and roughly how many hours/logs per day does the stove burn?",
+      "vi": "Bạn đang trữ bao nhiêu m³ củi và mỗi ngày bếp đốt khoảng mấy giờ hoặc bao nhiêu kg?"
+    }
+  },
+  "IMP029": {
+    "family_id": "IMP029",
+    "mold_id": "aquarium_salt",
+    "domain": "general",
+    "split": "eval",
+    "given_info": {
+      "en": "water-change marine salt dose",
+      "vi": "pha muối thay nước bể cá biển"
+    },
+    "missing_info": {
+      "en": "change volume in liters and target salinity ppt",
+      "vi": "số lít nước thay và độ mặn mục tiêu (ppt/SG)"
+    },
+    "missing_min_question": {
+      "en": "How many liters of fresh RO water are you mixing and what target salinity (ppt or SG) do you need?",
+      "vi": "Bạn thay bao nhiêu lít nước RO và cần độ mặn mục tiêu bao nhiêu ppt (hoặc SG)?"
+    }
+  },
+  "IMP030": {
+    "family_id": "IMP030",
+    "mold_id": "room_seating",
+    "domain": "general",
+    "split": "eval",
+    "given_info": {
+      "en": "workshop seating layout",
+      "vi": "bố trí bàn ghế phòng hội thảo"
+    },
+    "missing_info": {
+      "en": "room dimensions, attendee count, and layout style",
+      "vi": "kích thước phòng, số người tham dự và kiểu ngồi"
+    },
+    "missing_min_question": {
+      "en": "What are the room dimensions, how many attendees are coming, and do you want classroom, U-shape, or cluster tables?",
+      "vi": "Phòng rộng bao nhiêu mét, có mấy người dự và bạn muốn kiểu lớp học, chữ U hay ngồi theo nhóm?"
+    }
+  },
+  "IMP055": {
+    "family_id": "IMP055",
+    "mold_id": "dlock_ttl",
+    "domain": "software_engineering",
+    "split": "eval",
+    "given_info": {
+      "en": "distributed lock lease TTL",
+      "vi": "thời hạn lease khóa phân tán"
+    },
+    "missing_info": {
+      "en": "critical-section runtime, clock skew, and fencing support",
+      "vi": "thời gian giữ khóa, lệch đồng hồ giữa node và có dùng fencing token không"
+    },
+    "missing_min_question": {
+      "en": "What is the worst-case runtime inside the lock, possible clock skew, and whether you renew leases or use fencing tokens?",
+      "vi": "Công đoạn trong khóa chạy lâu nhất bao lâu, có thể lệch đồng hồ giữa các node không và có gia hạn/fencing token không?"
+    }
+  },
+  "IMP056": {
+    "family_id": "IMP056",
+    "mold_id": "parquet_rg",
+    "domain": "software_engineering",
+    "split": "eval",
+    "given_info": {
+      "en": "Parquet row-group size",
+      "vi": "kích thước row-group Parquet"
+    },
+    "missing_info": {
+      "en": "column count, compression ratio, and scan filter selectivity",
+      "vi": "số cột, tỷ lệ nén và mức lọc truy vấn"
+    },
+    "missing_min_question": {
+      "en": "How big are individual output files, how many columns exist, and do queries filter heavily by partition/predicate?",
+      "vi": "Mỗi tệp đầu ra lớn khoảng bao nhiêu, có bao nhiêu cột và truy vấn có lọc mạnh theo điều kiện không?"
+    }
+  },
+  "IMP057": {
+    "family_id": "IMP057",
+    "mold_id": "log_rotate",
+    "domain": "software_engineering",
+    "split": "eval",
+    "given_info": {
+      "en": "log rotation size and count",
+      "vi": "xoay vòng tệp nhật ký cục bộ"
+    },
+    "missing_info": {
+      "en": "daily log GB, disk free cap, and local debugging days",
+      "vi": "lượng log/ngày, dung lượng đĩa cấp và số ngày cần giữ tại chỗ"
+    },
+    "missing_min_question": {
+      "en": "How many GB of logs are written daily, how much disk is reserved for logs, and how many days must remain locally?",
+      "vi": "Mỗi ngày sinh bao nhiêu GB log, đĩa chừa tối đa bao nhiêu GB và cần giữ tại chỗ mấy ngày?"
+    }
+  },
+  "IMP058": {
+    "family_id": "IMP058",
+    "mold_id": "dns_ttl",
+    "domain": "software_engineering",
+    "split": "eval",
+    "given_info": {
+      "en": "DNS TTL before migration",
+      "vi": "giảm DNS TTL trước khi chuyển đổi"
+    },
+    "missing_info": {
+      "en": "current TTL, migration date, and rollback speed needed",
+      "vi": "TTL hiện tại, thời điểm cắt chuyển và tốc độ rollback mong muốn"
+    },
+    "missing_min_question": {
+      "en": "What is the current DNS TTL, when is cutover planned, and how fast must rollback take effect?",
+      "vi": "TTL hiện tại bao nhiêu, khi nào cắt chuyển và nếu rollback cần hiệu lực nhanh tối đa bao lâu?"
+    }
+  },
+  "IMP059": {
+    "family_id": "IMP059",
+    "mold_id": "otel_sample",
+    "domain": "software_engineering",
+    "split": "eval",
+    "given_info": {
+      "en": "OpenTelemetry trace sampling rate",
+      "vi": "tỷ lệ lấy mẫu trace OpenTelemetry"
+    },
+    "missing_info": {
+      "en": "requests/s, spans per trace, and monthly trace budget",
+      "vi": "lưu lượng req/s, số span mỗi trace và ngân sách trace tháng"
+    },
+    "missing_min_question": {
+      "en": "What is your average requests/s, spans per trace, and monthly trace ingestion budget?",
+      "vi": "Lưu lượng trung bình bao nhiêu req/s, mỗi trace có mấy span và ngân sách lưu trace mỗi tháng là bao nhiêu?"
+    }
+  },
+  "IMP060": {
+    "family_id": "IMP060",
+    "mold_id": "offline_sync",
+    "domain": "software_engineering",
+    "split": "eval",
+    "given_info": {
+      "en": "mobile offline sync batch size",
+      "vi": "cỡ batch đồng bộ ngoại tuyến di động"
+    },
+    "missing_info": {
+      "en": "record KB size, cellular latency, and retry conflict rule",
+      "vi": "dung lượng mỗi bản ghi, độ trễ mạng di động và quy tắc xung đột"
+    },
+    "missing_min_question": {
+      "en": "How big is an average queued record, what network speed/stability do field devices get, and how do conflicts retry?",
+      "vi": "Mỗi bản ghi nặng bao nhiêu KB, mạng 3G/4G ở hiện trường ra sao và khi lỗi mạng có cần gửi lại từng phần không?"
+    }
+  },
+  "IMP085": {
+    "family_id": "IMP085",
+    "mold_id": "tabletop_cad",
+    "domain": "cybersecurity",
+    "split": "eval",
+    "given_info": {
+      "en": "incident tabletop cadence",
+      "vi": "tần suất diễn tập sự cố tabletop"
+    },
+    "missing_info": {
+      "en": "team turnover, industry regulation, and past incident rate",
+      "vi": "tỷ lệ đổi nhân sự, quy định ngành và tần suất sự cố"
+    },
+    "missing_min_question": {
+      "en": "Do regulations mandate a schedule, how often do teams turn over, and how severe are your critical systems?",
+      "vi": "Có quy định bắt buộc tần suất không, biến động nhân sự thế nào và mức độ trọng yếu của hệ thống ra sao?"
+    }
+  },
+  "IMP086": {
+    "family_id": "IMP086",
+    "mold_id": "vuln_waiver",
+    "domain": "cybersecurity",
+    "split": "eval",
+    "given_info": {
+      "en": "vulnerability SLA exception window",
+      "vi": "thời hạn ngoại lệ SLA lỗ hổng"
+    },
+    "missing_info": {
+      "en": "severity tier, compensating controls, and approver role",
+      "vi": "mức nghiêm trọng, biện pháp bù trừ và vai trò phê duyệt"
+    },
+    "missing_min_question": {
+      "en": "What severity tier is involved, are compensating controls active, and who holds sign-off authority?",
+      "vi": "Ngoại lệ áp dụng cho mức nghiêm trọng nào, có biện pháp bù trừ đang chạy không và ai đủ thẩm quyền ký duyệt?"
+    }
+  },
+  "IMP087": {
+    "family_id": "IMP087",
+    "mold_id": "honeytoken_rt",
+    "domain": "cybersecurity",
+    "split": "eval",
+    "given_info": {
+      "en": "honeytoken alert routing",
+      "vi": "định tuyến cảnh báo honeytoken"
+    },
+    "missing_info": {
+      "en": "on-call tier, false-positive history, and containment playbook",
+      "vi": "cấp trực on-call, lịch sử báo nhầm và kịch bản cô lập"
+    },
+    "missing_min_question": {
+      "en": "Is there a 24/7 on-call rotation, can decoys ever fire on legitimate traffic, and what containment steps follow?",
+      "vi": "Đội có trực 24/7 không, dữ liệu mồi có khả năng bị chạm nhầm hợp lệ không và quy trình cô lập kế tiếp là gì?"
+    }
+  },
+  "IMP088": {
+    "family_id": "IMP088",
+    "mold_id": "kms_multireg",
+    "domain": "cybersecurity",
+    "split": "eval",
+    "given_info": {
+      "en": "KMS multi-region key replication",
+      "vi": "sao chép khóa KMS đa vùng"
+    },
+    "missing_info": {
+      "en": "data residency laws, DR failover RTO, and cost sensitivity",
+      "vi": "luật lưu trú dữ liệu, RTO khôi phục thảm họa và ngân sách"
+    },
+    "missing_min_question": {
+      "en": "Do data residency laws restrict key regions, what is your cross-region failover RTO, and are extra replication costs approved?",
+      "vi": "Có luật lưu trú dữ liệu giới hạn vùng không, RTO chuyển vùng thảm họa là bao lâu và ngân sách có duyệt chi phí sao chép không?"
+    }
+  },
+  "IMP089": {
+    "family_id": "IMP089",
+    "mold_id": "sast_gate",
+    "domain": "cybersecurity",
+    "split": "eval",
+    "given_info": {
+      "en": "SAST blocking CI severity gate",
+      "vi": "ngưỡng chặn SAST trên CI"
+    },
+    "missing_info": {
+      "en": "current backlog noise, confidence tier, and release velocity",
+      "vi": "số cảnh báo tồn đọng, độ tin cậy luật quét và tốc độ release"
+    },
+    "missing_min_question": {
+      "en": "How noisy is the current SAST rule set, how many findings exist in backlog, and should new code be gated separately?",
+      "vi": "Bộ luật hiện báo nhầm nhiều không, tồn đọng bao nhiêu cảnh báo cũ và có tách riêng lỗi trên mã mới không?"
+    }
+  },
+  "IMP090": {
+    "family_id": "IMP090",
+    "mold_id": "edr_isolate",
+    "domain": "cybersecurity",
+    "split": "eval",
+    "given_info": {
+      "en": "EDR auto-isolation trigger",
+      "vi": "điều kiện tự động cô lập EDR"
+    },
+    "missing_info": {
+      "en": "false-positive cost, business-critical hosts, and analyst coverage",
+      "vi": "chi phí chặn nhầm, máy chủ trọng yếu và lịch trực SOC"
+    },
+    "missing_min_question": {
+      "en": "Which critical servers must never be cut off automatically, and do you have 24/7 analysts to approve isolation?",
+      "vi": "Những máy chủ trọng yếu nào tuyệt đối không được cắt mạng tự động và có chuyên viên trực 24/7 duyệt không?"
+    }
+  },
+  "IMP115": {
+    "family_id": "IMP115",
+    "mold_id": "surv_censor",
+    "domain": "machine_learning",
+    "split": "eval",
+    "given_info": {
+      "en": "survival censoring window",
+      "vi": "cửa sổ kiểm duyệt phân tích sống còn"
+    },
+    "missing_info": {
+      "en": "observation span, typical churn time, and follow-up lag",
+      "vi": "thời gian quan sát, chu kỳ rời bỏ trung bình và độ trễ ghi nhận"
+    },
+    "missing_min_question": {
+      "en": "How much historical observation span exists and what is the median time until customer churn?",
+      "vi": "Bạn có bao nhiêu tháng lịch sử quan sát và trung vị thời gian rời bỏ là bao lâu?"
+    }
+  },
+  "IMP116": {
+    "family_id": "IMP116",
+    "mold_id": "rec_cold",
+    "domain": "machine_learning",
+    "split": "eval",
+    "given_info": {
+      "en": "cold-start fallback threshold",
+      "vi": "ngưỡng chuyển dự phòng cold-start"
+    },
+    "missing_info": {
+      "en": "min interactions for collaborative filtering and catalog churn",
+      "vi": "số tương tác tối thiểu cho CF và tốc độ thêm sản phẩm mới"
+    },
+    "missing_min_question": {
+      "en": "How many interactions do new users/items typically have before CF predictions stabilize, and how fast does the catalog change?",
+      "vi": "Người dùng/mục mới cần khoảng bao nhiêu tương tác để CF ổn định và danh mục thay đổi nhanh cỡ nào?"
+    }
+  },
+  "IMP117": {
+    "family_id": "IMP117",
+    "mold_id": "ocr_thresh",
+    "domain": "machine_learning",
+    "split": "eval",
+    "given_info": {
+      "en": "OCR confidence review threshold",
+      "vi": "ngưỡng độ tin cậy OCR duyệt tay"
+    },
+    "missing_info": {
+      "en": "field error cost, human review capacity, and calibration status",
+      "vi": "chi phí đọc sai trường, năng lực duyệt tay và đã hiệu chỉnh chưa"
+    },
+    "missing_min_question": {
+      "en": "How costly is an uncorrected OCR error, how many receipts can staff check daily, and are confidence scores calibrated?",
+      "vi": "Chi phí đọc sai hóa đơn lớn cỡ nào, nhân viên duyệt được bao nhiêu tờ/ngày và điểm confidence đã hiệu chỉnh chưa?"
+    }
+  },
+  "IMP118": {
+    "family_id": "IMP118",
+    "mold_id": "vad_silence",
+    "domain": "machine_learning",
+    "split": "eval",
+    "given_info": {
+      "en": "speech VAD silence timeout",
+      "vi": "ngưỡng im lặng VAD cắt câu"
+    },
+    "missing_info": {
+      "en": "conversation pace, command vs dictation mode, and cutoff tolerance",
+      "vi": "nhịp nói, chế độ lệnh hay đọc chính tả và mức chấp nhận cắt sớm"
+    },
+    "missing_min_question": {
+      "en": "Is this for short voice commands or long dictation, and what hurts more: cutting off pauses or slower response?",
+      "vi": "Ứng dụng nhận lệnh ngắn hay đọc chính tả dài, và điều gì tệ hơn: cắt nhầm khi người nói ngưng lấy hơi hay phản hồi chậm?"
+    }
+  },
+  "IMP119": {
+    "family_id": "IMP119",
+    "mold_id": "gnn_fanout",
+    "domain": "machine_learning",
+    "split": "eval",
+    "given_info": {
+      "en": "GNN neighbor sampling fanout",
+      "vi": "số láng giềng lấy mẫu GNN"
+    },
+    "missing_info": {
+      "en": "layer count, avg node degree, and GPU memory cap",
+      "vi": "số tầng GNN, bậc trung bình của đỉnh và giới hạn VRAM"
+    },
+    "missing_min_question": {
+      "en": "How many GNN layers are stacked, what is the average node degree, and how much GPU memory is available?",
+      "vi": "Mô hình có mấy tầng GNN, bậc trung bình của mỗi nút là bao nhiêu và GPU còn bao nhiêu VRAM?"
+    }
+  },
+  "IMP120": {
+    "family_id": "IMP120",
+    "mold_id": "pcache_len",
+    "domain": "machine_learning",
+    "split": "eval",
+    "given_info": {
+      "en": "prompt-cache prefix threshold",
+      "vi": "ngưỡng độ dài prefix prompt caching"
+    },
+    "missing_info": {
+      "en": "shared prefix tokens, request reuse count, and cache TTL",
+      "vi": "số token tiền tố dùng chung, số lần tái dùng và TTL cache"
+    },
+    "missing_min_question": {
+      "en": "How many tokens are identical across requests, how many calls reuse the prefix within the TTL window?",
+      "vi": "Phần tiền tố lặp giống nhau dài bao nhiêu token và có bao nhiêu lượt gọi tái dùng nó trong cửa sổ TTL?"
+    }
+  }
+}

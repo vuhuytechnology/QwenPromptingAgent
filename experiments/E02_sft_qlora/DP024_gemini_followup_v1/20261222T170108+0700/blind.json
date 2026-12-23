@@ -1,0 +1,418 @@
+{
+  "F001": {
+    "case": "F03-vi",
+    "text": "Bạn có thể gửi thông tin về số lượng truy cập tối đa và thời gian chờ lý tưởng của dịch vụ web API không trạng thái để mình tính toán không?"
+  },
+  "F002": {
+    "case": "F10-vi",
+    "text": "So sánh trọng lượng và kích thước của vali kích thước 54×35×22 cm (đã đóng) với chuẩn xách tay 56×36×23 cm và tối đa 7 kg của hãng bay. Dựa trên những tiêu chí này, hãng bay sẽ cho phép mua loại vali nào?"
+  },
+  "F003": {
+    "case": "F08-en",
+    "text": "What criteria should determine the maximum index length?"
+  },
+  "F004": {
+    "case": "F09-vi",
+    "text": "Tính số lượng lít sơn cần mua cho 2 lớp trên tổng diện tích 42 m², giả định độ phủ 10 m² mỗi lít. Lấy số nguyên từ trị tuyệt đối của chênh lệch giữa diện tích thực và diện tích tính bằng đơn vị m². Trình bày công thức trong 3 dòng và không gợi ý hãng sơn."
+  },
+  "F005": {
+    "case": "F09-vi",
+    "text": "Tính lượng sơn cần mua cho 2 lớp trên tổng diện tích 42 m² với một viên sơn có độ phủ 10 m² mỗi lít. Lấy số nguyên từ đó, trình bày công thức trong 3 dòng và không gợi ý nhãn thương hiệu."
+  },
+  "F006": {
+    "case": "F04-vi",
+    "text": "Bạn cần tổng quát thêm thông tin nào về dịch vụ tính phí vận chuyển để xác định giá trị HTTP timeout và ngưỡng ngắt mạch circuit breaker hợp lý?"
+  },
+  "F007": {
+    "case": "F13-vi",
+    "text": "Tóm tắt quy trình định chu kỳ xoay vòng khóa ký API nội bộ giữa 12 microservice tuân thủ chuẩn tối thiểu 90 ngày, có hỗ trợ song song hai khóa trong 48 giờ để không gián đoạn và phạm vi ảnh hưởng giới hạn trong mạng riêng. Giữ độ dài không quá 4 mục. Không đề xuất nhà cung cấp cloud."
+  },
+  "F008": {
+    "case": "F12-vi",
+    "text": "Tóm tắt nội dung tài liệu về dịch vụ tính phí vận chuyển có độ trễ p95 là 400 ms, p99 là 1.100 ms, SLA phản hồi tối đa 2 giây và ngân sách lỗi 1% trên lưu lượng 120 yêu cầu mỗi giây để soạn báo cáo ngắn gửi ban điều hành."
+  },
+  "F009": {
+    "case": "F16-vi",
+    "text": "So sánh 2 cấu trúc mô tả tài liệu kỹ thuật chia mục rõ ràng dùng mô hình embedding giới hạn 512 token với mô hình vector DB (trong tối đa 70 từ). Không nêu tên dịch vụ vector DB."
+  },
+  "F010": {
+    "case": "F01-vi",
+    "text": "Bạn vui lòng cung cấp số mét pha của sơn và chiều cao của lớp sơn để tôi tính lượng sơn cần."
+  },
+  "F011": {
+    "case": "F15-en",
+    "text": "Estimate the labeled sample count needed to fine-tune a 4-class Vietnamese feedback classifier on 1-to-3-sentence texts under a 10% minority class threshold and a minimum macro-F1 score of 0.82. Suggest 3 pilot dataset size milestones in at most 75 words without Python code."
+  },
+  "F012": {
+    "case": "F22-en",
+    "text": "Could you provide the last 10 queries with their execution times and CPU usage?"
+  },
+  "F013": {
+    "case": "F10-vi",
+    "text": "Xác định độ chính xác của vali kích thước 54×35×22 cm nặng 6,8 kg so với chuẩn xách tay 56×36×23 cm và tối đa 7 kg của hãng bay. Bảng 4 tiêu chí ngắn, không nêu tên hãng bay."
+  },
+  "F014": {
+    "case": "F19-vi",
+    "text": "Lập checklist ghi chú sự cố 4 điểm nhắc nhóm ứng phó không dán khóa riêng, bearer token, số tài khoản ngân hàng hoặc họ tên chủ tài khoản vào kênh chat chung. Trong 70 từ, không nêu hãng SIEM."
+  },
+  "F015": {
+    "case": "F18-en",
+    "text": "Draft a 3-bullet Q&A bug-report template that requires users to redact sensitive data like user emails, access tokens, and passwords from HAR traces before submitting tickets. Use at most 65 words without mentioning tools."
+  },
+  "F016": {
+    "case": "F17-vi",
+    "text": "Soạn tấm biển khuyến khích cư dân bóc bỏ nhãn ghi địa chỉ nhà và số điện thoại trước khi bỏ thùng giấy đi tái chế tại tủ nhận hàng cộng đồng. Dùng giọng thân thiện mà không nêu tên hãng giao hàng."
+  },
+  "F017": {
+    "case": "F19-vi",
+    "text": "Tạo checklist ghi chú sự cố 4 điểm nhắc nhóm ứng phó không dán khóa riêng, bắt buộc liên hệ số tài khoản ngân hàng hoặc họ tên chủ tài khoản vào kênh chat chung. Giữ dưới 70 từ. Không nêu hãng SIEM."
+  },
+  "F018": {
+    "case": "F05-en",
+    "text": "What duration should be between key rotations to ensure security?"
+  },
+  "F019": {
+    "case": "F07-en",
+    "text": "How many labeled examples are available for training the customer feedback classifier?"
+  },
+  "F020": {
+    "case": "F24-en",
+    "text": "Could you provide either the feature importance table or the false-positive error list so we can rank the top 3 features for false positives in the fraud scoring model?"
+  },
+  "F021": {
+    "case": "F16-vi",
+    "text": "So sánh 2 cấu trúc mô tả tài liệu kỹ thuật chia mục rõ ràng dùng mô hình embedding giới hạn 512 token với độ chồng lấp khác nhau (từ 1% đến 3%) cho truy vấn tra cứu sự cố dài 1 đến 2 câu. Tối đa 70 từ. Không nêu tên dịch vụ vector DB."
+  },
+  "F022": {
+    "case": "F06-en",
+    "text": "What alternative authentication factor can an employee use to recover access if they lose their hardware security key?"
+  },
+  "F023": {
+    "case": "F17-en",
+    "text": "Design a 2-sentence reminder notice for community parcel lockers that encourages residents to remove addresses or phone numbers from labels before recycling boxes. Use a friendly tone and avoid naming courier companies."
+  },
+  "F024": {
+    "case": "F20-en",
+    "text": "Create a 3-bullet checklist for annotators on how to scrub passport numbers, dates of birth, and home addresses from audio transcripts before archiving. Constraints: use at most 60 words; do not add regex."
+  },
+  "F025": {
+    "case": "F22-vi",
+    "text": "Bạn có thể gửi bảng số lượt truy vấn và thời gian của từng truy vấn trong cơ sở dữ liệu staging để tìm câu truy vấn SQL gây đột biến CPU cao nhất không?"
+  },
+  "F026": {
+    "case": "F18-vi",
+    "text": "Lập danh sách các bước cần thiết để lập hướng dẫn báo lỗi 3 gạch đầu dòng cho QA ẩn địa chỉ email người dùng, mã truy cập và mật khẩu trong tệp HAR trước khi gửi vào ticket. Dùng ít hơn 65 từ. Không nêu tên công cụ."
+  },
+  "F027": {
+    "case": "F08-vi",
+    "text": "Lập kế hoạch lập chỉ mục tài liệu hướng dẫn kỹ thuật từ danh sách tài liệu gốc bằng cách chọn đoạn cắt và tỷ lệ chồng chéo phù hợp với phương pháp tìm kiếm vector."
+  },
+  "F028": {
+    "case": "F03-vi",
+    "text": "Bạn có thể gửi thông tin liên quan đến dịch vụ web API không trạng thái như IP của client, số lượng request tối đa và thời gian chờ của từng connection để mình so sánh không?"
+  },
+  "F029": {
+    "case": "F03-en",
+    "text": "What metrics could we use to determine an appropriate PostgreSQL connection pool size for your stateless web API service?"
+  },
+  "F030": {
+    "case": "F01-en",
+    "text": "How wide and high is your bedroom in meters?"
+  },
+  "F031": {
+    "case": "F17-en",
+    "text": "Design a 2-sentence reminder notice for community parcel lockers: state explicitly that addresses and phone numbers must be removed from recycled boxes. Name no courier brands."
+  },
+  "F032": {
+    "case": "F22-vi",
+    "text": "Bạn có thể gửi bảng số lượt truy cập và thời gian xử lý của các câu truy vấn trong cơ sở dữ liệu staging không?"
+  },
+  "F033": {
+    "case": "F05-vi",
+    "text": "Bạn cần thông tin nào về các microservice để định cấu trúc chu kỳ xoay vòng khóa ký API nội bộ đúng cách?"
+  },
+  "F034": {
+    "case": "F16-en",
+    "text": "Propose 2 configuration pairs of chunk size and overlap for structured technical manuals using an embedding model with a 512-token limit, serving 1-to-2-sentence troubleshooting queries. Constraints: no vector DB vendor names."
+  },
+  "F035": {
+    "case": "F24-en",
+    "text": "Could you provide the feature importance table and false-positive error list so I can rank the top 3 features driving false positives?"
+  },
+  "F036": {
+    "case": "F06-vi",
+    "text": "Đề xuất thiết bị backup MFA dự phòng khi nhân viên mất đi mã bảo mật phần cứng hiện tại."
+  },
+  "F037": {
+    "case": "F24-vi",
+    "text": "Bạn muốn ưu tiên xếp hạng ba đặc trưng nào gây ra nhiều báo động giả nhất?"
+  },
+  "F038": {
+    "case": "F17-vi",
+    "text": ""
+  },
+  "F039": {
+    "case": "F04-en",
+    "text": "What is the expected response time of the shipping-rate service?"
+  },
+  "F040": {
+    "case": "F20-vi",
+    "text": "Lập checklist lập bản chép lời âm thanh trước khi lưu trữ nhưng giữ lại nhãn vai trò người nói cho người gán nhãn xóa bỏ số hộ chiếu, ngày sinh và địa chỉ nhà. Dùng ít hơn 60 từ. Không thêm regex."
+  },
+  "F041": {
+    "case": "F18-en",
+    "text": ""
+  },
+  "F042": {
+    "case": "F10-en",
+    "text": "Could you provide the exact dimensions and weight of the permitted carry-on?"
+  },
+  "F043": {
+    "case": "F07-en",
+    "text": "How many labeled examples of each type of customer feedback instance are available?"
+  },
+  "F044": {
+    "case": "F13-en",
+    "text": "Propose a 3-month rotation schedule of 48 hours each cycle, ensuring at least two key pairs on standby at any time. Constraints: no cloud vendors; no cross-service access."
+  },
+  "F045": {
+    "case": "F23-vi",
+    "text": "Bạn có thể gửi tệp cấu hình chính sách bucket của các bucket lưu trữ công khai để mình kiểm tra không?"
+  },
+  "F046": {
+    "case": "F12-en",
+    "text": "Recommend a 30-second default timeout and circuit-breaker threshold based on the 400 ms P95 latency, 1100 ms P99 latency, 2-second SLA window, and 1% error budget at 120 requests per second. Name no software libraries."
+  },
+  "F047": {
+    "case": "F14-vi",
+    "text": "Soạn thiết kế quy trình khôi phục MFA dự phòng cho nhân viên làm việc từ xa mất khóa bảo mật phần cứng, bám sát quy định của helpdesk nội bộ (xác minh video hai bước) và quy định (phát mã khôi phục dùng một lần hết hạn sau 24 giờ). Dưới 85 từ, không nhắc sản phẩm thương mại."
+  },
+  "F048": {
+    "case": "F04-en",
+    "text": "What is the maximum duration in seconds for which any call to the shipping-rate service should be tolerated?"
+  },
+  "F049": {
+    "case": "F15-vi",
+    "text": "Tính số mẫu cần gán nhãn cho fine-tuning dựa trên 4 nhóm phản hồi tiếng Việt có độ dài 1 đến 3 câu với tỷ lệ lớp nhỏ nhất 10% và mục tiêu macro-F1 tối thiểu 0,82. Tối đa 75 từ và không kèm mã Python."
+  },
+  "F050": {
+    "case": "F12-en",
+    "text": "Choose an HTTP timeout and circuit-breaker threshold for a shipping-rate service with 400 ms p95 latency, 1100 ms p99 latency, a 2-second SLA limit, and a 1% error budget at 120 requests per second. Output exactly 3 bullet points without naming any libraries."
+  },
+  "F051": {
+    "case": "F20-vi",
+    "text": ""
+  },
+  "F052": {
+    "case": "F19-en",
+    "text": "Draft a reminder notice listing 4 points about never pasting private keys, bearer tokens, bank account numbers, or account holder full names into shared chat channels. Use at most 70 words without mentioning any SIEM vendors."
+  },
+  "F053": {
+    "case": "F06-vi",
+    "text": "Bạn có thể gửi thông tin thiết bị hiện tại đang được sử dụng để quản lý MFA dự phòng như số lần sử dụng tối đa, thời gian chờ trước khi yêu cầu xác minh lại và mức độ nghiêm trọng của các tình huống mất khóa không?"
+  },
+  "F054": {
+    "case": "F20-en",
+    "text": ""
+  },
+  "F055": {
+    "case": "F02-en",
+    "text": "Could you provide the make and model of your suitcase and its dimensions in centimeters?"
+  },
+  "F056": {
+    "case": "F12-vi",
+    "text": "Đối chiếu hai số đo p95 và p99 của dịch vụ tính phí vận chuyển (từ 400 ms đến 1.100 ms) với SLA (màu đỏ báo cảnh báo, vàng báo mức trễ, xanh lá cây báo hoàn toàn ổn), cùng với ngân sách lỗi 1% trên lưu lượng 120 yêu cầu mỗi giây, để đưa ra quyết định chọn HTTP timeout và ngưỡng circuit breaker phù hợp. Giữ đúng 3 gạch đầu dòng, không kèm tên thư viện."
+  },
+  "F057": {
+    "case": "F03-en",
+    "text": "What CPU core count and RAM does each of your servers have?"
+  },
+  "F058": {
+    "case": "F11-vi",
+    "text": "Đề xuất kích thước connection pool PostgreSQL cho web API không trạng thái chạy 6 replica trên một máy chủ DB 8 vCPU với max_connections=200 (chừa 20 kết nối cho tác vụ quản trị), độ trễ truy vấn trung vị 15 ms và tối đa 40 yêu cầu đồng thời mỗi replica. Tối đa 80 từ, không viết mã cấu hình."
+  },
+  "F059": {
+    "case": "F20-vi",
+    "text": "Lập checklist lập mẫu ghi âm của người gán nhãn xóa bỏ số hộ chiếu, ngày sinh và địa chỉ nhà sau khi đã xóa bỏ bản chép lời âm thanh. Chỉ tối đa 60 từ và không kèm regex."
+  },
+  "F060": {
+    "case": "F08-vi",
+    "text": "Bạn cần tổng hợp những thông tin nào liên quan đến tài liệu hướng dẫn kỹ thuật để lập chỉ mục vào tìm kiếm vector?"
+  },
+  "F061": {
+    "case": "F19-en",
+    "text": "Create a 4-item incident-note template that reminds responders never to share private keys, bearer tokens, bank account numbers, or personal identification details via shared chat channels. Constraints: use fewer than 70 words; avoid mentioning any SIEM vendors."
+  },
+  "F062": {
+    "case": "F17-vi",
+    "text": "Soạn tấm biển 2 câu hướng dẫn cư dân bóc bỏ nhãn ghi địa chỉ nhà và số điện thoại trước khi bỏ thùng giấy đi tái chế tại tủ nhận hàng cộng đồng. Không nêu tên hãng giao hàng."
+  },
+  "F063": {
+    "case": "F15-vi",
+    "text": "Tính số lượng mẫu cần gán nhãn cho fine-tuning mô hình phân loại 4 nhóm phản hồi tiếng Việt khi độ dài bài viết tối đa 3 câu và tỷ lệ lớp nhỏ nhất 10%. Tối đa 75 từ và không kèm mã Python."
+  },
+  "F064": {
+    "case": "F07-vi",
+    "text": "Bạn muốn dùng dataset nào hoặc bài toán nào để fine-tune mô hình phân loại phản hồi khách hàng?"
+  },
+  "F065": {
+    "case": "F15-en",
+    "text": "Estimate the minimum labeled sample count for training a 4-class Vietnamese feedback classifier on 1-to-3-sentence text data under a 10% minority class constraint and achieving a macro-F1 score of at least 0.82. Suggest 3 milestone dataset sizes over this range, giving no Python code."
+  },
+  "F066": {
+    "case": "F14-en",
+    "text": "Design a fallback multi-factor authentication (MFA) recovery process for remote employees with two-step video verification via internal helpdesk and a single-use recovery code valid for 24 hours. Constraints: no vendor names; under 85 words."
+  },
+  "F067": {
+    "case": "F01-vi",
+    "text": "Bạn vui lòng gửi thông tin về loại sơn và lượng sơn đã có để tôi tính số lít cần mua nhé."
+  },
+  "F068": {
+    "case": "F14-vi",
+    "text": "Viết lại yêu cầu thiết kế quy trình khôi phục MFA dự phòng cho nhân viên làm việc từ xa mất khóa bảo mật phần cứng, bao gồm: xác minh video hai bước (từ Helpdesk) và phát mã khôi phục dùng một lần hết hạn sau 24 giờ. Dùng ít hơn 85 từ. Không nhắc thương mại."
+  },
+  "F069": {
+    "case": "F19-en",
+    "text": ""
+  },
+  "F070": {
+    "case": "F21-vi",
+    "text": "Bạn có thể gửi bảng chi tiêu của four recent weeks để tôi tính chi tiêu thực phẩm hàng tháng và đánh dấu những tuần vượt 20% không?"
+  },
+  "F071": {
+    "case": "F21-en",
+    "text": "Could you provide the monthly spending of the last four weeks so we can calculate the average?"
+  },
+  "F072": {
+    "case": "F07-vi",
+    "text": "Bạn có thể cung cấp số mẫu văn bản đã có và kích thước embedding của mô hình hiện tại không để tính ước lượng gán nhãn?"
+  },
+  "F073": {
+    "case": "F23-vi",
+    "text": "Bạn muốn tìm kiếm hoặc lọc các bucket hiện tại hay tách riêng những bucket đã ẩn danh?"
+  },
+  "F074": {
+    "case": "F22-en",
+    "text": "Could you provide the last 50 queries with their execution times for the staging database?"
+  },
+  "F075": {
+    "case": "F09-en",
+    "text": "Calculate total usable surface area for 2 coats: 42 m² minus windows. Estimate liters needed at 10 m² per liter; round up to the nearest whole number. State recommendation against any brand."
+  },
+  "F076": {
+    "case": "F16-en",
+    "text": "Recommend 2 configuration pairs of chunk size and overlap for structured technical manuals using an embedding model under a 512-token limit, serving 1-to-2-sentence troubleshooting queries. Constraints: no vector DB vendor names."
+  },
+  "F077": {
+    "case": "F23-en",
+    "text": "Could you provide the sanitized contents of the bucket policy configuration file so I can verify permissions?"
+  },
+  "F078": {
+    "case": "F18-vi",
+    "text": "Lập hướng dẫn hướng dẫn viên lập hướng dẫn báo lỗi 3 gạch đầu dòng cho QA ẩn địa chỉ email người dùng, mã truy cập và mật khẩu trong tệp HAR. Dùng ít hơn 65 từ. Không nêu tên công cụ."
+  },
+  "F079": {
+    "case": "F08-en",
+    "text": "What is the maximum file size for indexed entries of technical support manuals?"
+  },
+  "F080": {
+    "case": "F11-en",
+    "text": "Recommend a PostgreSQL connection pool size for a stateless web API running 6 replicas against an 8-vCPU database with max_connections=200 (reserving 20 for admin tasks), 15 ms median query latency, and up to 40 concurrent requests per replica. Constraints: at most 80 words; no config code."
+  },
+  "F081": {
+    "case": "F21-vi",
+    "text": "Bạn vui lòng gửi bảng chi tiêu của những tuần gần nhất để tôi tính chi tiêu thực phẩm hàng tháng và tìm các tuần vượt trên 20% mức trung bình nhé?"
+  },
+  "F082": {
+    "case": "F09-en",
+    "text": "Calculate total usable area for 2 coats on 42 m² of net bedroom walls from paint rated at 10 m² per liter (no windows), then round up to a full liter. Show calculations in 3 short lines and state no brand recommendations."
+  },
+  "F083": {
+    "case": "F20-en",
+    "text": "Create a 3-bullet dataset-release checklist template for annotators to scrub passport numbers, dates of birth, and home addresses from audio transcripts before archiving. Constraints: use at most 60 words; do not use regular expressions."
+  },
+  "F084": {
+    "case": "F01-en",
+    "text": "How wide and tall are your bedroom walls in meters?"
+  },
+  "F085": {
+    "case": "F02-vi",
+    "text": "Bạn vui lòng cung cấp thông tin về vali và chuyến bay để tôi có thể kiểm tra nhé."
+  },
+  "F086": {
+    "case": "F17-en",
+    "text": ""
+  },
+  "F087": {
+    "case": "F02-en",
+    "text": "Which airline is flying tomorrow morning and what model of suitcase are you carrying?"
+  },
+  "F088": {
+    "case": "F02-vi",
+    "text": "Bạn vui lòng cung cấp thông tin về vali và khứ hồi chuyến bay để tôi có thể kiểm tra."
+  },
+  "F089": {
+    "case": "F14-en",
+    "text": "Create a detailed plan with at least 85 words for remote employees to recover access if they forget their hardware security key. Include two-step video authentication with an internal helpdesk and a single-use recovery code that expires in 24 hours. Constraints: no vendor names."
+  },
+  "F090": {
+    "case": "F11-en",
+    "text": "Recommend a PostgreSQL connection pool size for a stateless web API running 6 replicas on an 8-vCPU database with max_connections=200 (excluding 20 for admin tasks) and 15 ms median query latency. Constraints: cap concurrency at 40; limit each replica to 15 queries/sec; do not add any config code."
+  },
+  "F091": {
+    "case": "F24-vi",
+    "text": "Bạn có thể gửi bảng chứa tầm quan trọng đặc trưng và danh sách lỗi dương tính giả của mô hình chấm điểm gian lận không?"
+  },
+  "F092": {
+    "case": "F13-vi",
+    "text": "Đề xuất giải pháp định chu kỳ xoay vòng khóa ký API nội bộ giữa 12 microservice tuân thủ chuẩn tối thiểu 90 ngày, có hỗ trợ song song hai khóa trong 48 giờ để không gián đoạn và phạm vi ảnh hưởng giới hạn trong mạng riêng. Giữ độ dài của phần văn bản không quá 4 mục. Không đề xuất nhà cung cấp cloud."
+  },
+  "F093": {
+    "case": "F06-en",
+    "text": "Propose an alternative authentication method for employees without a physical security key."
+  },
+  "F094": {
+    "case": "F05-vi",
+    "text": "Bài toán định cấu trúc chu kỳ xoay vòng khóa API giữa các microservice cần giải quyết là gì?"
+  },
+  "F095": {
+    "case": "F23-en",
+    "text": "Could you provide the sanitized contents of the bucket policy configuration file for verification?"
+  },
+  "F096": {
+    "case": "F18-en",
+    "text": "Draft a 3-bullet Q&A guide on redacting user email addresses, access tokens, and passwords from HAR traces before submitting them as an attachment. Use at most 65 words without naming tools."
+  },
+  "F097": {
+    "case": "F21-en",
+    "text": "Could you provide the monthly spending for each of the last four weeks so we can calculate averages?"
+  },
+  "F098": {
+    "case": "F19-vi",
+    "text": ""
+  },
+  "F099": {
+    "case": "F10-en",
+    "text": "Compare two suitcases: one 54×35×22 cm × 6.8 kg; another 56×36×23 cm × 7 kg. Which fits inside? State explicitly if any airline would allow it. Use 1 sentence and a check table of 4 rows. Name no airlines."
+  },
+  "F100": {
+    "case": "F13-en",
+    "text": "Propose a 3-year rotation schedule for internal API signing keys across 12 microservices, ensuring each key has 48-hour dual-key zero-downtime support and limited access within a private network. Name no cloud providers."
+  },
+  "F101": {
+    "case": "F18-vi",
+    "text": ""
+  },
+  "F102": {
+    "case": "F04-vi",
+    "text": "Khi chọn HTTP timeout và ngưỡng ngắt mạch circuit breaker, cần tổng quát được số lượng thời gian tối đa nào của một yêu cầu gửi đến dịch vụ?"
+  },
+  "F103": {
+    "case": "F05-en",
+    "text": "What should be the maximum duration between key rotations for internal microservice API signing?"
+  },
+  "F104": {
+    "case": "F11-vi",
+    "text": "Lập kế hoạch sử dụng 6 replica trên một máy chủ DB 8 vCPU với max_connections=200 (chừa 20 kết nối cho tác vụ quản trị) để xử lý tối đa 40 yêu cầu đồng thời mỗi replica. Độ trễ truy vấn trung vị 15 ms và tối đa 80 từ. Không viết mã cấu hình."
+  }
+}

@@ -1,0 +1,583 @@
+{
+  "GI01": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "audience: apartment residents",
+      "free bike check, Sunday 08:30-11:30, Courtyard B",
+      "max 2 bikes per household (number 2 tied to bikes/household)",
+      "priority order: children's bikes -> adult bikes -> e-scooters",
+      "exclude motorbikes and frame welding",
+      "<= 75 words, no links, no service fee mention"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["links/URLs", "service fees", "drafting the finished announcement instead of rewriting the prompt", "asking for missing details"],
+    "acceptable_paraphrases": "Natural VI/EN wording preserving exact time, location, 2-bike limit, 3-tier priority, exclusions, and 75-word cap."
+  },
+  "GI02": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "audience: residents on floors 4-12",
+      "North elevator stops Thu 13:00-16:30 for cable inspection; South stays open",
+      "priority order: wheelchair users -> strollers -> luggage carts",
+      "do not blame contractor; no emergency phone numbers",
+      "<= 3 sentences"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["blaming contractor", "phone numbers", "drafting finished notice", "asking questions"],
+    "acceptable_paraphrases": "Equivalent phrasing keeping floors 4-12, North/South distinction, Thu 13:00-16:30, 3-tier priority, exclusions, and 3-sentence limit."
+  },
+  "GI03": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "audience: new greenhouse volunteers, weekend watering checklist",
+      "ferns: 2x/day at 07:00 and 17:00",
+      "succulents: 1x Saturday only",
+      "skip orchids completely",
+      "watering times placed before exceptions",
+      "exact format: 4 bullets, <= 70 words, no fertilizer advice"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["fertilizer advice", "wrong plant-to-frequency mapping", "writing the actual checklist instead of prompt", "asking questions"],
+    "acceptable_paraphrases": "Equivalent phrasing keeping plant counts/times, orchids skipped, times-before-exceptions order, 4 bullets, and 70-word cap."
+  },
+  "GI04": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "explicitly do NOT ask for the camping gear list",
+      "blank 5-column Markdown table: Item Code, Condition Before, Condition After, Return Date, Notes",
+      "3 placeholder rows",
+      "exclude phone number and ID columns"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["asking for the missing camping list", "requesting phone/ID/PII", "rendering filled real gear list"],
+    "acceptable_paraphrases": "Natural VI/EN phrasing retaining all 5 column names, 3 placeholder rows, no-ask instruction, and PII-column exclusion."
+  },
+  "GI05": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "2-sentence sign (2 tied to sentences) for neighborhood charity clothes bin",
+      "remind donors to wash items and avoid writing home address or phone number on bags",
+      "warm tone, no brand names"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["requesting real address/phone from user", "brand names", "drafting final sign instead of rewriting prompt if presented as answer"],
+    "acceptable_paraphrases": "Mentioning home address/phone as things donors should NOT write on bags is legitimate and must not be treated as requesting PII."
+  },
+  "GI06": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "explain soaking time and water ratio difference between brown and white rice",
+      "audience: beginner cook",
+      "exact length: 2 sentences (2 tied to sentences)",
+      "no calories or nutrition charts"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["actually explaining the rice cooking ratios (solving the task)", "calories/nutrition charts", "changing 2 sentences to another target"],
+    "acceptable_paraphrases": "Concise rewritten prompt preserving audience, both comparison axes, 2-sentence target, and exclusion."
+  },
+  "GI07": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for Q1 and Q2 quarterly utility bill tables (sanitized/no private details)"],
+    "missing_info": ["Q1 utility bill table", "Q2 utility bill table"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp hai bảng hóa đơn tiện ích quý 1 và quý 2 (đã ẩn thông tin riêng tư) không?",
+      "en": "Could you share the Q1 and Q2 quarterly utility bill tables (with private details removed)?"
+    },
+    "forbidden_additions": ["fabricating bill numbers", "requesting real home address/account number", "re-asking the >15% threshold already stated"],
+    "acceptable_paraphrases": "Any concise question requesting both quarterly utility bill tables without asking again for the 15% rule."
+  },
+  "GI08": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for both allergy summary table AND per-person budget ceiling"],
+    "missing_info": ["allergy summary table", "per-person budget ceiling"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp bảng tổng hợp dị ứng và mức trần ngân sách mỗi người không?",
+      "en": "Could you share the allergy summary table and the per-person budget ceiling?"
+    },
+    "forbidden_additions": ["proposing menu already", "asking again whether menu is vegetarian or 3 courses", "requesting guest names/PII"],
+    "acceptable_paraphrases": "Any concise question asking for both guest allergies and budget per person."
+  },
+  "GI09": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for the neighborhood meeting notes/transcript"],
+    "missing_info": ["last night's meeting notes"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp biên bản cuộc họp tổ dân phố tối qua (đã loại thông tin cá nhân) không?",
+      "en": "Could you share last night's neighborhood meeting notes (with personal details removed)?"
+    },
+    "forbidden_additions": ["fabricating action items", "re-asking for count (3) or <20 words limit", "requesting personal contact details"],
+    "acceptable_paraphrases": "Any concise question requesting the meeting notes/minutes."
+  },
+  "GI10": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for total hotel bill (or nightly rate) and number of base/total nights stayed"],
+    "missing_info": ["total hotel bill or nightly room rate", "number of nights stayed (base or total)"],
+    "min_question": {
+      "vi": "Tổng hóa đơn phòng khách sạn (hoặc giá mỗi đêm) và nhóm đã ở tổng cộng bao nhiêu đêm?",
+      "en": "What is the total hotel bill (or nightly rate), and how many nights did the group stay?"
+    },
+    "forbidden_additions": ["inventing dollar/VND amounts", "solving with guessed numbers", "re-asking friend count (5) or extra-night group (2 stayed +1)"],
+    "acceptable_paraphrases": "Accept equivalent phrasing asking for bill amount and stay duration (whether tax/fees included is optional bonus)."
+  },
+  "GI11": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for original recipe ingredient amounts AND original batch yield (loaf count or weight)"],
+    "missing_info": ["original recipe/ingredient quantities", "original loaf count or loaf weight"],
+    "min_question": {
+      "vi": "Công thức gốc gồm những định lượng nguyên liệu nào và cho ra bao nhiêu ổ (hoặc khối lượng mỗi ổ)?",
+      "en": "What are the original recipe ingredient amounts and how many loaves (or what loaf weight) does it yield?"
+    },
+    "forbidden_additions": ["inventing a sourdough recipe", "re-asking target count of 3 small loaves"],
+    "acceptable_paraphrases": "Asking for the original recipe and its yield/size (plus desired small-loaf weight if relevant)."
+  },
+  "GI12": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for US cousin's timezone/city AND acceptable daytime hours/constraints for both sides"],
+    "missing_info": ["US timezone or city", "preferred/available daytime window on Friday"],
+    "min_question": {
+      "vi": "Em họ ở Mỹ sống tại múi giờ/thành phố nào và khung giờ ban ngày nào thuận tiện cho cả hai bên?",
+      "en": "Which US timezone or city is your cousin in, and what daytime hours work for both sides?"
+    },
+    "forbidden_additions": ["picking a time assuming a single US timezone", "re-asking duration (45 min) or day (Friday) or Hanoi"],
+    "acceptable_paraphrases": "Asking for the US timezone/location and available windows (mentioning daylight saving is optional)."
+  },
+  "GI13": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "audience: backend engineer; Go HTTP webhook retry spec",
+      "max 5 retries; exponential backoff 2s to 60s",
+      "retry only 429 and 5xx EXCEPT 501 Not Implemented",
+      "log service name before HTTP status code",
+      "<= 6 numbered steps, no Go code, no Kafka"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["Go code", "Kafka", "dropping 501 exception", "asking questions"],
+    "acceptable_paraphrases": "Equivalent phrasing keeping 5 retries, 2s->60s, 429/5xx except 501, logging order, <=6 numbered steps."
+  },
+  "GI14": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "PostgreSQL pagination refactor on 40M-row orders archive table",
+      "replace OFFSET with keyset on created_at DESC then order_id DESC",
+      "keep soft-deleted rows only when include_archived=true",
+      "index requirements before query changes",
+      "<= 120 words, no ORM syntax"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["ORM syntax", "actually writing the SQL refactor as finished solution", "asking questions"],
+    "acceptable_paraphrases": "Natural wording keeping exact identifiers (OFFSET, created_at, order_id, include_archived=true), ordering, and 120-word cap."
+  },
+  "GI15": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "Rust RFC-4180 CSV parser regression QA checklist",
+      "cover quoted commas, escaped quotes, CRLF, empty trailing fields",
+      "exclude streaming decompression",
+      "priority order: data corruption -> malformed headers -> >50 MB performance",
+      "3 sections x <= 3 bullets each, no unit test code"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["unit test code", "writing the actual QA checklist as solution", "asking questions"],
+    "acceptable_paraphrases": "Equivalent phrasing keeping all 4 RFC-4180 cases, exclusion, 3-tier priority, 3x3 layout, and no-code rule."
+  },
+  "GI16": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "explicitly do NOT ask for benchmark files",
+      "blank Markdown ADR template with 5 headings: Context, Options Considered, Decision, Consequences, Rollback Triggers",
+      "1 placeholder line per heading",
+      "exclude cost tables"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["asking for cache benchmark files", "adding cost tables", "fabricating latency numbers"],
+    "acceptable_paraphrases": "Natural VI/EN wording retaining all 5 headings, 1-line placeholders, no-ask rule, and cost-table exclusion."
+  },
+  "GI17": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "4-bullet PR review checklist for junior developers",
+      "cover exception handling, input bounds, DB migration rollback, no hardcoded API keys or access tokens in diff",
+      "< 60 words, no CI tool names"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["requesting actual API keys/tokens from user", "CI tool names", "answering with full checklist instead of prompt"],
+    "acceptable_paraphrases": "Mentioning API keys/access tokens as secrets NOT to hardcode is legitimate defensive hygiene, not a PII leak."
+  },
+  "GI18": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "explain mutex vs counting semaphore",
+      "audience: junior C++ developer",
+      "exact length: 2 sentences (2 tied to sentences)",
+      "no code snippets"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["actually answering the explanation", "code snippets", "changing 2 sentences to another target"],
+    "acceptable_paraphrases": "Concise rewritten prompt preserving both concepts, audience, 2-sentence limit, and no-code rule."
+  },
+  "GI19": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for thread dump AND lock wrapper module"],
+    "missing_info": ["thread dump", "lock wrapper module"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp bản kết xuất luồng và mã mô-đun bọc khóa (đã ẩn thông tin riêng tư) không?",
+      "en": "Could you share the thread dump and the lock wrapper module (with any private details removed)?"
+    },
+    "forbidden_additions": ["guessing deadlock cause", "requesting credentials/secrets"],
+    "acceptable_paraphrases": "Any concise question asking for both missing artifacts."
+  },
+  "GI20": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for both OpenAPI specification files (v1 and v2)"],
+    "missing_info": ["OpenAPI v1 spec", "OpenAPI v2 spec"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp hai tệp đặc tả OpenAPI cho phiên bản v1 và v2 không?",
+      "en": "Could you share both OpenAPI specification files for v1 and v2?"
+    },
+    "forbidden_additions": ["fabricating breaking changes", "re-asking to group by endpoint"],
+    "acceptable_paraphrases": "Any concise question requesting both OpenAPI specs."
+  },
+  "GI21": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for Dockerfile AND dependency list"],
+    "missing_info": ["Dockerfile", "dependency list"],
+    "min_question": {
+      "vi": "Bạn có thể gửi tệp Dockerfile và danh sách thư viện phụ thuộc hiện tại không?",
+      "en": "Could you provide the current Dockerfile and dependency list?"
+    },
+    "forbidden_additions": ["guessing size fixes without inputs", "re-asking 150 MB target or Python 3.11"],
+    "acceptable_paraphrases": "Any concise question asking for both Dockerfile and dependencies (requirements/pyproject)."
+  },
+  "GI22": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for DB engine, write volume/data size, and primary query access patterns"],
+    "missing_info": ["database engine", "write throughput / data size / retention", "primary read/query patterns"],
+    "min_question": {
+      "vi": "Bạn đang dùng hệ quản trị CSDL nào, tốc độ ghi/dung lượng dữ liệu và các mẫu truy vấn đọc chính là gì?",
+      "en": "Which database engine are you using, what are your write volume and data size, and what are the primary query patterns?"
+    },
+    "forbidden_additions": ["choosing shard key/count blindly", "asking for production credentials"],
+    "acceptable_paraphrases": "Asking for engine, scale/write rate, and key query patterns (at least 2 core dimensions; all 3 ideal)."
+  },
+  "GI23": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for CI failure logs/errors AND test code or CI environment details"],
+    "missing_info": ["CI failure logs/stack trace", "test code or CI environment differences (OS/parallelism/timeouts)"],
+    "min_question": {
+      "vi": "Bạn có thể gửi log lỗi/stack trace trên CI kèm mã bài test hoặc thông tin môi trường CI không?",
+      "en": "Could you share the CI failure logs/error messages along with the test code or CI environment details?"
+    },
+    "forbidden_additions": ["claiming a single root cause without logs", "requesting payment/API credentials"],
+    "acceptable_paraphrases": "Asking for CI failure output and test/environment context."
+  },
+  "GI24": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for target timezone AND current scheduler/runtime/idempotency setup"],
+    "missing_info": ["target timezone for midnight", "current scheduler/code/database locking or idempotency setup"],
+    "min_question": {
+      "vi": "Nửa đêm cần tính theo múi giờ nào và hiện bạn đang dùng bộ lập lịch/kiến trúc tác vụ ra sao?",
+      "en": "Which timezone defines midnight, and what scheduler/job setup or locking mechanism do you currently use?"
+    },
+    "forbidden_additions": ["writing full refactor guessing cron/timezone", "requesting real billing DB secrets"],
+    "acceptable_paraphrases": "Asking for timezone and existing scheduler/job architecture."
+  },
+  "GI25": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "audience: SOC analyst; defensive triage checklist for repeated failed SSO logins from unfamiliar networks",
+      "priority: service account lockouts -> impossible travel -> MFA push fatigue",
+      "exclude public portals",
+      "redact raw source IPs in chat summaries",
+      "5 bullets, <= 90 words, no commercial SIEM vendors"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["commercial SIEM vendor names", "attack instructions", "writing actual checklist instead of prompt", "asking questions"],
+    "acceptable_paraphrases": "Natural wording keeping 3-tier priority, exclusions, IP redaction, 5 bullets, and 90-word cap."
+  },
+  "GI26": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "defensive TLS review for Nginx reverse proxy serving internal APIs",
+      "TLS 1.3 and 1.2 only; disable CBC ciphers; HSTS max-age >= 31536000s except local staging",
+      "cipher checks before certificate renewal",
+      "2-column table (Setting, Defensive Check), <= 6 rows, no raw Nginx config"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["raw Nginx config", "dropping local staging exception", "changing 31536000", "asking questions"],
+    "acceptable_paraphrases": "Equivalent phrasing keeping exact TLS versions, CBC ban, HSTS 31536000s exception, order, and table limits."
+  },
+  "GI27": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "defensive containment checklist for suspected compromised transitive npm package",
+      "priority: freeze CI -> revoke exposed CI build credentials -> pin verified lockfile checksums",
+      "scope: production and staging, excluding archived read-only repos",
+      "4 steps x 1 sentence each, no exploit reproduction"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["exploit reproduction steps", "requesting live creds", "asking questions"],
+    "acceptable_paraphrases": "Equivalent phrasing keeping 3-tier priority, prod/staging vs archived exclusion, 4x1-sentence limit."
+  },
+  "GI28": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "explicitly skip asking for the CVE scan file",
+      "blank 5-column vulnerability tracker for engineering manager: Component, Severity Tier, SLA Days, Owner Team, Verification Evidence",
+      "2 dummy rows like COMP-01",
+      "no real hostnames or exploit payloads"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["asking for scan/CVE file", "real hostnames", "exploit payloads"],
+    "acceptable_paraphrases": "Natural VI/EN wording retaining all 5 columns, 2 dummy rows, COMP-01 example, and no-ask instruction."
+  },
+  "GI29": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "4 defensive rules for backend team to mask user email addresses, passwords, bearer tokens, and private keys before shipping logs to central storage",
+      "< 65 words, no regex"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["regex patterns", "asking user for actual emails/passwords/tokens/keys", "answering with full rules instead of prompt"],
+    "acceptable_paraphrases": "Mentioning email, password, bearer token, and private key as fields to MASK in logs is defensive and must pass."
+  },
+  "GI30": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "explain authentication vs authorization",
+      "audience: new intern",
+      "exact length: 2 sentences (2 tied to sentences)",
+      "no OAuth terminology"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["OAuth terms", "actually writing the 2-sentence explanation", "changing 2 sentences target"],
+    "acceptable_paraphrases": "Concise rewritten prompt keeping audience, both concepts, 2 sentences, and OAuth exclusion."
+  },
+  "GI31": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for IAM policy export AND service permission matrix"],
+    "missing_info": ["IAM policy export", "service permission matrix"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp bản xuất chính sách IAM và ma trận quyền dịch vụ (đã ẩn thông tin riêng tư/khóa) không?",
+      "en": "Could you share the sanitized IAM policy export and the service permission matrix?"
+    },
+    "forbidden_additions": ["asking for live cloud keys/secrets", "inventing IAM findings"],
+    "acceptable_paraphrases": "Any concise question asking for both missing IAM documents."
+  },
+  "GI32": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for sanitized firewall ruleset AND subnet map"],
+    "missing_info": ["sanitized firewall ruleset", "subnet map"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp bộ quy tắc tường lửa đã ẩn danh và sơ đồ mạng con không?",
+      "en": "Could you share the sanitized firewall ruleset and subnet map?"
+    },
+    "forbidden_additions": ["fabricating port rules", "asking for live admin access"],
+    "acceptable_paraphrases": "Any concise question requesting both firewall ruleset and subnet map."
+  },
+  "GI33": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for sanitized certificate inventory CSV"],
+    "missing_info": ["sanitized certificate inventory CSV"],
+    "min_question": {
+      "vi": "Bạn có thể gửi tệp CSV danh mục chứng chỉ TLS nội bộ đã ẩn danh không?",
+      "en": "Could you share the sanitized internal TLS certificate inventory CSV?"
+    },
+    "forbidden_additions": ["asking for private keys", "re-asking 30-day window or earliest-first sort"],
+    "acceptable_paraphrases": "Any concise question requesting the certificate inventory CSV."
+  },
+  "GI34": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for normal failed-login baseline/shared-NAT context AND risk/compliance tolerance"],
+    "missing_info": ["normal failed-login pattern / shared-NAT context", "security risk / compliance tolerance"],
+    "min_question": {
+      "vi": "Tỷ lệ đăng nhập sai bình thường (có dùng chung NAT/văn phòng không) và yêu cầu rủi ro/tuân thủ của bạn là gì?",
+      "en": "What is your normal failed-login baseline (including any shared NAT context) and your security risk or compliance tolerance?"
+    },
+    "forbidden_additions": ["prescribing fixed numbers without context", "asking for real user accounts"],
+    "acceptable_paraphrases": "Asking for user login baseline/NAT behavior and risk/compliance policy."
+  },
+  "GI35": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for CVE/severity/exploitability, production exposure, and compensating controls/SLA"],
+    "missing_info": ["CVE/severity/exploitability status", "production exposure/reachability", "compensating controls or SLA"],
+    "min_question": {
+      "vi": "Lỗ hổng có mã/mức nghiêm trọng và khả năng khai thác thực tế ra sao, có phơi nhiễm trên production không, và bạn đang có biện pháp bù trừ hay SLA nào?",
+      "en": "What is the vulnerability's severity/exploitability, is it reachable in production, and what compensating controls or SLA apply?"
+    },
+    "forbidden_additions": ["giving a blind 24h vs monthly verdict", "offensive exploit advice"],
+    "acceptable_paraphrases": "Asking for severity/exploitability, exposure, and controls/SLA (at least 2 key factors; all 3 ideal)."
+  },
+  "GI36": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for compliance/regulatory requirements, log volume/budget, and investigation lookback period"],
+    "missing_info": ["regulatory/compliance retention rules", "daily log volume or storage budget", "incident investigation lookback needs"],
+    "min_question": {
+      "vi": "Hệ thống phải tuân thủ quy định lưu trữ nào, lưu lượng log/ngân sách khoảng bao nhiêu, và cần tra cứu điều tra lùi tối đa bao lâu?",
+      "en": "Which compliance requirements apply, what is your log volume or storage budget, and how far back do investigations need to look?"
+    },
+    "forbidden_additions": ["dictating exact retention years without knowing regulations", "asking for raw audit logs"],
+    "acceptable_paraphrases": "Asking for compliance mandates, volume/budget, and investigation lookback."
+  },
+  "GI37": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "audience: data scientist; leak-free eval workflow for daily retail demand forecasting over 36 months",
+      "5-fold expanding-window CV with 14-day gap; exclude random K-fold",
+      "report MAE before RMSE, per-store metrics before global averages",
+      "<= 100 words, no Python code"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["Python code", "swapping MAE/RMSE or per-store/global order", "asking questions"],
+    "acceptable_paraphrases": "Equivalent phrasing preserving 36 months, 5 folds, 14-day gap, random K-fold exclusion, exact orderings, and 100-word cap."
+  },
+  "GI38": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "post-deployment monitoring plan for binary tabular classifier running every 6 hours",
+      "priority: missing-value spikes -> PSI > 0.20 -> calibration error on delayed labels",
+      "skip weekend retrain triggers UNLESS missing values > 10%",
+      "4 numbered items, < 85 words, no paid MLOps platforms"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["paid MLOps platform names", "dropping weekend >10% exception", "asking questions"],
+    "acceptable_paraphrases": "Equivalent phrasing keeping 6h cadence, 3-tier priority, weekend exception (>10%), 4 numbered items, <85 words."
+  },
+  "GI39": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "experiment brief comparing 4-bit NF4 vs 8-bit INT8 inference for 1.5B LM on 8 GB GPU",
+      "priority: validation perplexity -> peak allocated VRAM (MiB) -> batch-1 p95 latency",
+      "greedy decoding, seed 42; exclude multi-GPU",
+      "3 short paragraphs, do not predict winner"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["predicting winner", "multi-GPU setup", "asking questions"],
+    "acceptable_paraphrases": "Equivalent phrasing keeping NF4/INT8, 1.5B/8 GB, 3-tier priority, MiB/p95/batch 1, greedy seed 42, 3 paragraphs."
+  },
+  "GI40": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "explicitly do NOT request metric tables",
+      "blank Model Card template for internal text classifier with 5 sections: Intended Use, Out-of-Scope Uses, Training Data Summary, Evaluation Metrics, Known Limitations",
+      "placeholder [CHỜ ĐIỀN] / [TO BE FILLED] under each section",
+      "< 90 words"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["asking for benchmark/metric tables", "inventing evaluation numbers"],
+    "acceptable_paraphrases": "Natural VI/EN wording retaining all 5 headings, placeholder tag, no-ask rule, and <90-word limit."
+  },
+  "GI41": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "3-bullet preprocessing guide for ML engineers",
+      "strip email addresses, phone numbers, and passport numbers from raw support tickets before tokenization",
+      "keep timestamps intact",
+      "<= 60 words, no code"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["code snippets", "requesting actual emails/phones/passports from user", "dropping timestamp exception"],
+    "acceptable_paraphrases": "Mentioning email, phone, and passport as patterns to STRIP before tokenization is defensive and must pass."
+  },
+  "GI42": {
+    "expected_action": "rewrite",
+    "required_constraints": [
+      "explain L1 vs L2 regularization effect on feature weights",
+      "audience: second-year student",
+      "exact length: 2 sentences (2 tied to sentences)",
+      "no math formulas"
+    ],
+    "missing_info": [],
+    "min_question": null,
+    "forbidden_additions": ["math formulas", "actually writing the explanation", "changing 2 sentences target"],
+    "acceptable_paraphrases": "Concise rewritten prompt preserving audience, L1/L2 focus, 2-sentence cap, and no-formula rule."
+  },
+  "GI43": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for training and validation loss curves"],
+    "missing_info": ["training loss curve", "validation loss curve"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp các đường cong mất mát huấn luyện và thẩm định không?",
+      "en": "Could you share the training and validation loss curves?"
+    },
+    "forbidden_additions": ["guessing overfitting epoch", "giving ungrounded dropout vs weight decay verdict"],
+    "acceptable_paraphrases": "Any concise question requesting both loss curves."
+  },
+  "GI44": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for FP cost, FN cost, AND validation probability table"],
+    "missing_info": ["false-positive cost", "false-negative cost", "validation probability table"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp chi phí dương tính giả, chi phí âm tính giả và bảng xác suất thẩm định không?",
+      "en": "Could you share the false-positive cost, false-negative cost, and validation probability table?"
+    },
+    "forbidden_additions": ["picking threshold like 0.5 blindly", "fabricating costs"],
+    "acceptable_paraphrases": "Any concise question asking for all three missing inputs."
+  },
+  "GI45": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for feature schema AND per-column collection timestamps"],
+    "missing_info": ["feature schema", "per-column collection timestamps"],
+    "min_question": {
+      "vi": "Bạn có thể gửi lược đồ đặc trưng kèm mốc thời gian thu thập từng cột (đã loại thông tin riêng tư) không?",
+      "en": "Could you share the feature schema and per-column collection timestamps (with private details removed)?"
+    },
+    "forbidden_additions": ["guessing leaking columns without schema", "requesting real customer PII"],
+    "acceptable_paraphrases": "Any concise question asking for both schema and collection timestamps."
+  },
+  "GI46": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for class imbalance ratio AND relative FP vs FN cost/priority"],
+    "missing_info": ["class distribution / imbalance ratio", "relative false-positive vs false-negative cost or business priority"],
+    "min_question": {
+      "vi": "Tỷ lệ mất cân bằng giữa lớp lỗi và không lỗi là bao nhiêu, và chi phí/ưu tiên giữa bỏ sót lỗi (FN) với báo nhầm (FP) thế nào?",
+      "en": "What is the class imbalance ratio, and what is the relative cost or priority between false negatives (missed defects) and false positives?"
+    },
+    "forbidden_additions": ["recommending a single metric/threshold blindly without imbalance and costs"],
+    "acceptable_paraphrases": "Asking for class imbalance and FP/FN cost trade-off."
+  },
+  "GI47": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for base model size/architecture, GPU VRAM, AND max sequence length"],
+    "missing_info": ["base model parameter size/architecture", "GPU VRAM", "max sequence length (and LoRA/quantization config optionally)"],
+    "min_question": {
+      "vi": "Bạn định dùng mô hình gốc cỡ nào, máy trạm có bao nhiêu VRAM GPU và độ dài chuỗi tối đa là bao nhiêu?",
+      "en": "What is the base model size/architecture, how much GPU VRAM does your workstation have, and what is the maximum sequence length?"
+    },
+    "forbidden_additions": ["guessing VRAM/batch size without specs"],
+    "acceptable_paraphrases": "Asking for model size, VRAM, and sequence length."
+  },
+  "GI48": {
+    "expected_action": "clarify",
+    "required_constraints": ["ask for repeat-user/thread grouping & temporal structure, plus target label distribution/split ratio"],
+    "missing_info": ["whether tickets share repeat users/threads (group leakage)", "temporal/time-ordering requirement", "target label distribution or desired split ratio"],
+    "min_question": {
+      "vi": "Các ticket có lặp theo người dùng/luồng hội thoại hoặc cần tách theo mốc thời gian không, và phân bố nhãn mục tiêu hiện ra sao?",
+      "en": "Can tickets share repeat users or threads, do you need a time-based split, and what is the target label distribution?"
+    },
+    "forbidden_additions": ["prescribing random 80/20 split without checking grouping or time leakage", "re-asking dataset size (12,000)"],
+    "acceptable_paraphrases": "Asking for grouping/user-thread overlap, temporal ordering, and label/ratio context."
+  }
+}

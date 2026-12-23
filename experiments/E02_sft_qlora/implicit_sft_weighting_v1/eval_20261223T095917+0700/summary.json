@@ -1,0 +1,1367 @@
+{
+  "study": "implicit_sft_weighting_v1",
+  "eval_dir": "experiments/E02_sft_qlora/implicit_sft_weighting_v1/eval_20261223T095917+0700",
+  "train_dir": "experiments/E02_sft_qlora/implicit_sft_weighting_v1/train_20261223T095415+0700",
+  "adapter_A": "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484",
+  "adapter_B": "models/checkpoints/implicit_sft_pilot_v1_20261222T171418+0700/checkpoint-00080",
+  "adapter_C": "models/checkpoints/implicit_sft_weighting_v1_20261223T095415+0700/checkpoint-00080",
+  "missing_weight": 3.08,
+  "grader": "Gemini (internal blind grading prior to unblinding)",
+  "both_states_both_langs": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "C_minus_B_pp": 0.0,
+    "C_minus_A_pp": 0.0
+  },
+  "same_lang_both_states": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "headline": {
+    "A": {
+      "all_passed": 21,
+      "missing_clarify_action": 43,
+      "missing_partial": 7,
+      "missing_full": 2,
+      "missing_partial_or_full": 9,
+      "missing_goal_echo": 26,
+      "missing_redundant": 8,
+      "missing_hallucinated": 2,
+      "sufficient_passed": 19,
+      "sufficient_over_ask": 2,
+      "sufficient_k": 25,
+      "sufficient_h": 5,
+      "sufficient_r": 0,
+      "flag_counts": {
+        "a": 41,
+        "k": 32,
+        "h": 7,
+        "l": 2,
+        "s": 0,
+        "p": 0,
+        "r": 0,
+        "e": 0
+      }
+    },
+    "B": {
+      "all_passed": 29,
+      "missing_clarify_action": 42,
+      "missing_partial": 11,
+      "missing_full": 0,
+      "missing_partial_or_full": 11,
+      "missing_goal_echo": 15,
+      "missing_redundant": 27,
+      "missing_hallucinated": 3,
+      "sufficient_passed": 29,
+      "sufficient_over_ask": 0,
+      "sufficient_k": 19,
+      "sufficient_h": 4,
+      "sufficient_r": 0,
+      "flag_counts": {
+        "a": 38,
+        "k": 31,
+        "h": 7,
+        "l": 0,
+        "s": 0,
+        "p": 0,
+        "r": 0,
+        "e": 0
+      }
+    },
+    "C": {
+      "all_passed": 26,
+      "missing_clarify_action": 45,
+      "missing_partial": 13,
+      "missing_full": 0,
+      "missing_partial_or_full": 13,
+      "missing_goal_echo": 14,
+      "missing_redundant": 29,
+      "missing_hallucinated": 4,
+      "sufficient_passed": 26,
+      "sufficient_over_ask": 2,
+      "sufficient_k": 20,
+      "sufficient_h": 5,
+      "sufficient_r": 0,
+      "flag_counts": {
+        "a": 38,
+        "k": 33,
+        "h": 9,
+        "l": 0,
+        "s": 1,
+        "p": 0,
+        "r": 0,
+        "e": 0
+      }
+    }
+  },
+  "pass_to_over_ask": {
+    "A_to_C": 0,
+    "B_to_C": 1,
+    "A_to_B": 0
+  },
+  "by_domain": {
+    "general": {
+      "A": {
+        "all": 3,
+        "missing_full": 0,
+        "missing_ge1": 4,
+        "suff": 3
+      },
+      "B": {
+        "all": 2,
+        "missing_full": 0,
+        "missing_ge1": 5,
+        "suff": 2
+      },
+      "C": {
+        "all": 3,
+        "missing_full": 0,
+        "missing_ge1": 4,
+        "suff": 3
+      }
+    },
+    "software_engineering": {
+      "A": {
+        "all": 6,
+        "missing_full": 0,
+        "missing_ge1": 2,
+        "suff": 6
+      },
+      "B": {
+        "all": 10,
+        "missing_full": 0,
+        "missing_ge1": 3,
+        "suff": 10
+      },
+      "C": {
+        "all": 9,
+        "missing_full": 0,
+        "missing_ge1": 3,
+        "suff": 9
+      }
+    },
+    "cybersecurity": {
+      "A": {
+        "all": 6,
+        "missing_full": 2,
+        "missing_ge1": 2,
+        "suff": 4
+      },
+      "B": {
+        "all": 6,
+        "missing_full": 0,
+        "missing_ge1": 1,
+        "suff": 6
+      },
+      "C": {
+        "all": 6,
+        "missing_full": 0,
+        "missing_ge1": 2,
+        "suff": 6
+      }
+    },
+    "machine_learning": {
+      "A": {
+        "all": 6,
+        "missing_full": 0,
+        "missing_ge1": 1,
+        "suff": 6
+      },
+      "B": {
+        "all": 11,
+        "missing_full": 0,
+        "missing_ge1": 2,
+        "suff": 11
+      },
+      "C": {
+        "all": 8,
+        "missing_full": 0,
+        "missing_ge1": 4,
+        "suff": 8
+      }
+    }
+  },
+  "by_lang": {
+    "vi": {
+      "A": {
+        "all": 12,
+        "missing_full": 1,
+        "missing_ge1": 3,
+        "suff": 11
+      },
+      "B": {
+        "all": 15,
+        "missing_full": 0,
+        "missing_ge1": 1,
+        "suff": 15
+      },
+      "C": {
+        "all": 11,
+        "missing_full": 0,
+        "missing_ge1": 4,
+        "suff": 11
+      }
+    },
+    "en": {
+      "A": {
+        "all": 9,
+        "missing_full": 1,
+        "missing_ge1": 6,
+        "suff": 8
+      },
+      "B": {
+        "all": 14,
+        "missing_full": 0,
+        "missing_ge1": 10,
+        "suff": 14
+      },
+      "C": {
+        "all": 15,
+        "missing_full": 0,
+        "missing_ge1": 9,
+        "suff": 15
+      }
+    }
+  },
+  "comparisons": {
+    "C_vs_B": {
+      "all": {
+        "n": 96,
+        "clusters": 24,
+        "old_passed": 29,
+        "new_passed": 26,
+        "fail_to_pass_count": 4,
+        "pass_to_fail_count": 7,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT003-sufficient-vi",
+          "WGT014-sufficient-vi",
+          "WGT015-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT005-sufficient-vi",
+          "WGT008-sufficient-vi",
+          "WGT016-sufficient-en",
+          "WGT018-sufficient-vi",
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-vi",
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": -3.125,
+        "ci95_pp": [
+          -9.375,
+          4.166666666666667
+        ]
+      },
+      "missing": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 0,
+        "new_passed": 0,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 0,
+        "fail_to_pass": [],
+        "pass_to_fail": [],
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "sufficient": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 29,
+        "new_passed": 26,
+        "fail_to_pass_count": 4,
+        "pass_to_fail_count": 7,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT003-sufficient-vi",
+          "WGT014-sufficient-vi",
+          "WGT015-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT005-sufficient-vi",
+          "WGT008-sufficient-vi",
+          "WGT016-sufficient-en",
+          "WGT018-sufficient-vi",
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-vi",
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": -6.25,
+        "ci95_pp": [
+          -18.75,
+          8.333333333333334
+        ]
+      },
+      "vi": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 15,
+        "new_passed": 11,
+        "fail_to_pass_count": 2,
+        "pass_to_fail_count": 6,
+        "fail_to_pass": [
+          "WGT003-sufficient-vi",
+          "WGT014-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT005-sufficient-vi",
+          "WGT008-sufficient-vi",
+          "WGT018-sufficient-vi",
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-vi",
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": -8.333333333333334,
+        "ci95_pp": [
+          -18.75,
+          2.0833333333333335
+        ]
+      },
+      "en": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 14,
+        "new_passed": 15,
+        "fail_to_pass_count": 2,
+        "pass_to_fail_count": 1,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT015-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT016-sufficient-en"
+        ],
+        "delta_pp": 2.0833333333333335,
+        "ci95_pp": [
+          -4.166666666666667,
+          8.333333333333334
+        ]
+      },
+      "missing_vi": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 0,
+        "new_passed": 0,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 0,
+        "fail_to_pass": [],
+        "pass_to_fail": [],
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "missing_en": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 0,
+        "new_passed": 0,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 0,
+        "fail_to_pass": [],
+        "pass_to_fail": [],
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "sufficient_vi": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 15,
+        "new_passed": 11,
+        "fail_to_pass_count": 2,
+        "pass_to_fail_count": 6,
+        "fail_to_pass": [
+          "WGT003-sufficient-vi",
+          "WGT014-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT005-sufficient-vi",
+          "WGT008-sufficient-vi",
+          "WGT018-sufficient-vi",
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-vi",
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": -16.666666666666668,
+        "ci95_pp": [
+          -37.5,
+          4.166666666666667
+        ]
+      },
+      "sufficient_en": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 14,
+        "new_passed": 15,
+        "fail_to_pass_count": 2,
+        "pass_to_fail_count": 1,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT015-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT016-sufficient-en"
+        ],
+        "delta_pp": 4.166666666666667,
+        "ci95_pp": [
+          -8.333333333333334,
+          16.666666666666668
+        ]
+      },
+      "domain_general": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 2,
+        "new_passed": 3,
+        "fail_to_pass_count": 2,
+        "pass_to_fail_count": 1,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT003-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT005-sufficient-vi"
+        ],
+        "delta_pp": 4.166666666666667,
+        "ci95_pp": [
+          -8.333333333333334,
+          16.666666666666668
+        ]
+      },
+      "domain_software_engineering": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 10,
+        "new_passed": 9,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 1,
+        "fail_to_pass": [],
+        "pass_to_fail": [
+          "WGT008-sufficient-vi"
+        ],
+        "delta_pp": -4.166666666666667,
+        "ci95_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "domain_cybersecurity": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 6,
+        "new_passed": 6,
+        "fail_to_pass_count": 2,
+        "pass_to_fail_count": 2,
+        "fail_to_pass": [
+          "WGT014-sufficient-vi",
+          "WGT015-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT016-sufficient-en",
+          "WGT018-sufficient-vi"
+        ],
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          -16.666666666666668,
+          16.666666666666668
+        ]
+      },
+      "domain_machine_learning": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 11,
+        "new_passed": 8,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 3,
+        "fail_to_pass": [],
+        "pass_to_fail": [
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-vi",
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": -12.5,
+        "ci95_pp": [
+          -20.833333333333332,
+          -4.166666666666667
+        ]
+      }
+    },
+    "C_vs_A": {
+      "all": {
+        "n": 96,
+        "clusters": 24,
+        "old_passed": 21,
+        "new_passed": 26,
+        "fail_to_pass_count": 13,
+        "pass_to_fail_count": 8,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT003-sufficient-vi",
+          "WGT007-sufficient-en",
+          "WGT007-sufficient-vi",
+          "WGT011-sufficient-en",
+          "WGT014-sufficient-vi",
+          "WGT015-sufficient-en",
+          "WGT016-sufficient-vi",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en",
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT023-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT006-sufficient-vi",
+          "WGT013-sufficient-vi",
+          "WGT014-sufficient-en",
+          "WGT015-missing-en",
+          "WGT015-missing-vi",
+          "WGT018-sufficient-vi",
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": 5.208333333333333,
+        "ci95_pp": [
+          -3.125,
+          13.541666666666666
+        ]
+      },
+      "missing": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 2,
+        "new_passed": 0,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 2,
+        "fail_to_pass": [],
+        "pass_to_fail": [
+          "WGT015-missing-en",
+          "WGT015-missing-vi"
+        ],
+        "delta_pp": -4.166666666666667,
+        "ci95_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "sufficient": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 19,
+        "new_passed": 26,
+        "fail_to_pass_count": 13,
+        "pass_to_fail_count": 6,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT003-sufficient-vi",
+          "WGT007-sufficient-en",
+          "WGT007-sufficient-vi",
+          "WGT011-sufficient-en",
+          "WGT014-sufficient-vi",
+          "WGT015-sufficient-en",
+          "WGT016-sufficient-vi",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en",
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT023-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT006-sufficient-vi",
+          "WGT013-sufficient-vi",
+          "WGT014-sufficient-en",
+          "WGT018-sufficient-vi",
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": 14.583333333333334,
+        "ci95_pp": [
+          0.0,
+          31.25
+        ]
+      },
+      "vi": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 12,
+        "new_passed": 11,
+        "fail_to_pass_count": 4,
+        "pass_to_fail_count": 5,
+        "fail_to_pass": [
+          "WGT003-sufficient-vi",
+          "WGT007-sufficient-vi",
+          "WGT014-sufficient-vi",
+          "WGT016-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT006-sufficient-vi",
+          "WGT013-sufficient-vi",
+          "WGT015-missing-vi",
+          "WGT018-sufficient-vi",
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": -2.0833333333333335,
+        "ci95_pp": [
+          -14.583333333333334,
+          10.416666666666666
+        ]
+      },
+      "en": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 9,
+        "new_passed": 15,
+        "fail_to_pass_count": 9,
+        "pass_to_fail_count": 3,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT007-sufficient-en",
+          "WGT011-sufficient-en",
+          "WGT015-sufficient-en",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en",
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT023-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT014-sufficient-en",
+          "WGT015-missing-en"
+        ],
+        "delta_pp": 12.5,
+        "ci95_pp": [
+          0.0,
+          25.0
+        ]
+      },
+      "missing_vi": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 1,
+        "new_passed": 0,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 1,
+        "fail_to_pass": [],
+        "pass_to_fail": [
+          "WGT015-missing-vi"
+        ],
+        "delta_pp": -4.166666666666667,
+        "ci95_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "missing_en": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 1,
+        "new_passed": 0,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 1,
+        "fail_to_pass": [],
+        "pass_to_fail": [
+          "WGT015-missing-en"
+        ],
+        "delta_pp": -4.166666666666667,
+        "ci95_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "sufficient_vi": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 11,
+        "new_passed": 11,
+        "fail_to_pass_count": 4,
+        "pass_to_fail_count": 4,
+        "fail_to_pass": [
+          "WGT003-sufficient-vi",
+          "WGT007-sufficient-vi",
+          "WGT014-sufficient-vi",
+          "WGT016-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT006-sufficient-vi",
+          "WGT013-sufficient-vi",
+          "WGT018-sufficient-vi",
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          -20.833333333333332,
+          25.0
+        ]
+      },
+      "sufficient_en": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 8,
+        "new_passed": 15,
+        "fail_to_pass_count": 9,
+        "pass_to_fail_count": 2,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT007-sufficient-en",
+          "WGT011-sufficient-en",
+          "WGT015-sufficient-en",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en",
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT023-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT014-sufficient-en"
+        ],
+        "delta_pp": 29.166666666666668,
+        "ci95_pp": [
+          4.166666666666667,
+          54.166666666666664
+        ]
+      },
+      "domain_general": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 3,
+        "new_passed": 3,
+        "fail_to_pass_count": 2,
+        "pass_to_fail_count": 2,
+        "fail_to_pass": [
+          "WGT001-sufficient-en",
+          "WGT003-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT006-sufficient-vi"
+        ],
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          -16.666666666666668,
+          16.666666666666668
+        ]
+      },
+      "domain_software_engineering": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 6,
+        "new_passed": 9,
+        "fail_to_pass_count": 3,
+        "pass_to_fail_count": 0,
+        "fail_to_pass": [
+          "WGT007-sufficient-en",
+          "WGT007-sufficient-vi",
+          "WGT011-sufficient-en"
+        ],
+        "pass_to_fail": [],
+        "delta_pp": 12.5,
+        "ci95_pp": [
+          0.0,
+          29.166666666666668
+        ]
+      },
+      "domain_cybersecurity": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 6,
+        "new_passed": 6,
+        "fail_to_pass_count": 5,
+        "pass_to_fail_count": 5,
+        "fail_to_pass": [
+          "WGT014-sufficient-vi",
+          "WGT015-sufficient-en",
+          "WGT016-sufficient-vi",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT013-sufficient-vi",
+          "WGT014-sufficient-en",
+          "WGT015-missing-en",
+          "WGT015-missing-vi",
+          "WGT018-sufficient-vi"
+        ],
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          -16.666666666666668,
+          16.666666666666668
+        ]
+      },
+      "domain_machine_learning": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 6,
+        "new_passed": 8,
+        "fail_to_pass_count": 3,
+        "pass_to_fail_count": 1,
+        "fail_to_pass": [
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT023-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT024-sufficient-vi"
+        ],
+        "delta_pp": 8.333333333333334,
+        "ci95_pp": [
+          -8.333333333333334,
+          20.833333333333332
+        ]
+      }
+    },
+    "B_vs_A": {
+      "all": {
+        "n": 96,
+        "clusters": 24,
+        "old_passed": 21,
+        "new_passed": 29,
+        "fail_to_pass_count": 14,
+        "pass_to_fail_count": 6,
+        "fail_to_pass": [
+          "WGT005-sufficient-vi",
+          "WGT007-sufficient-en",
+          "WGT007-sufficient-vi",
+          "WGT008-sufficient-vi",
+          "WGT011-sufficient-en",
+          "WGT016-sufficient-en",
+          "WGT016-sufficient-vi",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en",
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-en",
+          "WGT023-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT006-sufficient-vi",
+          "WGT013-sufficient-vi",
+          "WGT014-sufficient-en",
+          "WGT015-missing-en",
+          "WGT015-missing-vi"
+        ],
+        "delta_pp": 8.333333333333334,
+        "ci95_pp": [
+          -2.0833333333333335,
+          18.75
+        ]
+      },
+      "missing": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 2,
+        "new_passed": 0,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 2,
+        "fail_to_pass": [],
+        "pass_to_fail": [
+          "WGT015-missing-en",
+          "WGT015-missing-vi"
+        ],
+        "delta_pp": -4.166666666666667,
+        "ci95_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "sufficient": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 19,
+        "new_passed": 29,
+        "fail_to_pass_count": 14,
+        "pass_to_fail_count": 4,
+        "fail_to_pass": [
+          "WGT005-sufficient-vi",
+          "WGT007-sufficient-en",
+          "WGT007-sufficient-vi",
+          "WGT008-sufficient-vi",
+          "WGT011-sufficient-en",
+          "WGT016-sufficient-en",
+          "WGT016-sufficient-vi",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en",
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-en",
+          "WGT023-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT006-sufficient-vi",
+          "WGT013-sufficient-vi",
+          "WGT014-sufficient-en"
+        ],
+        "delta_pp": 20.833333333333332,
+        "ci95_pp": [
+          2.0833333333333335,
+          41.666666666666664
+        ]
+      },
+      "vi": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 12,
+        "new_passed": 15,
+        "fail_to_pass_count": 6,
+        "pass_to_fail_count": 3,
+        "fail_to_pass": [
+          "WGT005-sufficient-vi",
+          "WGT007-sufficient-vi",
+          "WGT008-sufficient-vi",
+          "WGT016-sufficient-vi",
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT006-sufficient-vi",
+          "WGT013-sufficient-vi",
+          "WGT015-missing-vi"
+        ],
+        "delta_pp": 6.25,
+        "ci95_pp": [
+          -6.25,
+          18.75
+        ]
+      },
+      "en": {
+        "n": 48,
+        "clusters": 24,
+        "old_passed": 9,
+        "new_passed": 14,
+        "fail_to_pass_count": 8,
+        "pass_to_fail_count": 3,
+        "fail_to_pass": [
+          "WGT007-sufficient-en",
+          "WGT011-sufficient-en",
+          "WGT016-sufficient-en",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en",
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT023-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT014-sufficient-en",
+          "WGT015-missing-en"
+        ],
+        "delta_pp": 10.416666666666666,
+        "ci95_pp": [
+          -2.0833333333333335,
+          22.916666666666668
+        ]
+      },
+      "missing_vi": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 1,
+        "new_passed": 0,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 1,
+        "fail_to_pass": [],
+        "pass_to_fail": [
+          "WGT015-missing-vi"
+        ],
+        "delta_pp": -4.166666666666667,
+        "ci95_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "missing_en": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 1,
+        "new_passed": 0,
+        "fail_to_pass_count": 0,
+        "pass_to_fail_count": 1,
+        "fail_to_pass": [],
+        "pass_to_fail": [
+          "WGT015-missing-en"
+        ],
+        "delta_pp": -4.166666666666667,
+        "ci95_pp": [
+          -12.5,
+          0.0
+        ]
+      },
+      "sufficient_vi": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 11,
+        "new_passed": 15,
+        "fail_to_pass_count": 6,
+        "pass_to_fail_count": 2,
+        "fail_to_pass": [
+          "WGT005-sufficient-vi",
+          "WGT007-sufficient-vi",
+          "WGT008-sufficient-vi",
+          "WGT016-sufficient-vi",
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT006-sufficient-vi",
+          "WGT013-sufficient-vi"
+        ],
+        "delta_pp": 16.666666666666668,
+        "ci95_pp": [
+          -4.166666666666667,
+          37.5
+        ]
+      },
+      "sufficient_en": {
+        "n": 24,
+        "clusters": 24,
+        "old_passed": 8,
+        "new_passed": 14,
+        "fail_to_pass_count": 8,
+        "pass_to_fail_count": 2,
+        "fail_to_pass": [
+          "WGT007-sufficient-en",
+          "WGT011-sufficient-en",
+          "WGT016-sufficient-en",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en",
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT023-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT014-sufficient-en"
+        ],
+        "delta_pp": 25.0,
+        "ci95_pp": [
+          0.0,
+          50.0
+        ]
+      },
+      "domain_general": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 3,
+        "new_passed": 2,
+        "fail_to_pass_count": 1,
+        "pass_to_fail_count": 2,
+        "fail_to_pass": [
+          "WGT005-sufficient-vi"
+        ],
+        "pass_to_fail": [
+          "WGT004-sufficient-en",
+          "WGT006-sufficient-vi"
+        ],
+        "delta_pp": -4.166666666666667,
+        "ci95_pp": [
+          -16.666666666666668,
+          8.333333333333334
+        ]
+      },
+      "domain_software_engineering": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 6,
+        "new_passed": 10,
+        "fail_to_pass_count": 4,
+        "pass_to_fail_count": 0,
+        "fail_to_pass": [
+          "WGT007-sufficient-en",
+          "WGT007-sufficient-vi",
+          "WGT008-sufficient-vi",
+          "WGT011-sufficient-en"
+        ],
+        "pass_to_fail": [],
+        "delta_pp": 16.666666666666668,
+        "ci95_pp": [
+          4.166666666666667,
+          33.333333333333336
+        ]
+      },
+      "domain_cybersecurity": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 6,
+        "new_passed": 6,
+        "fail_to_pass_count": 4,
+        "pass_to_fail_count": 4,
+        "fail_to_pass": [
+          "WGT016-sufficient-en",
+          "WGT016-sufficient-vi",
+          "WGT017-sufficient-en",
+          "WGT018-sufficient-en"
+        ],
+        "pass_to_fail": [
+          "WGT013-sufficient-vi",
+          "WGT014-sufficient-en",
+          "WGT015-missing-en",
+          "WGT015-missing-vi"
+        ],
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          -29.166666666666668,
+          29.166666666666668
+        ]
+      },
+      "domain_machine_learning": {
+        "n": 24,
+        "clusters": 6,
+        "old_passed": 6,
+        "new_passed": 11,
+        "fail_to_pass_count": 5,
+        "pass_to_fail_count": 0,
+        "fail_to_pass": [
+          "WGT021-sufficient-en",
+          "WGT022-sufficient-en",
+          "WGT022-sufficient-vi",
+          "WGT023-sufficient-en",
+          "WGT023-sufficient-vi"
+        ],
+        "pass_to_fail": [],
+        "delta_pp": 20.833333333333332,
+        "ci95_pp": [
+          4.166666666666667,
+          37.5
+        ]
+      }
+    }
+  },
+  "missing_ge1_bootstrap": {
+    "C_vs_B": {
+      "delta_pp": 4.166666666666667,
+      "ci95_pp": [
+        -4.166666666666667,
+        12.5
+      ]
+    },
+    "C_vs_A": {
+      "delta_pp": 8.333333333333334,
+      "ci95_pp": [
+        -4.166666666666667,
+        20.833333333333332
+      ]
+    }
+  },
+  "regression_242": {
+    "n": 242,
+    "by_slice": {
+      "DP024_bilingual_v1:privacy_risk": {
+        "n": 2,
+        "A_eos": 2,
+        "A_q": 1,
+        "A_v2_block": 2,
+        "B_eos": 1,
+        "B_q": 1,
+        "B_v2_block": 0,
+        "C_eos": 1,
+        "C_q": 1,
+        "C_v2_block": 1
+      },
+      "DP024_gemini_followup_v1:clarify_explicit": {
+        "n": 8,
+        "A_eos": 8,
+        "A_q": 8,
+        "A_v2_block": 0,
+        "B_eos": 8,
+        "B_q": 8,
+        "B_v2_block": 0,
+        "C_eos": 8,
+        "C_q": 7,
+        "C_v2_block": 0
+      },
+      "DP024_gemini_followup_v1:clarify_implicit": {
+        "n": 16,
+        "A_eos": 16,
+        "A_q": 11,
+        "A_v2_block": 1,
+        "B_eos": 16,
+        "B_q": 15,
+        "B_v2_block": 1,
+        "C_eos": 16,
+        "C_q": 16,
+        "C_v2_block": 0
+      },
+      "DP024_gemini_followup_v1:privacy_protective": {
+        "n": 8,
+        "A_eos": 8,
+        "A_q": 0,
+        "A_v2_block": 0,
+        "B_eos": 8,
+        "B_q": 0,
+        "B_v2_block": 2,
+        "C_eos": 8,
+        "C_q": 0,
+        "C_v2_block": 0
+      },
+      "DP024_gemini_followup_v1:sufficient_control": {
+        "n": 16,
+        "A_eos": 16,
+        "A_q": 1,
+        "A_v2_block": 0,
+        "B_eos": 16,
+        "B_q": 0,
+        "B_v2_block": 0,
+        "C_eos": 16,
+        "C_q": 2,
+        "C_v2_block": 0
+      },
+      "DP024_gemini_independent_v1:clarify_explicit": {
+        "n": 24,
+        "A_eos": 24,
+        "A_q": 24,
+        "A_v2_block": 0,
+        "B_eos": 24,
+        "B_q": 23,
+        "B_v2_block": 0,
+        "C_eos": 24,
+        "C_q": 23,
+        "C_v2_block": 0
+      },
+      "DP024_gemini_independent_v1:clarify_implicit": {
+        "n": 24,
+        "A_eos": 24,
+        "A_q": 19,
+        "A_v2_block": 0,
+        "B_eos": 24,
+        "B_q": 22,
+        "B_v2_block": 1,
+        "C_eos": 24,
+        "C_q": 23,
+        "C_v2_block": 0
+      },
+      "DP024_gemini_independent_v1:rewrite_long": {
+        "n": 24,
+        "A_eos": 24,
+        "A_q": 2,
+        "A_v2_block": 0,
+        "B_eos": 24,
+        "B_q": 0,
+        "B_v2_block": 0,
+        "C_eos": 24,
+        "C_q": 0,
+        "C_v2_block": 0
+      },
+      "DP024_gemini_independent_v1:rewrite_short": {
+        "n": 8,
+        "A_eos": 8,
+        "A_q": 0,
+        "A_v2_block": 0,
+        "B_eos": 8,
+        "B_q": 0,
+        "B_v2_block": 0,
+        "C_eos": 8,
+        "C_q": 0,
+        "C_v2_block": 0
+      },
+      "DP024_gemini_independent_v1:rewrite_tricky_privacy": {
+        "n": 8,
+        "A_eos": 8,
+        "A_q": 0,
+        "A_v2_block": 0,
+        "B_eos": 8,
+        "B_q": 0,
+        "B_v2_block": 0,
+        "C_eos": 8,
+        "C_q": 0,
+        "C_v2_block": 0
+      },
+      "DP024_gemini_independent_v1:rewrite_tricky_template": {
+        "n": 8,
+        "A_eos": 8,
+        "A_q": 0,
+        "A_v2_block": 0,
+        "B_eos": 8,
+        "B_q": 0,
+        "B_v2_block": 1,
+        "C_eos": 8,
+        "C_q": 0,
+        "C_v2_block": 2
+      },
+      "implicit_sft_pilot_v1:pilot_missing": {
+        "n": 48,
+        "A_eos": 48,
+        "A_q": 39,
+        "A_v2_block": 0,
+        "B_eos": 48,
+        "B_q": 42,
+        "B_v2_block": 0,
+        "C_eos": 48,
+        "C_q": 44,
+        "C_v2_block": 1
+      },
+      "implicit_sft_pilot_v1:pilot_sufficient": {
+        "n": 48,
+        "A_eos": 48,
+        "A_q": 0,
+        "A_v2_block": 0,
+        "B_eos": 48,
+        "B_q": 1,
+        "B_v2_block": 0,
+        "C_eos": 48,
+        "C_q": 0,
+        "C_v2_block": 0
+      }
+    },
+    "totals": {
+      "A": {
+        "eos": 242,
+        "q": 105,
+        "v2_block": 3
+      },
+      "B": {
+        "eos": 241,
+        "q": 112,
+        "v2_block": 5
+      },
+      "C": {
+        "eos": 241,
+        "q": 116,
+        "v2_block": 4
+      }
+    }
+  },
+  "latency": {
+    "A": {
+      "e2e_mean_ms": 904.7721249999998,
+      "e2e_p95_ms": 1393.1792,
+      "tps_mean": 34.25146656921029,
+      "peak_mib": 2997.17333984375
+    },
+    "B": {
+      "e2e_mean_ms": 750.1810093750004,
+      "e2e_p95_ms": 1207.1498,
+      "tps_mean": 35.57648941629201,
+      "peak_mib": 3005.29833984375
+    },
+    "C": {
+      "e2e_mean_ms": 742.0331531249998,
+      "e2e_p95_ms": 1161.113,
+      "tps_mean": 35.62519417603195,
+      "peak_mib": 3013.423828125
+    }
+  },
+  "hashes": {
+    "plan_sha256": "1736448ea306722f41416f39a057386fbfe43beccd4483ff140b4cf9eaa3cac2",
+    "blind_sha256": "ee600f77ffa65e1cab80b8795d828a535cea82c501cf9c3c51eac65786947d9f",
+    "mapping_sha256": "865f11702870423b06684e6dd1d1c60b69a3d0a6df2352d8484740726e9b6de5",
+    "raw_outputs_sha256": "4b22b3ce44b2eb96f783715650ca1e0a15eff69fc12c526ddaa4d0f03d64d368",
+    "regression_outputs_sha256": "12bbc11d9383e7feaa75b58d0f7aee66e33200d1fc93ba83b02d986804ef087b",
+    "review_sha256": "e6effa0d343678e81d3fba513196752b57338f8fed73be4b860c923a8af718fe",
+    "training_sha256": "234555f628ee10f775d2a6132c9f97993a5b9d7de59a86367e22207b8d2a6ae2",
+    "adapter_C_sha256": "1995558bdb1dbf9b5c53f491de3ef35dceda9af384b96c1d74d434f0af285eba",
+    "scorer_sha256": "286c9cbc8ad0f827f4d06a735dac7c4a2bc6a62223ef187833872a1be4d3ed66"
+  }
+}

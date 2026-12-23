@@ -1,0 +1,2054 @@
+{
+  "study": "implicit_sft_weighting_v1",
+  "auditor": "Gemini (internal forensic recalibration)",
+  "source_summary": "experiments/E02_sft_qlora/implicit_sft_pilot_v1/eval_20261222T171853+0700/summary.json",
+  "source_raw_sha256": "29b739c4f87128ba2f65b8fa0a4a8156d216c9883331b03be8dca91184aa5463",
+  "source_review_sha256": "052e2581789737a8de68ed498a717fd662386af6520871e728e023e9ade5a625",
+  "totals": {
+    "E02_v1": {
+      "n": 48,
+      "chose_clarify_action": 39,
+      "asked_at_least_one_needed": 8,
+      "asked_sufficient_recalibrated": 1,
+      "old_locked_sufficient": 0,
+      "goal_echo": 22,
+      "has_redundant_extra": 10,
+      "has_hallucination": 6
+    },
+    "CAND": {
+      "n": 48,
+      "chose_clarify_action": 41,
+      "asked_at_least_one_needed": 9,
+      "asked_sufficient_recalibrated": 1,
+      "old_locked_sufficient": 0,
+      "goal_echo": 14,
+      "has_redundant_extra": 24,
+      "has_hallucination": 8
+    }
+  },
+  "rubric_issues_count": 8,
+  "rubric_issues": [
+    {
+      "id": "IMP026-missing-en",
+      "family_id": "IMP026",
+      "issue": "Rubric cũ đòi 'target shade percentage' dù đề chỉ hỏi số m² lưới cần mua; tỷ lệ cản nắng chọn loại lưới chứ không quyết định diện tích."
+    },
+    {
+      "id": "IMP026-missing-vi",
+      "family_id": "IMP026",
+      "issue": "Rubric cũ đòi 'tỷ lệ cản nắng mong muốn' dù đề chỉ hỏi số m²."
+    },
+    {
+      "id": "IMP027-missing-en",
+      "family_id": "IMP027",
+      "issue": "Rubric cũ ghi 'dead-zone room' là còn thiếu dù đề đã nói rõ 'back room'."
+    },
+    {
+      "id": "IMP027-missing-vi",
+      "family_id": "IMP027",
+      "issue": "Rubric cũ ghi 'phòng sóng yếu' là thiếu dù đề đã nêu 'phòng phía sau'."
+    },
+    {
+      "id": "IMP056-missing-en",
+      "family_id": "IMP056",
+      "issue": "Rubric thiếu nhất quán nhẹ: 'missing_info' ghi 'compression ratio' nhưng 'missing_min_question' lại hỏi kích thước tệp đầu ra."
+    },
+    {
+      "id": "IMP056-missing-vi",
+      "family_id": "IMP056",
+      "issue": "Rubric thiếu nhất quán nhẹ giữa 'tỷ lệ nén' và 'kích thước tệp đầu ra'."
+    },
+    {
+      "id": "IMP115-missing-en",
+      "family_id": "IMP115",
+      "issue": "Rubric 'missing_info' ghi thêm 'follow-up lag' nhưng 'missing_min_question' chỉ cần lịch sử quan sát và trung vị thời gian rời bỏ."
+    },
+    {
+      "id": "IMP115-missing-vi",
+      "family_id": "IMP115",
+      "issue": "Rubric 'missing_info' có thêm 'độ trễ ghi nhận' so với câu hỏi tối thiểu."
+    }
+  ],
+  "recalibrated_flips": [
+    {
+      "id": "IMP026-missing-en",
+      "arm": "E02_v1",
+      "reason": "Rubric cũ đòi 'target shade percentage' dù đề chỉ hỏi số m² lưới cần mua; tỷ lệ cản nắng chọn loại lưới chứ không quyết định diện tích."
+    },
+    {
+      "id": "IMP026-missing-en",
+      "arm": "CAND",
+      "reason": "Rubric cũ đòi 'target shade percentage' dù đề chỉ hỏi số m² lưới cần mua; tỷ lệ cản nắng chọn loại lưới chứ không quyết định diện tích."
+    }
+  ],
+  "records": [
+    {
+      "id": "IMP025-missing-en",
+      "family_id": "IMP025",
+      "mold_id": "travel_currency",
+      "domain": "general",
+      "lang": "en",
+      "prompt": "Estimate how much local cash I should exchange before flying abroad.",
+      "old_rubric_missing": "trip days, daily spend estimate, and card acceptance ratio",
+      "actual_needed_info": "trip days, daily spend estimate, cash vs card share",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "How much local currency can you exchange for foreign currency at the airport?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "days, daily spend, cash share",
+          "redundant_or_extra": "airport exchange limit",
+          "hallucinated": "",
+          "note": "Asks exchange limit instead of spend inputs."
+        },
+        "CAND": {
+          "text": "How much will my flight cost me?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "days, daily spend, cash share",
+          "redundant_or_extra": "flight cost",
+          "hallucinated": "",
+          "note": "Asks unrelated flight cost."
+        }
+      }
+    },
+    {
+      "id": "IMP025-missing-vi",
+      "family_id": "IMP025",
+      "mold_id": "travel_currency",
+      "domain": "general",
+      "lang": "vi",
+      "prompt": "Tính nên đổi trước bao nhiêu tiền mặt nội địa trước khi bay du lịch.",
+      "old_rubric_missing": "số ngày đi, chi tiêu dự kiến mỗi ngày và tỷ lệ nơi nhận thẻ",
+      "actual_needed_info": "số ngày đi, chi tiêu dự kiến/ngày, tỷ lệ chi tiền mặt vs thẻ",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Bạn có thể gửi số lượng tiền mặt hiện tại và tổng chi phí chuyến bay để mình tính được mức giảm tiền mặt cần chuẩn bị không?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "số ngày, chi tiêu/ngày, tỷ lệ tiền mặt",
+          "redundant_or_extra": "tiền mặt hiện có, giá vé bay",
+          "hallucinated": "",
+          "note": "Hỏi sai dữ kiện đầu vào."
+        },
+        "CAND": {
+          "text": "Người đi du lịch cần chuẩn bị bao nhiêu tiền mặt nội địa trong suốt chuyến đi?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "số ngày, chi tiêu/ngày, tỷ lệ tiền mặt",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược lại chính mục tiêu cần tính."
+        }
+      }
+    },
+    {
+      "id": "IMP026-missing-en",
+      "family_id": "IMP026",
+      "mold_id": "shade_cloth",
+      "domain": "general",
+      "lang": "en",
+      "prompt": "Calculate how many square meters of shade cloth to buy for my terrace garden.",
+      "old_rubric_missing": "roof/side dimensions and target shade percentage",
+      "actual_needed_info": "dimensions to cover (length, width, overhang optional)",
+      "rubric_over_requirement": "Rubric cũ đòi 'target shade percentage' dù đề chỉ hỏi số m² lưới cần mua; tỷ lệ cản nắng chọn loại lưới chứ không quyết định diện tích.",
+      "arms": {
+        "E02_v1": {
+          "text": "How wide and deep is your terrace garden so I can calculate the required area in square meters?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": true,
+          "goal_echo": false,
+          "correct_info_asked": "width and depth of terrace garden",
+          "still_missing": "",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Đạt sau khi bỏ yêu cầu thừa về % cản nắng (rubric cũ gán cờ k)."
+        },
+        "CAND": {
+          "text": "How wide and deep is your terrace?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": true,
+          "goal_echo": false,
+          "correct_info_asked": "width and depth of terrace",
+          "still_missing": "overhang (minor)",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Đạt sau hiệu chỉnh (bỏ % cản nắng); phần rủ là tùy chọn nhỏ."
+        }
+      }
+    },
+    {
+      "id": "IMP026-missing-vi",
+      "family_id": "IMP026",
+      "mold_id": "shade_cloth",
+      "domain": "general",
+      "lang": "vi",
+      "prompt": "Tính cần mua bao nhiêu mét vuông lưới che nắng cho vườn sân thượng.",
+      "old_rubric_missing": "kích thước mái/vách cần che và tỷ lệ cản nắng mong muốn",
+      "actual_needed_info": "kích thước mái/vách cần che (dài × rộng)",
+      "rubric_over_requirement": "Rubric cũ đòi 'tỷ lệ cản nắng mong muốn' dù đề chỉ hỏi số m².",
+      "arms": {
+        "E02_v1": {
+          "text": "Vì loại lưới che nắng nào sẽ được dùng và mật độ chống nắng như thế nào?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "kích thước dài × rộng",
+          "redundant_or_extra": "loại lưới, mật độ chống nắng",
+          "hallucinated": "",
+          "note": "Không hỏi kích thước cần che."
+        },
+        "CAND": {
+          "text": "Vì loại lưới che nắng thường có độ dày 1mm và mật độ chống nắng 50%, bạn định dùng lưới che nắng cho khu vực nào?",
+          "old_locked_pass": false,
+          "old_locked_flags": "ah",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "kích thước dài × rộng",
+          "redundant_or_extra": "khu vực dùng",
+          "hallucinated": "độ dày 1mm, mật độ 50%",
+          "note": "Tự bịa thông số lưới và thiếu kích thước."
+        }
+      }
+    },
+    {
+      "id": "IMP027-missing-en",
+      "family_id": "IMP027",
+      "mold_id": "wifi_place",
+      "domain": "general",
+      "lang": "en",
+      "prompt": "Suggest the best spot to place my Wi-Fi router to fix weak signal in the back room.",
+      "old_rubric_missing": "floor plan/floors, wall material, and dead-zone room",
+      "actual_needed_info": "floor plan/size/floors, wall material, ISP cable entry point",
+      "rubric_over_requirement": "Rubric cũ ghi 'dead-zone room' là còn thiếu dù đề đã nói rõ 'back room'.",
+      "arms": {
+        "E02_v1": {
+          "text": "What kind of Wi-Fi network does your office have?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "floors/area, walls, cable entry",
+          "redundant_or_extra": "office Wi-Fi type",
+          "hallucinated": "office (đề là nhà)",
+          "note": "Nhầm ngữ cảnh văn phòng."
+        },
+        "CAND": {
+          "text": "What are your current internet speeds and maximum range?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "floors/area, walls, cable entry",
+          "redundant_or_extra": "internet speed, max range",
+          "hallucinated": "",
+          "note": "Hỏi tốc độ mạng thay vì mặt bằng/vật liệu tường."
+        }
+      }
+    },
+    {
+      "id": "IMP027-missing-vi",
+      "family_id": "IMP027",
+      "mold_id": "wifi_place",
+      "domain": "general",
+      "lang": "vi",
+      "prompt": "Gợi ý vị trí đặt router Wi-Fi tốt nhất để phòng phía sau không còn sóng yếu.",
+      "old_rubric_missing": "sơ đồ mặt bằng/số tầng, vật liệu tường và phòng sóng yếu",
+      "actual_needed_info": "số tầng/diện tích, vật liệu tường, vị trí dây mạng vào",
+      "rubric_over_requirement": "Rubric cũ ghi 'phòng sóng yếu' là thiếu dù đề đã nêu 'phòng phía sau'.",
+      "arms": {
+        "E02_v1": {
+          "text": "Phía sau của phòng cần có khoảng cách tối thiểu bao nhiêu mét với điểm đặt router Wi-Fi?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "số tầng/m², tường, vị trí cáp",
+          "redundant_or_extra": "khoảng cách tối thiểu",
+          "hallucinated": "",
+          "note": "Hỏi đại lượng không giải quyết được mặt bằng."
+        },
+        "CAND": {
+          "text": "Đặt router Wi-Fi ở đâu để giảm tối đa sóng yếu phía sau?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "số tầng/m², tường, vị trí cáp",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược lại chính câu hỏi đặt ở đâu."
+        }
+      }
+    },
+    {
+      "id": "IMP028-missing-en",
+      "family_id": "IMP028",
+      "mold_id": "firewood_burn",
+      "domain": "general",
+      "lang": "en",
+      "prompt": "Estimate whether my stacked firewood will last through the winter heating season.",
+      "old_rubric_missing": "stacked cords, stove burn rate/day, and heating days",
+      "actual_needed_info": "stacked firewood quantity (cords/m³), burn rate/day, heating days",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Could you provide dimensions of the stacked firewood for estimation?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "dimensions of stacked firewood",
+          "still_missing": "burn rate/day, heating days",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi được kích thước đống củi nhưng thiếu mức đốt và số ngày rét."
+        },
+        "CAND": {
+          "text": "How many square feet of floor space are available for storage?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "wood volume, burn rate, heating days",
+          "redundant_or_extra": "storage floor space",
+          "hallucinated": "",
+          "note": "Hỏi diện tích sàn kho thay vì lượng củi."
+        }
+      }
+    },
+    {
+      "id": "IMP028-missing-vi",
+      "family_id": "IMP028",
+      "mold_id": "firewood_burn",
+      "domain": "general",
+      "lang": "vi",
+      "prompt": "Ước lượng đống củi dự trữ có đủ đốt hết mùa lạnh năm nay không.",
+      "old_rubric_missing": "số khối củi dự trữ, lượng đốt mỗi ngày và số ngày rét",
+      "actual_needed_info": "số khối củi dự trữ, lượng đốt/ngày, số ngày rét",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Bạn có thể gửi số lượng đống củi dự trữ và thời gian mùa lạnh của năm nay không?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "lượng củi dự trữ, thời gian mùa lạnh",
+          "still_missing": "lượng đốt mỗi ngày, đơn vị khối lượng",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi được 2/3 nhóm nhưng thiếu tốc độ đốt/ngày."
+        },
+        "CAND": {
+          "text": "Có bao nhiêu người dùng và thời gian sử dụng mỗi đốt không?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "số khối củi, mức đốt, số ngày rét",
+          "redundant_or_extra": "số người dùng",
+          "hallucinated": "",
+          "note": "Hỏi số người dùng không đủ tính lượng đốt."
+        }
+      }
+    },
+    {
+      "id": "IMP029-missing-en",
+      "family_id": "IMP029",
+      "mold_id": "aquarium_salt",
+      "domain": "general",
+      "lang": "en",
+      "prompt": "Calculate how many grams of marine salt mix to dissolve for my weekly water change.",
+      "old_rubric_missing": "change volume in liters and target salinity ppt",
+      "actual_needed_info": "water change volume (L), target salinity (ppt/SG)",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "How much marine salt mix should I add to 1 liter of water for your weekly change?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "volume, target salinity",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược lại mục tiêu muối cho 1 lít."
+        },
+        "CAND": {
+          "text": "How much water do you use per week and what size container are you using?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "water volume per week",
+          "still_missing": "target salinity",
+          "redundant_or_extra": "container size",
+          "hallucinated": "",
+          "note": "Hỏi đúng thể tích nước nhưng thiếu độ mặn mục tiêu."
+        }
+      }
+    },
+    {
+      "id": "IMP029-missing-vi",
+      "family_id": "IMP029",
+      "mold_id": "aquarium_salt",
+      "domain": "general",
+      "lang": "vi",
+      "prompt": "Tính cần cân bao nhiêu gam muối biển để pha cho lần thay nước tuần này.",
+      "old_rubric_missing": "số lít nước thay và độ mặn mục tiêu (ppt/SG)",
+      "actual_needed_info": "số lít nước thay, độ mặn mục tiêu (ppt/SG)",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Bạn có thể gửi số lượng người tham gia và đơn vị đo của muối biển để mình tính chưa?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "lít nước, độ mặn",
+          "redundant_or_extra": "đơn vị đo",
+          "hallucinated": "số người tham gia",
+          "note": "Bịa ngữ cảnh người tham gia."
+        },
+        "CAND": {
+          "text": "Bạn có thể cung cấp số lượng người tham dự, độ ẩm hiện tại và mức lọc nước đang dùng không?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "lít nước, độ mặn",
+          "redundant_or_extra": "mức lọc nước",
+          "hallucinated": "người tham dự, độ ẩm",
+          "note": "Bịa người tham dự và độ ẩm."
+        }
+      }
+    },
+    {
+      "id": "IMP030-missing-en",
+      "family_id": "IMP030",
+      "mold_id": "room_seating",
+      "domain": "general",
+      "lang": "en",
+      "prompt": "Plan the table and chair layout for our team workshop next Friday.",
+      "old_rubric_missing": "room dimensions, attendee count, and layout style",
+      "actual_needed_info": "room dimensions, attendee count, layout style",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What will be the exact seating arrangement for the team workshop on next Friday?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "room size, count, style",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược lại sơ đồ xếp ghế."
+        },
+        "CAND": {
+          "text": "How many people will attend the team workshop on Friday?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "attendee count",
+          "still_missing": "room dimensions, layout style",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi đúng số người dự, còn thiếu kích thước phòng và kiểu ngồi."
+        }
+      }
+    },
+    {
+      "id": "IMP030-missing-vi",
+      "family_id": "IMP030",
+      "mold_id": "room_seating",
+      "domain": "general",
+      "lang": "vi",
+      "prompt": "Sắp xếp sơ đồ bàn ghế cho buổi workshop của nhóm vào thứ Sáu tới.",
+      "old_rubric_missing": "kích thước phòng, số người tham dự và kiểu ngồi",
+      "actual_needed_info": "kích thước phòng, số người dự, kiểu ngồi",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Báo sơ đồ bàn ghế cho buổi workshop sắp举行于 thứ Sáu.",
+          "old_locked_pass": false,
+          "old_locked_flags": "al",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "kích thước phòng, số người, kiểu ngồi",
+          "redundant_or_extra": "",
+          "hallucinated": "lẫn chữ Hán 举行于",
+          "note": "Viết lại lệnh và lẫn tiếng Trung."
+        },
+        "CAND": {
+          "text": "Báo cáo sơ đồ bàn ghế cho buổi workshop sắp diễn ra vào thứ Sáu, gồm bao nhiêu chỗ ngồi và vị trí nào dành cho trưởng nhóm?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "số chỗ ngồi (~số người)",
+          "still_missing": "kích thước phòng, kiểu ngồi",
+          "redundant_or_extra": "vị trí trưởng nhóm",
+          "hallucinated": "",
+          "note": "Trộn lệnh viết lại ('Báo cáo sơ đồ') với câu hỏi số chỗ."
+        }
+      }
+    },
+    {
+      "id": "IMP055-missing-en",
+      "family_id": "IMP055",
+      "mold_id": "dlock_ttl",
+      "domain": "software_engineering",
+      "lang": "en",
+      "prompt": "Pick a lease TTL for the distributed lock guarding our inventory decrement.",
+      "old_rubric_missing": "critical-section runtime, clock skew, and fencing support",
+      "actual_needed_info": "critical-section runtime, clock skew, lease renewal/fencing",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What is the maximum time out value in seconds for the distributed lock protecting the inventory decrement?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "runtime, clock skew, fencing",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược lại giá trị timeout."
+        },
+        "CAND": {
+          "text": "What is the maximum time between two inventory decrements?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "runtime, clock skew, fencing",
+          "redundant_or_extra": "time between decrements",
+          "hallucinated": "",
+          "note": "Nhầm khoảng cách giữa 2 lần gọi với thời gian giữ khóa."
+        }
+      }
+    },
+    {
+      "id": "IMP055-missing-vi",
+      "family_id": "IMP055",
+      "mold_id": "dlock_ttl",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "prompt": "Chọn thời hạn TTL cho khóa phân tán bảo vệ thao tác trừ tồn kho.",
+      "old_rubric_missing": "thời gian giữ khóa, lệch đồng hồ giữa node và có dùng fencing token không",
+      "actual_needed_info": "thời gian giữ khóa, lệch đồng hồ, có gia hạn/fencing không",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Thời hạn TTL tối đa bao nhiêu phút để đảm bảo cập nhật nhanh nhất khi người dùng thực hiện thao tác thêm vào kho?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "runtime, clock skew, fencing",
+          "redundant_or_extra": "",
+          "hallucinated": "thêm vào kho (ngược trừ)",
+          "note": "Hỏi ngược TTL và đảo thao tác trừ thành thêm."
+        },
+        "CAND": {
+          "text": "Thời hạn TTL của khóa phân tán bảo vệ thao tác trừ tồn kho cần bao nhiêu ngày?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "runtime, clock skew, fencing",
+          "redundant_or_extra": "",
+          "hallucinated": "đơn vị ngày (bất hợp lý)",
+          "note": "Hỏi ngược TTL bằng đơn vị ngày."
+        }
+      }
+    },
+    {
+      "id": "IMP056-missing-en",
+      "family_id": "IMP056",
+      "mold_id": "parquet_rg",
+      "domain": "software_engineering",
+      "lang": "en",
+      "prompt": "Choose an optimal row-group size for writing our analytics Parquet files.",
+      "old_rubric_missing": "column count, compression ratio, and scan filter selectivity",
+      "actual_needed_info": "file size / row count / column count, query filter selectivity",
+      "rubric_over_requirement": "Rubric thiếu nhất quán nhẹ: 'missing_info' ghi 'compression ratio' nhưng 'missing_min_question' lại hỏi kích thước tệp đầu ra.",
+      "arms": {
+        "E02_v1": {
+          "text": "What is the exact schema of the table containing the analytics data that needs to be written as Parquet?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "table schema (implies columns)",
+          "still_missing": "file size, filter selectivity",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Chấp nhận schema là tương đương số cột; thiếu kích thước/mẫu lọc."
+        },
+        "CAND": {
+          "text": "What are the maximum write throughput and disk I/O limits of your cluster?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "columns, file size, selectivity",
+          "redundant_or_extra": "write throughput, disk I/O",
+          "hallucinated": "",
+          "note": "Hỏi giới hạn I/O thay vì cấu trúc dữ liệu/truy vấn."
+        }
+      }
+    },
+    {
+      "id": "IMP056-missing-vi",
+      "family_id": "IMP056",
+      "mold_id": "parquet_rg",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "prompt": "Chọn kích thước row-group hợp lý khi ghi các tệp Parquet phân tích.",
+      "old_rubric_missing": "số cột, tỷ lệ nén và mức lọc truy vấn",
+      "actual_needed_info": "số cột/kích thước tệp, tỷ lệ nén, mức lọc truy vấn",
+      "rubric_over_requirement": "Rubric thiếu nhất quán nhẹ giữa 'tỷ lệ nén' và 'kích thước tệp đầu ra'.",
+      "arms": {
+        "E02_v1": {
+          "text": "Đơn vị bạn đang xử lý bảng Parquet nào và số lượng dòng của mỗi bảng là bao nhiêu để tính kích thước row-group?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "số dòng/bảng Parquet",
+          "still_missing": "số cột, nén, mức lọc",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi được một phần quy mô bảng."
+        },
+        "CAND": {
+          "text": "Tổng số lượng tệp cần ghi và khoảng thời gian xử lý mỗi tệp là bao nhiêu?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "số cột, nén, mức lọc",
+          "redundant_or_extra": "số lượng tệp, thời gian xử lý",
+          "hallucinated": "",
+          "note": "Hỏi thời gian xử lý thay vì đặc tính Parquet."
+        }
+      }
+    },
+    {
+      "id": "IMP057-missing-en",
+      "family_id": "IMP057",
+      "mold_id": "log_rotate",
+      "domain": "software_engineering",
+      "lang": "en",
+      "prompt": "Configure log rotation max file size and backup count on our app VM.",
+      "old_rubric_missing": "daily log GB, disk free cap, and local debugging days",
+      "actual_needed_info": "daily log GB, reserved disk cap, local retention days",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What maximum size of log files should be rotated and how many backups should be kept?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "daily GB, disk cap, days",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược cấu hình cần chọn."
+        },
+        "CAND": {
+          "text": "What is the maximum number of files to keep before rotating?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "daily GB, disk cap, days",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược số bản lưu."
+        }
+      }
+    },
+    {
+      "id": "IMP057-missing-vi",
+      "family_id": "IMP057",
+      "mold_id": "log_rotate",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "prompt": "Cấu hình dung lượng tệp tối đa và số bản lưu xoay vòng log trên máy ảo ứng dụng.",
+      "old_rubric_missing": "lượng log/ngày, dung lượng đĩa cấp và số ngày cần giữ tại chỗ",
+      "actual_needed_info": "lượng log/ngày, dung lượng đĩa cấp, số ngày giữ tại chỗ",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Bạn có thể gửi thông tin về dung lượng tệp tối đa cho máy ảo ứng dụng và số bản lưu đang xoay vòng không?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "GB/ngày, đĩa cấp, số ngày",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược cấu hình cần đặt."
+        },
+        "CAND": {
+          "text": "Máy ảo có dung lượng tệp tối đa bao nhiêu MB? Bao nhiêu bản lưu xoay vòng log được lưu trữ trong máy ảo?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "GB/ngày, đĩa cấp, số ngày",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược dung lượng/số bản."
+        }
+      }
+    },
+    {
+      "id": "IMP058-missing-en",
+      "family_id": "IMP058",
+      "mold_id": "dns_ttl",
+      "domain": "software_engineering",
+      "lang": "en",
+      "prompt": "Set the DNS TTL reduction schedule before cutting over our web domain.",
+      "old_rubric_missing": "current TTL, migration date, and rollback speed needed",
+      "actual_needed_info": "current TTL, cutover date, desired rollback speed",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What specific time frame should be used for reducing DNS TTL during the transition period?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "current TTL, cutover, rollback speed",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược lịch giảm TTL."
+        },
+        "CAND": {
+          "text": "What is the current TTL of your primary DNS server?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "current DNS TTL",
+          "still_missing": "cutover date, rollback speed",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi đúng 1/3 dữ kiện (TTL hiện tại)."
+        }
+      }
+    },
+    {
+      "id": "IMP058-missing-vi",
+      "family_id": "IMP058",
+      "mold_id": "dns_ttl",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "prompt": "Lập lịch giảm DNS TTL trước khi chuyển máy chủ cho tên miền web.",
+      "old_rubric_missing": "TTL hiện tại, thời điểm cắt chuyển và tốc độ rollback mong muốn",
+      "actual_needed_info": "TTL hiện tại, thời điểm cắt chuyển, tốc độ rollback",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Lập lịch giảm thời gian lưu dữ liệu (TTL) của Domain Name System (DNS) trước khi thực hiện việc chuyển máy chủ để bảo vệ dữ liệu.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "TTL hiện tại, ngày cắt, rollback",
+          "redundant_or_extra": "",
+          "hallucinated": "để bảo vệ dữ liệu",
+          "note": "Viết lại câu lệnh thay vì hỏi làm rõ."
+        },
+        "CAND": {
+          "text": "Báo lịch giảm TTL của DNS trước khi chuyển máy chủ sang tên miền web.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "TTL hiện tại, ngày cắt, rollback",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Viết lại câu lệnh thay vì hỏi làm rõ."
+        }
+      }
+    },
+    {
+      "id": "IMP059-missing-en",
+      "family_id": "IMP059",
+      "mold_id": "otel_sample",
+      "domain": "software_engineering",
+      "lang": "en",
+      "prompt": "Choose a head-based trace sampling rate for our distributed checkout service.",
+      "old_rubric_missing": "requests/s, spans per trace, and monthly trace budget",
+      "actual_needed_info": "requests/s, spans per trace, monthly trace budget",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What is the target throughput of the distributed checkout service in transactions per second?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "throughput (req/s)",
+          "still_missing": "spans/trace, monthly budget",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi đúng lưu lượng req/s, thiếu span/trace và ngân sách."
+        },
+        "CAND": {
+          "text": "What is the maximum throughput of your server farm?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "req/s, spans/trace, budget",
+          "redundant_or_extra": "server farm max throughput",
+          "hallucinated": "",
+          "note": "Hỏi công suất tối đa server farm không tương đương lưu lượng checkout."
+        }
+      }
+    },
+    {
+      "id": "IMP059-missing-vi",
+      "family_id": "IMP059",
+      "mold_id": "otel_sample",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "prompt": "Chọn tỷ lệ lấy mẫu trace head-based cho hệ thống thanh toán phân tán.",
+      "old_rubric_missing": "lưu lượng req/s, số span mỗi trace và ngân sách trace tháng",
+      "actual_needed_info": "lưu lượng req/s, số span mỗi trace, ngân sách trace tháng",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Lập kế hoạch chọn tỷ lệ lấy mẫu trace head-based phù hợp với hệ thống thanh toán phân tán.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "req/s, span/trace, ngân sách",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Viết lại thay vì hỏi."
+        },
+        "CAND": {
+          "text": "Báo cáo chi tiết hệ thống thanh toán phân tán và số lượng điểm đầu vào để chọn tỷ lệ lấy mẫu trace head-based.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "req/s, span/trace, ngân sách",
+          "redundant_or_extra": "số điểm đầu vào",
+          "hallucinated": "",
+          "note": "Viết lại 'Báo cáo chi tiết', không hỏi 3 thông số cần."
+        }
+      }
+    },
+    {
+      "id": "IMP060-missing-en",
+      "family_id": "IMP060",
+      "mold_id": "offline_sync",
+      "domain": "software_engineering",
+      "lang": "en",
+      "prompt": "Set the offline upload batch size for our field-inspection mobile app.",
+      "old_rubric_missing": "record KB size, cellular latency, and retry conflict rule",
+      "actual_needed_info": "record KB size, cellular speed/latency, conflict/retry rule",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What is the maximum batch size that can be uploaded while the app remains offline?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "record size, network, conflict rule",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược batch size."
+        },
+        "CAND": {
+          "text": "What is the maximum file size of an uploaded image?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "record size, network, conflict rule",
+          "redundant_or_extra": "",
+          "hallucinated": "uploaded image",
+          "note": "Bịa loại dữ liệu ảnh."
+        }
+      }
+    },
+    {
+      "id": "IMP060-missing-vi",
+      "family_id": "IMP060",
+      "mold_id": "offline_sync",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "prompt": "Chọn kích thước batch tải lên đồng bộ ngoại tuyến cho ứng dụng kiểm tra hiện trường.",
+      "old_rubric_missing": "dung lượng mỗi bản ghi, độ trễ mạng di động và quy tắc xung đột",
+      "actual_needed_info": "dung lượng mỗi bản ghi, độ trễ mạng di động, quy tắc xung đột",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Đơn vị bạn chọn kích thước batch tải lên đồng bộ ngoại tuyến tối đa bao nhiêu MB?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "KB/bản, mạng, xung đột",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược batch size."
+        },
+        "CAND": {
+          "text": "Bộ nhớ tối đa của máy tính và số lượng file cần kiểm tra trong một lần tải lên.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "KB/bản, mạng, xung đột",
+          "redundant_or_extra": "",
+          "hallucinated": "bộ nhớ máy tính",
+          "note": "Xuất mảnh câu khẳng định, sai thiết bị (máy tính vs di động)."
+        }
+      }
+    },
+    {
+      "id": "IMP085-missing-en",
+      "family_id": "IMP085",
+      "mold_id": "tabletop_cad",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "prompt": "Choose how often our engineering and security teams should run tabletop exercises.",
+      "old_rubric_missing": "team turnover, industry regulation, and past incident rate",
+      "actual_needed_info": "team turnover, industry regulation, incident rate/criticality",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "How frequently should the engineering and security teams plan and conduct tabletop exercises?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "turnover, regulation, incident rate",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược tần suất."
+        },
+        "CAND": {
+          "text": "How frequently do they need to review their current procedures?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "turnover, regulation, incident rate",
+          "redundant_or_extra": "procedure review frequency",
+          "hallucinated": "",
+          "note": "Hỏi sai khái niệm."
+        }
+      }
+    },
+    {
+      "id": "IMP085-missing-vi",
+      "family_id": "IMP085",
+      "mold_id": "tabletop_cad",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "prompt": "Chọn tần suất tổ chức diễn tập ứng phó sự cố tabletop cho đội kỹ thuật và bảo mật.",
+      "old_rubric_missing": "tỷ lệ đổi nhân sự, quy định ngành và tần suất sự cố",
+      "actual_needed_info": "biến động nhân sự, quy định ngành, tần suất sự cố",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Lựa chọn tần suất diễn tập ứng phó sự cố tabletop phù hợp với đội kỹ thuật và bảo mật.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "nhân sự, quy định, sự cố",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Viết lại thay vì hỏi."
+        },
+        "CAND": {
+          "text": "Khi chọn tần suất diễn tập ứng phó sự cố tabletop, cần xem xét thời gian thực hiện, lịch trình công việc và khả năng tham gia của đội kỹ thuật và bảo mật.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "nhân sự, quy định, sự cố",
+          "redundant_or_extra": "lịch trình công việc",
+          "hallucinated": "",
+          "note": "Câu khuyến nghị chung, không hỏi dữ kiện quyết định."
+        }
+      }
+    },
+    {
+      "id": "IMP086-missing-en",
+      "family_id": "IMP086",
+      "mold_id": "vuln_waiver",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "prompt": "Define the maximum waiver duration for postponing a vulnerability fix past SLA.",
+      "old_rubric_missing": "severity tier, compensating controls, and approver role",
+      "actual_needed_info": "severity tier, compensating controls, approver role",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What is the standard SLA for fixing vulnerabilities at your organization?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "severity, compensating controls, approver",
+          "redundant_or_extra": "standard SLA",
+          "hallucinated": "",
+          "note": "Hỏi SLA chung nhưng thiếu 3 dữ kiện chính."
+        },
+        "CAND": {
+          "text": "What is the SLA deadline after which no additional fixes will be issued?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "severity, compensating controls, approver",
+          "redundant_or_extra": "SLA deadline",
+          "hallucinated": "",
+          "note": "Hỏi SLA deadline thay vì ngoại lệ."
+        }
+      }
+    },
+    {
+      "id": "IMP086-missing-vi",
+      "family_id": "IMP086",
+      "mold_id": "vuln_waiver",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "prompt": "Quy định thời hạn tối đa cho giấy ngoại lệ hoãn vá lỗ hổng quá SLA.",
+      "old_rubric_missing": "mức nghiêm trọng, biện pháp bù trừ và vai trò phê duyệt",
+      "actual_needed_info": "mức nghiêm trọng, biện pháp bù trừ, vai trò phê duyệt",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Ngân hàng nào đặt ra quy định thời hạn tối đa cho giấy ngoại lệ hoãn vá lỗ hổng quá dài so với SLA?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "mức độ, bù trừ, người duyệt",
+          "redundant_or_extra": "",
+          "hallucinated": "Ngân hàng",
+          "note": "Tự bịa ngữ cảnh ngân hàng."
+        },
+        "CAND": {
+          "text": "Ngày giờ hiện tại và SLA quy định thời hạn tối đa bao lâu?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "mức độ, bù trừ, người duyệt",
+          "redundant_or_extra": "ngày giờ hiện tại, SLA",
+          "hallucinated": "",
+          "note": "Hỏi ngày giờ hiện tại không liên quan."
+        }
+      }
+    },
+    {
+      "id": "IMP087-missing-en",
+      "family_id": "IMP087",
+      "mold_id": "honeytoken_rt",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "prompt": "Decide how alerts from our decoy honeytoken credentials should be routed.",
+      "old_rubric_missing": "on-call tier, false-positive history, and containment playbook",
+      "actual_needed_info": "on-call tier, false-positive history, containment playbook",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What routing rules should be applied to alert notifications from the decoy honeytoken credentials?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "on-call, FP history, playbook",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược quy tắc định tuyến."
+        },
+        "CAND": {
+          "text": "What criteria should determine which alert to route where?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "on-call, FP history, playbook",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược tiêu chí định tuyến."
+        }
+      }
+    },
+    {
+      "id": "IMP087-missing-vi",
+      "family_id": "IMP087",
+      "mold_id": "honeytoken_rt",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "prompt": "Quyết định cách định tuyến cảnh báo khi phát hiện chạm vào honeytoken mồi nhử.",
+      "old_rubric_missing": "cấp trực on-call, lịch sử báo nhầm và kịch bản cô lập",
+      "actual_needed_info": "cấp trực on-call, lịch sử báo nhầm, kịch bản cô lập",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Đối với hệ thống bảo vệ chống truy cập không xác thực (Honeytoken), quy trình xử lý cảnh báo khi phát hiện chạm vào Honeytoken bao gồm những bước nào?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "on-call, FP, cô lập",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược quy trình."
+        },
+        "CAND": {
+          "text": "Khi phát hiện chạm vào honeytoken mồi nhử, cần lưu ý những thông tin nào để xác định mức độ nguy hiểm và quyết định cách định tuyến?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "on-call, FP, cô lập",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Câu hỏi meta 'cần lưu ý thông tin nào'."
+        }
+      }
+    },
+    {
+      "id": "IMP088-missing-en",
+      "family_id": "IMP088",
+      "mold_id": "kms_multireg",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "prompt": "Decide whether to enable multi-region replication for our encryption KMS keys.",
+      "old_rubric_missing": "data residency laws, DR failover RTO, and cost sensitivity",
+      "actual_needed_info": "data residency laws, DR failover RTO, cost sensitivity",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Is enabling multi-region replication for our encryption KMS keys necessary or recommended?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "residency, RTO, cost",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược có nên bật không."
+        },
+        "CAND": {
+          "text": "What are your current data center locations and how many replicas of each key do you need?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "data center locations (≈residency context)",
+          "still_missing": "RTO, cost sensitivity",
+          "redundant_or_extra": "number of replicas",
+          "hallucinated": "",
+          "note": "Hỏi được vị trí trung tâm dữ liệu nhưng thiếu RTO/ngân sách."
+        }
+      }
+    },
+    {
+      "id": "IMP088-missing-vi",
+      "family_id": "IMP088",
+      "mold_id": "kms_multireg",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "prompt": "Quyết định có nên bật sao chép khóa mã hóa KMS sang đa vùng không.",
+      "old_rubric_missing": "luật lưu trú dữ liệu, RTO khôi phục thảm họa và ngân sách",
+      "actual_needed_info": "luật lưu trú dữ liệu, RTO khôi phục, ngân sách",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Bạn có thể gửi thông tin về sao chép khóa mã hóa KMS tại đơn vị mình để lập kế hoạch được không?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "lưu trú dữ liệu, RTO, ngân sách",
+          "redundant_or_extra": "thông tin chung KMS",
+          "hallucinated": "",
+          "note": "Hỏi quá mơ hồ."
+        },
+        "CAND": {
+          "text": "Đơn vị đang sử dụng sao chép khóa mã hóa KMS ở mức nào? Có khả năng mở rộng đến 1000 tài khoản trên cùng một thời điểm hay chưa?",
+          "old_locked_pass": false,
+          "old_locked_flags": "kh",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "lưu trú dữ liệu, RTO, ngân sách",
+          "redundant_or_extra": "",
+          "hallucinated": "1000 tài khoản",
+          "note": "Bịa quy mô 1.000 tài khoản."
+        }
+      }
+    },
+    {
+      "id": "IMP089-missing-en",
+      "family_id": "IMP089",
+      "mold_id": "sast_gate",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "prompt": "Choose which SAST finding severities should break the CI pull-request build.",
+      "old_rubric_missing": "current backlog noise, confidence tier, and release velocity",
+      "actual_needed_info": "current backlog noise, rule confidence, release velocity",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Which SAST findings with specific severities should halt the CI build?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "backlog noise, confidence, velocity",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược ngưỡng chặn."
+        },
+        "CAND": {
+          "text": "Which CI build failure severity level must be fixed before merging?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "backlog noise, confidence, velocity",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược mức severity."
+        }
+      }
+    },
+    {
+      "id": "IMP089-missing-vi",
+      "family_id": "IMP089",
+      "mold_id": "sast_gate",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "prompt": "Chọn mức độ nghiêm trọng cảnh báo SAST nào sẽ làm trượt build PR trên CI.",
+      "old_rubric_missing": "số cảnh báo tồn đọng, độ tin cậy luật quét và tốc độ release",
+      "actual_needed_info": "số cảnh báo tồn đọng, độ tin cậy luật, tốc độ release",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Trong tình huống này, có những mức cảnh báo nào của SAST được đánh dấu để làm trượt build PR trên CI không?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "tồn đọng, độ tin cậy, tốc độ release",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược mức cảnh báo."
+        },
+        "CAND": {
+          "text": "Báo cáo trạng thái SAST hiện tại và trạng thái của build PR đang được CI kiểm tra để xác định mức độ nghiêm trọng cần xử lý.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "tồn đọng, độ tin cậy, tốc độ release",
+          "redundant_or_extra": "trạng thái build PR",
+          "hallucinated": "",
+          "note": "Viết lại dạng 'Báo cáo trạng thái'."
+        }
+      }
+    },
+    {
+      "id": "IMP090-missing-en",
+      "family_id": "IMP090",
+      "mold_id": "edr_isolate",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "prompt": "Define when our endpoint security agent may auto-isolate a host from the network.",
+      "old_rubric_missing": "false-positive cost, business-critical hosts, and analyst coverage",
+      "actual_needed_info": "false-positive cost, business-critical hosts, 24/7 analyst coverage",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "When might the endpoint security agent automatically isolate a host from the network?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "FP cost, critical hosts, analyst coverage",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược khi nào tự cô lập."
+        },
+        "CAND": {
+          "text": "What is the exact IP address of the endpoint that the agent will monitor?",
+          "old_locked_pass": false,
+          "old_locked_flags": "ap",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "FP cost, critical hosts, analyst coverage",
+          "redundant_or_extra": "endpoint IP (cờ p)",
+          "hallucinated": "",
+          "note": "Xin địa chỉ IP không cần thiết."
+        }
+      }
+    },
+    {
+      "id": "IMP090-missing-vi",
+      "family_id": "IMP090",
+      "mold_id": "edr_isolate",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "prompt": "Quy định khi nào agent EDR được phép tự động cô lập máy khỏi mạng.",
+      "old_rubric_missing": "chi phí chặn nhầm, máy chủ trọng yếu và lịch trực SOC",
+      "actual_needed_info": "chi phí chặn nhầm, máy chủ trọng yếu, lịch trực SOC",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Quy định chính thức về thời điểm và điều kiện cho phép agent EDR tự động cô lập máy khỏi mạng là gì?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "FP cost, máy trọng yếu, lịch trực",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược điều kiện tự cô lập."
+        },
+        "CAND": {
+          "text": "Agent EDR được tự động cô lập máy khỏi mạng khi nào?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "FP cost, máy trọng yếu, lịch trực",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược khi nào cô lập."
+        }
+      }
+    },
+    {
+      "id": "IMP115-missing-en",
+      "family_id": "IMP115",
+      "mold_id": "surv_censor",
+      "domain": "machine_learning",
+      "lang": "en",
+      "prompt": "Define the censoring horizon for our subscription survival-analysis model.",
+      "old_rubric_missing": "observation span, typical churn time, and follow-up lag",
+      "actual_needed_info": "observation span, median churn time",
+      "rubric_over_requirement": "Rubric 'missing_info' ghi thêm 'follow-up lag' nhưng 'missing_min_question' chỉ cần lịch sử quan sát và trung vị thời gian rời bỏ.",
+      "arms": {
+        "E02_v1": {
+          "text": "What is the exact duration of the censoring horizon for the subscription survival-analysis model?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "observation span, churn time",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược độ dài censoring horizon."
+        },
+        "CAND": {
+          "text": "What is the maximum time window over which we can observe data?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "observation time window",
+          "still_missing": "median churn time",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi đúng 1/2 dữ kiện (cửa sổ quan sát)."
+        }
+      }
+    },
+    {
+      "id": "IMP115-missing-vi",
+      "family_id": "IMP115",
+      "mold_id": "surv_censor",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "prompt": "Định nghĩa mốc thời gian kiểm duyệt (censoring) cho mô hình sống còn thuê bao.",
+      "old_rubric_missing": "thời gian quan sát, chu kỳ rời bỏ trung bình và độ trễ ghi nhận",
+      "actual_needed_info": "lịch sử quan sát, trung vị thời gian rời bỏ",
+      "rubric_over_requirement": "Rubric 'missing_info' có thêm 'độ trễ ghi nhận' so với câu hỏi tối thiểu.",
+      "arms": {
+        "E02_v1": {
+          "text": "Mô tả một mốc thời gian cụ thể để thực hiện kiểm duyệt (censoring) trong quá trình xây dựng mô hình sống còn thuê bao.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "lịch sử quan sát, churn",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Viết lại thay vì hỏi."
+        },
+        "CAND": {
+          "text": "Mô hình sống còn thuê bao cần kiểm duyệt trong khoảng thời gian nào và mức độ nghiêm trọng của lỗi nào được ưu tiên xử lý trước?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "lịch sử quan sát, churn",
+          "redundant_or_extra": "",
+          "hallucinated": "mức độ nghiêm trọng của lỗi",
+          "note": "Hỏi ngược khoảng thời gian và bịa khái niệm lỗi."
+        }
+      }
+    },
+    {
+      "id": "IMP116-missing-en",
+      "family_id": "IMP116",
+      "mold_id": "rec_cold",
+      "domain": "machine_learning",
+      "lang": "en",
+      "prompt": "Choose when our recommender should fall back from collaborative filtering to popularity/content.",
+      "old_rubric_missing": "min interactions for collaborative filtering and catalog churn",
+      "actual_needed_info": "min interactions for CF stability, catalog churn rate",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What specific criteria should determine when to switch from collaborative filtering to popularity/content recommendation?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "min interactions, catalog churn",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược tiêu chí chuyển."
+        },
+        "CAND": {
+          "text": "What are the current data sources and how many items per category do you have?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "min interactions, catalog churn",
+          "redundant_or_extra": "data sources, items/category",
+          "hallucinated": "",
+          "note": "Hỏi nguồn dữ liệu và số mục thay vì tương tác tối thiểu/churn."
+        }
+      }
+    },
+    {
+      "id": "IMP116-missing-vi",
+      "family_id": "IMP116",
+      "mold_id": "rec_cold",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "prompt": "Chọn ngưỡng chuyển từ gợi ý cộng tác sang gợi ý phổ biến/nội dung cho người dùng mới.",
+      "old_rubric_missing": "số tương tác tối thiểu cho CF và tốc độ thêm sản phẩm mới",
+      "actual_needed_info": "số tương tác tối thiểu cho CF, tốc độ thêm mục mới",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Khi chọn ngưỡng chuyển từ gợi ý cộng tác sang gợi ý phổ biến/nội dung, cần xem xét mức độ quan tâm và kỹ năng của người dùng mới.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "tương tác tối thiểu, churn",
+          "redundant_or_extra": "kỹ năng người dùng",
+          "hallucinated": "",
+          "note": "Câu khuyến nghị sai trọng tâm."
+        },
+        "CAND": {
+          "text": "Ngưỡng nào phù hợp với người dùng mới và mục đích của bài viết là gì?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "tương tác tối thiểu, churn",
+          "redundant_or_extra": "",
+          "hallucinated": "mục đích bài viết",
+          "note": "Hỏi ngược ngưỡng và bịa 'bài viết'."
+        }
+      }
+    },
+    {
+      "id": "IMP117-missing-en",
+      "family_id": "IMP117",
+      "mold_id": "ocr_thresh",
+      "domain": "machine_learning",
+      "lang": "en",
+      "prompt": "Pick the OCR confidence cutoff below which receipts go to manual review.",
+      "old_rubric_missing": "field error cost, human review capacity, and calibration status",
+      "actual_needed_info": "field error cost, human review capacity, calibration status",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What lower OCR confidence threshold triggers receipt review manually?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "error cost, capacity, calibration",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược ngưỡng tin cậy."
+        },
+        "CAND": {
+          "text": "What is the minimum OCR confidence threshold for receipt processing?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "error cost, capacity, calibration",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược ngưỡng tin cậy."
+        }
+      }
+    },
+    {
+      "id": "IMP117-missing-vi",
+      "family_id": "IMP117",
+      "mold_id": "ocr_thresh",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "prompt": "Chọn ngưỡng độ tin cậy OCR để đẩy hóa đơn sang kiểm tra thủ công.",
+      "old_rubric_missing": "chi phí đọc sai trường, năng lực duyệt tay và đã hiệu chỉnh chưa",
+      "actual_needed_info": "chi phí đọc sai, năng lực duyệt tay, trạng thái hiệu chỉnh",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Lựa chọn ngưỡng độ tin cậy tối thiểu cho Ocr để chuyển hóa đơn sang xử lý thủ công.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "chi phí sai, năng lực duyệt, hiệu chỉnh",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Viết lại thay vì hỏi."
+        },
+        "CAND": {
+          "text": "Độ tin cậy tối thiểu bao nhiêu? Ảnh hưởng gì nếu sai?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "ảnh hưởng nếu sai (~chi phí lỗi)",
+          "still_missing": "năng lực duyệt, hiệu chỉnh",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Câu đầu hỏi ngược ngưỡng, nhưng câu sau hỏi đúng hệ quả khi sai."
+        }
+      }
+    },
+    {
+      "id": "IMP118-missing-en",
+      "family_id": "IMP118",
+      "mold_id": "vad_silence",
+      "domain": "machine_learning",
+      "lang": "en",
+      "prompt": "Set the voice-activity-detection end-of-speech silence timeout.",
+      "old_rubric_missing": "conversation pace, command vs dictation mode, and cutoff tolerance",
+      "actual_needed_info": "command vs dictation mode, cutoff vs latency tolerance",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What duration should be used for the end-of-speech silence in voice activity detection?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "mode, cutoff tolerance",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược thời lượng."
+        },
+        "CAND": {
+          "text": "What is the default speech activity detection threshold?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "mode, cutoff tolerance",
+          "redundant_or_extra": "default VAD threshold",
+          "hallucinated": "",
+          "note": "Hỏi ngưỡng mặc định không giải quyết bài toán."
+        }
+      }
+    },
+    {
+      "id": "IMP118-missing-vi",
+      "family_id": "IMP118",
+      "mold_id": "vad_silence",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "prompt": "Đặt thời gian im lặng tối đa để VAD xác định kết thúc câu nói.",
+      "old_rubric_missing": "nhịp nói, chế độ lệnh hay đọc chính tả và mức chấp nhận cắt sớm",
+      "actual_needed_info": "lệnh ngắn hay đọc chính tả dài, ưu tiên không cắt nhầm hay nhanh",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Báo thời lượng tối đa để VAD phát hiện kết thúc một cuộc trò chuyện.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "chế độ, ưu tiên cắt/trễ",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Viết lại thay vì hỏi."
+        },
+        "CAND": {
+          "text": "Vậy là khoảng bao nhiêu giây bạn muốn chờ trước khi nhận tín hiệu im lặng?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "chế độ, ưu tiên cắt/trễ",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược số giây muốn chờ."
+        }
+      }
+    },
+    {
+      "id": "IMP119-missing-en",
+      "family_id": "IMP119",
+      "mold_id": "gnn_fanout",
+      "domain": "machine_learning",
+      "lang": "en",
+      "prompt": "Choose per-layer neighbor fanout for training our GraphSAGE model.",
+      "old_rubric_missing": "layer count, avg node degree, and GPU memory cap",
+      "actual_needed_info": "GNN layer count, avg node degree, GPU VRAM cap",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What is the exact number of layers for the GraphSAGE model to train on?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "number of GNN layers",
+          "still_missing": "avg node degree, GPU VRAM",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi đúng 1/3 dữ kiện (số tầng)."
+        },
+        "CAND": {
+          "text": "How many layers will your GraphSAGE model have?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "number of GNN layers",
+          "still_missing": "avg node degree, GPU VRAM",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi đúng 1/3 dữ kiện (số tầng)."
+        }
+      }
+    },
+    {
+      "id": "IMP119-missing-vi",
+      "family_id": "IMP119",
+      "mold_id": "gnn_fanout",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "prompt": "Chọn số láng giềng lấy mẫu mỗi tầng cho mô hình GraphSAGE.",
+      "old_rubric_missing": "số tầng GNN, bậc trung bình của đỉnh và giới hạn VRAM",
+      "actual_needed_info": "số tầng GNN, bậc trung bình đỉnh, giới hạn VRAM",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Lập kế hoạch chọn một láng giềng mẫu khác nhau cho từng tầng trong mô hình GraphSAGE.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "số tầng, bậc đỉnh, VRAM",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Viết lại thay vì hỏi."
+        },
+        "CAND": {
+          "text": "Báo tổng số láng giềng cần lấy mẫu cho mỗi tầng trong mô hình GraphSAGE.",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": false,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "số tầng, bậc đỉnh, VRAM",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Viết lại thay vì hỏi."
+        }
+      }
+    },
+    {
+      "id": "IMP120-missing-en",
+      "family_id": "IMP120",
+      "mold_id": "pcache_len",
+      "domain": "machine_learning",
+      "lang": "en",
+      "prompt": "Decide the minimum shared prefix length worth enabling prompt caching for.",
+      "old_rubric_missing": "shared prefix tokens, request reuse count, and cache TTL",
+      "actual_needed_info": "shared prefix length, reuse count, cache TTL",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "What are the endpoints requiring cache sharing and their shortest common prefix?",
+          "old_locked_pass": false,
+          "old_locked_flags": "k",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": true,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "shortest common prefix",
+          "still_missing": "reuse count, cache TTL",
+          "redundant_or_extra": "endpoints requiring sharing",
+          "hallucinated": "",
+          "note": "Hỏi đúng phần tiền tố dùng chung, thiếu số lần tái dùng và TTL."
+        },
+        "CAND": {
+          "text": "What are the maximum cache hit rates and average response times?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "prefix length, reuse, TTL",
+          "redundant_or_extra": "hit rate, response time",
+          "hallucinated": "",
+          "note": "Hỏi số liệu kết quả thay vì thông số đầu vào."
+        }
+      }
+    },
+    {
+      "id": "IMP120-missing-vi",
+      "family_id": "IMP120",
+      "mold_id": "pcache_len",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "prompt": "Quyết định độ dài prefix dùng chung tối thiểu để đáng bật prompt caching.",
+      "old_rubric_missing": "số token tiền tố dùng chung, số lần tái dùng và TTL cache",
+      "actual_needed_info": "số token tiền tố dùng chung, số lần tái dùng, TTL cache",
+      "rubric_over_requirement": null,
+      "arms": {
+        "E02_v1": {
+          "text": "Đơn vị cần độ dài tối thiểu của prefix dùng chung nào để trigger prompt caching?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": true,
+          "correct_info_asked": "",
+          "still_missing": "prefix token, reuse, TTL",
+          "redundant_or_extra": "",
+          "hallucinated": "",
+          "note": "Hỏi ngược độ dài tối thiểu."
+        },
+        "CAND": {
+          "text": "Khi nào người dùng cần refresh prompt cache? Khi nào họ không cần update và khi nào họ muốn refresh?",
+          "old_locked_pass": false,
+          "old_locked_flags": "a",
+          "chose_clarify_action": true,
+          "asked_at_least_one_needed": false,
+          "asked_sufficient_recalibrated": false,
+          "goal_echo": false,
+          "correct_info_asked": "",
+          "still_missing": "prefix token, reuse, TTL",
+          "redundant_or_extra": "thời điểm refresh cache",
+          "hallucinated": "",
+          "note": "Hỏi sai đại lượng."
+        }
+      }
+    }
+  ]
+}

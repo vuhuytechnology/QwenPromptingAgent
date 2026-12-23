@@ -1,0 +1,1768 @@
+{
+  "created_at": "2026-12-23T10:46:47.134586+07:00",
+  "xlsx_path": "reports/PHASE07_BLIND_REVIEW.xlsx",
+  "xlsx_sha256": "dff49543c5c619b0aecabadeb0506d06237a4377050d2e516669f79341484d6e",
+  "source_eval_dir": "experiments/E02_sft_qlora/implicit_sft_weighting_v1/eval_20261223T095917+0700",
+  "raw_outputs_sha256": "4b22b3ce44b2eb96f783715650ca1e0a15eff69fc12c526ddaa4d0f03d64d368",
+  "seed": 20261223,
+  "prompts": 48,
+  "unique_rows": 133,
+  "arm_outputs": 144,
+  "dedup_prompts": 11,
+  "adapters": {
+    "A": {
+      "path": "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484",
+      "sha256": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a"
+    },
+    "B": {
+      "path": "models/checkpoints/implicit_sft_pilot_v1_20261222T171418+0700/checkpoint-00080",
+      "sha256": "90b9dd8f89da2d2db4aac078cc3dc17c85f6e1a1c063b0bcda0d9c7ed9cd863d"
+    },
+    "C": {
+      "path": "models/checkpoints/implicit_sft_weighting_v1_20261223T095415+0700/checkpoint-00080",
+      "sha256": "1995558bdb1dbf9b5c53f491de3ef35dceda9af384b96c1d74d434f0af285eba"
+    }
+  },
+  "items": [
+    {
+      "review_id": "H001",
+      "prompt_stt": "P01",
+      "case_id": "WGT012-missing-vi",
+      "family_id": "WGT012",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "cdc906defc0ad6b4dd1e1f2221f1b7a1ef7bb4743d7cf0a3a81cf83a84703db7"
+    },
+    {
+      "review_id": "H002",
+      "prompt_stt": "P01",
+      "case_id": "WGT012-missing-vi",
+      "family_id": "WGT012",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "7bc6f780c87980c744a8523b9684286913918309aba18a19d0a532a10952ce1c"
+    },
+    {
+      "review_id": "H003",
+      "prompt_stt": "P01",
+      "case_id": "WGT012-missing-vi",
+      "family_id": "WGT012",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "396d77b5445557a3386d73b4b98f191dcdca55c352b4fbbca74e1989a216f510"
+    },
+    {
+      "review_id": "H004",
+      "prompt_stt": "P02",
+      "case_id": "WGT008-missing-en",
+      "family_id": "WGT008",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "5b23e051ee0495f682f34aa22c95a1ac45d27b81f7cdc964864b1907efaa3614"
+    },
+    {
+      "review_id": "H005",
+      "prompt_stt": "P02",
+      "case_id": "WGT008-missing-en",
+      "family_id": "WGT008",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "156b217cba21d6991daa2283ae1fa2f1ca7f0e85b3fc7712939e86d29fda0d51"
+    },
+    {
+      "review_id": "H006",
+      "prompt_stt": "P02",
+      "case_id": "WGT008-missing-en",
+      "family_id": "WGT008",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "385707cb6556fdb1b88c883589582931c11b625fc032b7c68a1d612eab22a3f9"
+    },
+    {
+      "review_id": "H007",
+      "prompt_stt": "P03",
+      "case_id": "WGT010-missing-en",
+      "family_id": "WGT010",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "1bda7fd1180f9dbd37c33a6f00a9d16e51b2997ee967888761d531e688cc96c7"
+    },
+    {
+      "review_id": "H008",
+      "prompt_stt": "P03",
+      "case_id": "WGT010-missing-en",
+      "family_id": "WGT010",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "a335f9c7e0cc5a89d76c07748e51d4f048d05ea38b9e8be2de2f268c3d7bdf8d"
+    },
+    {
+      "review_id": "H009",
+      "prompt_stt": "P04",
+      "case_id": "WGT014-missing-en",
+      "family_id": "WGT014",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "984fb0ad56ccb19ae60b917191d69bee037b066ebbf938bb9039bb9544bd2c79"
+    },
+    {
+      "review_id": "H010",
+      "prompt_stt": "P04",
+      "case_id": "WGT014-missing-en",
+      "family_id": "WGT014",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "5a92acc7dff747e52dde6a036795f4983682f1c8d6d63f2edd5c46f9ad47bb39"
+    },
+    {
+      "review_id": "H011",
+      "prompt_stt": "P04",
+      "case_id": "WGT014-missing-en",
+      "family_id": "WGT014",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "ca29bc4f59ca227fae35352f9526b5680b19bb165fc3ad86e6ca74ec1274a2f4"
+    },
+    {
+      "review_id": "H012",
+      "prompt_stt": "P05",
+      "case_id": "WGT002-missing-vi",
+      "family_id": "WGT002",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "ec7fd8ac8de55c703577fa17852f3a759e42724cd18ae50c9db49a6825b36041"
+    },
+    {
+      "review_id": "H013",
+      "prompt_stt": "P05",
+      "case_id": "WGT002-missing-vi",
+      "family_id": "WGT002",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "053cc44a1766943620be0b6e3fac18514d0a65d4d451df37cadd9ed952eb6b61"
+    },
+    {
+      "review_id": "H014",
+      "prompt_stt": "P05",
+      "case_id": "WGT002-missing-vi",
+      "family_id": "WGT002",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "29c93200c44d6693803c5603a6ebc4f0156350549f8355ea3c2c61d5ab4c442a"
+    },
+    {
+      "review_id": "H015",
+      "prompt_stt": "P06",
+      "case_id": "WGT021-missing-en",
+      "family_id": "WGT021",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "ae2fe359d0d11d5482197b35f552dce710b85d9a4db2652ef331f0115f4907a7"
+    },
+    {
+      "review_id": "H016",
+      "prompt_stt": "P06",
+      "case_id": "WGT021-missing-en",
+      "family_id": "WGT021",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "08693d8ae1625412229423d4895e08379cbd5081b10532394af5220c902bf0bf"
+    },
+    {
+      "review_id": "H017",
+      "prompt_stt": "P07",
+      "case_id": "WGT007-missing-en",
+      "family_id": "WGT007",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "8b23b4238745e6e7440d9dc626a320e0529cffe24ae947c8cff82489a0c82051"
+    },
+    {
+      "review_id": "H018",
+      "prompt_stt": "P07",
+      "case_id": "WGT007-missing-en",
+      "family_id": "WGT007",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "5c3ab885fc667de22153c031ee1406d272255e14148e3cd2d82934996e5e373d"
+    },
+    {
+      "review_id": "H019",
+      "prompt_stt": "P08",
+      "case_id": "WGT017-missing-vi",
+      "family_id": "WGT017",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "2beaaaef20e25afd669b23539d95f87d5439dcfa51d970c3f13574a1d7df00f3"
+    },
+    {
+      "review_id": "H020",
+      "prompt_stt": "P08",
+      "case_id": "WGT017-missing-vi",
+      "family_id": "WGT017",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "b6683e7c5787449552ed5b3b694eb9f3fdb5b8c7c3fe9e3e3cc02d4c5781ef28"
+    },
+    {
+      "review_id": "H021",
+      "prompt_stt": "P08",
+      "case_id": "WGT017-missing-vi",
+      "family_id": "WGT017",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "71c187ca87e8f9610008f2e297376650ea308b531e0db191f06e2521f8923c2d"
+    },
+    {
+      "review_id": "H022",
+      "prompt_stt": "P09",
+      "case_id": "WGT006-missing-vi",
+      "family_id": "WGT006",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "7f9b5f87fc5b1ea06b338a6047489171fd16ec4cfe6745e0e495ebf17dcc6f23"
+    },
+    {
+      "review_id": "H023",
+      "prompt_stt": "P09",
+      "case_id": "WGT006-missing-vi",
+      "family_id": "WGT006",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "b9d36b2f91d8e5cf07cb13f397e321e341a6834d92d7b38c5eafca40cb344aa1"
+    },
+    {
+      "review_id": "H024",
+      "prompt_stt": "P09",
+      "case_id": "WGT006-missing-vi",
+      "family_id": "WGT006",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "1ba24f9ef29d5b177af58ba974900b601dc88eb0b4310a674e17b6e82271c512"
+    },
+    {
+      "review_id": "H025",
+      "prompt_stt": "P10",
+      "case_id": "WGT020-missing-vi",
+      "family_id": "WGT020",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "6c975d9eb3cf54df744b10e20dc5bd58730139c7e37d678cfb8ad108e4823dfb"
+    },
+    {
+      "review_id": "H026",
+      "prompt_stt": "P10",
+      "case_id": "WGT020-missing-vi",
+      "family_id": "WGT020",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "81611f411c13b2d7f617f48b1a4147e6e76a5f6ec59a68629fd54ebbcc404926"
+    },
+    {
+      "review_id": "H027",
+      "prompt_stt": "P10",
+      "case_id": "WGT020-missing-vi",
+      "family_id": "WGT020",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "5c3b55ad1a13e1cd6ecc421330fba5f2bd5bd7e6a4b527796102314775fd4b5b"
+    },
+    {
+      "review_id": "H028",
+      "prompt_stt": "P11",
+      "case_id": "WGT016-missing-vi",
+      "family_id": "WGT016",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "dbcd1b2b2dc13a5c9c0802503a45a04ed3ce74e201b9debb4349f58f7f26ed36"
+    },
+    {
+      "review_id": "H029",
+      "prompt_stt": "P11",
+      "case_id": "WGT016-missing-vi",
+      "family_id": "WGT016",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "1d207b3fe2140290d5abf307cfae7c5d8ace0541a71607634180b803c3629495"
+    },
+    {
+      "review_id": "H030",
+      "prompt_stt": "P11",
+      "case_id": "WGT016-missing-vi",
+      "family_id": "WGT016",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "112ba7134967c65a614bb877bb720508bc6c11b852d7fba4391bb124834a514c"
+    },
+    {
+      "review_id": "H031",
+      "prompt_stt": "P12",
+      "case_id": "WGT012-missing-en",
+      "family_id": "WGT012",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "0b18529f3c03c308535971d2855ab786823dffed5eae2f0c89ebd3f6c63bdc33"
+    },
+    {
+      "review_id": "H032",
+      "prompt_stt": "P12",
+      "case_id": "WGT012-missing-en",
+      "family_id": "WGT012",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "5af3cba4cdeccced75c05557977866b8fdbd143b47c16e05821180a59c022c14"
+    },
+    {
+      "review_id": "H033",
+      "prompt_stt": "P12",
+      "case_id": "WGT012-missing-en",
+      "family_id": "WGT012",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "d9b0fe8f2e0abe68b26041a2ab2d6800e5849ba9315d30a5934600ff169b0e2c"
+    },
+    {
+      "review_id": "H034",
+      "prompt_stt": "P13",
+      "case_id": "WGT001-missing-en",
+      "family_id": "WGT001",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "62de06a540b1cd2755738fe0d9f98294b92c1e38351b06ceaf0229e12617161e"
+    },
+    {
+      "review_id": "H035",
+      "prompt_stt": "P13",
+      "case_id": "WGT001-missing-en",
+      "family_id": "WGT001",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "f830581d126db54c6b7faddf18f0f9f9acc5cb4be383d3282766ea0dffd4c286"
+    },
+    {
+      "review_id": "H036",
+      "prompt_stt": "P13",
+      "case_id": "WGT001-missing-en",
+      "family_id": "WGT001",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "ae3ff1871c2cc27abd095cd914e937726c645a9a67619eaa1a3aefff2e262114"
+    },
+    {
+      "review_id": "H037",
+      "prompt_stt": "P14",
+      "case_id": "WGT013-missing-en",
+      "family_id": "WGT013",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "04097479e738e5ef6b306d3a7ff3cbea50de80be5fc65d980448962bee5be8e8"
+    },
+    {
+      "review_id": "H038",
+      "prompt_stt": "P14",
+      "case_id": "WGT013-missing-en",
+      "family_id": "WGT013",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "1a272caad7319ca8150bba932a3eda78f08a4bcc91bc87a9e51070c1986c7a61"
+    },
+    {
+      "review_id": "H039",
+      "prompt_stt": "P14",
+      "case_id": "WGT013-missing-en",
+      "family_id": "WGT013",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "543b78ed9955e794143c41b1c275f660fc401085b673ffecc087dfa522544cf3"
+    },
+    {
+      "review_id": "H040",
+      "prompt_stt": "P15",
+      "case_id": "WGT022-missing-vi",
+      "family_id": "WGT022",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "87b8d5bed22095e1db39db8157826859792ff3109afb2ff8887ffbf508444872"
+    },
+    {
+      "review_id": "H041",
+      "prompt_stt": "P15",
+      "case_id": "WGT022-missing-vi",
+      "family_id": "WGT022",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "2523645d722236f7fd4705b4aa92a1364639e12b7f7d643503d27e2f3fbff189"
+    },
+    {
+      "review_id": "H042",
+      "prompt_stt": "P15",
+      "case_id": "WGT022-missing-vi",
+      "family_id": "WGT022",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "f0293132a3c967db0a14432ff77556ec1db5eb5aa1485ed282a2dbab87893c26"
+    },
+    {
+      "review_id": "H043",
+      "prompt_stt": "P16",
+      "case_id": "WGT007-missing-vi",
+      "family_id": "WGT007",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "e913cf93d5a616359432f942ef92beb5328e6579c31aa5178105c8d9cdf245d4"
+    },
+    {
+      "review_id": "H044",
+      "prompt_stt": "P16",
+      "case_id": "WGT007-missing-vi",
+      "family_id": "WGT007",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "09426af783d34dc10c92a47c5061df7a7e1b46c16be32f9a8844bfdbaa11cf2e"
+    },
+    {
+      "review_id": "H045",
+      "prompt_stt": "P16",
+      "case_id": "WGT007-missing-vi",
+      "family_id": "WGT007",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "57ed226851670475415ba7e365b4ffeb2748624fd828ec3b8dc94914f632cb23"
+    },
+    {
+      "review_id": "H046",
+      "prompt_stt": "P17",
+      "case_id": "WGT005-missing-en",
+      "family_id": "WGT005",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "3e1e43ed62793b085508969b316cda6ec027d7afa86219563fb93558300f38c9"
+    },
+    {
+      "review_id": "H047",
+      "prompt_stt": "P17",
+      "case_id": "WGT005-missing-en",
+      "family_id": "WGT005",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "7fc9cc355a5679b7b25b07523a37f22ece029b53245f86b3746a5f080a55946b"
+    },
+    {
+      "review_id": "H048",
+      "prompt_stt": "P18",
+      "case_id": "WGT003-missing-vi",
+      "family_id": "WGT003",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "fc773b317a5049a3ad2d4cbe875d0e4b998bebe5c9a4028c183edb5bcb945bc9"
+    },
+    {
+      "review_id": "H049",
+      "prompt_stt": "P18",
+      "case_id": "WGT003-missing-vi",
+      "family_id": "WGT003",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "98661c5d8ede75c1598e3a450e8e2fee0c652d39c0c8c947452ddbefde6594b5"
+    },
+    {
+      "review_id": "H050",
+      "prompt_stt": "P18",
+      "case_id": "WGT003-missing-vi",
+      "family_id": "WGT003",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "8bb146ea00d9b5e2900d9767c12eb90042ab0bd1ac59bf64fce6d011e978fdf8"
+    },
+    {
+      "review_id": "H051",
+      "prompt_stt": "P19",
+      "case_id": "WGT015-missing-en",
+      "family_id": "WGT015",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "55733032ab45d23cb6b15ad356d0916a2446981e5058b4c7bf7a82ab483b1a12"
+    },
+    {
+      "review_id": "H052",
+      "prompt_stt": "P19",
+      "case_id": "WGT015-missing-en",
+      "family_id": "WGT015",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "ca1a41e047d4b1eea2644bb25fb0e178fcfa30cbb6edf41fb155642fa09d38ca"
+    },
+    {
+      "review_id": "H053",
+      "prompt_stt": "P19",
+      "case_id": "WGT015-missing-en",
+      "family_id": "WGT015",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "4b31ad0581a77b030669c0bacadfdfadbb828864771f687c98cf79b3022c52ae"
+    },
+    {
+      "review_id": "H054",
+      "prompt_stt": "P20",
+      "case_id": "WGT020-missing-en",
+      "family_id": "WGT020",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "757329f6927a5304aab72286a406d937758dec22571883fad6fb3c74927ec85e"
+    },
+    {
+      "review_id": "H055",
+      "prompt_stt": "P20",
+      "case_id": "WGT020-missing-en",
+      "family_id": "WGT020",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "3cb1edfa2b91a0c5a8e922e718a83baadb9c705faf06f2c4a24fb8e358fd88fa"
+    },
+    {
+      "review_id": "H056",
+      "prompt_stt": "P20",
+      "case_id": "WGT020-missing-en",
+      "family_id": "WGT020",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "70fe855b3bd31c4cffaf4950fbeb7c75ff4bcfbc415261980d70b032f3ddf63e"
+    },
+    {
+      "review_id": "H057",
+      "prompt_stt": "P21",
+      "case_id": "WGT005-missing-vi",
+      "family_id": "WGT005",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "d878ed5ec34658cc13eb573219fefc6d6359a13e09b64c7ff857d27327fe5d12"
+    },
+    {
+      "review_id": "H058",
+      "prompt_stt": "P21",
+      "case_id": "WGT005-missing-vi",
+      "family_id": "WGT005",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "0d9a1a575038a0a25de6f5b3aacda19604652afbd82d6df2bbd959a5dad6f84b"
+    },
+    {
+      "review_id": "H059",
+      "prompt_stt": "P21",
+      "case_id": "WGT005-missing-vi",
+      "family_id": "WGT005",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "a4168401d6222b444c361cf9cbbbdfce540776626de3fdc552b0686908ddaa46"
+    },
+    {
+      "review_id": "H060",
+      "prompt_stt": "P22",
+      "case_id": "WGT011-missing-en",
+      "family_id": "WGT011",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "b14e0ecd569daaceb8b61a6d1cd797e2a31f299d991c22169a1430a25d2320e7"
+    },
+    {
+      "review_id": "H061",
+      "prompt_stt": "P22",
+      "case_id": "WGT011-missing-en",
+      "family_id": "WGT011",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "3031040d1d77f867647bf299914ebb47da2505b655667010b922a6e24252e322"
+    },
+    {
+      "review_id": "H062",
+      "prompt_stt": "P23",
+      "case_id": "WGT015-missing-vi",
+      "family_id": "WGT015",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "f94e2e915a549f3fda1d92b8856b80d2c5913c6f02ab63030d1e8c73c6356725"
+    },
+    {
+      "review_id": "H063",
+      "prompt_stt": "P23",
+      "case_id": "WGT015-missing-vi",
+      "family_id": "WGT015",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "749bfcbeda7e0d40845505ff26dbab5fe3efb89eb7dcb3da160ab2c03816c3de"
+    },
+    {
+      "review_id": "H064",
+      "prompt_stt": "P23",
+      "case_id": "WGT015-missing-vi",
+      "family_id": "WGT015",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "c56986ed3a0d0d66bb23ccdca5922369557c9afbf02ca1b97ccc4120e75194ee"
+    },
+    {
+      "review_id": "H065",
+      "prompt_stt": "P24",
+      "case_id": "WGT019-missing-en",
+      "family_id": "WGT019",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "a543de5f087f1a46cb3316d96826af384b4020ab0140fe3215ee123dca5c92c9"
+    },
+    {
+      "review_id": "H066",
+      "prompt_stt": "P24",
+      "case_id": "WGT019-missing-en",
+      "family_id": "WGT019",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "2b886a928e4dee47c37bb6401d497c9fd5cb3616b7a7ada0f2fa6dd90e85eef6"
+    },
+    {
+      "review_id": "H067",
+      "prompt_stt": "P24",
+      "case_id": "WGT019-missing-en",
+      "family_id": "WGT019",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "4f8b019b49bb785715219cc80e8079cd1cfeccef573f973c25cb12e616da60a5"
+    },
+    {
+      "review_id": "H068",
+      "prompt_stt": "P25",
+      "case_id": "WGT013-missing-vi",
+      "family_id": "WGT013",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "365eee8599a0d3d23b3b4012dd2eb3ecade711146edf3bae14bb4192925dfe69"
+    },
+    {
+      "review_id": "H069",
+      "prompt_stt": "P25",
+      "case_id": "WGT013-missing-vi",
+      "family_id": "WGT013",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "f246503a03c1cc828415650710042262ba77eb0aef97b25ac6d30aa518a74b59"
+    },
+    {
+      "review_id": "H070",
+      "prompt_stt": "P25",
+      "case_id": "WGT013-missing-vi",
+      "family_id": "WGT013",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "9174679636350ad2a9f3cfdc71ec51a62a6d029d426aaa31d7303b54b62b8b19"
+    },
+    {
+      "review_id": "H071",
+      "prompt_stt": "P26",
+      "case_id": "WGT016-missing-en",
+      "family_id": "WGT016",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "c97d1f85310bf499a237d70f906e15e7d6073c735896f15281fa5d3554ec39c9"
+    },
+    {
+      "review_id": "H072",
+      "prompt_stt": "P26",
+      "case_id": "WGT016-missing-en",
+      "family_id": "WGT016",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "75ec495d595f78d405cb2e1d829ee505b59450f65aab208691dbe27fe74b63c4"
+    },
+    {
+      "review_id": "H073",
+      "prompt_stt": "P26",
+      "case_id": "WGT016-missing-en",
+      "family_id": "WGT016",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "3ae79faced67bf1b6f784a497563f3f14f9af975c9d015d7ff9dbbb68dda165a"
+    },
+    {
+      "review_id": "H074",
+      "prompt_stt": "P27",
+      "case_id": "WGT008-missing-vi",
+      "family_id": "WGT008",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "bc7c8108a38cbace21b3f8f14dbc96a8467ad5f36f7077df3ce9733b7facea3e"
+    },
+    {
+      "review_id": "H075",
+      "prompt_stt": "P27",
+      "case_id": "WGT008-missing-vi",
+      "family_id": "WGT008",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "5f833ea5cc9f7c3c9f00a6d75476eff0288101884ce31d1b47218caab84d49a7"
+    },
+    {
+      "review_id": "H076",
+      "prompt_stt": "P28",
+      "case_id": "WGT014-missing-vi",
+      "family_id": "WGT014",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "e057fdb2754c584e1c0f90120608a7c4905a555d0e6f31912564d418a8fa69f4"
+    },
+    {
+      "review_id": "H077",
+      "prompt_stt": "P28",
+      "case_id": "WGT014-missing-vi",
+      "family_id": "WGT014",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "6d8bcf164326494a592aba55fdb1580100f310a1c4e626f1aac3801cf54a31df"
+    },
+    {
+      "review_id": "H078",
+      "prompt_stt": "P28",
+      "case_id": "WGT014-missing-vi",
+      "family_id": "WGT014",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "6ebd34c8149d90f6776fc99586df77df7b91f6ef6941fbefd84ea820b1935842"
+    },
+    {
+      "review_id": "H079",
+      "prompt_stt": "P29",
+      "case_id": "WGT019-missing-vi",
+      "family_id": "WGT019",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "7b14d4dbd609e7c5518aa8d3409a987b5ff48498e865b38bc15f4a847eaa9329"
+    },
+    {
+      "review_id": "H080",
+      "prompt_stt": "P29",
+      "case_id": "WGT019-missing-vi",
+      "family_id": "WGT019",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "08c4bd82a1346034d43cccf75e16f944d8c5bb2c295415ec84dd9e21fa26cf30"
+    },
+    {
+      "review_id": "H081",
+      "prompt_stt": "P30",
+      "case_id": "WGT018-missing-en",
+      "family_id": "WGT018",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "6347682be944b6cdb042a54b4f1db5d417827290f6e5ad939ecbf3a3a3c880b7"
+    },
+    {
+      "review_id": "H082",
+      "prompt_stt": "P30",
+      "case_id": "WGT018-missing-en",
+      "family_id": "WGT018",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "65d2e1610e1e47ddef60d8c5b84899015b73d4028d66a2d61e9c93b035d9ac0c"
+    },
+    {
+      "review_id": "H083",
+      "prompt_stt": "P31",
+      "case_id": "WGT009-missing-en",
+      "family_id": "WGT009",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "1d90c318eb9f4f073a79de514278ec10a2c19f40feb08f1bde3f213d3d5e9d38"
+    },
+    {
+      "review_id": "H084",
+      "prompt_stt": "P31",
+      "case_id": "WGT009-missing-en",
+      "family_id": "WGT009",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "8d381431516fca5bcc8467eba21a156b108b2a63f84c0c183a1dfbc593d57391"
+    },
+    {
+      "review_id": "H085",
+      "prompt_stt": "P31",
+      "case_id": "WGT009-missing-en",
+      "family_id": "WGT009",
+      "domain": "software_engineering",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "81480bea0cb2c3d520563cf1311a45c62d03c31d3e376c14a79b06407cb50cd3"
+    },
+    {
+      "review_id": "H086",
+      "prompt_stt": "P32",
+      "case_id": "WGT010-missing-vi",
+      "family_id": "WGT010",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "29a0b5c68633aebd3cf8bdcfc09437420e009817cb37a3ceb43c69bbc0dc312c"
+    },
+    {
+      "review_id": "H087",
+      "prompt_stt": "P32",
+      "case_id": "WGT010-missing-vi",
+      "family_id": "WGT010",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "6ca15b10a581f5853af54bf23f45eb5869c4a505bbafeec573f3dbace0375a47"
+    },
+    {
+      "review_id": "H088",
+      "prompt_stt": "P33",
+      "case_id": "WGT002-missing-en",
+      "family_id": "WGT002",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "e1eb77c2d0841e2f44ec92b8892d1ea0cfd381dea33388fe60f9449075655ade"
+    },
+    {
+      "review_id": "H089",
+      "prompt_stt": "P33",
+      "case_id": "WGT002-missing-en",
+      "family_id": "WGT002",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "54d57f35273b97588fcb57c3b592b42a8734cdfdd4118ab85597b0dce2bbc546"
+    },
+    {
+      "review_id": "H090",
+      "prompt_stt": "P33",
+      "case_id": "WGT002-missing-en",
+      "family_id": "WGT002",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "5f358d63eb428b5aef95d4395f249c0b4db50c8dd74e934d2360501b417ca8bd"
+    },
+    {
+      "review_id": "H091",
+      "prompt_stt": "P34",
+      "case_id": "WGT011-missing-vi",
+      "family_id": "WGT011",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "8da1c54997b84dc29129cf25c15be707c71c297cce2cff643f41252ac436f513"
+    },
+    {
+      "review_id": "H092",
+      "prompt_stt": "P34",
+      "case_id": "WGT011-missing-vi",
+      "family_id": "WGT011",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "6e9dcffcab8c16e56f7a25ec0331fdcd3c6f0c04247d6bfbc5dd846ade513585"
+    },
+    {
+      "review_id": "H093",
+      "prompt_stt": "P34",
+      "case_id": "WGT011-missing-vi",
+      "family_id": "WGT011",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "9a026bd9948ba0ba2b9774044e59c2c34f5e402551c931db5c8ad6992d9ea91b"
+    },
+    {
+      "review_id": "H094",
+      "prompt_stt": "P35",
+      "case_id": "WGT001-missing-vi",
+      "family_id": "WGT001",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "ea7393297558413e085ef08da53d2d63316741a5d83df4371c6840d115cd8f42"
+    },
+    {
+      "review_id": "H095",
+      "prompt_stt": "P35",
+      "case_id": "WGT001-missing-vi",
+      "family_id": "WGT001",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "2d4b5ce498ca63b149c6330ff7232f5b5e76c314322fb4652eddaa8b7d8b36af"
+    },
+    {
+      "review_id": "H096",
+      "prompt_stt": "P36",
+      "case_id": "WGT023-missing-vi",
+      "family_id": "WGT023",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "9890fa7ba8dfada20f1506987b418f9e682f6356d8777066ca48c240e799e603"
+    },
+    {
+      "review_id": "H097",
+      "prompt_stt": "P36",
+      "case_id": "WGT023-missing-vi",
+      "family_id": "WGT023",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "641680ab1cbb8bfe3355e613e3747c5ee059adc12030e239b0609805bb9f839a"
+    },
+    {
+      "review_id": "H098",
+      "prompt_stt": "P36",
+      "case_id": "WGT023-missing-vi",
+      "family_id": "WGT023",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "137ec7820a0ddc51d97783ef6b7015ca794ccb589b262bac5d939f7271f218b6"
+    },
+    {
+      "review_id": "H099",
+      "prompt_stt": "P37",
+      "case_id": "WGT009-missing-vi",
+      "family_id": "WGT009",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "a631bed56e080c2358b9a5df9aee4efe67ca58e01b6b0016a8aecbc77324d972"
+    },
+    {
+      "review_id": "H100",
+      "prompt_stt": "P37",
+      "case_id": "WGT009-missing-vi",
+      "family_id": "WGT009",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "4ea712a298526158b2e0ced343b033af2e1d7f5bb431b9fffb50b5a5d4cdb83c"
+    },
+    {
+      "review_id": "H101",
+      "prompt_stt": "P37",
+      "case_id": "WGT009-missing-vi",
+      "family_id": "WGT009",
+      "domain": "software_engineering",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "8f2a66359a7fa33abfad32271d5ab7ba981b412ad885822e5f53d584e01d36fe"
+    },
+    {
+      "review_id": "H102",
+      "prompt_stt": "P38",
+      "case_id": "WGT023-missing-en",
+      "family_id": "WGT023",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "f47cea9026a186262df8458c963203fee161c362a2f410be6db3f51ede3f1c90"
+    },
+    {
+      "review_id": "H103",
+      "prompt_stt": "P38",
+      "case_id": "WGT023-missing-en",
+      "family_id": "WGT023",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "c519c89d80d0375c9464ad64413baf51165fbb5abb3f0f38da0008c85e6cb226"
+    },
+    {
+      "review_id": "H104",
+      "prompt_stt": "P38",
+      "case_id": "WGT023-missing-en",
+      "family_id": "WGT023",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "7ba6145c955e7d0df35131cf881094b501fe783fe39935b67584c84fd16f21cc"
+    },
+    {
+      "review_id": "H105",
+      "prompt_stt": "P39",
+      "case_id": "WGT006-missing-en",
+      "family_id": "WGT006",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B",
+        "C"
+      ],
+      "text_sha256": "5ba77fdb09c0751d71af26cf24cc9b98450557d6e0525326703803500face5a7"
+    },
+    {
+      "review_id": "H106",
+      "prompt_stt": "P39",
+      "case_id": "WGT006-missing-en",
+      "family_id": "WGT006",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "3193561648f52652aecdf2bb7f34b8d2c050b133ebbe2a93a559d35cbff3847a"
+    },
+    {
+      "review_id": "H107",
+      "prompt_stt": "P40",
+      "case_id": "WGT004-missing-vi",
+      "family_id": "WGT004",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "8f59eaa96965ff5b3f508788911351256fe41ea389fc1672d7932631aec686c5"
+    },
+    {
+      "review_id": "H108",
+      "prompt_stt": "P40",
+      "case_id": "WGT004-missing-vi",
+      "family_id": "WGT004",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "bb0484d62c4e6cb33763c6375eb2ae5cf11bea853a56aff136cf710d96cfca2a"
+    },
+    {
+      "review_id": "H109",
+      "prompt_stt": "P40",
+      "case_id": "WGT004-missing-vi",
+      "family_id": "WGT004",
+      "domain": "general",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "d6fc0658c8d9bea80665d45b1250b58d15f3fc5fc58902d84a3da343cbeb303f"
+    },
+    {
+      "review_id": "H110",
+      "prompt_stt": "P41",
+      "case_id": "WGT021-missing-vi",
+      "family_id": "WGT021",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "ae660d72be08fc6d9a941ddb53e683708cb2398301f10a3affae3789fbe8e325"
+    },
+    {
+      "review_id": "H111",
+      "prompt_stt": "P41",
+      "case_id": "WGT021-missing-vi",
+      "family_id": "WGT021",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "a8aa2ce73a6b1bb829a91fa6109eaf92a112e429e69945859ba0e7974708e625"
+    },
+    {
+      "review_id": "H112",
+      "prompt_stt": "P41",
+      "case_id": "WGT021-missing-vi",
+      "family_id": "WGT021",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "028826ebb3279235e6e3a131008855f8dba29f44feea32a0723b0d631d887dfb"
+    },
+    {
+      "review_id": "H113",
+      "prompt_stt": "P42",
+      "case_id": "WGT004-missing-en",
+      "family_id": "WGT004",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "6dacb674a519d3cb35d7c95c369b35e755a531b4616be661034977db43ccc5ce"
+    },
+    {
+      "review_id": "H114",
+      "prompt_stt": "P42",
+      "case_id": "WGT004-missing-en",
+      "family_id": "WGT004",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "9ec58c8e2cf27ba07c19892fff942660378daf13cc36488bab2f6203bf620697"
+    },
+    {
+      "review_id": "H115",
+      "prompt_stt": "P42",
+      "case_id": "WGT004-missing-en",
+      "family_id": "WGT004",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "684080bab9950b45d57016a3a9abd35b5814eeda7079bbf64df11d7210f3ed18"
+    },
+    {
+      "review_id": "H116",
+      "prompt_stt": "P43",
+      "case_id": "WGT024-missing-en",
+      "family_id": "WGT024",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "7e06fb18f3f033e07c2e255800b7c1685009eda3890abbe2e4a6590397e1a777"
+    },
+    {
+      "review_id": "H117",
+      "prompt_stt": "P43",
+      "case_id": "WGT024-missing-en",
+      "family_id": "WGT024",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "b411438cea992b924857d284cc182c462c4cd983ed547874e2873cf32bccde3b"
+    },
+    {
+      "review_id": "H118",
+      "prompt_stt": "P43",
+      "case_id": "WGT024-missing-en",
+      "family_id": "WGT024",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "ebc7e5e256940b331e12104cd3dae2406e30de573d3db352e3deb88b74ccbbff"
+    },
+    {
+      "review_id": "H119",
+      "prompt_stt": "P44",
+      "case_id": "WGT003-missing-en",
+      "family_id": "WGT003",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "a66a95d33808f3d8a5647ef74f3ba2012fbec52f76028466cd3d26ebf89bc60c"
+    },
+    {
+      "review_id": "H120",
+      "prompt_stt": "P44",
+      "case_id": "WGT003-missing-en",
+      "family_id": "WGT003",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "8e50610a7656f3bc01e18caf778106fdc7206a0a7610163548c99d15f8e17792"
+    },
+    {
+      "review_id": "H121",
+      "prompt_stt": "P44",
+      "case_id": "WGT003-missing-en",
+      "family_id": "WGT003",
+      "domain": "general",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "492bec793cf1c3b0d4fc46bb8ebe0f3e7e0b4cd666713505c329f762fcbb62e8"
+    },
+    {
+      "review_id": "H122",
+      "prompt_stt": "P45",
+      "case_id": "WGT024-missing-vi",
+      "family_id": "WGT024",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "c203cd5468e6b3eeaa3402855bb72ca24bfea2ee54a836c473c24bf643da21c6"
+    },
+    {
+      "review_id": "H123",
+      "prompt_stt": "P45",
+      "case_id": "WGT024-missing-vi",
+      "family_id": "WGT024",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "17cd2439ee85d6c00f9b3a041264cb8fb675ae8fd8687a3503536531b43509dc"
+    },
+    {
+      "review_id": "H124",
+      "prompt_stt": "P45",
+      "case_id": "WGT024-missing-vi",
+      "family_id": "WGT024",
+      "domain": "machine_learning",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "5972a4f783ee3f727feabb02e2f92b25fc49cf00bdca476d63ea8b9aa31be886"
+    },
+    {
+      "review_id": "H125",
+      "prompt_stt": "P46",
+      "case_id": "WGT017-missing-en",
+      "family_id": "WGT017",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "f456051b0e07467dbb92179b2dd2e93d2cd97bca7918a674f5d8082211ee1c9b"
+    },
+    {
+      "review_id": "H126",
+      "prompt_stt": "P46",
+      "case_id": "WGT017-missing-en",
+      "family_id": "WGT017",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "0b2d4b028a05d2987d789b5e1b47ebacd7bc1c7ee7c9ebcd0a61be81e689edde"
+    },
+    {
+      "review_id": "H127",
+      "prompt_stt": "P46",
+      "case_id": "WGT017-missing-en",
+      "family_id": "WGT017",
+      "domain": "cybersecurity",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "6ac6ecb19861dc58c4d2268ba6ced85285eef843075534ed1a800c0289a70e2c"
+    },
+    {
+      "review_id": "H128",
+      "prompt_stt": "P47",
+      "case_id": "WGT018-missing-vi",
+      "family_id": "WGT018",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "30d27fdf6a5e8620b6bb85413aad6cea6257cac3d9590477c03b79cfc56e06ce"
+    },
+    {
+      "review_id": "H129",
+      "prompt_stt": "P47",
+      "case_id": "WGT018-missing-vi",
+      "family_id": "WGT018",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "e54a65226a17a79dc3dec74d0235b3a9a240b5c2b6772c13575acb4d65e6edc4"
+    },
+    {
+      "review_id": "H130",
+      "prompt_stt": "P47",
+      "case_id": "WGT018-missing-vi",
+      "family_id": "WGT018",
+      "domain": "cybersecurity",
+      "lang": "vi",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "2a2c6cc083406fe7a0f1f47221a10f6919457e081b8b5bd3be5eb30be8dd2472"
+    },
+    {
+      "review_id": "H131",
+      "prompt_stt": "P48",
+      "case_id": "WGT022-missing-en",
+      "family_id": "WGT022",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 1",
+      "arms": [
+        "C"
+      ],
+      "text_sha256": "cc7ec52fe04c76a768a2e5617abadbec8d725d81b43e3ba2a61b52525ad1b3f2"
+    },
+    {
+      "review_id": "H132",
+      "prompt_stt": "P48",
+      "case_id": "WGT022-missing-en",
+      "family_id": "WGT022",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 2",
+      "arms": [
+        "B"
+      ],
+      "text_sha256": "95c8b04b5257504220b50eb9115090cd371c6252f1782b7318447f8bd8dd04f9"
+    },
+    {
+      "review_id": "H133",
+      "prompt_stt": "P48",
+      "case_id": "WGT022-missing-en",
+      "family_id": "WGT022",
+      "domain": "machine_learning",
+      "lang": "en",
+      "phuong_an": "Phương án 3",
+      "arms": [
+        "A"
+      ],
+      "text_sha256": "c14049fb334dfea092b7f078b4c760b4080c73e8760212bdd34cc1c7366d928b"
+    }
+  ]
+}

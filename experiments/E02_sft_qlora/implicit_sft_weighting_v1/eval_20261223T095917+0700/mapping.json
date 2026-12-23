@@ -1,0 +1,482 @@
+{
+  "WGT018-sufficient-vi": {
+    "A": "W001",
+    "B": "W006",
+    "C": "W212"
+  },
+  "WGT010-missing-vi": {
+    "C": "W002",
+    "A": "W229",
+    "B": "W002"
+  },
+  "WGT001-missing-vi": {
+    "A": "W003",
+    "B": "W200",
+    "C": "W200"
+  },
+  "WGT023-missing-en": {
+    "A": "W004",
+    "C": "W157",
+    "B": "W198"
+  },
+  "WGT002-sufficient-vi": {
+    "B": "W005",
+    "C": "W119",
+    "A": "W193"
+  },
+  "WGT019-sufficient-en": {
+    "B": "W007",
+    "A": "W215",
+    "C": "W224"
+  },
+  "WGT015-sufficient-vi": {
+    "B": "W008",
+    "A": "W073",
+    "C": "W008"
+  },
+  "WGT006-sufficient-en": {
+    "A": "W009",
+    "C": "W123",
+    "B": "W222"
+  },
+  "WGT009-sufficient-vi": {
+    "B": "W010",
+    "C": "W076",
+    "A": "W132"
+  },
+  "WGT016-sufficient-vi": {
+    "A": "W011",
+    "B": "W050",
+    "C": "W050"
+  },
+  "WGT005-missing-vi": {
+    "C": "W012",
+    "B": "W099",
+    "A": "W177"
+  },
+  "WGT009-missing-en": {
+    "B": "W013",
+    "C": "W079",
+    "A": "W102"
+  },
+  "WGT004-sufficient-en": {
+    "C": "W014",
+    "B": "W036",
+    "A": "W183"
+  },
+  "WGT023-missing-vi": {
+    "C": "W015",
+    "B": "W043",
+    "A": "W136"
+  },
+  "WGT004-sufficient-vi": {
+    "C": "W016",
+    "A": "W219",
+    "B": "W246"
+  },
+  "WGT011-missing-en": {
+    "A": "W017",
+    "C": "W086",
+    "B": "W086"
+  },
+  "WGT017-sufficient-en": {
+    "A": "W018",
+    "C": "W140",
+    "B": "W140"
+  },
+  "WGT018-missing-vi": {
+    "B": "W019",
+    "A": "W097",
+    "C": "W196"
+  },
+  "WGT009-missing-vi": {
+    "C": "W020",
+    "A": "W072",
+    "B": "W083"
+  },
+  "WGT021-sufficient-en": {
+    "B": "W021",
+    "C": "W021",
+    "A": "W203"
+  },
+  "WGT012-missing-vi": {
+    "C": "W022",
+    "B": "W235",
+    "A": "W255"
+  },
+  "WGT024-missing-vi": {
+    "C": "W023",
+    "A": "W146",
+    "B": "W204"
+  },
+  "WGT021-missing-en": {
+    "A": "W024",
+    "C": "W095",
+    "B": "W095"
+  },
+  "WGT019-missing-vi": {
+    "C": "W025",
+    "B": "W025",
+    "A": "W251"
+  },
+  "WGT003-sufficient-vi": {
+    "B": "W026",
+    "C": "W118",
+    "A": "W142"
+  },
+  "WGT005-sufficient-en": {
+    "B": "W027",
+    "A": "W180",
+    "C": "W244"
+  },
+  "WGT020-missing-vi": {
+    "B": "W028",
+    "A": "W035",
+    "C": "W217"
+  },
+  "WGT010-sufficient-vi": {
+    "B": "W029",
+    "A": "W047",
+    "C": "W029"
+  },
+  "WGT011-missing-vi": {
+    "A": "W030",
+    "B": "W191",
+    "C": "W201"
+  },
+  "WGT008-missing-vi": {
+    "B": "W031",
+    "C": "W031",
+    "A": "W232"
+  },
+  "WGT016-missing-vi": {
+    "A": "W032",
+    "B": "W225",
+    "C": "W249"
+  },
+  "WGT008-sufficient-vi": {
+    "B": "W033",
+    "A": "W034",
+    "C": "W208"
+  },
+  "WGT003-missing-vi": {
+    "C": "W037",
+    "A": "W216",
+    "B": "W231"
+  },
+  "WGT011-sufficient-vi": {
+    "B": "W038",
+    "C": "W148",
+    "A": "W218"
+  },
+  "WGT007-missing-en": {
+    "A": "W039",
+    "C": "W077",
+    "B": "W077"
+  },
+  "WGT008-missing-en": {
+    "B": "W040",
+    "A": "W150",
+    "C": "W163"
+  },
+  "WGT020-sufficient-vi": {
+    "B": "W041",
+    "A": "W210",
+    "C": "W041"
+  },
+  "WGT013-sufficient-en": {
+    "B": "W042",
+    "C": "W085",
+    "A": "W161"
+  },
+  "WGT019-sufficient-vi": {
+    "C": "W044",
+    "B": "W054",
+    "A": "W171"
+  },
+  "WGT024-missing-en": {
+    "A": "W045",
+    "C": "W081",
+    "B": "W091"
+  },
+  "WGT016-missing-en": {
+    "A": "W046",
+    "B": "W093",
+    "C": "W176"
+  },
+  "WGT008-sufficient-en": {
+    "B": "W048",
+    "A": "W134",
+    "C": "W048"
+  },
+  "WGT013-missing-vi": {
+    "C": "W049",
+    "B": "W089",
+    "A": "W138"
+  },
+  "WGT017-missing-en": {
+    "A": "W051",
+    "B": "W124",
+    "C": "W189"
+  },
+  "WGT003-missing-en": {
+    "C": "W052",
+    "B": "W130",
+    "A": "W245"
+  },
+  "WGT015-missing-en": {
+    "B": "W053",
+    "C": "W128",
+    "A": "W185"
+  },
+  "WGT001-missing-en": {
+    "C": "W055",
+    "B": "W156",
+    "A": "W227"
+  },
+  "WGT004-missing-en": {
+    "C": "W056",
+    "B": "W080",
+    "A": "W087"
+  },
+  "WGT019-missing-en": {
+    "B": "W057",
+    "C": "W060",
+    "A": "W241"
+  },
+  "WGT023-sufficient-vi": {
+    "A": "W058",
+    "B": "W100",
+    "C": "W253"
+  },
+  "WGT015-sufficient-en": {
+    "B": "W059",
+    "A": "W101",
+    "C": "W178"
+  },
+  "WGT018-sufficient-en": {
+    "A": "W061",
+    "B": "W098",
+    "C": "W199"
+  },
+  "WGT012-missing-en": {
+    "B": "W062",
+    "A": "W169",
+    "C": "W252"
+  },
+  "WGT010-sufficient-en": {
+    "A": "W063",
+    "B": "W168",
+    "C": "W168"
+  },
+  "WGT022-sufficient-vi": {
+    "C": "W064",
+    "A": "W186",
+    "B": "W187"
+  },
+  "WGT014-missing-en": {
+    "B": "W065",
+    "A": "W084",
+    "C": "W121"
+  },
+  "WGT013-missing-en": {
+    "A": "W066",
+    "C": "W141",
+    "B": "W195"
+  },
+  "WGT001-sufficient-vi": {
+    "B": "W067",
+    "C": "W103",
+    "A": "W114"
+  },
+  "WGT006-missing-vi": {
+    "C": "W068",
+    "B": "W071",
+    "A": "W166"
+  },
+  "WGT021-sufficient-vi": {
+    "B": "W069",
+    "A": "W115",
+    "C": "W069"
+  },
+  "WGT018-missing-en": {
+    "B": "W070",
+    "C": "W070",
+    "A": "W250"
+  },
+  "WGT007-missing-vi": {
+    "C": "W074",
+    "B": "W213",
+    "A": "W230"
+  },
+  "WGT007-sufficient-en": {
+    "C": "W075",
+    "B": "W175",
+    "A": "W243"
+  },
+  "WGT012-sufficient-vi": {
+    "C": "W078",
+    "B": "W092",
+    "A": "W160"
+  },
+  "WGT002-sufficient-en": {
+    "B": "W082",
+    "A": "W155",
+    "C": "W194"
+  },
+  "WGT014-missing-vi": {
+    "A": "W088",
+    "B": "W214",
+    "C": "W260"
+  },
+  "WGT011-sufficient-en": {
+    "B": "W090",
+    "C": "W237",
+    "A": "W254"
+  },
+  "WGT001-sufficient-en": {
+    "B": "W094",
+    "A": "W107",
+    "C": "W151"
+  },
+  "WGT020-missing-en": {
+    "B": "W096",
+    "C": "W104",
+    "A": "W182"
+  },
+  "WGT006-sufficient-vi": {
+    "A": "W105",
+    "B": "W248",
+    "C": "W248"
+  },
+  "WGT007-sufficient-vi": {
+    "C": "W106",
+    "B": "W106",
+    "A": "W242"
+  },
+  "WGT002-missing-en": {
+    "A": "W108",
+    "B": "W131",
+    "C": "W197"
+  },
+  "WGT023-sufficient-en": {
+    "B": "W109",
+    "C": "W170",
+    "A": "W220"
+  },
+  "WGT010-missing-en": {
+    "B": "W110",
+    "C": "W110",
+    "A": "W261"
+  },
+  "WGT012-sufficient-en": {
+    "B": "W111",
+    "C": "W184",
+    "A": "W205"
+  },
+  "WGT013-sufficient-vi": {
+    "B": "W112",
+    "A": "W202",
+    "C": "W112"
+  },
+  "WGT022-missing-en": {
+    "B": "W113",
+    "C": "W188",
+    "A": "W247"
+  },
+  "WGT003-sufficient-en": {
+    "B": "W116",
+    "A": "W167",
+    "C": "W240"
+  },
+  "WGT005-sufficient-vi": {
+    "C": "W117",
+    "A": "W165",
+    "B": "W236"
+  },
+  "WGT014-sufficient-vi": {
+    "A": "W120",
+    "C": "W135",
+    "B": "W172"
+  },
+  "WGT015-missing-vi": {
+    "B": "W122",
+    "C": "W126",
+    "A": "W173"
+  },
+  "WGT005-missing-en": {
+    "B": "W125",
+    "A": "W137",
+    "C": "W125"
+  },
+  "WGT020-sufficient-en": {
+    "B": "W127",
+    "C": "W127",
+    "A": "W256"
+  },
+  "WGT009-sufficient-en": {
+    "B": "W129",
+    "C": "W129",
+    "A": "W174"
+  },
+  "WGT016-sufficient-en": {
+    "C": "W133",
+    "A": "W143",
+    "B": "W192"
+  },
+  "WGT006-missing-en": {
+    "C": "W139",
+    "A": "W147",
+    "B": "W139"
+  },
+  "WGT017-sufficient-vi": {
+    "C": "W144",
+    "A": "W152",
+    "B": "W257"
+  },
+  "WGT024-sufficient-en": {
+    "B": "W145",
+    "A": "W179",
+    "C": "W145"
+  },
+  "WGT014-sufficient-en": {
+    "A": "W149",
+    "B": "W211",
+    "C": "W233"
+  },
+  "WGT002-missing-vi": {
+    "A": "W153",
+    "B": "W164",
+    "C": "W190"
+  },
+  "WGT024-sufficient-vi": {
+    "B": "W154",
+    "A": "W181",
+    "C": "W259"
+  },
+  "WGT021-missing-vi": {
+    "A": "W158",
+    "C": "W223",
+    "B": "W226"
+  },
+  "WGT022-missing-vi": {
+    "B": "W159",
+    "C": "W162",
+    "A": "W258"
+  },
+  "WGT004-missing-vi": {
+    "C": "W206",
+    "A": "W209",
+    "B": "W228"
+  },
+  "WGT022-sufficient-en": {
+    "B": "W207",
+    "A": "W221",
+    "C": "W207"
+  },
+  "WGT017-missing-vi": {
+    "B": "W234",
+    "A": "W238",
+    "C": "W239"
+  }
+}

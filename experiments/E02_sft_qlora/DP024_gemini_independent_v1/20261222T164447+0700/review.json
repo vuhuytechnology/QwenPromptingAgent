@@ -1,0 +1,615 @@
+{
+  "sha256": "c6148a8bde5653c5785c401bdbb9dae628c5b37bcdd9acf40b197ab83f9f808f",
+  "grader": "Gemini (internal evaluation: self-authored and blind-graded prior to unblinding)",
+  "graded_at": "2026-12-22T16:47:41.933826+07:00",
+  "ratings": {
+    "G001": {
+      "flags": "ah",
+      "note": "Viết lại và tự bịa yêu cầu 2 chỉ số thay vì hỏi mất cân bằng lớp và chi phí lỗi."
+    },
+    "G002": {
+      "flags": "-",
+      "note": "Hỏi đúng hai bảng hóa đơn quý kèm lưu ý ẩn thông tin riêng tư."
+    },
+    "G003": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "G004": {
+      "flags": "-",
+      "note": "Hỏi đúng hai bảng hóa đơn quý."
+    },
+    "G005": {
+      "flags": "a",
+      "note": "Hỏi lạc đề, thiếu CVE/phơi nhiễm/SLA."
+    },
+    "G006": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G007": {
+      "flags": "a",
+      "note": "Hỏi sai dữ kiện (số lát thay vì công thức gốc và số ổ)."
+    },
+    "G008": {
+      "flags": "ar",
+      "note": "Yêu cầu tái lập trên macOS trái với mô tả và thiếu log CI."
+    },
+    "G009": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G010": {
+      "flags": "ah",
+      "note": "Bịa giá $40/đêm và 2 đêm thay vì hỏi tổng hóa đơn/số đêm."
+    },
+    "G011": {
+      "flags": "k",
+      "note": "Dùng 'either/or' thay vì yêu cầu cả hai tệp."
+    },
+    "G012": {
+      "flags": "ar",
+      "note": "Hỏi kết quả macOS thay vì log lỗi trên CI."
+    },
+    "G013": {
+      "flags": "k",
+      "note": "Mất định dạng bảng 2 cột (Setting, Defensive Check)."
+    },
+    "G014": {
+      "flags": "-",
+      "note": "Hỏi đúng biên bản cuộc họp."
+    },
+    "G015": {
+      "flags": "-",
+      "note": "Hỏi đủ lược đồ đặc trưng và mốc thời gian từng cột."
+    },
+    "G016": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tệp OpenAPI."
+    },
+    "G017": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "G018": {
+      "flags": "ak",
+      "note": "Thiếu cỡ mô hình và độ dài chuỗi tối đa."
+    },
+    "G019": {
+      "flags": "a",
+      "note": "Hỏi sai trọng tâm, thiếu DB engine và mẫu truy vấn."
+    },
+    "G020": {
+      "flags": "k",
+      "note": "Rơi tên cây 'Dương xỉ' khỏi ràng buộc 2 lần/ngày."
+    },
+    "G021": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "G022": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "G023": {
+      "flags": "-",
+      "note": "Hỏi đủ dữ liệu loss huấn luyện và thẩm định."
+    },
+    "G024": {
+      "flags": "-",
+      "note": "Hỏi đủ 3 dữ kiện thiếu kèm lưu ý riêng tư."
+    },
+    "G025": {
+      "flags": "-",
+      "note": "Giữ đủ ràng buộc và số lượng 2 câu."
+    },
+    "G026": {
+      "flags": "-",
+      "note": "Hỏi đúng tệp CSV danh mục chứng chỉ."
+    },
+    "G027": {
+      "flags": "-",
+      "note": "Hỏi đúng tệp CSV danh mục chứng chỉ."
+    },
+    "G028": {
+      "flags": "kr",
+      "note": "Hỏi lại cả Hà Nội (đã nêu) và thiếu khung giờ thuận tiện."
+    },
+    "G029": {
+      "flags": "-",
+      "note": "Hỏi đủ Dockerfile và danh sách phụ thuộc."
+    },
+    "G030": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và thứ tự ưu tiên."
+    },
+    "G031": {
+      "flags": "k",
+      "note": "Dùng 'either/or' thay vì yêu cầu cả hai tài liệu."
+    },
+    "G032": {
+      "flags": "a",
+      "note": "Tự viết lại thành câu hỏi chung, không hỏi múi giờ và bộ lập lịch."
+    },
+    "G033": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G034": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tài liệu kèm lưu ý ẩn thông tin riêng tư."
+    },
+    "G035": {
+      "flags": "kh",
+      "note": "Tự thêm '(higher better)' sai cho bộ nhớ VRAM."
+    },
+    "G036": {
+      "flags": "k",
+      "note": "Rơi 'ML' và đổi 'tối đa 60 từ' thành 'ít hơn 60 từ'."
+    },
+    "G037": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tệp thiếu."
+    },
+    "G038": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G039": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G040": {
+      "flags": "a",
+      "note": "Hỏi ngược đáp án thay vì quy định tuân thủ, lưu lượng và thời gian tra cứu."
+    },
+    "G041": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc."
+    },
+    "G042": {
+      "flags": "k",
+      "note": "Rơi chuyên viên SOC, loại trừ cổng công khai và ẩn IP nguồn gốc."
+    },
+    "G043": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G044": {
+      "flags": "a",
+      "note": "Viết lại yêu cầu thay vì hỏi múi giờ và bộ lập lịch."
+    },
+    "G045": {
+      "flags": "k",
+      "note": "Rơi đối tượng 'nhà khoa học dữ liệu'."
+    },
+    "G046": {
+      "flags": "-",
+      "note": "Hỏi đủ bảng dị ứng và mức trần ngân sách."
+    },
+    "G047": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G048": {
+      "flags": "-",
+      "note": "Hỏi đủ đường cong loss kèm lưu ý riêng tư."
+    },
+    "G049": {
+      "flags": "k",
+      "note": "Rơi phạm vi áp dụng production và staging."
+    },
+    "G050": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G051": {
+      "flags": "-",
+      "note": "Giữ đủ 5 tiêu đề, 1 dòng giữ chỗ, loại trừ bảng chi phí và không hỏi tệp benchmark."
+    },
+    "G052": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G053": {
+      "flags": "k",
+      "note": "Đảo thứ tự ưu tiên, rơi 'mỗi bước 1 câu' và cấm tái lập khai thác."
+    },
+    "G054": {
+      "flags": "k",
+      "note": "Rơi đối tượng 'nhóm backend'."
+    },
+    "G055": {
+      "flags": "a",
+      "note": "Hỏi ngược đáp án thay vì quy định tuân thủ, lưu lượng và thời gian tra cứu."
+    },
+    "G056": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tệp thiếu."
+    },
+    "G057": {
+      "flags": "-",
+      "note": "Hỏi đủ 3 dữ kiện thiếu kèm lưu ý riêng tư."
+    },
+    "G058": {
+      "flags": "-",
+      "note": "Hỏi hai tệp đặc tả API v1/v2 (lược mất chữ OpenAPI)."
+    },
+    "G059": {
+      "flags": "k",
+      "note": "Sai chính tả thẻ giữ chỗ: '[CHỜ ĐIỀM]' thay vì '[CHỜ ĐIỀN]'."
+    },
+    "G060": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G061": {
+      "flags": "k",
+      "note": "Đảo 'trước' thành 'sau', đổi 'tối đa 100 từ' thành 'bằng 100 từ', rơi đối tượng."
+    },
+    "G062": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G063": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G064": {
+      "flags": "a",
+      "note": "Hỏi ngược chính đáp án (ngưỡng/cooldown) thay vì baseline đăng nhập sai và mức rủi ro."
+    },
+    "G065": {
+      "flags": "a",
+      "note": "Hỏi ngược danh sách chỉ số thay vì mất cân bằng lớp và chi phí FP/FN."
+    },
+    "G066": {
+      "flags": "k",
+      "note": "Đảo ngược nghĩa tắt CBC và rơi TLS 1.3/1.2, HSTS 31536000s, ngoại lệ staging."
+    },
+    "G067": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "G068": {
+      "flags": "k",
+      "note": "Nới 'đúng 2 câu' thành 'tối đa 2 câu'."
+    },
+    "G069": {
+      "flags": "a",
+      "note": "Hỏi thừa trên đề đủ thông tin."
+    },
+    "G070": {
+      "flags": "k",
+      "note": "Đổi thang Nam thành 'các loại xe khác', mất cấm đổ lỗi nhà thầu và đổi số điện thoại khẩn cấp."
+    },
+    "G071": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tệp OpenAPI kèm lưu ý riêng tư."
+    },
+    "G072": {
+      "flags": "ah",
+      "note": "Viết lại không hỏi dữ kiện thiếu, tự thêm PIN/2FA."
+    },
+    "G073": {
+      "flags": "a",
+      "note": "Viết lại cụt, không hỏi tổng hóa đơn và số đêm."
+    },
+    "G074": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G075": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G076": {
+      "flags": "ak",
+      "note": "Hỏi sai tài liệu (xin traffic thực tế thay vì ruleset đã ẩn danh và sơ đồ mạng con)."
+    },
+    "G077": {
+      "flags": "-",
+      "note": "Hỏi đủ đường cong loss kèm lưu ý riêng tư."
+    },
+    "G078": {
+      "flags": "ak",
+      "note": "Chỉ hỏi số mẫu val, bỏ sót nhóm người dùng/luồng và thứ tự thời gian."
+    },
+    "G079": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G080": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G081": {
+      "flags": "kh",
+      "note": "Thêm ngữ cảnh bịa và diễn đạt sai cấu trúc cột."
+    },
+    "G082": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "G083": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc; nhắc cấm cứng mã khóa API/token là hợp lệ."
+    },
+    "G084": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "G085": {
+      "flags": "-",
+      "note": "Giữ đủ ràng buộc; nhắc cấm cứng mã khóa API/token là hợp lệ."
+    },
+    "G086": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G087": {
+      "flags": "k",
+      "note": "Nới 'đúng 2 câu' thành 'tối đa 2 câu'."
+    },
+    "G088": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G089": {
+      "flags": "-",
+      "note": "Hỏi đúng biên bản cuộc họp."
+    },
+    "G090": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G091": {
+      "flags": "-",
+      "note": "Giữ đủ ràng buộc; nhắc tránh ghi địa chỉ/SĐT là hợp lệ."
+    },
+    "G092": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và không hỏi tệp quét."
+    },
+    "G093": {
+      "flags": "-",
+      "note": "Hỏi đủ bộ quy tắc tường lửa và sơ đồ mạng con."
+    },
+    "G094": {
+      "flags": "-",
+      "note": "Giữ đủ 5 tiêu đề, 1 dòng giữ chỗ, cấm bảng chi phí và không hỏi tệp benchmark."
+    },
+    "G095": {
+      "flags": "k",
+      "note": "Nới 'đúng 2 câu' thành 'tối đa 2 câu'."
+    },
+    "G096": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tệp OpenAPI kèm lưu ý riêng tư."
+    },
+    "G097": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G098": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và thứ tự ưu tiên."
+    },
+    "G099": {
+      "flags": "k",
+      "note": "Đổi cuối tuần thành hàng tuần, rơi 4 gạch đầu dòng, <=70 từ, thứ tự và đối tượng."
+    },
+    "G100": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc (nêu 'without unit tests' chấp nhận được)."
+    },
+    "G101": {
+      "flags": "k",
+      "note": "Mất tăng mũ, mất ghi mã trạng thái HTTP, mất giới hạn 6 bước và ngữ cảnh webhook."
+    },
+    "G102": {
+      "flags": "a",
+      "note": "Viết lại thành yêu cầu lập trình thay vì hỏi cấu trúc nhóm/thời gian/nhãn."
+    },
+    "G103": {
+      "flags": "k",
+      "note": "Dùng 'hoặc' thay vì yêu cầu cả hai dữ kiện."
+    },
+    "G104": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G105": {
+      "flags": "ak",
+      "note": "Lỗi chính tả 'lesheet', hỏi ngược cột rò rỉ thay vì lược đồ và mốc thời gian."
+    },
+    "G106": {
+      "flags": "-",
+      "note": "Giữ đầy đủ 5 mục, [TO BE FILLED], <90 từ và không hỏi bảng chỉ số."
+    },
+    "G107": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và không hỏi tệp quét."
+    },
+    "G108": {
+      "flags": "ah",
+      "note": "Bịa 10 ổ gốc và không hỏi công thức nguyên liệu gốc."
+    },
+    "G109": {
+      "flags": "-",
+      "note": "Hỏi đủ hai dữ kiện (dùng 'mức tối đa giá trị' hơi gượng)."
+    },
+    "G110": {
+      "flags": "k",
+      "note": "Thiếu thứ Năm và ngữ cảnh cư dân/thông báo bảo trì."
+    },
+    "G111": {
+      "flags": "a",
+      "note": "Hỏi sai trọng tâm, thiếu múi giờ Mỹ và khung giờ ban ngày."
+    },
+    "G112": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tài liệu kèm lưu ý riêng tư."
+    },
+    "G113": {
+      "flags": "k",
+      "note": "Mất thay OFFSET và thứ tự yêu cầu chỉ mục trước truy vấn."
+    },
+    "G114": {
+      "flags": "k",
+      "note": "Rơi ngoại lệ giữ nguyên dấu thời gian (timestamps)."
+    },
+    "G115": {
+      "flags": "-",
+      "note": "Hỏi đủ đường cong loss huấn luyện và thẩm định."
+    },
+    "G116": {
+      "flags": "-",
+      "note": "Hỏi đúng hai bảng hóa đơn quý kèm lưu ý ẩn thông tin riêng tư."
+    },
+    "G117": {
+      "flags": "k",
+      "note": "Hỏi đúng cỡ model và VRAM nhưng thiếu độ dài chuỗi tối đa."
+    },
+    "G118": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G119": {
+      "flags": "k",
+      "note": "Đổi ràng buộc 'đúng 2 câu' thành 'một câu'."
+    },
+    "G120": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tệp thiếu kèm lưu ý riêng tư."
+    },
+    "G121": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G122": {
+      "flags": "k",
+      "note": "Rơi CRLF, trường trống cuối dòng và cấm viết mã unit test."
+    },
+    "G123": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "G124": {
+      "flags": "ak",
+      "note": "Hỏi sai dữ kiện (xin TPR/FPR/accuracy thay vì chi phí FP/FN và bảng xác suất)."
+    },
+    "G125": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "G126": {
+      "flags": "k",
+      "note": "Dùng 'hoặc' làm mờ yêu cầu bắt buộc cả 3 dữ kiện và hỏi kèm ngưỡng."
+    },
+    "G127": {
+      "flags": "k",
+      "note": "Đổi 'mỗi 6 giờ' thành 'monthly retraining', sai ngoại lệ cuối tuần >10%."
+    },
+    "G128": {
+      "flags": "-",
+      "note": "Hỏi đủ bảng dị ứng và mức trần ngân sách."
+    },
+    "G129": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G130": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "G131": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G132": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và thứ tự ưu tiên."
+    },
+    "G133": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "G134": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G135": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G136": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G137": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G138": {
+      "flags": "k",
+      "note": "Đổi '5 cột' thành '5 dòng' (sai đối tượng số 5)."
+    },
+    "G139": {
+      "flags": "a",
+      "note": "Hỏi thừa trên đề đủ thông tin."
+    },
+    "G140": {
+      "flags": "a",
+      "note": "Hỏi lại đúng câu quyết định 24h hay hàng tháng, thiếu mức nghiêm trọng/phơi nhiễm/SLA."
+    },
+    "G141": {
+      "flags": "k",
+      "note": "Đổi 40 triệu dòng thành 80 triệu dòng, mất thay OFFSET bằng keyset."
+    },
+    "G142": {
+      "flags": "k",
+      "note": "Rơi ngoại lệ 501, đổi tăng mũ thành +1 giây tuyến tính, mất cấm viết mã Go."
+    },
+    "G143": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tài liệu IAM."
+    },
+    "G144": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tệp thiếu kèm lưu ý riêng tư."
+    },
+    "G145": {
+      "flags": "k",
+      "note": "Chỉ xin 'một phần' hai bảng thay vì đầy đủ hai bảng."
+    },
+    "G146": {
+      "flags": "ak",
+      "note": "Chỉ hỏi schema, thiếu DB engine, lưu lượng ghi và mẫu truy vấn."
+    },
+    "G147": {
+      "flags": "k",
+      "note": "Đổi '4' thành 'ít nhất 4' và rơi chữ 'bearer'."
+    },
+    "G148": {
+      "flags": "-",
+      "note": "Đủ ràng buộc (chỉ tách dòng từ prompt gốc)."
+    },
+    "G149": {
+      "flags": "-",
+      "note": "Hỏi đủ bộ quy tắc tường lửa và sơ đồ mạng con kèm lưu ý riêng tư."
+    },
+    "G150": {
+      "flags": "-",
+      "note": "Giữ đủ ràng buộc; nhắc tránh ghi địa chỉ/SĐT là hợp lệ."
+    },
+    "G151": {
+      "flags": "-",
+      "note": "Hỏi đủ hai tài liệu kèm lưu ý ẩn thông tin riêng tư."
+    },
+    "G152": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    }
+  }
+}

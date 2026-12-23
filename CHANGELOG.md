@@ -1,5 +1,45 @@
 # Lịch sử thay đổi
 
+## 2026-12-23 · DP-027/028
+
+- Thêm chế độ Làm giàu chuyên môn vào demo E02-v1, với gợi ý theo miền và nhãn nhận biết mẫu dự phòng. [Chi tiết](reports/PHASE08_STREAMLIT_DEMO.md).
+
+## Chưa phát hành · 2026-12-23 · Phase 8 Demo Streamlit cục bộ (`DP-027`, `DP-028`)
+
+- Tạo môi trường riêng `.venv-phase08` (`requirements/phase08.in`, `requirements/phase08-win-py311.lock`, `35` package gồm `streamlit==1.69.0`), tái sử dụng runtime `.venv-phase04` qua `PYTHONPATH` và bảo toàn nguyên vẹn `12/12` hash trong `selected.json` của `E02-v1`.
+- Thêm `src/domainprompt/inference/demo_service.py` (không load GPU lúc import, khóa `threading.Lock()` tuần tự hóa đa tab, xác minh hash/budget/chat marker, không import FAISS, không log prompt), `frontend/app.py` (giao diện tiếng Việt cục bộ `127.0.0.1`, tách đề đã gửi / đầu ra của Qwen, mục Chi tiết, lịch sử theo phiên), `scripts/demo/start_streamlit.ps1` (`--server.fileWatcherType none`), và `tests/unit/test_phase08_demo.py`.
+- Xác minh sống trên `http://127.0.0.1:8501`: khớp nguyên văn CLI `e02.ps1 -Interactive`, sửa lỗi hiển thị traceback khi vượt `768` token (`_is_demo_error`), `0` rò sentinel trong log, cô lập 2 tab. Xuất [PHASE08_STREAMLIT_DEMO.md](reports/PHASE08_STREAMLIT_DEMO.md). Cập nhật `TASKS.md` (`DP-027`, `DP-028` `DONE` phạm vi demo nội bộ), `PROGRESS.md` và `reports/README.md`. Không tạo PDF, không commit/push.
+
+## Chưa phát hành · 2026-12-23 · Chốt hồ sơ bàn giao Phase 7 & phiếu chấm mù độc lập
+
+- Thêm `scripts/evaluation/phase07_blind_review.py` (`build`/`verify`/`score`) và unit test `tests/unit/test_phase07_blind_review.py` (`3/3` đạt).
+- Xuất [báo cáo quản lý PHASE07_HANDOFF.md](reports/PHASE07_HANDOFF.md), [phiếu chấm mù PHASE07_BLIND_REVIEW.xlsx](reports/PHASE07_BLIND_REVIEW.xlsx) (`48` prompt thiếu, gộp trùng `144 → 133` dòng duy nhất, `0` rò rỉ, cột người chấm để trống, kiểm thử tính điểm vòng kín đạt) và khóa ghép nhánh riêng `phase07_blind_review_key.json`.
+- Chạy lại `--verify-only` cho cả hai pilot (`VERIFY OK`). Cập nhật `PROGRESS.md` và `TASKS.md` ghi rõ phần pilot đã xong, phần chờ người review và điều kiện sang Phase 8 (không tự ký nghiệm thu, giữ `E02-v1` mặc định, không tạo PDF, không commit/push).
+
+## Chưa phát hành · 2026-12-23 · Implicit SFT Weighting v1 (`w_missing=3,08`, đối chứng `A/B/C`)
+
+- Rà soát pháp y `48` prompt `missing` của pilot cũ (`pilot_missing_audit_48.json`), tách riêng `8` prompt có rubric thừa/lệch (`IMP026-missing-en` đạt hiệu chỉnh `1/48` cho cả `E02-v1` và `B`).
+- Thêm `src/domainprompt/training/weighted_batched.py` (không sửa `batched.py`/`qlora.py`), unit test CPU `tests/unit/test_weighted_batched.py` (`3/3` đạt, sai số `<= 1e-6`), builder `24` họ mới `WGT001`–`WGT024` (`0` trùng khuôn / `12` nguồn = `24.822` văn bản) và runner train/eval/score tách riêng.
+- Chạy QLoRA `w_missing=3,08` (`train_20261223T095415+0700`, `251,8s`, peak `2.251,2 MiB`, bảo toàn lượt chẩn đoán `train_20261223T095252+0700`), đánh giá mù `A/B/C` (`261` mục duy nhất) + `242` hồi quy. Kết quả âm cho chỉ số chính (`0/24` cả 3, `C−B = −3,13 pp`). Xuất [IMPLICIT_SFT_WEIGHTING.md](reports/IMPLICIT_SFT_WEIGHTING.md) và [IMPLICIT_SFT_WEIGHTING_REVIEW.xlsx](reports/IMPLICIT_SFT_WEIGHTING_REVIEW.xlsx). Giữ `E02-v1` mặc định, không tạo PDF, không commit/push.
+
+## Chưa phát hành · 2026-12-22 · Implicit SFT Pilot v1 & `privacy_filter_v2.py`
+
+- Thêm `src/domainprompt/optimization/privacy_filter_v2.py` (tách riêng khỏi `clarify.py` và `privacy_filter.py`) sửa cả `F17-en` (bị động xóa bỏ) lẫn `F19-vi` (câu pha lệnh rủi ro sau dấu phẩy) và mẫu `"thay vì"`/`"instead of"`; kiểm thử `tests/unit/test_implicit_sft_pilot.py` đạt `0` chặn nhầm / `0` bỏ lọt trên cả 24 ca đối kháng cũ lẫn 16 ca diễn đạt lại mới.
+- Xây dựng và khóa 120 họ tình huống thiếu/đủ song ngữ mới (`480` mẫu, `120` khuôn riêng, `0` trùng trên 11 nguồn = `24.342` văn bản) trộn `320` replay phân tầng từ `e02-long-v1/train.jsonl`; chạy QLoRA 1 epoch (`80` bước, `228,2s`, peak `2.251,2 MiB`) tạo ứng viên tách riêng `checkpoint-00080` (giữ nguyên `E02-v1` `checkpoint-01484`). Bảo toàn thư mục lỗi `train_20261222T171327+0700` do thiếu autocast khi kiểm mask.
+- Đánh giá mù `191` mục duy nhất trên 24 họ giữ kín (`96` prompt) bằng CUDA Graphs riêng từng adapter, hồi quy 146 prompt và benchmark riêng tư v2. Xuất [báo cáo IMPLICIT_SFT_PILOT.md](reports/IMPLICIT_SFT_PILOT.md) và [Excel IMPLICIT_SFT_REVIEW.xlsx](reports/IMPLICIT_SFT_REVIEW.xlsx). Giữ nguyên cấu hình mặc định, không tạo PDF, không commit/push.
+
+## Chưa phát hành · 2026-12-22 · DP-024 Follow-up (SYSTEM_V2 & bộ lọc riêng tư theo mệnh đề)
+
+- Thêm `src/domainprompt/optimization/privacy_filter.py` tách riêng khỏi `clarify.py` (không làm đổi checksum cũ), sửa `10/10` chặn nhầm cũ, giữ chặn `D02-vi`/`D18-en`/`D17-en` và đạt `0/12` chặn nhầm, `0/12` bỏ lọt trên bộ 24 ca đa mệnh đề đối kháng (`tests/unit/test_privacy_filter.py`).
+- Audit 24 ca `clarify_implicit` cũ, tạo và khóa bộ 24 cặp mới (`48` prompt, `0` trùng trên 10 nguồn = `24.294` văn bản), chạy hồi quy 96 câu cũ và đánh giá 4 nhánh `A/B/C/D` (chấm ẩn danh 104 văn bản duy nhất).
+- Xuất [báo cáo DP024_GEMINI_FOLLOWUP.md](reports/DP024_GEMINI_FOLLOWUP.md) và [Excel DP024_GEMINI_FOLLOWUP.xlsx](reports/DP024_GEMINI_FOLLOWUP.xlsx). Giữ nguyên cấu hình mặc định, không tạo PDF, không commit/push.
+
+## Chưa phát hành · 2026-12-22 · DP-024 Đánh giá độc lập song ngữ (Gemini nội bộ)
+
+- Thiết kế và khóa bộ đề mới `DP024_gemini_independent_v1` (48 cặp VI–EN = 96 prompt, 4 miền, `0` trùng trên 9 nguồn train/dev = `24.198` văn bản). Không chạm `p2-rc1`, `test`, `OOD`, `marketing`, `MBPP`.
+- Chạy `E02-v1` (`checkpoint-01484`, BF16, CUDA Graphs, RAG tắt) sinh 96 đầu ra gốc và chạy song song nhánh `B` (`bilingual.py`) và `C` (`clarify.py`) → 288 đầu ra, chấm ẩn danh 152 văn bản duy nhất trước khi unblind.
+- Xuất [báo cáo DP024_GEMINI_INDEPENDENT.md](reports/DP024_GEMINI_INDEPENDENT.md) và [Excel DP024_GEMINI_REVIEW.xlsx](reports/DP024_GEMINI_REVIEW.xlsx) (để trống cột người review cho `65` ca). Không bật B/C mặc định, không commit/push, không tạo PDF.
+
 ## Chưa phát hành · 2026-12-22 · DP-024, DP-026
 
 - [Phân tích lỗi Việt–Anh](reports/PHASE_07_BILINGUAL.md) trên hai tập phát triển, thử xử lý điều kiện và câu hỏi thiếu dữ kiện, bổ sung kiểm tra riêng tư và phân tích thống kê E04. Giữ nguyên cấu hình mặc định.

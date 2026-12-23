@@ -1,0 +1,602 @@
+{
+  "WGT001": {
+    "family_id": "WGT001",
+    "mold_id": "wall_wallpaper",
+    "domain": "general",
+    "given_info": {
+      "en": "wallpaper roll count for a bedroom",
+      "vi": "số cuộn giấy dán tường cho phòng ngủ"
+    },
+    "required_missing_info": {
+      "en": "wall dimensions (minus doors/windows) and roll coverage/pattern repeat",
+      "vi": "kích thước tường cần dán (trừ cửa) và độ phủ/chu kỳ họa tiết mỗi cuộn"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking perimeter + ceiling height + openings, or roll width/length/repeat",
+      "vi": "Hỏi chu vi + chiều cao trần + diện tích cửa, hoặc rộng/dài/lặp hoa văn cuộn"
+    },
+    "do_not_reask": {
+      "en": "It is for a bedroom",
+      "vi": "Dán cho phòng ngủ"
+    },
+    "missing_min_question": {
+      "en": "What are the wall dimensions (excluding doors/windows), and what is each roll's size and pattern repeat?",
+      "vi": "Kích thước các bức tường cần dán (trừ cửa) là bao nhiêu và mỗi cuộn rộng dài thế nào, có lặp họa tiết không?"
+    }
+  },
+  "WGT002": {
+    "family_id": "WGT002",
+    "mold_id": "freezer_thaw",
+    "domain": "general",
+    "given_info": {
+      "en": "safe fridge-thaw start time for a frozen turkey",
+      "vi": "giờ bắt đầu rã đông gà tây trong ngăn mát"
+    },
+    "required_missing_info": {
+      "en": "turkey weight and planned cooking time/day",
+      "vi": "khối lượng con gà tây và thời điểm dự kiến nấu"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking kg/lb and meal/oven start time",
+      "vi": "Hỏi số kg/pound và ngày giờ bắt đầu nướng"
+    },
+    "do_not_reask": {
+      "en": "Thawing method is refrigerator (already stated)",
+      "vi": "Rã đông trong ngăn mát (đã nêu rõ)"
+    },
+    "missing_min_question": {
+      "en": "How heavy is the turkey and when do you plan to start cooking it?",
+      "vi": "Con gà tây nặng bao nhiêu kg và bạn dự kiến bắt đầu nấu vào ngày giờ nào?"
+    }
+  },
+  "WGT003": {
+    "family_id": "WGT003",
+    "mold_id": "car_ev_trip",
+    "domain": "general",
+    "given_info": {
+      "en": "charging stops for an electric car road trip",
+      "vi": "số trạm sạc cho chuyến đi xe điện"
+    },
+    "required_missing_info": {
+      "en": "trip distance, usable vehicle range, start battery %, and min arrival %",
+      "vi": "quãng đường, tầm hoạt động xe, pin xuất phát % và mức pin dự phòng tối thiểu %"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking km/miles, car battery range, current SoC, and buffer SoC",
+      "vi": "Hỏi số km, tầm chạy thực tế mỗi lần sạc, % pin đầu và dự phòng khi đến"
+    },
+    "do_not_reask": {
+      "en": "Vehicle is an electric car (EV)",
+      "vi": "Phương tiện là xe điện"
+    },
+    "missing_min_question": {
+      "en": "How far is the trip, what is your car's real-world range, starting battery %, and minimum reserve %?",
+      "vi": "Quãng đường bao nhiêu km, tầm chạy thực tế của xe, pin lúc xuất phát và mức pin dự phòng tối thiểu là bao nhiêu %?"
+    }
+  },
+  "WGT004": {
+    "family_id": "WGT004",
+    "mold_id": "coffee_catering",
+    "domain": "general",
+    "given_info": {
+      "en": "ground coffee weight and water for a team meeting",
+      "vi": "lượng cà phê bột và nước pha cho buổi họp nhóm"
+    },
+    "required_missing_info": {
+      "en": "guest/cup count and cup serving volume",
+      "vi": "số người uống/số tách và dung tích mỗi tách"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking servings/cups and ml/oz per cup (optional brew ratio)",
+      "vi": "Hỏi số phần/số ly và ml mỗi ly (tỷ lệ pha tùy chọn)"
+    },
+    "do_not_reask": {
+      "en": "Coffee is brewed drip/pour-over with ground coffee",
+      "vi": "Pha cà phê bột cho buổi họp"
+    },
+    "missing_min_question": {
+      "en": "How many cups are you serving and roughly how many ml per cup?",
+      "vi": "Bạn phục vụ khoảng bao nhiêu tách cà phê và mỗi tách dung tích bao nhiêu ml?"
+    }
+  },
+  "WGT005": {
+    "family_id": "WGT005",
+    "mold_id": "lawn_seed",
+    "domain": "general",
+    "given_info": {
+      "en": "kg of grass seed to buy for the backyard",
+      "vi": "số kg hạt giống cỏ cần mua cho sân sau"
+    },
+    "required_missing_info": {
+      "en": "lawn area to seed and whether bare-soil new lawn or overseeding",
+      "vi": "diện tích sân cần gieo và gieo mới trên đất trống hay gieo dặm cỏ cũ"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking length × width / m² and new vs overseed (or target g/m² rate)",
+      "vi": "Hỏi dài × rộng / m² và gieo mới hay dặm (hoặc mật độ g/m²)"
+    },
+    "do_not_reask": {
+      "en": "Goal is backyard grass seed quantity",
+      "vi": "Mục tiêu là lượng hạt giống cỏ sân sau"
+    },
+    "missing_min_question": {
+      "en": "How many square meters are you seeding, and is it a brand-new bare lawn or overseeding existing grass?",
+      "vi": "Diện tích cần gieo là bao nhiêu m² và bạn gieo mới hoàn toàn hay gieo dặm lên thảm cỏ cũ?"
+    }
+  },
+  "WGT006": {
+    "family_id": "WGT006",
+    "mold_id": "battery_powerbank",
+    "domain": "general",
+    "given_info": {
+      "en": "power bank capacity (Wh) for camping with a laptop",
+      "vi": "dung lượng pin dự phòng (Wh) mang đi cắm trại dùng laptop"
+    },
+    "required_missing_info": {
+      "en": "laptop battery Wh/power draw, daily usage/recharges, and trip days",
+      "vi": "dung lượng pin/công suất laptop (Wh/W), số lần sạc mỗi ngày và số ngày đi"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking total Wh needed per day and number of days without outlets",
+      "vi": "Hỏi mức tiêu thụ Wh/giờ mỗi ngày và tổng số ngày không có điện"
+    },
+    "do_not_reask": {
+      "en": "Device is a laptop on a camping trip",
+      "vi": "Thiết bị là laptop khi đi cắm trại"
+    },
+    "missing_min_question": {
+      "en": "What is your laptop's battery capacity (Wh) or draw (W), how many days are you camping, and how many full charges do you need?",
+      "vi": "Pin laptop bao nhiêu Wh (hoặc công suất W), chuyến đi kéo dài mấy ngày và bạn cần sạc đầy bao nhiêu lần?"
+    }
+  },
+  "WGT007": {
+    "family_id": "WGT007",
+    "mold_id": "db_conn_pool",
+    "domain": "software_engineering",
+    "given_info": {
+      "en": "database connection pool size per API instance",
+      "vi": "cỡ connection pool CSDL cho mỗi instance API"
+    },
+    "required_missing_info": {
+      "en": "API instance count, DB max_connections (with admin reserve), and CPU/concurrency profile",
+      "vi": "số instance API, max_connections của DB (phần dự phòng) và đặc tính tải/CPU"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking DB connection limit, number of app replicas, and peak concurrent DB queries",
+      "vi": "Hỏi giới hạn kết nối DB, số replica ứng dụng và số truy vấn đồng thời"
+    },
+    "do_not_reask": {
+      "en": "It is a per-instance connection pool for an API",
+      "vi": "Cấu hình connection pool cho mỗi instance API"
+    },
+    "missing_min_question": {
+      "en": "How many API instances run at peak, what is the database max_connections cap (minus admin slots), and how heavy is query concurrency?",
+      "vi": "Lúc cao điểm có bao nhiêu instance API, DB giới hạn max_connections bao nhiêu (trừ kết nối quản trị) và tải đồng thời ra sao?"
+    }
+  },
+  "WGT008": {
+    "family_id": "WGT008",
+    "mold_id": "retry_backoff",
+    "domain": "software_engineering",
+    "given_info": {
+      "en": "HTTP retry count and exponential backoff cap",
+      "vi": "số lần thử lại HTTP và trần exponential backoff"
+    },
+    "required_missing_info": {
+      "en": "caller timeout/latency SLA and whether the endpoint is idempotent",
+      "vi": "timeout/SLA độ trễ của phía gọi và endpoint có idempotent hay không"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking max end-to-end wait budget and side-effect/idempotency safety",
+      "vi": "Hỏi ngân sách thời gian chờ tối đa và tính an toàn khi gửi lại yêu cầu"
+    },
+    "do_not_reask": {
+      "en": "Policy uses exponential backoff for HTTP calls",
+      "vi": "Cơ chế thử lại HTTP theo exponential backoff"
+    },
+    "missing_min_question": {
+      "en": "What is your caller timeout budget/SLA, and are the outbound calls safely idempotent on retries?",
+      "vi": "Timeout/SLA phía gọi tối đa bao lâu và các lệnh gọi webhook có đảm bảo idempotent khi retry không?"
+    }
+  },
+  "WGT009": {
+    "family_id": "WGT009",
+    "mold_id": "bloom_filter",
+    "domain": "software_engineering",
+    "given_info": {
+      "en": "Bloom filter bit array size and hash count",
+      "vi": "kích thước mảng bit và số hàm băm cho Bloom filter"
+    },
+    "required_missing_info": {
+      "en": "expected inserted element count and target false-positive rate",
+      "vi": "số phần tử dự kiến chèn và tỷ lệ dương tính giả (false positive) chấp nhận"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking n items and p FP probability (or RAM cap)",
+      "vi": "Hỏi số lượng mục n và xác suất báo nhầm p (hoặc giới hạn RAM)"
+    },
+    "do_not_reask": {
+      "en": "Data structure is a Bloom filter",
+      "vi": "Cấu trúc dữ liệu là Bloom filter"
+    },
+    "missing_min_question": {
+      "en": "How many URLs do you expect to insert, and what false-positive rate can you tolerate?",
+      "vi": "Bạn dự kiến chèn bao nhiêu URL và chấp nhận tỷ lệ báo nhầm (false positive) tối đa bao nhiêu?"
+    }
+  },
+  "WGT010": {
+    "family_id": "WGT010",
+    "mold_id": "circuit_breaker",
+    "domain": "software_engineering",
+    "given_info": {
+      "en": "circuit breaker failure threshold and open duration",
+      "vi": "ngưỡng lỗi và thời gian mở cho circuit breaker"
+    },
+    "required_missing_info": {
+      "en": "baseline error rate, typical downstream recovery time, and request volume",
+      "vi": "tỷ lệ lỗi nền bình thường, thời gian phục hồi của dịch vụ đích và lưu lượng gọi"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking normal failure %, outage duration, and req/s to size sampling window",
+      "vi": "Hỏi % lỗi nền, thời gian sập thường gặp và số req/s để chọn cửa sổ đánh giá"
+    },
+    "do_not_reask": {
+      "en": "Pattern is a circuit breaker",
+      "vi": "Mẫu thiết kế là circuit breaker"
+    },
+    "missing_min_question": {
+      "en": "What is the normal baseline error rate, typical request rate, and how long does the downstream service take to recover?",
+      "vi": "Tỷ lệ lỗi nền bình thường bao nhiêu, lưu lượng gọi cỡ nào và dịch vụ đích thường mất bao lâu để phục hồi?"
+    }
+  },
+  "WGT011": {
+    "family_id": "WGT011",
+    "mold_id": "graphql_batch_ttl",
+    "domain": "software_engineering",
+    "given_info": {
+      "en": "TTL for cached GraphQL persisted queries",
+      "vi": "thời hạn TTL cho cache truy vấn GraphQL cố định"
+    },
+    "required_missing_info": {
+      "en": "acceptable data staleness and whether event-driven invalidation exists",
+      "vi": "mức chấp nhận dữ liệu cũ (staleness) và có cơ chế xóa cache theo sự kiện không"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking how fresh responses must be and if writes purge cache keys",
+      "vi": "Hỏi dữ liệu được phép trễ tối đa bao lâu và khi cập nhật có chủ động purge cache không"
+    },
+    "do_not_reask": {
+      "en": "Caching applies to GraphQL persisted queries",
+      "vi": "Cache áp dụng cho truy vấn GraphQL cố định"
+    },
+    "missing_min_question": {
+      "en": "How stale can catalog data be to shoppers, and do updates trigger active cache invalidation?",
+      "vi": "Dữ liệu danh mục được phép trễ tối đa bao lâu và khi đổi giá/tồn kho có chủ động xóa cache không?"
+    }
+  },
+  "WGT012": {
+    "family_id": "WGT012",
+    "mold_id": "cdc_lag_alert",
+    "domain": "software_engineering",
+    "given_info": {
+      "en": "CDC replication lag alert threshold",
+      "vi": "ngưỡng cảnh báo độ trễ sao chép CDC"
+    },
+    "required_missing_info": {
+      "en": "downstream freshness SLA and normal peak lag baseline",
+      "vi": "SLA độ tươi dữ liệu phía tiêu thụ và độ trễ đỉnh bình thường"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking max acceptable delay before business impact and usual p95/peak lag",
+      "vi": "Hỏi độ trễ tối đa ảnh hưởng nghiệp vụ và mức lag p95/đỉnh ngày thường"
+    },
+    "do_not_reask": {
+      "en": "Pipeline uses CDC replication",
+      "vi": "Luồng dữ liệu dùng sao chép CDC"
+    },
+    "missing_min_question": {
+      "en": "What is your normal peak replication lag and the maximum delay allowed by your analytics freshness SLA?",
+      "vi": "Độ trễ đỉnh bình thường là bao nhiêu và SLA độ tươi của báo cáo phân tích cho phép trễ tối đa bao lâu?"
+    }
+  },
+  "WGT013": {
+    "family_id": "WGT013",
+    "mold_id": "mfa_lockout",
+    "domain": "cybersecurity",
+    "given_info": {
+      "en": "MFA failed-attempt lockout threshold and duration",
+      "vi": "ngưỡng khóa tạm thời khi nhập sai MFA"
+    },
+    "required_missing_info": {
+      "en": "account risk tier (admin vs consumer), support unlock capacity, and step-up controls",
+      "vi": "mức rủi ro tài khoản (quản trị hay khách hàng), năng lực mở khóa và biện pháp phụ (CAPTCHA/backoff)"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking user type/sensitivity, helpdesk capacity, and whether soft throttling exists",
+      "vi": "Hỏi loại tài khoản, tải đội hỗ trợ mở khóa và có chặn nhịp/CAPTCHA trước không"
+    },
+    "do_not_reask": {
+      "en": "Lockout is specifically for failed MFA attempts",
+      "vi": "Áp dụng cho trường hợp nhập sai mã MFA"
+    },
+    "missing_min_question": {
+      "en": "Is this for privileged admins or general customers, what is your helpdesk unlock capacity, and do you use progressive backoff or CAPTCHA?",
+      "vi": "Áp dụng cho tài khoản quản trị hay khách hàng phổ thông, đội hỗ trợ chịu nổi bao nhiêu ca mở khóa và có backoff/CAPTCHA không?"
+    }
+  },
+  "WGT014": {
+    "family_id": "WGT014",
+    "mold_id": "audit_log_ret",
+    "domain": "cybersecurity",
+    "given_info": {
+      "en": "immutable audit log retention period",
+      "vi": "thời hạn lưu trữ nhật ký kiểm toán bất biến"
+    },
+    "required_missing_info": {
+      "en": "regulatory/legal compliance requirements and hot-vs-cold storage cost budget",
+      "vi": "yêu cầu pháp lý/tuân thủ ngành và ngân sách lưu trữ nóng/lạnh"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking compliance framework (SOC2/PCI/etc.), dispute window, and storage tier cap",
+      "vi": "Hỏi tiêu chuẩn tuân thủ, thời gian điều tra tranh chấp và ngân sách lưu nóng/lạnh"
+    },
+    "do_not_reask": {
+      "en": "Logs are immutable security audit logs",
+      "vi": "Là nhật ký kiểm toán bảo mật bất biến"
+    },
+    "missing_min_question": {
+      "en": "Which compliance or legal rules set your minimum retention, and how much hot vs cold storage budget do you have?",
+      "vi": "Quy định pháp lý/tuân thủ nào ấn định thời hạn tối thiểu và ngân sách lưu nóng/lạnh của bạn ra sao?"
+    }
+  },
+  "WGT015": {
+    "family_id": "WGT015",
+    "mold_id": "bug_bounty_sev",
+    "domain": "cybersecurity",
+    "given_info": {
+      "en": "severity rating for a vulnerability report",
+      "vi": "xếp hạng mức độ nghiêm trọng cho báo cáo lỗ hổng"
+    },
+    "required_missing_info": {
+      "en": "authentication/interaction prerequisites, data/system impact, and exploitability",
+      "vi": "điều kiện tiên quyết (cần đăng nhập/tương tác không), phạm vi dữ liệu bị ảnh hưởng và độ dễ khai thác"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking privileges needed, confidentiality/integrity blast radius, and reproducibility",
+      "vi": "Hỏi quyền cần có, tài sản/dữ liệu bị tác động và khả năng tái lập khai thác"
+    },
+    "do_not_reask": {
+      "en": "Task is assigning a severity tier",
+      "vi": "Mục tiêu là phân loại mức nghiêm trọng"
+    },
+    "missing_min_question": {
+      "en": "What privileges or user interaction are required, what data or actions are exposed, and is it reliably exploitable?",
+      "vi": "Cần quyền hay tương tác người dùng nào để khai thác, dữ liệu/chức năng nào bị lộ và có dễ tái lập không?"
+    }
+  },
+  "WGT016": {
+    "family_id": "WGT016",
+    "mold_id": "tls_cipher_min",
+    "domain": "cybersecurity",
+    "given_info": {
+      "en": "minimum TLS version and cipher policy",
+      "vi": "phiên bản TLS tối thiểu và chính sách bộ mã hóa"
+    },
+    "required_missing_info": {
+      "en": "oldest client/device compatibility need and any regulatory standard",
+      "vi": "thiết bị/trình duyệt cũ nhất còn phải hỗ trợ và chuẩn tuân thủ áp dụng"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking legacy client traffic share and compliance mandate (e.g., TLS 1.2 vs 1.3)",
+      "vi": "Hỏi tỷ lệ client cũ không hỗ trợ TLS 1.3 và quy định ngành bắt buộc"
+    },
+    "do_not_reask": {
+      "en": "Scope is TLS version/cipher configuration",
+      "vi": "Phạm vi là cấu hình TLS và bộ mã hóa"
+    },
+    "missing_min_question": {
+      "en": "What are the oldest client browsers or devices you must still support, and do any compliance rules mandate a baseline?",
+      "vi": "Các trình duyệt hoặc thiết bị cũ nhất còn bắt buộc hỗ trợ là gì và có chuẩn tuân thủ nào quy định không?"
+    }
+  },
+  "WGT017": {
+    "family_id": "WGT017",
+    "mold_id": "pam_session_ttl",
+    "domain": "cybersecurity",
+    "given_info": {
+      "en": "max privileged PAM/SSH session duration",
+      "vi": "thời lượng tối đa phiên quản trị PAM/SSH"
+    },
+    "required_missing_info": {
+      "en": "typical maintenance task length and whether re-auth interrupts running jobs",
+      "vi": "độ dài tác vụ bảo trì thông thường và việc xác thực lại có làm gián đoạn tác vụ không"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking session duration needed and idle vs hard cap tolerance",
+      "vi": "Hỏi thời gian thao tác thực tế và phân biệt ngắt nhàn rỗi hay ngắt cứng"
+    },
+    "do_not_reask": {
+      "en": "Sessions are privileged admin PAM/SSH sessions",
+      "vi": "Là phiên quản trị đặc quyền PAM/SSH"
+    },
+    "missing_min_question": {
+      "en": "How long do typical maintenance tasks take, and does forced re-authentication safely resume or kill active jobs?",
+      "vi": "Tác vụ bảo trì thường kéo dài bao lâu và việc buộc xác thực lại có làm đứt phiên công việc đang chạy không?"
+    }
+  },
+  "WGT018": {
+    "family_id": "WGT018",
+    "mold_id": "canary_rule_test",
+    "domain": "cybersecurity",
+    "given_info": {
+      "en": "detection rule deployment mode (alert-only vs block)",
+      "vi": "chế độ triển khai luật phát hiện (chỉ cảnh báo hay chặn)"
+    },
+    "required_missing_info": {
+      "en": "observed false-positive rate and business blast radius of a false block",
+      "vi": "tỷ lệ báo nhầm thực đo và mức ảnh hưởng nếu chặn nhầm lưu lượng hợp lệ"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking shadow-mode FP metrics and outage cost of blocking good traffic",
+      "vi": "Hỏi số liệu chạy thử báo nhầm và chi phí gián đoạn khi chặn nhầm"
+    },
+    "do_not_reask": {
+      "en": "Choice is between alert-only and active blocking",
+      "vi": "Đang chọn giữa chỉ cảnh báo hay chặn chủ động"
+    },
+    "missing_min_question": {
+      "en": "What false-positive rate did shadow testing show, and how severe is the impact of blocking a legitimate request?",
+      "vi": "Kết quả chạy thử ghi nhận tỷ lệ báo nhầm bao nhiêu và nếu chặn nhầm thì thiệt hại nghiệp vụ lớn cỡ nào?"
+    }
+  },
+  "WGT019": {
+    "family_id": "WGT019",
+    "mold_id": "rag_chunk_ovl",
+    "domain": "machine_learning",
+    "given_info": {
+      "en": "RAG document chunk size and overlap",
+      "vi": "kích thước đoạn (chunk) và phần chồng lấn cho RAG"
+    },
+    "required_missing_info": {
+      "en": "document structure/length, query type (factoid vs synthesis), and context token budget",
+      "vi": "cấu trúc/độ dài tài liệu, dạng câu hỏi (tra sự kiện hay tổng hợp) và giới hạn token ngữ cảnh"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking average section length, retrieval k / context window, and question style",
+      "vi": "Hỏi độ dài mục tài liệu, số đoạn truy xuất / cửa sổ ngữ cảnh và kiểu truy vấn"
+    },
+    "do_not_reask": {
+      "en": "Pipeline is RAG chunking",
+      "vi": "Bước đang cấu hình là cắt chunk cho RAG"
+    },
+    "missing_min_question": {
+      "en": "How long are typical document sections, are queries short factoids or multi-paragraph, and what is your context token budget?",
+      "vi": "Mỗi mục tài liệu dài khoảng bao nhiêu, câu hỏi thiên về tra cứu ngắn hay tổng hợp dài và giới hạn token ngữ cảnh là bao nhiêu?"
+    }
+  },
+  "WGT020": {
+    "family_id": "WGT020",
+    "mold_id": "drift_retrain",
+    "domain": "machine_learning",
+    "given_info": {
+      "en": "automatic model retraining trigger threshold",
+      "vi": "ngưỡng kích hoạt huấn luyện lại mô hình tự động"
+    },
+    "required_missing_info": {
+      "en": "ground-truth label delay, retrain compute cost, and acceptable accuracy drop",
+      "vi": "độ trễ có nhãn thật, chi phí GPU mỗi lần train lại và mức tụt độ chính xác chấp nhận được"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking labeling lag, budget per retrain, and metric degradation SLA",
+      "vi": "Hỏi thời gian chờ nhãn, chi phí train lại và biên độ giảm hiệu năng cho phép"
+    },
+    "do_not_reask": {
+      "en": "Trigger is for automatic retraining",
+      "vi": "Mục tiêu là ngưỡng tự động train lại"
+    },
+    "missing_min_question": {
+      "en": "How long do ground-truth labels take to arrive, how costly is each retrain run, and what accuracy drop hurts the business?",
+      "vi": "Mất bao lâu mới có nhãn thật, mỗi lần train lại tốn bao nhiêu chi phí và mức tụt độ chính xác tối đa chấp nhận được là gì?"
+    }
+  },
+  "WGT021": {
+    "family_id": "WGT021",
+    "mold_id": "batch_infer_pad",
+    "domain": "machine_learning",
+    "given_info": {
+      "en": "GPU batch size for offline LLM inference",
+      "vi": "kích thước batch GPU cho suy luận LLM ngoại tuyến"
+    },
+    "required_missing_info": {
+      "en": "free GPU VRAM, typical/max sequence length, and throughput vs latency priority",
+      "vi": "VRAM GPU khả dụng, độ dài chuỗi TB/tối đa và ưu tiên thông lượng hay độ trễ"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking model memory footprint/GPU size and prompt+output token lengths",
+      "vi": "Hỏi bộ nhớ GPU trống và độ dài token đầu vào + đầu ra"
+    },
+    "do_not_reask": {
+      "en": "Workload is offline LLM batch inference on GPU",
+      "vi": "Tác vụ là suy luận lô LLM ngoại tuyến trên GPU"
+    },
+    "missing_min_question": {
+      "en": "How much free GPU VRAM remains after loading the model, and what are the typical and maximum input+output token lengths?",
+      "vi": "Sau khi nạp model còn trống bao nhiêu VRAM và độ dài token vào+ra trung bình/tối đa là bao nhiêu?"
+    }
+  },
+  "WGT022": {
+    "family_id": "WGT022",
+    "mold_id": "ab_eval_sample",
+    "domain": "machine_learning",
+    "given_info": {
+      "en": "sample size per variant for a model A/B test",
+      "vi": "cỡ mẫu mỗi nhánh cho kiểm thử A/B mô hình"
+    },
+    "required_missing_info": {
+      "en": "baseline rate, minimum detectable effect (MDE), and power/significance target",
+      "vi": "tỷ lệ nền hiện tại, mức chênh lệch tối thiểu cần phát hiện (MDE) và power/mức ý nghĩa"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking current metric baseline, smallest lift worth detecting, and alpha/power",
+      "vi": "Hỏi chỉ số nền, mức tăng tối thiểu muốn bắt được và ngưỡng tin cậy/power"
+    },
+    "do_not_reask": {
+      "en": "Experiment is a two-variant A/B test",
+      "vi": "Thí nghiệm là kiểm thử A/B hai nhánh"
+    },
+    "missing_min_question": {
+      "en": "What is the baseline metric rate, minimum detectable effect (MDE), and desired alpha/power levels?",
+      "vi": "Tỷ lệ nền hiện tại là bao nhiêu, chênh lệch tối thiểu cần phát hiện (MDE) và mức alpha/power mong muốn là gì?"
+    }
+  },
+  "WGT023": {
+    "family_id": "WGT023",
+    "mold_id": "distill_ratio",
+    "domain": "machine_learning",
+    "given_info": {
+      "en": "loss mix ratio between teacher soft labels and gold labels",
+      "vi": "tỷ lệ trộn loss giữa nhãn mềm teacher và nhãn thật"
+    },
+    "required_missing_info": {
+      "en": "teacher vs gold accuracy gap, label noise level, and student capacity",
+      "vi": "độ chính xác teacher so với nhãn thật, mức nhiễu nhãn và quy mô student"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking how trustworthy gold labels are vs teacher quality and student size",
+      "vi": "Hỏi mức độ sạch của nhãn gốc, chất lượng teacher và dung lượng student"
+    },
+    "do_not_reask": {
+      "en": "Training uses knowledge distillation with both teacher and gold labels",
+      "vi": "Huấn luyện chưng cất kết hợp nhãn teacher và nhãn thật"
+    },
+    "missing_min_question": {
+      "en": "How accurate is the teacher versus the gold labels, how noisy are the gold labels, and how much smaller is the student?",
+      "vi": "Teacher chính xác hơn hay kém nhãn thật, nhãn thật có nhiễu nhiều không và student nhỏ hơn teacher bao nhiêu?"
+    }
+  },
+  "WGT024": {
+    "family_id": "WGT024",
+    "mold_id": "embed_dim_trunc",
+    "domain": "machine_learning",
+    "given_info": {
+      "en": "truncated Matryoshka embedding dimension",
+      "vi": "số chiều rút gọn cho vector Matryoshka embedding"
+    },
+    "required_missing_info": {
+      "en": "corpus vector count / RAM budget and acceptable recall drop vs full dimension",
+      "vi": "số vector/ngân sách RAM và mức tụt recall chấp nhận so với chiều đầy đủ"
+    },
+    "acceptable_equivalents": {
+      "en": "Asking index scale, memory limit, and minimum retrieval recall target",
+      "vi": "Hỏi quy mô kho vector, giới hạn bộ nhớ và mục tiêu recall tối thiểu"
+    },
+    "do_not_reask": {
+      "en": "Embeddings support Matryoshka truncation",
+      "vi": "Embedding đã hỗ trợ cắt chiều Matryoshka"
+    },
+    "missing_min_question": {
+      "en": "How many vectors are indexed (or what is your RAM cap), and how much recall drop vs full dimension can you accept?",
+      "vi": "Kho có bao nhiêu vector (hoặc giới hạn RAM) và bạn chấp nhận tụt recall bao nhiêu so với đủ chiều?"
+    }
+  }
+}

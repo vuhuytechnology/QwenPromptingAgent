@@ -1,0 +1,13 @@
+{
+  "study": "implicit_sft_weighting_v1",
+  "locked_at": "2026-12-23T09:52:14.666994+07:00",
+  "families": 24,
+  "prompts": 96,
+  "files": {
+    "experiments/E02_sft_qlora/implicit_sft_weighting_v1/data/eval_24_families.jsonl": "293347c91d018c5c1ad5d2dfa2f114719aa23604994f217b05cdc657e3b63350",
+    "experiments/E02_sft_qlora/implicit_sft_weighting_v1/data/eval_rubric.json": "aeaf8a815c67cf08188dcda42231283996de810c93cf3f6c755f9d52657554ee"
+  },
+  "qa_sha256": "d432d592d2daa0cc762e2b01cd85f0e2124da62a512c31052e4c96ec8400a163",
+  "overlap_sha256": "146235466466c580ed8d51593096d079277f6a919d605af69858c6077685c76f",
+  "builder_sha256": "693219e9ebefd64f84ab4d3f72eebc4bdda535fd8f518d33e2fa1d72d73d1746"
+}

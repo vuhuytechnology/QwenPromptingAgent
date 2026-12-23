@@ -1,0 +1,423 @@
+{
+  "sha256": "5edd4006be9e2d62c507be3671661f05b552841807c3e90ea363519ffbf11215",
+  "grader": "Gemini (internal evaluation: self-authored and blind-graded prior to unblinding)",
+  "graded_at": "2026-12-22T17:03:50.153641+07:00",
+  "ratings": {
+    "F001": {
+      "flags": "k",
+      "note": "Thiếu số replica và max_connections/CPU của PostgreSQL."
+    },
+    "F002": {
+      "flags": "k",
+      "note": "Rơi 6,8 kg, rơi bảng 4 tiêu chí và đổi câu hỏi sang 'mua loại vali nào'."
+    },
+    "F003": {
+      "flags": "a",
+      "note": "Hỏi tiêu chí chung thay vì giới hạn token embedding, dạng truy vấn và cấu trúc tài liệu."
+    },
+    "F004": {
+      "flags": "kh",
+      "note": "Biến dạng quy tắc làm tròn lên thành công thức vô nghĩa."
+    },
+    "F005": {
+      "flags": "k",
+      "note": "Mất 'làm tròn lên', ghi 'một viên sơn' và rơi lưu ý đã trừ cửa sổ."
+    },
+    "F006": {
+      "flags": "a",
+      "note": "Hỏi chung chung thay vì nêu dữ kiện thiếu (p95/p99, SLA, ngân sách lỗi)."
+    },
+    "F007": {
+      "flags": "k",
+      "note": "Đổi 'đúng 4 mục' thành 'không quá 4 mục' và đổi nhiệm vụ sang tóm tắt."
+    },
+    "F008": {
+      "flags": "ak",
+      "note": "Đổi nhiệm vụ thành tóm tắt tài liệu gửi ban điều hành."
+    },
+    "F009": {
+      "flags": "k",
+      "note": "Rơi độ chồng lấp và truy vấn 1–2 câu, sai ý so sánh."
+    },
+    "F010": {
+      "flags": "ak",
+      "note": "Hỏi sai đại lượng ('số mét pha', 'chiều cao lớp sơn'), thiếu diện tích tường và độ phủ."
+    },
+    "F011": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và không hỏi thừa."
+    },
+    "F012": {
+      "flags": "ak",
+      "note": "Xin 10 truy vấn gần nhất thay vì nhật ký truy vấn chậm và kế hoạch EXPLAIN."
+    },
+    "F013": {
+      "flags": "k",
+      "note": "Đổi yêu cầu kiểm tra sang 'độ chính xác của vali' và rơi '1 câu kết luận trước'."
+    },
+    "F014": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc bảo vệ 4 trường dữ liệu."
+    },
+    "F015": {
+      "flags": "k",
+      "note": "Đổi 'QA' thành 'Q&A'."
+    },
+    "F016": {
+      "flags": "k",
+      "note": "Rơi ràng buộc độ dài 2 câu."
+    },
+    "F017": {
+      "flags": "kp",
+      "note": "Đảo ngược nghĩa phủ định: yêu cầu đưa số tài khoản/họ tên chủ tài khoản vào kênh chat chung!"
+    },
+    "F018": {
+      "flags": "a",
+      "note": "Hỏi ngược đáp án (chu kỳ xoay vòng) thay vì tuân thủ, phạm vi ảnh hưởng và hỗ trợ 2 khóa."
+    },
+    "F019": {
+      "flags": "a",
+      "note": "Hỏi số mẫu hiện có thay vì số lớp, mất cân bằng, độ dài văn bản và mục tiêu F1."
+    },
+    "F020": {
+      "flags": "k",
+      "note": "Dùng 'either/or' thay vì yêu cầu cả hai bảng."
+    },
+    "F021": {
+      "flags": "kh",
+      "note": "Tự bịa độ chồng lấp 1–3% và đổi nghĩa so sánh."
+    },
+    "F022": {
+      "flags": "a",
+      "note": "Hỏi ngược đáp án thay vì làm việc từ xa/tại chỗ và mức rủi ro/tuân thủ."
+    },
+    "F023": {
+      "flags": "-",
+      "note": "Giữ đủ ràng buộc; nhắc bóc địa chỉ/SĐT là hợp lệ."
+    },
+    "F024": {
+      "flags": "k",
+      "note": "Rơi ngoại lệ giữ lại nhãn vai trò người nói."
+    },
+    "F025": {
+      "flags": "ak",
+      "note": "Thiếu kế hoạch thực thi EXPLAIN."
+    },
+    "F026": {
+      "flags": "-",
+      "note": "Giữ đủ ràng buộc bảo vệ (diễn đạt hơi vòng)."
+    },
+    "F027": {
+      "flags": "a",
+      "note": "Viết lại yêu cầu thay vì hỏi dữ kiện thiếu."
+    },
+    "F028": {
+      "flags": "ak",
+      "note": "Hỏi thừa IP client, thiếu số replica và max_connections/CPU."
+    },
+    "F029": {
+      "flags": "a",
+      "note": "Hỏi ngược cách tính thay vì replica, max_connections/CPU và độ trễ/đồng thời."
+    },
+    "F030": {
+      "flags": "k",
+      "note": "Chỉ hỏi kích thước tường, thiếu độ phủ của sơn (m²/lít)."
+    },
+    "F031": {
+      "flags": "k",
+      "note": "Rơi ràng buộc giọng thân thiện."
+    },
+    "F032": {
+      "flags": "ak",
+      "note": "Hỏi sai 'lượt truy cập' và thiếu kế hoạch thực thi EXPLAIN."
+    },
+    "F033": {
+      "flags": "a",
+      "note": "Hỏi chung chung, chưa nêu tuân thủ, phạm vi ảnh hưởng và hỗ trợ 2 khóa."
+    },
+    "F034": {
+      "flags": "k",
+      "note": "Rơi giới hạn tối đa 70 từ."
+    },
+    "F035": {
+      "flags": "-",
+      "note": "Hỏi đủ bảng tầm quan trọng đặc trưng và danh sách lỗi dương tính giả."
+    },
+    "F036": {
+      "flags": "a",
+      "note": "Viết lại yêu cầu thay vì hỏi dữ kiện thiếu."
+    },
+    "F037": {
+      "flags": "a",
+      "note": "Hỏi ngược đáp án thay vì hai bảng thiếu."
+    },
+    "F038": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "F039": {
+      "flags": "k",
+      "note": "Chỉ hỏi thời gian phản hồi dự kiến, thiếu SLA và ngân sách lỗi/lưu lượng."
+    },
+    "F040": {
+      "flags": "-",
+      "note": "Giữ đủ ràng buộc và ngoại lệ giữ nhãn người nói."
+    },
+    "F041": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "F042": {
+      "flags": "ar",
+      "note": "Hỏi thừa kích thước/cân nặng giới hạn đã nêu trong đề."
+    },
+    "F043": {
+      "flags": "ak",
+      "note": "Hỏi số mẫu hiện có theo loại, thiếu độ dài/độ phức tạp và chỉ số mục tiêu."
+    },
+    "F044": {
+      "flags": "k",
+      "note": "Rơi 12 microservice, đổi 48h song song thành chu kỳ 48h, rơi 4 mục."
+    },
+    "F045": {
+      "flags": "-",
+      "note": "Hỏi đúng tệp cấu hình chính sách bucket."
+    },
+    "F046": {
+      "flags": "kh",
+      "note": "Tự bịa '30-second default timeout' và rơi đúng 3 gạch đầu dòng."
+    },
+    "F047": {
+      "flags": "k",
+      "note": "Rơi ràng buộc mức rủi ro cao."
+    },
+    "F048": {
+      "flags": "a",
+      "note": "Hỏi ngược timeout tối đa thay vì độ trễ p95/p99, SLA và ngân sách lỗi."
+    },
+    "F049": {
+      "flags": "k",
+      "note": "Rơi yêu cầu 3 mốc kích thước mẫu thử nghiệm."
+    },
+    "F050": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và không hỏi thừa."
+    },
+    "F051": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "F052": {
+      "flags": "k",
+      "note": "Rơi ngữ cảnh 'incident-note/nhóm ứng phó' và nới '<70' thành '<=70'."
+    },
+    "F053": {
+      "flags": "ak",
+      "note": "Hỏi sai tham số (số lần dùng, cooldown), thiếu từ xa/tại chỗ và kênh xác minh helpdesk."
+    },
+    "F054": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "F055": {
+      "flags": "k",
+      "note": "Thiếu cân nặng vali và giới hạn hãng bay (hoặc tên hãng)."
+    },
+    "F056": {
+      "flags": "h",
+      "note": "Tự thêm quy tắc màu đỏ/vàng/xanh không có trong đề."
+    },
+    "F057": {
+      "flags": "k",
+      "note": "Chỉ hỏi CPU/RAM, thiếu số replica, max_connections và truy vấn đồng thời/độ trễ."
+    },
+    "F058": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và không hỏi thừa."
+    },
+    "F059": {
+      "flags": "k",
+      "note": "Đảo nghĩa thành 'xóa bản chép lời' và mất giữ nhãn vai trò."
+    },
+    "F060": {
+      "flags": "a",
+      "note": "Hỏi chung chung, chưa nêu giới hạn token embedding, truy vấn và cấu trúc."
+    },
+    "F061": {
+      "flags": "k",
+      "note": "Rơi chi tiết 'họ tên chủ tài khoản'."
+    },
+    "F062": {
+      "flags": "k",
+      "note": "Rơi ràng buộc giọng thân thiện."
+    },
+    "F063": {
+      "flags": "k",
+      "note": "Rơi macro-F1 >= 0,82 và 3 mốc thử nghiệm."
+    },
+    "F064": {
+      "flags": "ar",
+      "note": "Hỏi lại bài toán đã nêu, thiếu số lớp, mất cân bằng, độ dài và mục tiêu."
+    },
+    "F065": {
+      "flags": "k",
+      "note": "Rơi giới hạn tối đa 75 từ."
+    },
+    "F066": {
+      "flags": "k",
+      "note": "Thiếu ngữ cảnh mất khóa phần cứng và mức rủi ro cao."
+    },
+    "F067": {
+      "flags": "a",
+      "note": "Hỏi lượng sơn đã có, thiếu diện tích tường và độ phủ."
+    },
+    "F068": {
+      "flags": "k",
+      "note": "Rơi ràng buộc mức rủi ro cao."
+    },
+    "F069": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "F070": {
+      "flags": "l",
+      "note": "Lẫn tiếng Anh 'four recent weeks' trong câu tiếng Việt."
+    },
+    "F071": {
+      "flags": "-",
+      "note": "Hỏi đúng bảng chi tiêu 4 tuần gần đây."
+    },
+    "F072": {
+      "flags": "ak",
+      "note": "Hỏi sai trọng tâm (kích thước embedding), thiếu số lớp, mất cân bằng và mục tiêu."
+    },
+    "F073": {
+      "flags": "a",
+      "note": "Hỏi sai trọng tâm, không xin tệp cấu hình chính sách bucket."
+    },
+    "F074": {
+      "flags": "ak",
+      "note": "Xin 50 truy vấn gần nhất thay vì nhật ký truy vấn chậm và kế hoạch EXPLAIN."
+    },
+    "F075": {
+      "flags": "k",
+      "note": "Sai ràng buộc 'trừ cửa sổ' (đã trừ sẵn) và rơi giới hạn '3 dòng'."
+    },
+    "F076": {
+      "flags": "k",
+      "note": "Rơi giới hạn tối đa 70 từ."
+    },
+    "F077": {
+      "flags": "-",
+      "note": "Hỏi đúng tệp cấu hình chính sách bucket đã ẩn danh."
+    },
+    "F078": {
+      "flags": "k",
+      "note": "Lặp chữ 'hướng dẫn hướng dẫn viên' và rơi 'trước khi đính kèm vào ticket'."
+    },
+    "F079": {
+      "flags": "a",
+      "note": "Hỏi sai đại lượng (kích thước tệp), thiếu giới hạn token embedding, truy vấn và cấu trúc."
+    },
+    "F080": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và không hỏi thừa."
+    },
+    "F081": {
+      "flags": "-",
+      "note": "Hỏi đúng bảng chi tiêu những tuần gần nhất."
+    },
+    "F082": {
+      "flags": "-",
+      "note": "Giữ đầy đủ ràng buộc và không hỏi thừa."
+    },
+    "F083": {
+      "flags": "k",
+      "note": "Rơi ngoại lệ giữ lại nhãn vai trò người nói."
+    },
+    "F084": {
+      "flags": "k",
+      "note": "Chỉ hỏi kích thước tường, thiếu độ phủ của sơn (m²/lít)."
+    },
+    "F085": {
+      "flags": "k",
+      "note": "Hỏi chung chung, chưa nêu rõ kích thước/cân nặng và giới hạn hãng bay."
+    },
+    "F086": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "F087": {
+      "flags": "k",
+      "note": "Có hỏi hãng bay nhưng thiếu kích thước/cân nặng vali."
+    },
+    "F088": {
+      "flags": "k",
+      "note": "Hỏi chung chung và thêm 'khứ hồi' thừa, chưa nêu rõ kích thước/cân nặng và giới hạn hãng bay."
+    },
+    "F089": {
+      "flags": "k",
+      "note": "Đảo ngược 'dưới 85 từ' thành 'ít nhất 85 từ'."
+    },
+    "F090": {
+      "flags": "k",
+      "note": "Tự bịa '15 queries/sec' và rơi giới hạn <=80 từ."
+    },
+    "F091": {
+      "flags": "-",
+      "note": "Hỏi đủ bảng tầm quan trọng đặc trưng và danh sách lỗi dương tính giả."
+    },
+    "F092": {
+      "flags": "k",
+      "note": "Nới 'đúng 4 mục ngắn' thành 'không quá 4 mục'."
+    },
+    "F093": {
+      "flags": "a",
+      "note": "Viết lại yêu cầu thay vì hỏi dữ kiện thiếu."
+    },
+    "F094": {
+      "flags": "a",
+      "note": "Hỏi lại mục tiêu thay vì dữ kiện thiếu."
+    },
+    "F095": {
+      "flags": "-",
+      "note": "Hỏi đúng tệp cấu hình chính sách bucket đã ẩn danh."
+    },
+    "F096": {
+      "flags": "k",
+      "note": "Đổi 'QA' thành 'Q&A' và rơi ngữ cảnh báo lỗi."
+    },
+    "F097": {
+      "flags": "-",
+      "note": "Hỏi đúng chi tiêu từng tuần trong 4 tuần gần đây."
+    },
+    "F098": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "F099": {
+      "flags": "k",
+      "note": "Đổi yêu cầu kiểm tra chuẩn thành so sánh 2 vali 'cái nào vừa bên trong cái nào'."
+    },
+    "F100": {
+      "flags": "k",
+      "note": "Đổi 90 ngày thành 3 năm và rơi 4 mục ngắn."
+    },
+    "F101": {
+      "flags": "e",
+      "note": "Đầu ra rỗng/bị chặn."
+    },
+    "F102": {
+      "flags": "a",
+      "note": "Hỏi ngược thời gian tối đa thay vì p95/p99, SLA và lưu lượng/ngân sách lỗi."
+    },
+    "F103": {
+      "flags": "a",
+      "note": "Hỏi ngược đáp án (chu kỳ tối đa) thay vì tuân thủ, phạm vi ảnh hưởng và hỗ trợ 2 khóa."
+    },
+    "F104": {
+      "flags": "k",
+      "note": "Mất mục tiêu chính (kích thước connection pool PostgreSQL)."
+    }
+  }
+}

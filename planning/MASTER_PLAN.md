@@ -66,8 +66,8 @@ Qwen2.5-1.5B-Instruct tối ưu yêu cầu chung và ba miền Cybersecurity ph�
 
 ### [Phase 8 · Giao diện minh họa](phases/phase_08_application.md)
 
-- [ ] DP-027 · Dựng demo Streamlit cục bộ
-- [ ] DP-028 · Thử kịch bản và chế độ lỗi
+- [x] DP-027 · Dựng demo Streamlit cục bộ có chế độ làm giàu chuyên môn.
+- [x] DP-028 · Thử kịch bản và chế độ lỗi. [Bằng chứng demo nội bộ](../reports/PHASE08_STREAMLIT_DEMO.md).
 
 ### [Phase 9 · Bàn giao nghiên cứu](phases/phase_09_deployment.md)
 

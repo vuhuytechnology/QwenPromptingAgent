@@ -1,0 +1,13 @@
+# Giao diện demo Streamlit cục bộ Phase 8 (tái sử dụng runtime .venv-phase04)
+streamlit>=1.42,<2
+numpy==2.2.6
+pyyaml==6.0.5
+requests==2.34.2
+jinja2==3.1.6
+markupsafe==3.0.4
+typing-extensions==4.16.0
+certifi==2026.11.20
+urllib3==2.8.1
+idna==3.22
+charset-normalizer==3.5.3
+packaging==26.4

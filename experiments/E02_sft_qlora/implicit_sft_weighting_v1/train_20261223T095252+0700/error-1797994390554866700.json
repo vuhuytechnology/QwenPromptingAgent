@@ -1,0 +1,4 @@
+{
+  "at": "2026-12-23T09:53:10+07:00",
+  "error": "ValueError('Microbatch split check failed: 0.025821685791015625')"
+}

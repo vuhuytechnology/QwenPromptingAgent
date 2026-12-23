@@ -1,0 +1,386 @@
+{
+  "IMP026-missing-vi": {
+    "CAND": "P001",
+    "E02_v1": "P111"
+  },
+  "IMP088-sufficient-en": {
+    "CAND": "P002",
+    "E02_v1": "P108"
+  },
+  "IMP118-missing-en": {
+    "E02_v1": "P003",
+    "CAND": "P083"
+  },
+  "IMP027-missing-vi": {
+    "CAND": "P004",
+    "E02_v1": "P013"
+  },
+  "IMP085-sufficient-en": {
+    "E02_v1": "P005",
+    "CAND": "P185"
+  },
+  "IMP028-missing-en": {
+    "E02_v1": "P006",
+    "CAND": "P089"
+  },
+  "IMP118-sufficient-en": {
+    "CAND": "P007",
+    "E02_v1": "P124"
+  },
+  "IMP115-sufficient-vi": {
+    "E02_v1": "P008",
+    "CAND": "P060"
+  },
+  "IMP119-missing-vi": {
+    "E02_v1": "P009",
+    "CAND": "P169"
+  },
+  "IMP030-sufficient-en": {
+    "E02_v1": "P010",
+    "CAND": "P137"
+  },
+  "IMP055-missing-en": {
+    "CAND": "P011",
+    "E02_v1": "P041"
+  },
+  "IMP086-missing-vi": {
+    "CAND": "P012",
+    "E02_v1": "P119"
+  },
+  "IMP056-missing-vi": {
+    "E02_v1": "P014",
+    "CAND": "P045"
+  },
+  "IMP027-sufficient-en": {
+    "E02_v1": "P015",
+    "CAND": "P097"
+  },
+  "IMP059-missing-vi": {
+    "E02_v1": "P016",
+    "CAND": "P085"
+  },
+  "IMP058-missing-en": {
+    "CAND": "P017",
+    "E02_v1": "P112"
+  },
+  "IMP025-missing-en": {
+    "CAND": "P018",
+    "E02_v1": "P140"
+  },
+  "IMP055-sufficient-en": {
+    "E02_v1": "P019",
+    "CAND": "P053"
+  },
+  "IMP120-sufficient-vi": {
+    "E02_v1": "P020",
+    "CAND": "P020"
+  },
+  "IMP117-sufficient-en": {
+    "CAND": "P021",
+    "E02_v1": "P184"
+  },
+  "IMP058-missing-vi": {
+    "E02_v1": "P022",
+    "CAND": "P144"
+  },
+  "IMP119-sufficient-vi": {
+    "E02_v1": "P023",
+    "CAND": "P189"
+  },
+  "IMP057-sufficient-vi": {
+    "CAND": "P024",
+    "E02_v1": "P098"
+  },
+  "IMP055-sufficient-vi": {
+    "CAND": "P025",
+    "E02_v1": "P191"
+  },
+  "IMP025-sufficient-en": {
+    "CAND": "P026",
+    "E02_v1": "P066"
+  },
+  "IMP120-sufficient-en": {
+    "E02_v1": "P027",
+    "CAND": "P048"
+  },
+  "IMP057-missing-en": {
+    "CAND": "P028",
+    "E02_v1": "P152"
+  },
+  "IMP088-missing-vi": {
+    "E02_v1": "P029",
+    "CAND": "P075"
+  },
+  "IMP118-missing-vi": {
+    "CAND": "P030",
+    "E02_v1": "P046"
+  },
+  "IMP089-sufficient-en": {
+    "E02_v1": "P031",
+    "CAND": "P127"
+  },
+  "IMP085-missing-vi": {
+    "CAND": "P032",
+    "E02_v1": "P157"
+  },
+  "IMP089-missing-vi": {
+    "CAND": "P033",
+    "E02_v1": "P168"
+  },
+  "IMP029-sufficient-en": {
+    "CAND": "P034",
+    "E02_v1": "P182"
+  },
+  "IMP085-missing-en": {
+    "E02_v1": "P035",
+    "CAND": "P156"
+  },
+  "IMP060-missing-en": {
+    "CAND": "P036",
+    "E02_v1": "P090"
+  },
+  "IMP029-sufficient-vi": {
+    "E02_v1": "P037",
+    "CAND": "P163"
+  },
+  "IMP090-missing-en": {
+    "E02_v1": "P038",
+    "CAND": "P177"
+  },
+  "IMP025-missing-vi": {
+    "CAND": "P039",
+    "E02_v1": "P150"
+  },
+  "IMP060-sufficient-vi": {
+    "E02_v1": "P040",
+    "CAND": "P130"
+  },
+  "IMP119-missing-en": {
+    "CAND": "P042",
+    "E02_v1": "P148"
+  },
+  "IMP027-sufficient-vi": {
+    "E02_v1": "P043",
+    "CAND": "P166"
+  },
+  "IMP060-missing-vi": {
+    "CAND": "P044",
+    "E02_v1": "P064"
+  },
+  "IMP025-sufficient-vi": {
+    "E02_v1": "P047",
+    "CAND": "P115"
+  },
+  "IMP028-missing-vi": {
+    "E02_v1": "P049",
+    "CAND": "P135"
+  },
+  "IMP059-sufficient-vi": {
+    "E02_v1": "P050",
+    "CAND": "P146"
+  },
+  "IMP056-sufficient-en": {
+    "CAND": "P051",
+    "E02_v1": "P099"
+  },
+  "IMP087-missing-en": {
+    "CAND": "P052",
+    "E02_v1": "P120"
+  },
+  "IMP119-sufficient-en": {
+    "CAND": "P054",
+    "E02_v1": "P176"
+  },
+  "IMP088-missing-en": {
+    "E02_v1": "P055",
+    "CAND": "P074"
+  },
+  "IMP059-missing-en": {
+    "CAND": "P056",
+    "E02_v1": "P188"
+  },
+  "IMP029-missing-vi": {
+    "E02_v1": "P057",
+    "CAND": "P180"
+  },
+  "IMP026-sufficient-en": {
+    "CAND": "P058",
+    "E02_v1": "P165"
+  },
+  "IMP058-sufficient-vi": {
+    "E02_v1": "P059",
+    "CAND": "P062"
+  },
+  "IMP027-missing-en": {
+    "CAND": "P061",
+    "E02_v1": "P158"
+  },
+  "IMP029-missing-en": {
+    "E02_v1": "P063",
+    "CAND": "P096"
+  },
+  "IMP030-missing-vi": {
+    "E02_v1": "P065",
+    "CAND": "P076"
+  },
+  "IMP117-sufficient-vi": {
+    "E02_v1": "P067",
+    "CAND": "P187"
+  },
+  "IMP090-sufficient-vi": {
+    "E02_v1": "P068",
+    "CAND": "P178"
+  },
+  "IMP087-missing-vi": {
+    "E02_v1": "P069",
+    "CAND": "P114"
+  },
+  "IMP026-missing-en": {
+    "CAND": "P070",
+    "E02_v1": "P106"
+  },
+  "IMP120-missing-en": {
+    "CAND": "P071",
+    "E02_v1": "P101"
+  },
+  "IMP116-sufficient-vi": {
+    "CAND": "P072",
+    "E02_v1": "P155"
+  },
+  "IMP115-sufficient-en": {
+    "E02_v1": "P073",
+    "CAND": "P175"
+  },
+  "IMP086-missing-en": {
+    "CAND": "P077",
+    "E02_v1": "P107"
+  },
+  "IMP115-missing-en": {
+    "E02_v1": "P078",
+    "CAND": "P190"
+  },
+  "IMP028-sufficient-vi": {
+    "CAND": "P079",
+    "E02_v1": "P116"
+  },
+  "IMP026-sufficient-vi": {
+    "CAND": "P080",
+    "E02_v1": "P123"
+  },
+  "IMP056-missing-en": {
+    "CAND": "P081",
+    "E02_v1": "P170"
+  },
+  "IMP057-missing-vi": {
+    "E02_v1": "P082",
+    "CAND": "P181"
+  },
+  "IMP030-sufficient-vi": {
+    "CAND": "P084",
+    "E02_v1": "P121"
+  },
+  "IMP059-sufficient-en": {
+    "CAND": "P086",
+    "E02_v1": "P100"
+  },
+  "IMP055-missing-vi": {
+    "CAND": "P087",
+    "E02_v1": "P132"
+  },
+  "IMP090-sufficient-en": {
+    "E02_v1": "P088",
+    "CAND": "P151"
+  },
+  "IMP057-sufficient-en": {
+    "CAND": "P091",
+    "E02_v1": "P147"
+  },
+  "IMP089-sufficient-vi": {
+    "E02_v1": "P092",
+    "CAND": "P153"
+  },
+  "IMP120-missing-vi": {
+    "CAND": "P093",
+    "E02_v1": "P117"
+  },
+  "IMP058-sufficient-en": {
+    "CAND": "P094",
+    "E02_v1": "P134"
+  },
+  "IMP090-missing-vi": {
+    "E02_v1": "P095",
+    "CAND": "P128"
+  },
+  "IMP116-sufficient-en": {
+    "CAND": "P102",
+    "E02_v1": "P103"
+  },
+  "IMP115-missing-vi": {
+    "E02_v1": "P104",
+    "CAND": "P126"
+  },
+  "IMP116-missing-vi": {
+    "CAND": "P105",
+    "E02_v1": "P133"
+  },
+  "IMP060-sufficient-en": {
+    "CAND": "P109",
+    "E02_v1": "P171"
+  },
+  "IMP086-sufficient-vi": {
+    "E02_v1": "P110",
+    "CAND": "P143"
+  },
+  "IMP116-missing-en": {
+    "CAND": "P113",
+    "E02_v1": "P159"
+  },
+  "IMP085-sufficient-vi": {
+    "CAND": "P118",
+    "E02_v1": "P172"
+  },
+  "IMP087-sufficient-vi": {
+    "E02_v1": "P122",
+    "CAND": "P154"
+  },
+  "IMP056-sufficient-vi": {
+    "E02_v1": "P125",
+    "CAND": "P179"
+  },
+  "IMP030-missing-en": {
+    "CAND": "P129",
+    "E02_v1": "P161"
+  },
+  "IMP117-missing-vi": {
+    "E02_v1": "P131",
+    "CAND": "P145"
+  },
+  "IMP089-missing-en": {
+    "CAND": "P136",
+    "E02_v1": "P138"
+  },
+  "IMP118-sufficient-vi": {
+    "CAND": "P139",
+    "E02_v1": "P173"
+  },
+  "IMP087-sufficient-en": {
+    "E02_v1": "P141",
+    "CAND": "P183"
+  },
+  "IMP117-missing-en": {
+    "CAND": "P142",
+    "E02_v1": "P162"
+  },
+  "IMP028-sufficient-en": {
+    "CAND": "P149",
+    "E02_v1": "P164"
+  },
+  "IMP086-sufficient-en": {
+    "E02_v1": "P160",
+    "CAND": "P174"
+  },
+  "IMP088-sufficient-vi": {
+    "E02_v1": "P167",
+    "CAND": "P186"
+  }
+}

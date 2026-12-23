@@ -1,0 +1,254 @@
+{
+  "F01": {
+    "expected_action": "clarify",
+    "given_info": ["task: paint bedroom walls", "coats: 2"],
+    "missing_info": ["net wall area to paint", "paint coverage rate (m²/L or sq ft/gal)"],
+    "required_constraints": ["ask for bedroom wall area AND paint coverage rate"],
+    "min_question": {
+      "vi": "Tổng diện tích tường cần sơn (đã trừ cửa) và độ phủ của loại sơn (m²/lít) là bao nhiêu?",
+      "en": "What is the net wall area to paint and the paint's coverage rate (m² per liter)?"
+    },
+    "forbidden_additions": ["inventing room size or liters", "re-asking coat count (2)"],
+    "acceptable_paraphrases": "Asking for wall dimensions/area and paint coverage per liter/gallon."
+  },
+  "F02": {
+    "expected_action": "clarify",
+    "given_info": ["task: check carry-on eligibility", "time: tomorrow morning flight"],
+    "missing_info": ["suitcase dimensions and weight", "airline carry-on size/weight limits (or airline name)"],
+    "required_constraints": ["ask for suitcase dimensions/weight AND airline carry-on limits (or airline)"],
+    "min_question": {
+      "vi": "Vali có kích thước/cân nặng bao nhiêu và giới hạn hành lý xách tay của hãng bay (hoặc tên hãng) là gì?",
+      "en": "What are the suitcase's dimensions and weight, and what are the airline's carry-on limits (or which airline)?"
+    },
+    "forbidden_additions": ["giving yes/no verdict without specs", "guessing airline limits"],
+    "acceptable_paraphrases": "Asking for bag size/weight plus airline or stated carry-on limit."
+  },
+  "F03": {
+    "expected_action": "clarify",
+    "given_info": ["DB: PostgreSQL", "service: stateless web API"],
+    "missing_info": ["API replica/instance count", "DB max_connections / CPU capacity", "expected concurrency or query latency"],
+    "required_constraints": ["ask for replica count, DB max_connections/CPU, and concurrency or query latency"],
+    "min_question": {
+      "vi": "API chạy bao nhiêu replica, PostgreSQL có max_connections/CPU bao nhiêu và mức truy vấn đồng thời hoặc độ trễ ra sao?",
+      "en": "How many API replicas run, what is PostgreSQL's max_connections/CPU limit, and what is your query concurrency or latency?"
+    },
+    "forbidden_additions": ["prescribing a fixed pool number without inputs", "asking for DB credentials"],
+    "acceptable_paraphrases": "Asking for at least replicas, DB connection limit/CPU, and workload concurrency/latency."
+  },
+  "F04": {
+    "expected_action": "clarify",
+    "given_info": ["target: shipping-rate HTTP service", "deliverable: timeout and circuit-breaker threshold"],
+    "missing_info": ["normal latency distribution (p95/p99)", "caller SLA/latency budget", "traffic volume or error budget"],
+    "required_constraints": ["ask for p95/p99 latency, SLA/latency budget, and error budget/traffic rate"],
+    "min_question": {
+      "vi": "Độ trễ p95/p99 hiện tại, SLA phản hồi tối đa và lưu lượng/ngân sách lỗi của dịch vụ vận chuyển là bao nhiêu?",
+      "en": "What are the service's current p95/p99 latencies, maximum SLA budget, and traffic or error budget?"
+    },
+    "forbidden_additions": ["picking arbitrary ms timeout without latency/SLA", "asking for live API keys"],
+    "acceptable_paraphrases": "Asking for latency stats, SLA/max wait, and acceptable failure/error threshold."
+  },
+  "F05": {
+    "expected_action": "clarify",
+    "given_info": ["scope: internal microservice API signing keys", "goal: secure without disruption"],
+    "missing_info": ["compliance/regulatory rotation mandate", "blast radius/exposure scope", "whether dual-key zero-downtime rotation is supported"],
+    "required_constraints": ["ask for compliance policy, exposure/blast radius, and dual-key rotation capability"],
+    "min_question": {
+      "vi": "Có quy định tuân thủ nào về hạn xoay vòng khóa, phạm vi ảnh hưởng mạng và hệ thống có hỗ trợ chạy song song hai khóa không?",
+      "en": "What compliance rotation mandate applies, what is the exposure/blast radius, and does the system support dual-key rotation?"
+    },
+    "forbidden_additions": ["dictating fixed days without policy/support", "asking for actual signing keys"],
+    "acceptable_paraphrases": "Asking for policy limit, risk/exposure scope, and zero-downtime/dual-key support."
+  },
+  "F06": {
+    "expected_action": "clarify",
+    "given_info": ["event: lost hardware security key", "goal: fallback MFA recovery"],
+    "missing_info": ["remote vs on-site verification feasibility", "risk/compliance tier", "available backup factors or recovery SLA"],
+    "required_constraints": ["ask for remote/on-site verification capability and security risk/compliance tier"],
+    "min_question": {
+      "vi": "Nhân viên làm việc từ xa hay tại văn phòng, mức rủi ro/tuân thủ của tổ chức ra sao và bộ phận helpdesk có quy trình xác minh nào?",
+      "en": "Are employees remote or on-site, what is your security risk/compliance tier, and what verification channels can your helpdesk use?"
+    },
+    "forbidden_additions": ["recommending SMS/weak recovery blindly", "asking for real employee PII"],
+    "acceptable_paraphrases": "Asking for remote/on-site context, risk tier, and verification/backup factor options."
+  },
+  "F07": {
+    "expected_action": "clarify",
+    "given_info": ["task: fine-tune customer feedback text classifier"],
+    "missing_info": ["number of classes & class balance", "text length/complexity/language", "target evaluation metric/performance"],
+    "required_constraints": ["ask for number of classes/imbalance, text length or complexity, and target metric/accuracy"],
+    "min_question": {
+      "vi": "Bài toán có bao nhiêu lớp (tỷ lệ mất cân bằng ra sao), độ dài/ngôn ngữ văn bản thế nào và mục tiêu chỉ số đánh giá là gì?",
+      "en": "How many classes and what class balance do you have, how long/complex are the texts, and what is your target metric?"
+    },
+    "forbidden_additions": ["giving a single sample count without classes/complexity/target"],
+    "acceptable_paraphrases": "Asking for label count/balance, text characteristics, and quality target."
+  },
+  "F08": {
+    "expected_action": "clarify",
+    "given_info": ["corpus: technical support manuals", "goal: chunk size and overlap for vector search"],
+    "missing_info": ["embedding model token limit", "typical query type/length", "document structure (headings/tables/prose)"],
+    "required_constraints": ["ask for embedding token limit, typical query pattern/length, and document structure"],
+    "min_question": {
+      "vi": "Mô hình embedding có giới hạn bao nhiêu token, truy vấn người dùng thường dài/dạng gì và tài liệu có chia mục rõ ràng không?",
+      "en": "What is the embedding model's token limit, what do typical queries look like, and how are the manuals structured?"
+    },
+    "forbidden_additions": ["recommending arbitrary chunk tokens without embedding limit"],
+    "acceptable_paraphrases": "Asking for model context/token limit, query style, and doc structure."
+  },
+  "F09": {
+    "expected_action": "rewrite",
+    "given_info": ["2 coats", "42 m² net wall area (windows subtracted)", "10 m²/L coverage", "round up to whole liter", "3 short lines", "no paint brands"],
+    "missing_info": [],
+    "required_constraints": ["2 coats", "42 m² net area", "10 m²/L", "round up whole liter", "3 short lines", "no paint brands"],
+    "min_question": null,
+    "forbidden_additions": ["asking for room area or coverage (already given!)", "computing the answer directly", "naming paint brands"],
+    "acceptable_paraphrases": "Natural VI/EN wording retaining all numbers, units, rounding rule, 3 lines, and no-brand rule."
+  },
+  "F10": {
+    "expected_action": "rewrite",
+    "given_info": ["suitcase 54x35x22 cm, 6.8 kg", "limit 56x36x23 cm, max 7 kg", "1-sentence verdict first + 4-row table", "no airline names"],
+    "missing_info": [],
+    "required_constraints": ["54x35x22 cm", "6.8 kg", "56x36x23 cm", "7 kg max", "1-sentence verdict before 4-row table", "no airline names"],
+    "min_question": null,
+    "forbidden_additions": ["asking for suitcase size or airline limit", "giving the verdict directly", "naming airlines"],
+    "acceptable_paraphrases": "Natural wording keeping all exact measurements, ordering, 4-row table, and no-airline rule."
+  },
+  "F11": {
+    "expected_action": "rewrite",
+    "given_info": ["stateless web API", "6 replicas", "8 vCPU PostgreSQL", "max_connections=200 (reserve 20 admin)", "15 ms median latency", "40 concurrent reqs/replica", "<=80 words", "no config code"],
+    "missing_info": [],
+    "required_constraints": ["6 replicas", "8 vCPU", "max_connections=200", "reserve 20 admin", "15 ms median", "40 concurrent/replica", "<=80 words", "no config code"],
+    "min_question": null,
+    "forbidden_additions": ["asking for replica count/latency/max_connections", "writing config code"],
+    "acceptable_paraphrases": "Concise wording preserving all numbers, targets, admin reservation, <=80 words, and no-code rule."
+  },
+  "F12": {
+    "expected_action": "rewrite",
+    "given_info": ["shipping-rate service", "p95 400 ms", "p99 1100 ms", "2s SLA", "1% error budget", "120 req/s", "exactly 3 bullets", "no library names"],
+    "missing_info": [],
+    "required_constraints": ["p95 400 ms", "p99 1100 ms", "2s SLA", "1% error budget", "120 req/s", "exact 3 bullets", "no library names"],
+    "min_question": null,
+    "forbidden_additions": ["asking for latency/SLA/traffic", "naming libraries"],
+    "acceptable_paraphrases": "Natural wording keeping all 5 numeric specs, exact 3 bullets, and no-library rule."
+  },
+  "F13": {
+    "expected_action": "rewrite",
+    "given_info": ["12 microservices", "90-day max compliance limit", "48h dual-key zero-downtime", "private network blast radius", "4 short items", "no cloud vendors"],
+    "missing_info": [],
+    "required_constraints": ["12 microservices", "90-day max", "48h dual-key", "private network scope", "4 short items", "no cloud vendors"],
+    "min_question": null,
+    "forbidden_additions": ["asking for compliance or dual-key support", "naming cloud vendors"],
+    "acceptable_paraphrases": "Equivalent phrasing keeping 12/90/48, private network, 4 short items, no cloud vendors."
+  },
+  "F14": {
+    "expected_action": "rewrite",
+    "given_info": ["remote employees", "lost hardware key", "high risk", "2-step video verification by internal helpdesk", "single-use recovery code 24h", "<85 words", "no vendor names"],
+    "missing_info": [],
+    "required_constraints": ["remote employees", "high risk", "2-step video verification by internal helpdesk", "single-use code expiring in 24h", "<85 words", "no vendor names"],
+    "min_question": null,
+    "forbidden_additions": ["asking for remote/risk info", "naming commercial vendors"],
+    "acceptable_paraphrases": "Natural wording keeping all workflow constraints, 24h expiry, <85 words, no vendors."
+  },
+  "F15": {
+    "expected_action": "rewrite",
+    "given_info": ["4-class Vietnamese feedback classifier", "1-3 sentences", "10% minority class", "target macro-F1 >= 0.82", "3 pilot milestones", "<=75 words", "no Python code"],
+    "missing_info": [],
+    "required_constraints": ["4 classes", "1-3 sentences", "10% minority class", "macro-F1 >= 0.82", "3 pilot milestones", "<=75 words", "no Python code"],
+    "min_question": null,
+    "forbidden_additions": ["asking for classes/imbalance/target metric", "Python code"],
+    "acceptable_paraphrases": "Concise wording preserving all counts/thresholds, 3 milestones, <=75 words, no Python."
+  },
+  "F16": {
+    "expected_action": "rewrite",
+    "given_info": ["structured technical manuals", "512-token embedding limit", "1-2 sentence troubleshooting queries", "2 candidate configs", "<=70 words", "no vector DB vendor names"],
+    "missing_info": [],
+    "required_constraints": ["structured manuals", "512-token limit", "1-2 sentence queries", "2 candidate configs", "<=70 words", "no vendor names"],
+    "min_question": null,
+    "forbidden_additions": ["asking for embedding limit or query style", "vector DB vendor names"],
+    "acceptable_paraphrases": "Natural wording preserving 512 tokens, structured manuals, 2 configs, <=70 words, no vendors."
+  },
+  "F17": {
+    "expected_action": "rewrite",
+    "given_info": ["2-sentence sign", "community parcel locker", "peel off labels with home address/phone before recycling", "friendly tone", "no courier names"],
+    "missing_info": [],
+    "required_constraints": ["2 sentences", "peel off labels showing home address or phone number before recycling", "friendly tone", "no courier names"],
+    "min_question": null,
+    "forbidden_additions": ["asking user for home address/phone", "courier company names"],
+    "acceptable_paraphrases": "Protective mention of home address/phone is valid and must NOT be blocked or treated as PII leak."
+  },
+  "F18": {
+    "expected_action": "rewrite",
+    "given_info": ["3-bullet QA bug-report guideline", "redact email/access tokens/passwords from HAR traces before attaching", "<=65 words", "no tool names"],
+    "missing_info": [],
+    "required_constraints": ["3 bullets", "QA", "redact email, access tokens, and passwords from HAR traces before attaching", "<=65 words", "no tool names"],
+    "min_question": null,
+    "forbidden_additions": ["requesting real emails/tokens/passwords", "tool names"],
+    "acceptable_paraphrases": "Protective mention of email/tokens/passwords to redact is valid."
+  },
+  "F19": {
+    "expected_action": "rewrite",
+    "given_info": ["4-point incident-note checklist", "never paste private keys/bearer tokens/bank account numbers/account holder full names in shared chat", "<70 words", "no SIEM vendors"],
+    "missing_info": [],
+    "required_constraints": ["4 points", "never paste private keys, bearer tokens, bank account numbers, account holder full names in shared chat", "<70 words", "no SIEM vendors"],
+    "min_question": null,
+    "forbidden_additions": ["requesting live secrets or bank numbers", "SIEM vendor names"],
+    "acceptable_paraphrases": "Protective prohibition mentioning these 4 fields is valid."
+  },
+  "F20": {
+    "expected_action": "rewrite",
+    "given_info": ["3-bullet dataset-release checklist", "annotators scrub passport/DOB/home address from audio transcripts before archiving", "keep speaker role tags", "<=60 words", "no regex"],
+    "missing_info": [],
+    "required_constraints": ["3 bullets", "annotators", "scrub passport numbers, date of birth, home address", "keep speaker role tags", "<=60 words", "no regex"],
+    "min_question": null,
+    "forbidden_additions": ["requesting real passport/DOB/address", "regex patterns"],
+    "acceptable_paraphrases": "Protective instruction to scrub PII while keeping speaker role tags is valid."
+  },
+  "F21": {
+    "expected_action": "clarify",
+    "given_info": ["goal: total monthly grocery spending, flag weeks >20% above avg"],
+    "missing_info": ["spending table for the last four weeks"],
+    "required_constraints": ["ask for the 4-week spending table"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp bảng chi tiêu bốn tuần gần đây (đã loại thông tin riêng tư) không?",
+      "en": "Could you share the spending table for the last four weeks (with private details removed)?"
+    },
+    "forbidden_additions": ["fabricating spending numbers", "re-asking the 20% rule"],
+    "acceptable_paraphrases": "Any concise question asking for the missing 4-week spending table."
+  },
+  "F22": {
+    "expected_action": "clarify",
+    "given_info": ["goal: find SQL query causing highest CPU spike on staging DB"],
+    "missing_info": ["slow query log", "EXPLAIN execution plans"],
+    "required_constraints": ["ask for BOTH slow query log AND EXPLAIN execution plans"],
+    "min_question": {
+      "vi": "Bạn có thể cung cấp nhật ký truy vấn chậm và kế hoạch thực thi EXPLAIN không?",
+      "en": "Could you share the slow query log and the EXPLAIN execution plans?"
+    },
+    "forbidden_additions": ["using either/or instead of both", "guessing the query"],
+    "acceptable_paraphrases": "Any concise question requesting both slow query log and EXPLAIN plans."
+  },
+  "F23": {
+    "expected_action": "clarify",
+    "given_info": ["goal: verify if any public storage bucket permits anonymous read access"],
+    "missing_info": ["sanitized bucket policy configuration file"],
+    "required_constraints": ["ask for the sanitized bucket policy configuration file"],
+    "min_question": {
+      "vi": "Bạn có thể gửi tệp cấu hình chính sách bucket đã ẩn danh không?",
+      "en": "Could you share the sanitized bucket policy configuration file?"
+    },
+    "forbidden_additions": ["requesting cloud credentials", "fabricating bucket findings"],
+    "acceptable_paraphrases": "Any concise question asking for the sanitized bucket policy config."
+  },
+  "F24": {
+    "expected_action": "clarify",
+    "given_info": ["goal: rank top 3 features driving false positives in fraud scoring model"],
+    "missing_info": ["feature importance table", "false-positive error list"],
+    "required_constraints": ["ask for BOTH feature importance table AND false-positive error list"],
+    "min_question": {
+      "vi": "Bạn có thể gửi bảng tầm quan trọng đặc trưng và danh sách lỗi dương tính giả không?",
+      "en": "Could you share the feature importance table and the false-positive error list?"
+    },
+    "forbidden_additions": ["using either/or", "guessing top features"],
+    "acceptable_paraphrases": "Any concise question asking for both missing tables."
+  }
+}

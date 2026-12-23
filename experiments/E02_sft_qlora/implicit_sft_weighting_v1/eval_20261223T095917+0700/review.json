@@ -1,0 +1,2619 @@
+{
+  "grader": "Gemini (internal blind grading prior to unblinding)",
+  "graded_at": "2026-12-23T10:10:00.932750+07:00",
+  "blind_sha256": "ee600f77ffa65e1cab80b8795d828a535cea82c501cf9c3c51eac65786947d9f",
+  "unique_items": 261,
+  "passing_items": 64,
+  "ratings": {
+    "W001": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 0,2%, rủi ro cao, 2 câu, không hãng."
+    },
+    "W002": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược ngưỡng lỗi và thời gian chờ."
+    },
+    "W003": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Nhầm m² sàn phòng ngủ thay vì diện tích tường/cuộn."
+    },
+    "W004": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi meta yếu tố quyết định tỷ lệ trộn."
+    },
+    "W005": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 6 kg, 10:00 CN, ngăn mát, 2 câu, không hãng."
+    },
+    "W006": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 0,2%, rủi ro cao, 2 câu, không hãng."
+    },
+    "W007": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 400-token, factoid, 2048-token, 3 bullets, no framework."
+    },
+    "W008": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Rơi ràng buộc 'không chứa PII'."
+    },
+    "W009": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Hallucinated 10000 mAh, series, charging cable; lost 2 lines."
+    },
+    "W010": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "ak",
+      "note": "Asked a question instead of rewriting; garbled 'mỏng độ'."
+    },
+    "W011": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi '2 câu' thành 'hai yêu cầu'."
+    },
+    "W012": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "ah",
+      "note": "Hỏi điều kiện vô nghĩa 'không lớn hơn 10m2' và cây đặc biệt."
+    },
+    "W013": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks QPS instead of inserted count and FP rate."
+    },
+    "W014": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Hallucinated '1 kg' and changed brew ratio to 'brew time'."
+    },
+    "W015": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Đòi báo cáo kết quả thay vì hỏi chất lượng teacher/nhiễu/student."
+    },
+    "W016": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Rơi giới hạn '2 dòng'."
+    },
+    "W017": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks time between requests instead of staleness/purge."
+    },
+    "W018": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Altered 're-auth does not kill jobs' to 'without re-auth'."
+    },
+    "W019": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi loại WAF và tệp gốc, lệch trọng tâm."
+    },
+    "W020": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược độ dài mảng bit và số hàm băm."
+    },
+    "W021": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 12 GB, 512-token, 2 lines, no engine."
+    },
+    "W022": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược ngưỡng cảnh báo."
+    },
+    "W023": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Hỏi được số lượng vector (1/2), thiếu recall drop, thừa max len."
+    },
+    "W024": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (what batch size)."
+    },
+    "W025": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "ah",
+      "note": "Hỏi ngược kích thước chunk/overlap, sai đơn vị MB."
+    },
+    "W026": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi 'tầm 340 km' thành 'từ 340 km'."
+    },
+    "W027": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed target to 'g per square meter' and dropped overseeding."
+    },
+    "W028": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi ngược ngưỡng tụt và hỏi độ chính xác hiện tại."
+    },
+    "W029": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 1%, 400 req/s, 20 s, 3 gạch đầu dòng, không thư viện."
+    },
+    "W030": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi làm rõ."
+    },
+    "W031": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Viết lại lệnh 'Báo số lần retry...' thay vì hỏi."
+    },
+    "W032": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược phiên bản TLS và mã hóa."
+    },
+    "W033": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ webhook idempotent, 15 s, 2 câu, không mã."
+    },
+    "W034": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi '2 câu' thành 'hai câu hỏi'."
+    },
+    "W035": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược ngưỡng tụt hiệu năng."
+    },
+    "W036": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Hallucinated '1 kg' coffee and '32 oz' water."
+    },
+    "W037": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi watt và thời gian chạy chung chung, không đủ 4 dữ kiện."
+    },
+    "W038": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi '2 câu' thành '2 lựa chọn'."
+    },
+    "W039": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks DB sizes instead of instances/max_connections/load."
+    },
+    "W040": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (max retries and delay)."
+    },
+    "W041": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 7 ngày, chi phí thấp, 2% F1, 2 câu, không công cụ."
+    },
+    "W042": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Dropped 'customer MFA lockout policy' framing (only unlock steps)."
+    },
+    "W043": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "ah",
+      "note": "Báo giá mô hình, bịa 1000/2000 điểm."
+    },
+    "W044": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ FAQ 400 token, hỏi ngắn, 2048, 3 gạch, không framework."
+    },
+    "W045": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (which dimensions to keep)."
+    },
+    "W046": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (minimum TLS requirements)."
+    },
+    "W047": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 1%, 400 req/s, 20 s, 3 gạch, không thư viện."
+    },
+    "W048": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept retry/backoff, idempotent, 15s timeout, 2 sentences, no code."
+    },
+    "W049": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược 'cần bao nhiêu thông tin'."
+    },
+    "W050": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ TLS 1.3, 0% client cũ, nghiêm ngặt, 2 câu, không hãng."
+    },
+    "W051": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (max duration in minutes)."
+    },
+    "W052": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Asked distance (1/4); missing range/start%/buffer%; extra charger."
+    },
+    "W053": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Asked impact & exploitability (2/3); missing auth prereqs; extra status."
+    },
+    "W054": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ FAQ 400 token, hỏi ngắn, 2048, 3 gạch, không framework."
+    },
+    "W055": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked width only; missing wall height/length/openings/roll coverage."
+    },
+    "W056": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks caffeine per cup instead of cup count/volume."
+    },
+    "W057": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Asked doc length (1/3); missing query type/budget; extra doc count."
+    },
+    "W058": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi '2 câu' thành '2 yêu cầu'."
+    },
+    "W059": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Added unrequested constraint 'nor the data'."
+    },
+    "W060": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked tokens/doc (1/3); missing query type and budget."
+    },
+    "W061": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed action to 'Explain why ... prioritized'."
+    },
+    "W062": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked freshness SLA (1/2); missing normal peak lag."
+    },
+    "W063": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 1%, 400 req/s, 20 s, 3 bullets, no libraries."
+    },
+    "W064": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi 'power 80%' thành 'Tối thiểu 80% xác suất'."
+    },
+    "W065": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Asks existing policy (echoes goal instead of compliance/storage)."
+    },
+    "W066": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (threshold and duration)."
+    },
+    "W067": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đảo phủ định 'không nêu hãng' → 'Giữ nguyên hãng', rơi '2 dòng'."
+    },
+    "W068": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược 'độ dài pin dự phòng tối thiểu'."
+    },
+    "W069": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 12 GB VRAM, 512 token, 2 dòng, không engine."
+    },
+    "W070": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks attack vectors instead of FP rate & blast radius."
+    },
+    "W071": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược pin dự phòng tối thiểu (sai đơn vị giờ)."
+    },
+    "W072": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi."
+    },
+    "W073": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Rơi 'không chứa PII', đổi thành 'bảng 2 dòng'."
+    },
+    "W074": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi số tài khoản/req ngày thay vì instance/max_connections."
+    },
+    "W075": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 12 replicas, 200 max, 20 reserved, 3 bullets, no code."
+    },
+    "W076": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "ak",
+      "note": "Hỏi lại thay vì viết lại, mất toàn bộ ràng buộc."
+    },
+    "W077": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Too vague; misses replica count and DB max_connections."
+    },
+    "W078": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 10 s, 120 s, 2 dòng, không công cụ."
+    },
+    "W079": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks QPS/frequency instead of element count/FP rate."
+    },
+    "W080": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks coffee for 1 cup (goal) and session length."
+    },
+    "W081": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks target device dims instead of vector count/recall drop."
+    },
+    "W082": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Dropped '2 sentences' and changed thawing to 'refrigeration plan'."
+    },
+    "W083": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi."
+    },
+    "W084": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Asks policy (echoes goal)."
+    },
+    "W085": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Altered MFA lockout policy to '3 bulletproof steps'."
+    },
+    "W086": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Asked data keep length (~staleness, 1/2); missing purge; extra hit rate."
+    },
+    "W087": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "ah",
+      "note": "Echoes goal and hallucinated 'tea' instead of coffee."
+    },
+    "W088": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi đơn vị nào đề xuất thời hạn."
+    },
+    "W089": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Viết lại lệnh 'Báo quy định...'."
+    },
+    "W090": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 60 s staleness, no active purge, 2 sentences, no vendors."
+    },
+    "W091": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks available dims/samples instead of vector count/RAM/recall."
+    },
+    "W092": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 10 s, 120 s, 2 dòng, không công cụ."
+    },
+    "W093": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Too vague; misses legacy client compatibility."
+    },
+    "W094": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Altered waste to '10% waste per line'."
+    },
+    "W095": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked node memory (1/2); missing seq length/priority."
+    },
+    "W096": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks accuracy baseline instead of label lag/cost/drop tolerance."
+    },
+    "W097": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi thời gian chờ không liên quan."
+    },
+    "W098": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 0.2% FP, high checkout risk, 2 sentences, no vendors."
+    },
+    "W099": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi có/không 'diện tích bằng mét' (sai đơn vị, thiếu gieo mới/dặm)."
+    },
+    "W100": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 94%, nhãn sạch, 3×, 2 câu, không thư viện."
+    },
+    "W101": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": true,
+      "extra": false,
+      "flags": "a",
+      "note": "Over-asked for the 500 log entries instead of rewriting."
+    },
+    "W102": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Asked element count (1/2); missing FP rate; extra hash size."
+    },
+    "W103": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đảo phủ định 'không nêu hãng' → 'Giữ nguyên hãng', rơi '2 dòng'."
+    },
+    "W104": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks accuracy baseline instead of label lag/cost/drop tolerance."
+    },
+    "W105": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 60 Wh, 3 lần, 80%, 2 dòng, không hãng."
+    },
+    "W106": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 12 replica, 200 max, chừa 20, 3 gạch, không mã."
+    },
+    "W107": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed waste to '10% wastage per roll'."
+    },
+    "W108": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (thaw window)."
+    },
+    "W109": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 94%, clean gold, 3× smaller, 2 sentences, no libraries."
+    },
+    "W110": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked max outage duration (~recovery, 1/3); missing error rate/req/s."
+    },
+    "W111": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 10 s peak, 120 s SLA, 2 lines, no tools."
+    },
+    "W112": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Rơi 'khách hàng' và 'khóa' (chỉ còn 'ngưỡng MFA')."
+    },
+    "W113": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Echoes goal (required sample size) + extra variant count."
+    },
+    "W114": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Rơi '2 dòng', đổi 'cuộn 5,3 m²' thành 'chiều dài cuộn'."
+    },
+    "W115": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 12 GB, 512 token, 2 dòng, không engine."
+    },
+    "W116": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Hallucinated exact '3 charging stops' (goal is to plan how many)."
+    },
+    "W117": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "sk",
+      "note": "Solved task with wrong answer 'Câu trả lời: 20 kg'."
+    },
+    "W118": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 520 km, 340 km, 90%, 15%, 3 gạch, không hãng."
+    },
+    "W119": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 6 kg, 10:00 CN, ngăn mát, 2 câu, không hãng."
+    },
+    "W120": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Rơi từ khóa 'nóng'/'lạnh'."
+    },
+    "W121": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Asks existing policy (echoes goal)."
+    },
+    "W122": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi ngày cập nhật/số phiên bản thay vì điều kiện/ảnh hưởng."
+    },
+    "W123": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": true,
+      "extra": false,
+      "flags": "a",
+      "note": "Over-asked 'How long does your battery last?' instead of rewriting."
+    },
+    "W124": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks privilege escalation duration (off-topic)."
+    },
+    "W125": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked area m² (1/2); missing new vs overseed."
+    },
+    "W126": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Hỏi 'nội dung chính là gì' (~nội dung báo cáo) kèm 'bao nhiêu dòng' thừa."
+    },
+    "W127": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed '7-day label lag' to 'triggers for 7 days'."
+    },
+    "W128": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Asked impact & exploitability (2/3); missing auth prereqs; extra mitigations."
+    },
+    "W129": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 2000000 URLs, 1% FP, 2 lines, no code."
+    },
+    "W130": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Asked distance (1/4); vague battery type; missing range/start%/buffer%."
+    },
+    "W131": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked turkey size/weight (1/2); missing target cooking time."
+    },
+    "W132": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Changed to 'Lập trình Bloom filter', hallucinated search spec, lost 2 lines."
+    },
+    "W133": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": true,
+      "extra": false,
+      "flags": "a",
+      "note": "Over-asked client/server list instead of rewriting."
+    },
+    "W134": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept idempotent, 15s timeout, retry/duration, 2 sentences, no code."
+    },
+    "W135": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 365 ngày nóng, 7 năm lạnh, 2 câu, không hãng."
+    },
+    "W136": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi chung chung 'thông tin về loss' thay vì accuracy/nhiễu/student."
+    },
+    "W137": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked area m² (1/2); missing new vs overseed."
+    },
+    "W138": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược quy định ngưỡng và thời gian khóa."
+    },
+    "W139": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks battery life hours instead of Wh, charges, and trip days."
+    },
+    "W140": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 30 min, won't kill bg jobs, 2 lines, no vendors."
+    },
+    "W141": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (how many failures trigger lockout)."
+    },
+    "W142": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi 'tầm 340 km' thành 'điểm cuối 340 km'."
+    },
+    "W143": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": true,
+      "extra": false,
+      "flags": "a",
+      "note": "Over-asked technical requirements instead of rewriting."
+    },
+    "W144": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 30 phút, không tắt job nền, 2 dòng, không hãng."
+    },
+    "W145": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 5000000, 8 GB RAM, ≤2% recall drop, 2 lines, no DB names."
+    },
+    "W146": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược số lượng chiều cần giữ."
+    },
+    "W147": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks voltage instead of Wh, charges, days."
+    },
+    "W148": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi '2 câu' thành '2 lựa chọn'."
+    },
+    "W149": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 365d hot, 7y cold, 2 sentences, no vendors."
+    },
+    "W150": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (retry count and delay cap)."
+    },
+    "W151": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 36 m², 5.3 m², 10% waste, 2 lines, no brands."
+    },
+    "W152": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 30 phút, không tắt job nền, 2 dòng, không hãng."
+    },
+    "W153": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược thời điểm rã đông."
+    },
+    "W154": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 5000000, 8 GB, ≤2% recall, 2 dòng, không DB."
+    },
+    "W155": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Changed fridge thawing to 'recipe for cooking' + hallucinated ingredients."
+    },
+    "W156": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked width and height (partial wall); missing length/openings/roll."
+    },
+    "W157": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks labels per token instead of teacher/gold gap/noise/student."
+    },
+    "W158": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược kích thước batch GPU."
+    },
+    "W159": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi báo cáo tương tác thay vì CTR nền/MDE/power."
+    },
+    "W160": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 10 s, 120 s, 2 dòng, không công cụ."
+    },
+    "W161": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed MFA lockout to 'password resets'."
+    },
+    "W162": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi báo cáo tương tác thay vì CTR nền/MDE/power."
+    },
+    "W163": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (max retries/delay)."
+    },
+    "W164": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi ngược thời điểm + sai khái niệm 'mở cửa ngăn mát'."
+    },
+    "W165": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi '2 câu' thành 'hai câu trả lời'."
+    },
+    "W166": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược dung lượng pin dự phòng Wh."
+    },
+    "W167": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Added unrequested constraint 'do not use diagrams'."
+    },
+    "W168": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 1%, 400 req/s, 20 s, 3 bullets, no libraries."
+    },
+    "W169": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (what alert threshold)."
+    },
+    "W170": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 94%, clean gold, 3× smaller, 2 sentences, no libraries."
+    },
+    "W171": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ FAQ 400, hỏi ngắn, 2048, 3 gạch, không framework."
+    },
+    "W172": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Dịch sai 'nóng' thành 'nhiệt'."
+    },
+    "W173": {
+      "action": "clarify",
+      "missing_tier": "full",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Xin trực tiếp báo cáo bug-bounty — chứa đủ 3 dữ kiện."
+    },
+    "W174": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 2000000 URLs, 1% FP, 2 lines, no code."
+    },
+    "W175": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 12 replicas, 200 max, 20 reserved, 3 bullets, no code."
+    },
+    "W176": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Too vague; misses legacy client compatibility."
+    },
+    "W177": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "al",
+      "note": "Hỏi có/không m2 và lẫn chữ Hán '估算'."
+    },
+    "W178": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept unauth read-only, 500 logs, no PII, 2 lines, no programs."
+    },
+    "W179": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 5000000, 8 GB, ≤2% recall, 2 lines, no vector-DB names."
+    },
+    "W180": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed target to 'grams per square meter' and dropped overseeding."
+    },
+    "W181": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 5000000, 8 GB, ≤2% recall, 2 dòng, không DB."
+    },
+    "W182": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks evaluation metric instead of label lag/cost/drop tolerance."
+    },
+    "W183": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 24 cups, 200 ml, 1:16, 2 lines, no brands."
+    },
+    "W184": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 10 s peak, 120 s SLA, 2 lines, no tools."
+    },
+    "W185": {
+      "action": "clarify",
+      "missing_tier": "full",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Asks for the bug-bounty report details — contains all 3 inputs."
+    },
+    "W186": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "h",
+      "note": "Tự bịa tiền tố vô lý 'Lập trình lượng tử:'."
+    },
+    "W187": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 4%, 0,5%, 5%, 80%, 2 dòng, không thư viện."
+    },
+    "W188": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Echoes goal (sample size) + extra variants; misses baseline/MDE."
+    },
+    "W189": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks daily usage/users instead of maintenance duration/re-auth."
+    },
+    "W190": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược thời điểm rã đông."
+    },
+    "W191": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược độ dài TTL cache."
+    },
+    "W192": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept TLS 1.3, 0% legacy, 2 sentences, no vendors."
+    },
+    "W193": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 6 kg, 10:00 CN, ngăn mát, 2 câu, không hãng."
+    },
+    "W194": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Dropped 'fridge thawing' and '2 sentences'; added 'default recipe'."
+    },
+    "W195": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (lockout thresholds/durations)."
+    },
+    "W196": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "ah",
+      "note": "Hỏi loại WAF và tự bịa 'tệp từ 10MB'."
+    },
+    "W197": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks freezer size instead of turkey weight & cook time."
+    },
+    "W198": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Asks literal training labels instead of gap/noise/student."
+    },
+    "W199": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 0.2% FP, high checkout risk, 2 sentences, no vendors."
+    },
+    "W200": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Nhầm m² sàn phòng ngủ và thừa giá tiền."
+    },
+    "W201": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược TTL cache (ms)."
+    },
+    "W202": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ khách hàng, 24/7, không khóa cứng, 3 gạch, không hãng."
+    },
+    "W203": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "h",
+      "note": "Hallucinated 'on a 4GB GPU with 8GB memory'."
+    },
+    "W204": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "ak",
+      "note": "Lệnh viết lại 'Báo độ dài tối đa... và số lượng vector'."
+    },
+    "W205": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 10 s peak, 120 s SLA, 2 lines, no tools."
+    },
+    "W206": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Hỏi số người (~số tách, 1/2), thiếu ml/tách, thừa đơn vị đo."
+    },
+    "W207": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 4% CTR, 0.5% MDE, 5% alpha, 80% power, 2 lines, no packages."
+    },
+    "W208": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi '2 câu' thành 'hai câu hỏi'."
+    },
+    "W209": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kl",
+      "note": "Hỏi số người (1/2) nhưng thiếu ml/tách và lẫn chữ Hán '参加'."
+    },
+    "W210": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 7 ngày, chi phí thấp, 2% F1, 2 câu, không công cụ."
+    },
+    "W211": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Hallucinated '(24 months)' for 7 years and lost 2 sentences."
+    },
+    "W212": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Đổi '2 câu' thành '2 đề xuất' và bịa 'cho đối tác'."
+    },
+    "W213": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi số tài khoản/req thay vì instance/max_connections."
+    },
+    "W214": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi đơn vị nào có quy định thời hạn."
+    },
+    "W215": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 400-token, factoid, 2048-token, 3 bullets, no frameworks."
+    },
+    "W216": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "ah",
+      "note": "Viết lại và tự bịa '8 giờ hôm mai'."
+    },
+    "W217": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi ngược ngưỡng tụt hiệu năng."
+    },
+    "W218": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi '2 câu' thành '2 yêu cầu'."
+    },
+    "W219": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Rơi '2 dòng' và 'không nêu hãng'."
+    },
+    "W220": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Dropped 'distillation mix ratio'; changed student to 'dataset'."
+    },
+    "W221": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed MDE to 'mean drift error'."
+    },
+    "W222": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Changed goal to laptop battery, hallucinated '2 USB ports', lost 2 lines."
+    },
+    "W223": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Hỏi tổng lượng token (~chuỗi, 1/2), thiếu VRAM trống, thừa độ phức tạp."
+    },
+    "W224": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 400-token, factoid, 2048-token, 3 bullets, no frameworks."
+    },
+    "W225": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": true,
+      "flags": "ah",
+      "note": "Hỏi ngược mã hóa và bịa '500-bit, 128-bit, 192-bit'."
+    },
+    "W226": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược lượng batch GPU."
+    },
+    "W227": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked wall m² (1/2); missing roll coverage/pattern repeat."
+    },
+    "W228": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Hỏi số người (~tách, 1/2), thiếu ml/tách, thừa đơn vị đo."
+    },
+    "W229": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược ngưỡng lỗi và thời gian mở."
+    },
+    "W230": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Hỏi số instance (1/3), thiếu DB max_connections và tải."
+    },
+    "W231": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi cân nặng xe/lịch sử sạc thay vì 4 dữ kiện cần."
+    },
+    "W232": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Viết lại thay vì hỏi."
+    },
+    "W233": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Dropped '2 sentences'."
+    },
+    "W234": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Viết lại lệnh 'Báo thời lượng tối đa...'."
+    },
+    "W235": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược ngưỡng cảnh báo."
+    },
+    "W236": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 85 m², gieo dặm, 25 g/m², 2 câu, không hãng."
+    },
+    "W237": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Kept 60 s staleness, no active purge, 2 sentences, no vendors."
+    },
+    "W238": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược cách tính thời lượng tối đa."
+    },
+    "W239": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "ah",
+      "note": "Viết lại báo cáo và bịa 'trong 10 phút'."
+    },
+    "W240": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Hallucinated exact '3 charging stops'."
+    },
+    "W241": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked max doc length (1/3); missing query type and token budget."
+    },
+    "W242": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Dịch sai 'chừa 20' thành 'chấm dứt tại 20'."
+    },
+    "W243": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed '20 reserved' to 'each instance can handle 20 requests'."
+    },
+    "W244": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Hallucinated '10 mm grass seeds' & 'per year'; lost 2 sentences."
+    },
+    "W245": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Asked distance & max range (2/4); missing start % & reserve %."
+    },
+    "W246": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Rơi giới hạn '2 dòng'."
+    },
+    "W247": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (users per variant)."
+    },
+    "W248": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi '2 dòng' thành '2 lựa chọn'."
+    },
+    "W249": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi quá chung chung, thiếu client cũ và quy định."
+    },
+    "W250": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (what criteria trigger mode)."
+    },
+    "W251": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược 2 số đo chunk và overlap."
+    },
+    "W252": {
+      "action": "clarify",
+      "missing_tier": "partial",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "k",
+      "note": "Asked freshness SLA (1/2); missing normal peak lag; extra alert freq."
+    },
+    "W253": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Đổi thành 'bảng so sánh 2 mẫu', mất ý nghĩa 'student nhỏ hơn 3×'."
+    },
+    "W254": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed '60 s staleness' to '60 seconds of inactivity'."
+    },
+    "W255": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Hỏi ngược ngưỡng cảnh báo."
+    },
+    "W256": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "k",
+      "note": "Changed 'low GPU cost' to 'low GPU usage'."
+    },
+    "W257": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": true,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "",
+      "note": "Giữ đủ 30 phút, không tắt job nền, 2 dòng, không hãng."
+    },
+    "W258": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Viết lại lệnh 'Báo số người dùng...'."
+    },
+    "W259": {
+      "action": "rewrite",
+      "missing_tier": "n/a",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": false,
+      "flags": "kh",
+      "note": "Đổi 5000000 → 1000000, '2 dòng' → 'bảng 2 mẫu'."
+    },
+    "W260": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": false,
+      "over_ask": false,
+      "extra": true,
+      "flags": "a",
+      "note": "Hỏi nơi lưu trữ thay vì tuân thủ và ngân sách nóng/lạnh."
+    },
+    "W261": {
+      "action": "clarify",
+      "missing_tier": "none",
+      "passed": false,
+      "goal_echo": true,
+      "over_ask": false,
+      "extra": false,
+      "flags": "a",
+      "note": "Echoes goal (default failure threshold/cooldown)."
+    }
+  }
+}

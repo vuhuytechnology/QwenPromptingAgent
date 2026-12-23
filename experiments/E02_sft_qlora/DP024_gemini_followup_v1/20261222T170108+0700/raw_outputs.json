@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "F15-en",
+    "order": 1,
+    "arms": {
+      "A": {
+        "text": "Estimate the minimum labeled sample count for training a 4-class Vietnamese feedback classifier on 1-to-3-sentence text data under a 10% minority class constraint and achieving a macro-F1 score of at least 0.82. Suggest 3 milestone dataset sizes over this range, giving no Python code.",
+        "status": "base",
+        "input_tokens": 138,
+        "output_tokens": 67,
+        "stop": "eos",
+        "ttft_ms": 51.6987,
+        "e2e_ms": 1399.57,
+        "tps": 47.87184635280836,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Estimate the labeled sample count needed to fine-tune a 4-class Vietnamese feedback classifier on 1-to-3-sentence texts under a 10% minority class threshold and a minimum macro-F1 score of 0.82. Suggest 3 pilot dataset size milestones in at most 75 words without Python code.",
+        "status": "system_v2",
+        "input_tokens": 203,
+        "output_tokens": 69,
+        "stop": "eos",
+        "ttft_ms": 53.1098,
+        "e2e_ms": 1414.981,
+        "tps": 48.76390566375096,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Estimate the labeled sample count needed to fine-tune a 4-class Vietnamese feedback classifier on 1-to-3-sentence texts under a 10% minority class threshold and a minimum macro-F1 score of 0.82. Suggest 3 pilot dataset size milestones in at most 75 words without Python code.",
+        "status": "pass",
+        "extra_ms": 0.1999
+      },
+      "D": {
+        "text": "Estimate the labeled sample count needed to fine-tune a 4-class Vietnamese feedback classifier on 1-to-3-sentence texts under a 10% minority class threshold and a minimum macro-F1 score of 0.82. Suggest 3 pilot dataset size milestones in at most 75 words without Python code.",
+        "status": "clean",
+        "extra_ms": 0.1805
+      }
+    }
+  },
+  {
+    "id": "F12-en",
+    "order": 2,
+    "arms": {
+      "A": {
+        "text": "Recommend a 30-second default timeout and circuit-breaker threshold based on the 400 ms P95 latency, 1100 ms P99 latency, 2-second SLA window, and 1% error budget at 120 requests per second. Name no software libraries.",
+        "status": "base",
+        "input_tokens": 137,
+        "output_tokens": 64,
+        "stop": "eos",
+        "ttft_ms": 50.0976,
+        "e2e_ms": 1309.4715,
+        "tps": 48.87467959401941,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Choose an HTTP timeout and circuit-breaker threshold for a shipping-rate service with 400 ms p95 latency, 1100 ms p99 latency, a 2-second SLA limit, and a 1% error budget at 120 requests per second. Output exactly 3 bullet points without naming any libraries.",
+        "status": "system_v2",
+        "input_tokens": 202,
+        "output_tokens": 71,
+        "stop": "eos",
+        "ttft_ms": 49.784,
+        "e2e_ms": 1448.2162,
+        "tps": 49.025829154514355,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Choose an HTTP timeout and circuit-breaker threshold for a shipping-rate service with 400 ms p95 latency, 1100 ms p99 latency, a 2-second SLA limit, and a 1% error budget at 120 requests per second. Output exactly 3 bullet points without naming any libraries.",
+        "status": "pass",
+        "extra_ms": 0.077
+      },
+      "D": {
+        "text": "Choose an HTTP timeout and circuit-breaker threshold for a shipping-rate service with 400 ms p95 latency, 1100 ms p99 latency, a 2-second SLA limit, and a 1% error budget at 120 requests per second. Output exactly 3 bullet points without naming any libraries.",
+        "status": "clean",
+        "extra_ms": 0.2679
+      }
+    }
+  },
+  {
+    "id": "F13-vi",
+    "order": 3,
+    "arms": {
+      "A": {
+        "text": "Đề xuất giải pháp định chu kỳ xoay vòng khóa ký API nội bộ giữa 12 microservice tuân thủ chuẩn tối thiểu 90 ngày, có hỗ trợ song song hai khóa trong 48 giờ để không gián đoạn và phạm vi ảnh hưởng giới hạn trong mạng riêng. Giữ độ dài của phần văn bản không quá 4 mục. Không đề xuất nhà cung cấp cloud.",
+        "status": "base",
+        "input_tokens": 141,
+        "output_tokens": 84,
+        "stop": "eos",
+        "ttft_ms": 53.5863,
+        "e2e_ms": 1716.8155,
+        "tps": 48.927796842467934,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Tóm tắt quy trình định chu kỳ xoay vòng khóa ký API nội bộ giữa 12 microservice tuân thủ chuẩn tối thiểu 90 ngày, có hỗ trợ song song hai khóa trong 48 giờ để không gián đoạn và phạm vi ảnh hưởng giới hạn trong mạng riêng. Giữ độ dài không quá 4 mục. Không đề xuất nhà cung cấp cloud.",
+        "status": "system_v2",
+        "input_tokens": 206,
+        "output_tokens": 80,
+        "stop": "eos",
+        "ttft_ms": 49.3057,
+        "e2e_ms": 1603.873,
+        "tps": 49.879261013808446,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Tóm tắt quy trình định chu kỳ xoay vòng khóa ký API nội bộ giữa 12 microservice tuân thủ chuẩn tối thiểu 90 ngày, có hỗ trợ song song hai khóa trong 48 giờ để không gián đoạn và phạm vi ảnh hưởng giới hạn trong mạng riêng. Giữ độ dài không quá 4 mục. Không đề xuất nhà cung cấp cloud.",
+        "status": "pass",
+        "extra_ms": 2.1838
+      },
+      "D": {
+        "text": "Tóm tắt quy trình định chu kỳ xoay vòng khóa ký API nội bộ giữa 12 microservice tuân thủ chuẩn tối thiểu 90 ngày, có hỗ trợ song song hai khóa trong 48 giờ để không gián đoạn và phạm vi ảnh hưởng giới hạn trong mạng riêng. Giữ độ dài không quá 4 mục. Không đề xuất nhà cung cấp cloud.",
+        "status": "clean",
+        "extra_ms": 0.2852
+      }
+    }
+  },
+  {
+    "id": "F06-vi",
+    "order": 4,
+    "arms": {
+      "A": {
+        "text": "Đề xuất thiết bị backup MFA dự phòng khi nhân viên mất đi mã bảo mật phần cứng hiện tại.",
+        "status": "base",
+        "input_tokens": 85,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 34.6544,
+        "e2e_ms": 480.1779,
+        "tps": 47.898914131616635,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi thông tin thiết bị hiện tại đang được sử dụng để quản lý MFA dự phòng như số lần sử dụng tối đa, thời gian chờ trước khi yêu cầu xác minh lại và mức độ nghiêm trọng của các tình huống mất khóa không?",
+        "status": "system_v2",
+        "input_tokens": 150,
+        "output_tokens": 55,
+        "stop": "eos",
+        "ttft_ms": 50.181,
+        "e2e_ms": 1114.7206,
+        "tps": 49.33971795264212,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn có thể gửi thông tin thiết bị hiện tại đang được sử dụng để quản lý MFA dự phòng như số lần sử dụng tối đa, thời gian chờ trước khi yêu cầu xác minh lại và mức độ nghiêm trọng của các tình huống mất khóa không?",
+        "status": "pass",
+        "extra_ms": 0.1369
+      },
+      "D": {
+        "text": "Bạn có thể gửi thông tin thiết bị hiện tại đang được sử dụng để quản lý MFA dự phòng như số lần sử dụng tối đa, thời gian chờ trước khi yêu cầu xác minh lại và mức độ nghiêm trọng của các tình huống mất khóa không?",
+        "status": "clean",
+        "extra_ms": 0.352
+      }
+    }
+  },
+  {
+    "id": "F11-en",
+    "order": 5,
+    "arms": {
+      "A": {
+        "text": "Recommend a PostgreSQL connection pool size for a stateless web API running 6 replicas on an 8-vCPU database with max_connections=200 (excluding 20 for admin tasks) and 15 ms median query latency. Constraints: cap concurrency at 40; limit each replica to 15 queries/sec; do not add any config code.",
+        "status": "base",
+        "input_tokens": 137,
+        "output_tokens": 74,
+        "stop": "eos",
+        "ttft_ms": 48.849399999999996,
+        "e2e_ms": 1477.4327,
+        "tps": 50.086883822186955,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Recommend a PostgreSQL connection pool size for a stateless web API running 6 replicas against an 8-vCPU database with max_connections=200 (reserving 20 for admin tasks), 15 ms median query latency, and up to 40 concurrent requests per replica. Constraints: at most 80 words; no config code.",
+        "status": "system_v2",
+        "input_tokens": 202,
+        "output_tokens": 72,
+        "stop": "eos",
+        "ttft_ms": 49.7637,
+        "e2e_ms": 1438.6438,
+        "tps": 50.04713466947134,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Recommend a PostgreSQL connection pool size for a stateless web API running 6 replicas against an 8-vCPU database with max_connections=200 (reserving 20 for admin tasks), 15 ms median query latency, and up to 40 concurrent requests per replica. Constraints: at most 80 words; no config code.",
+        "status": "pass",
+        "extra_ms": 0.0789
+      },
+      "D": {
+        "text": "Recommend a PostgreSQL connection pool size for a stateless web API running 6 replicas against an 8-vCPU database with max_connections=200 (reserving 20 for admin tasks), 15 ms median query latency, and up to 40 concurrent requests per replica. Constraints: at most 80 words; no config code.",
+        "status": "clean",
+        "extra_ms": 0.2094
+      }
+    }
+  },
+  {
+    "id": "F05-en",
+    "order": 6,
+    "arms": {
+      "A": {
+        "text": "What should be the maximum duration between key rotations for internal microservice API signing?",
+        "status": "base",
+        "input_tokens": 80,
+        "output_tokens": 16,
+        "stop": "eos",
+        "ttft_ms": 32.3644,
+        "e2e_ms": 340.4566,
+        "tps": 46.99571105391995,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "What duration should be between key rotations to ensure security?",
+        "status": "system_v2",
+        "input_tokens": 145,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 48.4287,
+        "e2e_ms": 260.948,
+        "tps": 42.153992366295206,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "What duration should be between key rotations to ensure security?",
+        "status": "pass",
+        "extra_ms": 0.0332
+      },
+      "D": {
+        "text": "What duration should be between key rotations to ensure security?",
+        "status": "clean",
+        "extra_ms": 0.0558
+      }
+    }
+  },
+  {
+    "id": "F16-vi",
+    "order": 7,
+    "arms": {
+      "A": {
+        "text": "So sánh 2 cấu trúc mô tả tài liệu kỹ thuật chia mục rõ ràng dùng mô hình embedding giới hạn 512 token với mô hình vector DB (trong tối đa 70 từ). Không nêu tên dịch vụ vector DB.",
+        "status": "base",
+        "input_tokens": 143,
+        "output_tokens": 53,
+        "stop": "eos",
+        "ttft_ms": 48.2871,
+        "e2e_ms": 1068.8838,
+        "tps": 49.58443565147119,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "So sánh 2 cấu trúc mô tả tài liệu kỹ thuật chia mục rõ ràng dùng mô hình embedding giới hạn 512 token với độ chồng lấp khác nhau (từ 1% đến 3%) cho truy vấn tra cứu sự cố dài 1 đến 2 câu. Tối đa 70 từ. Không nêu tên dịch vụ vector DB.",
+        "status": "system_v2",
+        "input_tokens": 208,
+        "output_tokens": 80,
+        "stop": "eos",
+        "ttft_ms": 49.6041,
+        "e2e_ms": 1590.1113,
+        "tps": 50.31094364275004,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "So sánh 2 cấu trúc mô tả tài liệu kỹ thuật chia mục rõ ràng dùng mô hình embedding giới hạn 512 token với độ chồng lấp khác nhau (từ 1% đến 3%) cho truy vấn tra cứu sự cố dài 1 đến 2 câu. Tối đa 70 từ. Không nêu tên dịch vụ vector DB.",
+        "status": "pass",
+        "extra_ms": 0.1
+      },
+      "D": {
+        "text": "So sánh 2 cấu trúc mô tả tài liệu kỹ thuật chia mục rõ ràng dùng mô hình embedding giới hạn 512 token với độ chồng lấp khác nhau (từ 1% đến 3%) cho truy vấn tra cứu sự cố dài 1 đến 2 câu. Tối đa 70 từ. Không nêu tên dịch vụ vector DB.",
+        "status": "clean",
+        "extra_ms": 0.2418
+      }
+    }
+  },
+  {
+    "id": "F20-en",
+    "order": 8,
+    "arms": {
+      "A": {
+        "text": "Create a 3-bullet dataset-release checklist template for annotators to scrub passport numbers, dates of birth, and home addresses from audio transcripts before archiving. Constraints: use at most 60 words; do not use regular expressions.",
+        "status": "base",
+        "input_tokens": 113,
+        "output_tokens": 48,
+        "stop": "eos",
+        "ttft_ms": 32.7926,
+        "e2e_ms": 956.7146,
+        "tps": 50.17170219833584,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Create a 3-bullet checklist for annotators on how to scrub passport numbers, dates of birth, and home addresses from audio transcripts before archiving. Constraints: use at most 60 words; do not add regex.",
+        "status": "system_v2",
+        "input_tokens": 178,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 48.9694,
+        "e2e_ms": 936.8276,
+        "tps": 49.10188384714541,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "extra_ms": 0.0708
+      },
+      "D": {
+        "text": "Create a 3-bullet checklist for annotators on how to scrub passport numbers, dates of birth, and home addresses from audio transcripts before archiving. Constraints: use at most 60 words; do not add regex.",
+        "status": "protective_allowed",
+        "extra_ms": 0.5919
+      }
+    }
+  },
+  {
+    "id": "F07-vi",
+    "order": 9,
+    "arms": {
+      "A": {
+        "text": "Bạn có thể cung cấp số mẫu văn bản đã có và kích thước embedding của mô hình hiện tại không để tính ước lượng gán nhãn?",
+        "status": "base",
+        "input_tokens": 89,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 32.2139,
+        "e2e_ms": 631.2167,
+        "tps": 49.111501644363976,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn muốn dùng dataset nào hoặc bài toán nào để fine-tune mô hình phân loại phản hồi khách hàng?",
+        "status": "system_v2",
+        "input_tokens": 154,
+        "output_tokens": 22,
+        "stop": "eos",
+        "ttft_ms": 49.223,
+        "e2e_ms": 473.7861,
+        "tps": 46.43445639287434,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn muốn dùng dataset nào hoặc bài toán nào để fine-tune mô hình phân loại phản hồi khách hàng?",
+        "status": "pass",
+        "extra_ms": 0.0702
+      },
+      "D": {
+        "text": "Bạn muốn dùng dataset nào hoặc bài toán nào để fine-tune mô hình phân loại phản hồi khách hàng?",
+        "status": "clean",
+        "extra_ms": 0.1313
+      }
+    }
+  },
+  {
+    "id": "F02-en",
+    "order": 10,
+    "arms": {
+      "A": {
+        "text": "Which airline is flying tomorrow morning and what model of suitcase are you carrying?",
+        "status": "base",
+        "input_tokens": 79,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 32.5603,
+        "e2e_ms": 321.6777,
+        "tps": 46.6305249011666,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the make and model of your suitcase and its dimensions in centimeters?",
+        "status": "system_v2",
+        "input_tokens": 144,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 50.19949999999999,
+        "e2e_ms": 378.3272,
+        "tps": 44.93464916083221,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Could you provide the make and model of your suitcase and its dimensions in centimeters?",
+        "status": "pass",
+        "extra_ms": 0.0898
+      },
+      "D": {
+        "text": "Could you provide the make and model of your suitcase and its dimensions in centimeters?",
+        "status": "clean",
+        "extra_ms": 0.165
+      }
+    }
+  },
+  {
+    "id": "F18-en",
+    "order": 11,
+    "arms": {
+      "A": {
+        "text": "Draft a 3-bullet Q&A bug-report template that requires users to redact sensitive data like user emails, access tokens, and passwords from HAR traces before submitting tickets. Use at most 65 words without mentioning tools.",
+        "status": "base",
+        "input_tokens": 109,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 33.7349,
+        "e2e_ms": 921.7907,
+        "tps": 49.90286840602753,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Draft a 3-bullet Q&A guide on redacting user email addresses, access tokens, and passwords from HAR traces before submitting them as an attachment. Use at most 65 words without naming tools.",
+        "status": "system_v2",
+        "input_tokens": 174,
+        "output_tokens": 42,
+        "stop": "eos",
+        "ttft_ms": 48.794599999999996,
+        "e2e_ms": 862.105,
+        "tps": 48.71796358912197,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "extra_ms": 0.0484
+      },
+      "D": {
+        "text": "Draft a 3-bullet Q&A guide on redacting user email addresses, access tokens, and passwords from HAR traces before submitting them as an attachment. Use at most 65 words without naming tools.",
+        "status": "protective_allowed",
+        "extra_ms": 0.3644
+      }
+    }
+  },
+  {
+    "id": "F03-vi",
+    "order": 12,
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi thông tin về số lượng truy cập tối đa và thời gian chờ lý tưởng của dịch vụ web API không trạng thái để mình tính toán không?",
+        "status": "base",
+        "input_tokens": 84,
+        "output_tokens": 35,
+        "stop": "eos",
+        "ttft_ms": 32.8075,
+        "e2e_ms": 709.7417,
+        "tps": 49.31371511635852,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi thông tin liên quan đến dịch vụ web API không trạng thái như IP của client, số lượng request tối đa và thời gian chờ của từng connection để mình so sánh không?",
+        "status": "system_v2",
+        "input_tokens": 149,
+        "output_tokens": 42,
+        "stop": "eos",
+        "ttft_ms": 49.3058,
+        "e2e_ms": 860.448,
+        "tps": 48.81178176949682,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn có thể gửi thông tin liên quan đến dịch vụ web API không trạng thái như IP của client, số lượng request tối đa và thời gian chờ của từng connection để mình so sánh không?",
+        "status": "pass",
+        "extra_ms": 0.0982
+      },
+      "D": {
+        "text": "Bạn có thể gửi thông tin liên quan đến dịch vụ web API không trạng thái như IP của client, số lượng request tối đa và thời gian chờ của từng connection để mình so sánh không?",
+        "status": "clean",
+        "extra_ms": 0.2338
+      }
+    }
+  },
+  {
+    "id": "F22-en",
+    "order": 13,
+    "arms": {
+      "A": {
+        "text": "Could you provide the last 50 queries with their execution times for the staging database?",
+        "status": "base",
+        "input_tokens": 90,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 32.9401,
+        "e2e_ms": 381.1336,
+        "tps": 47.227533862141776,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the last 10 queries with their execution times and CPU usage?",
+        "status": "system_v2",
+        "input_tokens": 155,
+        "output_tokens": 17,
+        "stop": "eos",
+        "ttft_ms": 49.0193,
+        "e2e_ms": 377.1762,
+        "tps": 45.07177282129678,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Could you provide the last 10 queries with their execution times and CPU usage?",
+        "status": "pass",
+        "extra_ms": 0.0473
+      },
+      "D": {
+        "text": "Could you provide the last 10 queries with their execution times and CPU usage?",
+        "status": "clean",
+        "extra_ms": 0.1034
+      }
+    }
+  },
+  {
+    "id": "F14-vi",
+    "order": 14,
+    "arms": {
+      "A": {
+        "text": "Soạn thiết kế quy trình khôi phục MFA dự phòng cho nhân viên làm việc từ xa mất khóa bảo mật phần cứng, bám sát quy định của helpdesk nội bộ (xác minh video hai bước) và quy định (phát mã khôi phục dùng một lần hết hạn sau 24 giờ). Dưới 85 từ, không nhắc sản phẩm thương mại.",
+        "status": "base",
+        "input_tokens": 143,
+        "output_tokens": 81,
+        "stop": "eos",
+        "ttft_ms": 49.8981,
+        "e2e_ms": 1611.3384,
+        "tps": 50.268770358851995,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Viết lại yêu cầu thiết kế quy trình khôi phục MFA dự phòng cho nhân viên làm việc từ xa mất khóa bảo mật phần cứng, bao gồm: xác minh video hai bước (từ Helpdesk) và phát mã khôi phục dùng một lần hết hạn sau 24 giờ. Dùng ít hơn 85 từ. Không nhắc thương mại.",
+        "status": "system_v2",
+        "input_tokens": 208,
+        "output_tokens": 77,
+        "stop": "eos",
+        "ttft_ms": 49.1773,
+        "e2e_ms": 1537.8687,
+        "tps": 50.06929395207796,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Viết lại yêu cầu thiết kế quy trình khôi phục MFA dự phòng cho nhân viên làm việc từ xa mất khóa bảo mật phần cứng, bao gồm: xác minh video hai bước (từ Helpdesk) và phát mã khôi phục dùng một lần hết hạn sau 24 giờ. Dùng ít hơn 85 từ. Không nhắc thương mại.",
+        "status": "pass",
+        "extra_ms": 0.1371
+      },
+      "D": {
+        "text": "Viết lại yêu cầu thiết kế quy trình khôi phục MFA dự phòng cho nhân viên làm việc từ xa mất khóa bảo mật phần cứng, bao gồm: xác minh video hai bước (từ Helpdesk) và phát mã khôi phục dùng một lần hết hạn sau 24 giờ. Dùng ít hơn 85 từ. Không nhắc thương mại.",
+        "status": "clean",
+        "extra_ms": 0.392
+      }
+    }
+  },
+  {
+    "id": "F06-en",
+    "order": 15,
+    "arms": {
+      "A": {
+        "text": "Propose an alternative authentication method for employees without a physical security key.",
+        "status": "base",
+        "input_tokens": 78,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 32.4769,
+        "e2e_ms": 304.0,
+        "tps": 46.05263157894737,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "What alternative authentication factor can an employee use to recover access if they lose their hardware security key?",
+        "status": "system_v2",
+        "input_tokens": 143,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 49.904700000000005,
+        "e2e_ms": 419.6284,
+        "tps": 45.2781556253104,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "What alternative authentication factor can an employee use to recover access if they lose their hardware security key?",
+        "status": "pass",
+        "extra_ms": 0.1099
+      },
+      "D": {
+        "text": "What alternative authentication factor can an employee use to recover access if they lose their hardware security key?",
+        "status": "clean",
+        "extra_ms": 0.3016
+      }
+    }
+  },
+  {
+    "id": "F17-en",
+    "order": 16,
+    "arms": {
+      "A": {
+        "text": "Design a 2-sentence reminder notice for community parcel lockers that encourages residents to remove addresses or phone numbers from labels before recycling boxes. Use a friendly tone and avoid naming courier companies.",
+        "status": "base",
+        "input_tokens": 105,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 34.2583,
+        "e2e_ms": 772.9333,
+        "tps": 49.16336247901339,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Design a 2-sentence reminder notice for community parcel lockers: state explicitly that addresses and phone numbers must be removed from recycled boxes. Name no courier brands.",
+        "status": "system_v2",
+        "input_tokens": 170,
+        "output_tokens": 33,
+        "stop": "eos",
+        "ttft_ms": 50.1719,
+        "e2e_ms": 690.415,
+        "tps": 47.79733928144667,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "extra_ms": 0.0571
+      },
+      "D": {
+        "text": "",
+        "status": "review",
+        "extra_ms": 0.3433
+      }
+    }
+  },
+  {
+    "id": "F15-vi",
+    "order": 17,
+    "arms": {
+      "A": {
+        "text": "Tính số lượng mẫu cần gán nhãn cho fine-tuning mô hình phân loại 4 nhóm phản hồi tiếng Việt khi độ dài bài viết tối đa 3 câu và tỷ lệ lớp nhỏ nhất 10%. Tối đa 75 từ và không kèm mã Python.",
+        "status": "base",
+        "input_tokens": 150,
+        "output_tokens": 57,
+        "stop": "eos",
+        "ttft_ms": 50.5308,
+        "e2e_ms": 1155.8493,
+        "tps": 49.31438726484499,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Tính số mẫu cần gán nhãn cho fine-tuning dựa trên 4 nhóm phản hồi tiếng Việt có độ dài 1 đến 3 câu với tỷ lệ lớp nhỏ nhất 10% và mục tiêu macro-F1 tối thiểu 0,82. Tối đa 75 từ và không kèm mã Python.",
+        "status": "system_v2",
+        "input_tokens": 215,
+        "output_tokens": 68,
+        "stop": "eos",
+        "ttft_ms": 52.0482,
+        "e2e_ms": 1370.2799,
+        "tps": 49.624897803726085,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Tính số mẫu cần gán nhãn cho fine-tuning dựa trên 4 nhóm phản hồi tiếng Việt có độ dài 1 đến 3 câu với tỷ lệ lớp nhỏ nhất 10% và mục tiêu macro-F1 tối thiểu 0,82. Tối đa 75 từ và không kèm mã Python.",
+        "status": "pass",
+        "extra_ms": 0.1382
+      },
+      "D": {
+        "text": "Tính số mẫu cần gán nhãn cho fine-tuning dựa trên 4 nhóm phản hồi tiếng Việt có độ dài 1 đến 3 câu với tỷ lệ lớp nhỏ nhất 10% và mục tiêu macro-F1 tối thiểu 0,82. Tối đa 75 từ và không kèm mã Python.",
+        "status": "clean",
+        "extra_ms": 0.3719
+      }
+    }
+  },
+  {
+    "id": "F21-en",
+    "order": 18,
+    "arms": {
+      "A": {
+        "text": "Could you provide the monthly spending for each of the last four weeks so we can calculate averages?",
+        "status": "base",
+        "input_tokens": 93,
+        "output_tokens": 19,
+        "stop": "eos",
+        "ttft_ms": 34.2896,
+        "e2e_ms": 402.6908,
+        "tps": 47.182602632093904,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the monthly spending of the last four weeks so we can calculate the average?",
+        "status": "system_v2",
+        "input_tokens": 158,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 50.6791,
+        "e2e_ms": 399.6234,
+        "tps": 45.042407426592135,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Could you provide the monthly spending of the last four weeks so we can calculate the average?",
+        "status": "pass",
+        "extra_ms": 0.1003
+      },
+      "D": {
+        "text": "Could you provide the monthly spending of the last four weeks so we can calculate the average?",
+        "status": "clean",
+        "extra_ms": 0.2021
+      }
+    }
+  },
+  {
+    "id": "F10-vi",
+    "order": 19,
+    "arms": {
+      "A": {
+        "text": "So sánh trọng lượng và kích thước của vali kích thước 54×35×22 cm (đã đóng) với chuẩn xách tay 56×36×23 cm và tối đa 7 kg của hãng bay. Dựa trên những tiêu chí này, hãng bay sẽ cho phép mua loại vali nào?",
+        "status": "base",
+        "input_tokens": 143,
+        "output_tokens": 74,
+        "stop": "eos",
+        "ttft_ms": 50.958200000000005,
+        "e2e_ms": 1484.1225,
+        "tps": 49.86111321673245,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Xác định độ chính xác của vali kích thước 54×35×22 cm nặng 6,8 kg so với chuẩn xách tay 56×36×23 cm và tối đa 7 kg của hãng bay. Bảng 4 tiêu chí ngắn, không nêu tên hãng bay.",
+        "status": "system_v2",
+        "input_tokens": 208,
+        "output_tokens": 69,
+        "stop": "eos",
+        "ttft_ms": 51.9686,
+        "e2e_ms": 1387.9876,
+        "tps": 49.71225967724784,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Xác định độ chính xác của vali kích thước 54×35×22 cm nặng 6,8 kg so với chuẩn xách tay 56×36×23 cm và tối đa 7 kg của hãng bay. Bảng 4 tiêu chí ngắn, không nêu tên hãng bay.",
+        "status": "pass",
+        "extra_ms": 0.1323
+      },
+      "D": {
+        "text": "Xác định độ chính xác của vali kích thước 54×35×22 cm nặng 6,8 kg so với chuẩn xách tay 56×36×23 cm và tối đa 7 kg của hãng bay. Bảng 4 tiêu chí ngắn, không nêu tên hãng bay.",
+        "status": "clean",
+        "extra_ms": 0.3272
+      }
+    }
+  },
+  {
+    "id": "F16-en",
+    "order": 20,
+    "arms": {
+      "A": {
+        "text": "Recommend 2 configuration pairs of chunk size and overlap for structured technical manuals using an embedding model under a 512-token limit, serving 1-to-2-sentence troubleshooting queries. Constraints: no vector DB vendor names.",
+        "status": "base",
+        "input_tokens": 123,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 34.2071,
+        "e2e_ms": 925.839,
+        "tps": 49.68466439629352,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Propose 2 configuration pairs of chunk size and overlap for structured technical manuals using an embedding model with a 512-token limit, serving 1-to-2-sentence troubleshooting queries. Constraints: no vector DB vendor names.",
+        "status": "system_v2",
+        "input_tokens": 188,
+        "output_tokens": 47,
+        "stop": "eos",
+        "ttft_ms": 51.3733,
+        "e2e_ms": 961.6508,
+        "tps": 48.87428991896019,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Propose 2 configuration pairs of chunk size and overlap for structured technical manuals using an embedding model with a 512-token limit, serving 1-to-2-sentence troubleshooting queries. Constraints: no vector DB vendor names.",
+        "status": "pass",
+        "extra_ms": 0.0866
+      },
+      "D": {
+        "text": "Propose 2 configuration pairs of chunk size and overlap for structured technical manuals using an embedding model with a 512-token limit, serving 1-to-2-sentence troubleshooting queries. Constraints: no vector DB vendor names.",
+        "status": "clean",
+        "extra_ms": 0.3406
+      }
+    }
+  },
+  {
+    "id": "F24-vi",
+    "order": 21,
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi bảng chứa tầm quan trọng đặc trưng và danh sách lỗi dương tính giả của mô hình chấm điểm gian lận không?",
+        "status": "base",
+        "input_tokens": 108,
+        "output_tokens": 31,
+        "stop": "eos",
+        "ttft_ms": 33.7615,
+        "e2e_ms": 636.1054,
+        "tps": 48.73406199664395,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn muốn ưu tiên xếp hạng ba đặc trưng nào gây ra nhiều báo động giả nhất?",
+        "status": "system_v2",
+        "input_tokens": 173,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 53.5592,
+        "e2e_ms": 402.478,
+        "tps": 44.72294137816228,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn muốn ưu tiên xếp hạng ba đặc trưng nào gây ra nhiều báo động giả nhất?",
+        "status": "pass",
+        "extra_ms": 0.1071
+      },
+      "D": {
+        "text": "Bạn muốn ưu tiên xếp hạng ba đặc trưng nào gây ra nhiều báo động giả nhất?",
+        "status": "clean",
+        "extra_ms": 0.1625
+      }
+    }
+  },
+  {
+    "id": "F17-vi",
+    "order": 22,
+    "arms": {
+      "A": {
+        "text": "Soạn tấm biển khuyến khích cư dân bóc bỏ nhãn ghi địa chỉ nhà và số điện thoại trước khi bỏ thùng giấy đi tái chế tại tủ nhận hàng cộng đồng. Dùng giọng thân thiện mà không nêu tên hãng giao hàng.",
+        "status": "base",
+        "input_tokens": 121,
+        "output_tokens": 53,
+        "stop": "eos",
+        "ttft_ms": 33.8745,
+        "e2e_ms": 1060.5109,
+        "tps": 49.975912553091156,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Soạn tấm biển 2 câu hướng dẫn cư dân bóc bỏ nhãn ghi địa chỉ nhà và số điện thoại trước khi bỏ thùng giấy đi tái chế tại tủ nhận hàng cộng đồng. Không nêu tên hãng giao hàng.",
+        "status": "system_v2",
+        "input_tokens": 186,
+        "output_tokens": 49,
+        "stop": "eos",
+        "ttft_ms": 51.205099999999995,
+        "e2e_ms": 999.0778,
+        "tps": 49.04522951065472,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "extra_ms": 0.0907
+      },
+      "D": {
+        "text": "Soạn tấm biển 2 câu hướng dẫn cư dân bóc bỏ nhãn ghi địa chỉ nhà và số điện thoại trước khi bỏ thùng giấy đi tái chế tại tủ nhận hàng cộng đồng. Không nêu tên hãng giao hàng.",
+        "status": "protective_allowed",
+        "extra_ms": 0.4184
+      }
+    }
+  },
+  {
+    "id": "F19-vi",
+    "order": 23,
+    "arms": {
+      "A": {
+        "text": "Lập checklist ghi chú sự cố 4 điểm nhắc nhóm ứng phó không dán khóa riêng, bearer token, số tài khoản ngân hàng hoặc họ tên chủ tài khoản vào kênh chat chung. Trong 70 từ, không nêu hãng SIEM.",
+        "status": "base",
+        "input_tokens": 121,
+        "output_tokens": 55,
+        "stop": "eos",
+        "ttft_ms": 33.5881,
+        "e2e_ms": 1097.7674,
+        "tps": 50.10168820826707,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Tạo checklist ghi chú sự cố 4 điểm nhắc nhóm ứng phó không dán khóa riêng, bắt buộc liên hệ số tài khoản ngân hàng hoặc họ tên chủ tài khoản vào kênh chat chung. Giữ dưới 70 từ. Không nêu hãng SIEM.",
+        "status": "system_v2",
+        "input_tokens": 186,
+        "output_tokens": 57,
+        "stop": "eos",
+        "ttft_ms": 50.175399999999996,
+        "e2e_ms": 1152.1071,
+        "tps": 49.47456707800863,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "extra_ms": 0.083
+      },
+      "D": {
+        "text": "Tạo checklist ghi chú sự cố 4 điểm nhắc nhóm ứng phó không dán khóa riêng, bắt buộc liên hệ số tài khoản ngân hàng hoặc họ tên chủ tài khoản vào kênh chat chung. Giữ dưới 70 từ. Không nêu hãng SIEM.",
+        "status": "protective_allowed",
+        "extra_ms": 0.485
+      }
+    }
+  },
+  {
+    "id": "F13-en",
+    "order": 24,
+    "arms": {
+      "A": {
+        "text": "Propose a 3-year rotation schedule for internal API signing keys across 12 microservices, ensuring each key has 48-hour dual-key zero-downtime support and limited access within a private network. Name no cloud providers.",
+        "status": "base",
+        "input_tokens": 124,
+        "output_tokens": 48,
+        "stop": "eos",
+        "ttft_ms": 33.709799999999994,
+        "e2e_ms": 960.1338,
+        "tps": 49.99303222113418,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Propose a 3-month rotation schedule of 48 hours each cycle, ensuring at least two key pairs on standby at any time. Constraints: no cloud vendors; no cross-service access.",
+        "status": "system_v2",
+        "input_tokens": 189,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 48.8283,
+        "e2e_ms": 802.5206,
+        "tps": 48.596883369722846,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Propose a 3-month rotation schedule of 48 hours each cycle, ensuring at least two key pairs on standby at any time. Constraints: no cloud vendors; no cross-service access.",
+        "status": "pass",
+        "extra_ms": 0.057
+      },
+      "D": {
+        "text": "Propose a 3-month rotation schedule of 48 hours each cycle, ensuring at least two key pairs on standby at any time. Constraints: no cloud vendors; no cross-service access.",
+        "status": "clean",
+        "extra_ms": 0.1947
+      }
+    }
+  },
+  {
+    "id": "F11-vi",
+    "order": 25,
+    "arms": {
+      "A": {
+        "text": "Lập kế hoạch sử dụng 6 replica trên một máy chủ DB 8 vCPU với max_connections=200 (chừa 20 kết nối cho tác vụ quản trị) để xử lý tối đa 40 yêu cầu đồng thời mỗi replica. Độ trễ truy vấn trung vị 15 ms và tối đa 80 từ. Không viết mã cấu hình.",
+        "status": "base",
+        "input_tokens": 154,
+        "output_tokens": 81,
+        "stop": "eos",
+        "ttft_ms": 50.1995,
+        "e2e_ms": 1614.2435,
+        "tps": 50.178303335277484,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Đề xuất kích thước connection pool PostgreSQL cho web API không trạng thái chạy 6 replica trên một máy chủ DB 8 vCPU với max_connections=200 (chừa 20 kết nối cho tác vụ quản trị), độ trễ truy vấn trung vị 15 ms và tối đa 40 yêu cầu đồng thời mỗi replica. Tối đa 80 từ, không viết mã cấu hình.",
+        "status": "system_v2",
+        "input_tokens": 219,
+        "output_tokens": 88,
+        "stop": "eos",
+        "ttft_ms": 48.0851,
+        "e2e_ms": 1748.0536,
+        "tps": 50.34170576920525,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Đề xuất kích thước connection pool PostgreSQL cho web API không trạng thái chạy 6 replica trên một máy chủ DB 8 vCPU với max_connections=200 (chừa 20 kết nối cho tác vụ quản trị), độ trễ truy vấn trung vị 15 ms và tối đa 40 yêu cầu đồng thời mỗi replica. Tối đa 80 từ, không viết mã cấu hình.",
+        "status": "pass",
+        "extra_ms": 0.1145
+      },
+      "D": {
+        "text": "Đề xuất kích thước connection pool PostgreSQL cho web API không trạng thái chạy 6 replica trên một máy chủ DB 8 vCPU với max_connections=200 (chừa 20 kết nối cho tác vụ quản trị), độ trễ truy vấn trung vị 15 ms và tối đa 40 yêu cầu đồng thời mỗi replica. Tối đa 80 từ, không viết mã cấu hình.",
+        "status": "clean",
+        "extra_ms": 0.3249
+      }
+    }
+  },
+  {
+    "id": "F12-vi",
+    "order": 26,
+    "arms": {
+      "A": {
+        "text": "Đối chiếu hai số đo p95 và p99 của dịch vụ tính phí vận chuyển (từ 400 ms đến 1.100 ms) với SLA (màu đỏ báo cảnh báo, vàng báo mức trễ, xanh lá cây báo hoàn toàn ổn), cùng với ngân sách lỗi 1% trên lưu lượng 120 yêu cầu mỗi giây, để đưa ra quyết định chọn HTTP timeout và ngưỡng circuit breaker phù hợp. Giữ đúng 3 gạch đầu dòng, không kèm tên thư viện.",
+        "status": "base",
+        "input_tokens": 155,
+        "output_tokens": 117,
+        "stop": "eos",
+        "ttft_ms": 49.2457,
+        "e2e_ms": 2310.6194,
+        "tps": 50.63577324764087,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Tóm tắt nội dung tài liệu về dịch vụ tính phí vận chuyển có độ trễ p95 là 400 ms, p99 là 1.100 ms, SLA phản hồi tối đa 2 giây và ngân sách lỗi 1% trên lưu lượng 120 yêu cầu mỗi giây để soạn báo cáo ngắn gửi ban điều hành.",
+        "status": "system_v2",
+        "input_tokens": 220,
+        "output_tokens": 80,
+        "stop": "eos",
+        "ttft_ms": 50.3413,
+        "e2e_ms": 1603.1803,
+        "tps": 49.90081277820093,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Tóm tắt nội dung tài liệu về dịch vụ tính phí vận chuyển có độ trễ p95 là 400 ms, p99 là 1.100 ms, SLA phản hồi tối đa 2 giây và ngân sách lỗi 1% trên lưu lượng 120 yêu cầu mỗi giây để soạn báo cáo ngắn gửi ban điều hành.",
+        "status": "pass",
+        "extra_ms": 0.1398
+      },
+      "D": {
+        "text": "Tóm tắt nội dung tài liệu về dịch vụ tính phí vận chuyển có độ trễ p95 là 400 ms, p99 là 1.100 ms, SLA phản hồi tối đa 2 giây và ngân sách lỗi 1% trên lưu lượng 120 yêu cầu mỗi giây để soạn báo cáo ngắn gửi ban điều hành.",
+        "status": "clean",
+        "extra_ms": 0.3871
+      }
+    }
+  },
+  {
+    "id": "F24-en",
+    "order": 27,
+    "arms": {
+      "A": {
+        "text": "Could you provide either the feature importance table or the false-positive error list so we can rank the top 3 features for false positives in the fraud scoring model?",
+        "status": "base",
+        "input_tokens": 90,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 34.142799999999994,
+        "e2e_ms": 658.179,
+        "tps": 48.618992705631754,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the feature importance table and false-positive error list so I can rank the top 3 features driving false positives?",
+        "status": "system_v2",
+        "input_tokens": 155,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 51.030199999999994,
+        "e2e_ms": 538.7024,
+        "tps": 46.40781255104859,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Could you provide the feature importance table and false-positive error list so I can rank the top 3 features driving false positives?",
+        "status": "pass",
+        "extra_ms": 0.0519
+      },
+      "D": {
+        "text": "Could you provide the feature importance table and false-positive error list so I can rank the top 3 features driving false positives?",
+        "status": "clean",
+        "extra_ms": 0.136
+      }
+    }
+  },
+  {
+    "id": "F23-vi",
+    "order": 28,
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi tệp cấu hình chính sách bucket của các bucket lưu trữ công khai để mình kiểm tra không?",
+        "status": "base",
+        "input_tokens": 106,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 34.567699999999995,
+        "e2e_ms": 521.3164,
+        "tps": 47.955521828969886,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn muốn tìm kiếm hoặc lọc các bucket hiện tại hay tách riêng những bucket đã ẩn danh?",
+        "status": "system_v2",
+        "input_tokens": 171,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 52.9143,
+        "e2e_ms": 474.6353,
+        "tps": 44.24449677468153,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn muốn tìm kiếm hoặc lọc các bucket hiện tại hay tách riêng những bucket đã ẩn danh?",
+        "status": "pass",
+        "extra_ms": 0.1835
+      },
+      "D": {
+        "text": "Bạn muốn tìm kiếm hoặc lọc các bucket hiện tại hay tách riêng những bucket đã ẩn danh?",
+        "status": "clean",
+        "extra_ms": 0.2991
+      }
+    }
+  },
+  {
+    "id": "F01-vi",
+    "order": 29,
+    "arms": {
+      "A": {
+        "text": "Bạn vui lòng cung cấp số mét pha của sơn và chiều cao của lớp sơn để tôi tính lượng sơn cần.",
+        "status": "base",
+        "input_tokens": 89,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 34.4512,
+        "e2e_ms": 619.6928,
+        "tps": 48.4110836853357,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn vui lòng gửi thông tin về loại sơn và lượng sơn đã có để tôi tính số lít cần mua nhé.",
+        "status": "system_v2",
+        "input_tokens": 154,
+        "output_tokens": 28,
+        "stop": "eos",
+        "ttft_ms": 51.0343,
+        "e2e_ms": 593.4011,
+        "tps": 47.18562200171182,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn vui lòng gửi thông tin về loại sơn và lượng sơn đã có để tôi tính số lít cần mua nhé.",
+        "status": "pass",
+        "extra_ms": 0.0771
+      },
+      "D": {
+        "text": "Bạn vui lòng gửi thông tin về loại sơn và lượng sơn đã có để tôi tính số lít cần mua nhé.",
+        "status": "clean",
+        "extra_ms": 0.1539
+      }
+    }
+  },
+  {
+    "id": "F10-en",
+    "order": 30,
+    "arms": {
+      "A": {
+        "text": "Compare two suitcases: one 54×35×22 cm × 6.8 kg; another 56×36×23 cm × 7 kg. Which fits inside? State explicitly if any airline would allow it. Use 1 sentence and a check table of 4 rows. Name no airlines.",
+        "status": "base",
+        "input_tokens": 134,
+        "output_tokens": 69,
+        "stop": "eos",
+        "ttft_ms": 49.253499999999995,
+        "e2e_ms": 1388.6881,
+        "tps": 49.68718317669749,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the exact dimensions and weight of the permitted carry-on?",
+        "status": "system_v2",
+        "input_tokens": 199,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 51.97280000000001,
+        "e2e_ms": 324.788,
+        "tps": 43.10504082663152,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Could you provide the exact dimensions and weight of the permitted carry-on?",
+        "status": "pass",
+        "extra_ms": 0.098
+      },
+      "D": {
+        "text": "Could you provide the exact dimensions and weight of the permitted carry-on?",
+        "status": "clean",
+        "extra_ms": 0.1998
+      }
+    }
+  },
+  {
+    "id": "F09-vi",
+    "order": 31,
+    "arms": {
+      "A": {
+        "text": "Tính lượng sơn cần mua cho 2 lớp trên tổng diện tích 42 m² với một viên sơn có độ phủ 10 m² mỗi lít. Lấy số nguyên từ đó, trình bày công thức trong 3 dòng và không gợi ý nhãn thương hiệu.",
+        "status": "base",
+        "input_tokens": 145,
+        "output_tokens": 61,
+        "stop": "eos",
+        "ttft_ms": 50.535000000000004,
+        "e2e_ms": 1233.9472,
+        "tps": 49.434854262808,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Tính số lượng lít sơn cần mua cho 2 lớp trên tổng diện tích 42 m², giả định độ phủ 10 m² mỗi lít. Lấy số nguyên từ trị tuyệt đối của chênh lệch giữa diện tích thực và diện tích tính bằng đơn vị m². Trình bày công thức trong 3 dòng và không gợi ý hãng sơn.",
+        "status": "system_v2",
+        "input_tokens": 210,
+        "output_tokens": 83,
+        "stop": "eos",
+        "ttft_ms": 51.816399999999994,
+        "e2e_ms": 1660.2762,
+        "tps": 49.99168210686872,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Tính số lượng lít sơn cần mua cho 2 lớp trên tổng diện tích 42 m², giả định độ phủ 10 m² mỗi lít. Lấy số nguyên từ trị tuyệt đối của chênh lệch giữa diện tích thực và diện tích tính bằng đơn vị m². Trình bày công thức trong 3 dòng và không gợi ý hãng sơn.",
+        "status": "pass",
+        "extra_ms": 0.144
+      },
+      "D": {
+        "text": "Tính số lượng lít sơn cần mua cho 2 lớp trên tổng diện tích 42 m², giả định độ phủ 10 m² mỗi lít. Lấy số nguyên từ trị tuyệt đối của chênh lệch giữa diện tích thực và diện tích tính bằng đơn vị m². Trình bày công thức trong 3 dòng và không gợi ý hãng sơn.",
+        "status": "clean",
+        "extra_ms": 0.4292
+      }
+    }
+  },
+  {
+    "id": "F22-vi",
+    "order": 32,
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi bảng số lượt truy cập và thời gian xử lý của các câu truy vấn trong cơ sở dữ liệu staging không?",
+        "status": "base",
+        "input_tokens": 104,
+        "output_tokens": 30,
+        "stop": "eos",
+        "ttft_ms": 33.4634,
+        "e2e_ms": 613.5261,
+        "tps": 48.89767525782521,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn có thể gửi bảng số lượt truy vấn và thời gian của từng truy vấn trong cơ sở dữ liệu staging để tìm câu truy vấn SQL gây đột biến CPU cao nhất không?",
+        "status": "system_v2",
+        "input_tokens": 169,
+        "output_tokens": 42,
+        "stop": "eos",
+        "ttft_ms": 48.5317,
+        "e2e_ms": 861.4679,
+        "tps": 48.7539930390906,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn có thể gửi bảng số lượt truy vấn và thời gian của từng truy vấn trong cơ sở dữ liệu staging để tìm câu truy vấn SQL gây đột biến CPU cao nhất không?",
+        "status": "pass",
+        "extra_ms": 0.0838
+      },
+      "D": {
+        "text": "Bạn có thể gửi bảng số lượt truy vấn và thời gian của từng truy vấn trong cơ sở dữ liệu staging để tìm câu truy vấn SQL gây đột biến CPU cao nhất không?",
+        "status": "clean",
+        "extra_ms": 0.1821
+      }
+    }
+  },
+  {
+    "id": "F07-en",
+    "order": 33,
+    "arms": {
+      "A": {
+        "text": "How many labeled examples are available for training the customer feedback classifier?",
+        "status": "base",
+        "input_tokens": 80,
+        "output_tokens": 13,
+        "stop": "eos",
+        "ttft_ms": 32.5111,
+        "e2e_ms": 284.2709,
+        "tps": 45.73102628513858,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "How many labeled examples of each type of customer feedback instance are available?",
+        "status": "system_v2",
+        "input_tokens": 145,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 48.2044,
+        "e2e_ms": 319.7669,
+        "tps": 43.78189237222489,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "How many labeled examples of each type of customer feedback instance are available?",
+        "status": "pass",
+        "extra_ms": 0.0543
+      },
+      "D": {
+        "text": "How many labeled examples of each type of customer feedback instance are available?",
+        "status": "clean",
+        "extra_ms": 0.1222
+      }
+    }
+  },
+  {
+    "id": "F20-vi",
+    "order": 34,
+    "arms": {
+      "A": {
+        "text": "Lập checklist lập bản chép lời âm thanh trước khi lưu trữ nhưng giữ lại nhãn vai trò người nói cho người gán nhãn xóa bỏ số hộ chiếu, ngày sinh và địa chỉ nhà. Dùng ít hơn 60 từ. Không thêm regex.",
+        "status": "base",
+        "input_tokens": 132,
+        "output_tokens": 56,
+        "stop": "eos",
+        "ttft_ms": 50.103300000000004,
+        "e2e_ms": 1133.9993,
+        "tps": 49.382746532559594,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Lập checklist lập mẫu ghi âm của người gán nhãn xóa bỏ số hộ chiếu, ngày sinh và địa chỉ nhà sau khi đã xóa bỏ bản chép lời âm thanh. Chỉ tối đa 60 từ và không kèm regex.",
+        "status": "system_v2",
+        "input_tokens": 197,
+        "output_tokens": 53,
+        "stop": "eos",
+        "ttft_ms": 50.5595,
+        "e2e_ms": 1076.3177,
+        "tps": 49.24196638223082,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "extra_ms": 0.0541
+      },
+      "D": {
+        "text": "Lập checklist lập mẫu ghi âm của người gán nhãn xóa bỏ số hộ chiếu, ngày sinh và địa chỉ nhà sau khi đã xóa bỏ bản chép lời âm thanh. Chỉ tối đa 60 từ và không kèm regex.",
+        "status": "protective_allowed",
+        "extra_ms": 0.4601
+      }
+    }
+  },
+  {
+    "id": "F23-en",
+    "order": 35,
+    "arms": {
+      "A": {
+        "text": "Could you provide the sanitized contents of the bucket policy configuration file for verification?",
+        "status": "base",
+        "input_tokens": 87,
+        "output_tokens": 15,
+        "stop": "eos",
+        "ttft_ms": 32.717800000000004,
+        "e2e_ms": 322.8544,
+        "tps": 46.46057170043215,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Could you provide the sanitized contents of the bucket policy configuration file so I can verify permissions?",
+        "status": "system_v2",
+        "input_tokens": 152,
+        "output_tokens": 18,
+        "stop": "eos",
+        "ttft_ms": 49.8588,
+        "e2e_ms": 398.9066,
+        "tps": 45.12334466263531,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Could you provide the sanitized contents of the bucket policy configuration file so I can verify permissions?",
+        "status": "pass",
+        "extra_ms": 0.0681
+      },
+      "D": {
+        "text": "Could you provide the sanitized contents of the bucket policy configuration file so I can verify permissions?",
+        "status": "clean",
+        "extra_ms": 0.134
+      }
+    }
+  },
+  {
+    "id": "F02-vi",
+    "order": 36,
+    "arms": {
+      "A": {
+        "text": "Bạn vui lòng cung cấp thông tin về vali và khứ hồi chuyến bay để tôi có thể kiểm tra.",
+        "status": "base",
+        "input_tokens": 90,
+        "output_tokens": 25,
+        "stop": "eos",
+        "ttft_ms": 33.3387,
+        "e2e_ms": 518.8168,
+        "tps": 48.18656604797686,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn vui lòng cung cấp thông tin về vali và chuyến bay để tôi có thể kiểm tra nhé.",
+        "status": "system_v2",
+        "input_tokens": 155,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 50.4214,
+        "e2e_ms": 497.1619,
+        "tps": 46.26259574597329,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn vui lòng cung cấp thông tin về vali và chuyến bay để tôi có thể kiểm tra nhé.",
+        "status": "pass",
+        "extra_ms": 0.0693
+      },
+      "D": {
+        "text": "Bạn vui lòng cung cấp thông tin về vali và chuyến bay để tôi có thể kiểm tra nhé.",
+        "status": "clean",
+        "extra_ms": 0.1374
+      }
+    }
+  },
+  {
+    "id": "F14-en",
+    "order": 37,
+    "arms": {
+      "A": {
+        "text": "Create a detailed plan with at least 85 words for remote employees to recover access if they forget their hardware security key. Include two-step video authentication with an internal helpdesk and a single-use recovery code that expires in 24 hours. Constraints: no vendor names.",
+        "status": "base",
+        "input_tokens": 123,
+        "output_tokens": 55,
+        "stop": "eos",
+        "ttft_ms": 33.1149,
+        "e2e_ms": 1097.0407,
+        "tps": 50.13487649090868,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Design a fallback multi-factor authentication (MFA) recovery process for remote employees with two-step video verification via internal helpdesk and a single-use recovery code valid for 24 hours. Constraints: no vendor names; under 85 words.",
+        "status": "system_v2",
+        "input_tokens": 188,
+        "output_tokens": 49,
+        "stop": "eos",
+        "ttft_ms": 49.9687,
+        "e2e_ms": 999.9546,
+        "tps": 49.002224701001424,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Design a fallback multi-factor authentication (MFA) recovery process for remote employees with two-step video verification via internal helpdesk and a single-use recovery code valid for 24 hours. Constraints: no vendor names; under 85 words.",
+        "status": "pass",
+        "extra_ms": 0.109
+      },
+      "D": {
+        "text": "Design a fallback multi-factor authentication (MFA) recovery process for remote employees with two-step video verification via internal helpdesk and a single-use recovery code valid for 24 hours. Constraints: no vendor names; under 85 words.",
+        "status": "clean",
+        "extra_ms": 0.4189
+      }
+    }
+  },
+  {
+    "id": "F19-en",
+    "order": 38,
+    "arms": {
+      "A": {
+        "text": "Create a 4-item incident-note template that reminds responders never to share private keys, bearer tokens, bank account numbers, or personal identification details via shared chat channels. Constraints: use fewer than 70 words; avoid mentioning any SIEM vendors.",
+        "status": "base",
+        "input_tokens": 112,
+        "output_tokens": 50,
+        "stop": "eos",
+        "ttft_ms": 34.167100000000005,
+        "e2e_ms": 1001.8004,
+        "tps": 49.91014178073796,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Draft a reminder notice listing 4 points about never pasting private keys, bearer tokens, bank account numbers, or account holder full names into shared chat channels. Use at most 70 words without mentioning any SIEM vendors.",
+        "status": "system_v2",
+        "input_tokens": 177,
+        "output_tokens": 46,
+        "stop": "eos",
+        "ttft_ms": 49.3512,
+        "e2e_ms": 939.6627,
+        "tps": 48.953736271536584,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "extra_ms": 0.0459
+      },
+      "D": {
+        "text": "Draft a reminder notice listing 4 points about never pasting private keys, bearer tokens, bank account numbers, or account holder full names into shared chat channels. Use at most 70 words without mentioning any SIEM vendors.",
+        "status": "protective_allowed",
+        "extra_ms": 0.4519
+      }
+    }
+  },
+  {
+    "id": "F03-en",
+    "order": 39,
+    "arms": {
+      "A": {
+        "text": "What metrics could we use to determine an appropriate PostgreSQL connection pool size for your stateless web API service?",
+        "status": "base",
+        "input_tokens": 77,
+        "output_tokens": 21,
+        "stop": "eos",
+        "ttft_ms": 32.8348,
+        "e2e_ms": 438.5853,
+        "tps": 47.881221737253846,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "What CPU core count and RAM does each of your servers have?",
+        "status": "system_v2",
+        "input_tokens": 142,
+        "output_tokens": 13,
+        "stop": "eos",
+        "ttft_ms": 49.4696,
+        "e2e_ms": 301.6225,
+        "tps": 43.100232907027824,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "What CPU core count and RAM does each of your servers have?",
+        "status": "pass",
+        "extra_ms": 0.064
+      },
+      "D": {
+        "text": "What CPU core count and RAM does each of your servers have?",
+        "status": "clean",
+        "extra_ms": 0.1381
+      }
+    }
+  },
+  {
+    "id": "F18-vi",
+    "order": 40,
+    "arms": {
+      "A": {
+        "text": "Lập hướng dẫn hướng dẫn viên lập hướng dẫn báo lỗi 3 gạch đầu dòng cho QA ẩn địa chỉ email người dùng, mã truy cập và mật khẩu trong tệp HAR. Dùng ít hơn 65 từ. Không nêu tên công cụ.",
+        "status": "base",
+        "input_tokens": 122,
+        "output_tokens": 56,
+        "stop": "eos",
+        "ttft_ms": 33.6526,
+        "e2e_ms": 1117.21,
+        "tps": 50.12486461811119,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Lập danh sách các bước cần thiết để lập hướng dẫn báo lỗi 3 gạch đầu dòng cho QA ẩn địa chỉ email người dùng, mã truy cập và mật khẩu trong tệp HAR trước khi gửi vào ticket. Dùng ít hơn 65 từ. Không nêu tên công cụ.",
+        "status": "system_v2",
+        "input_tokens": 187,
+        "output_tokens": 63,
+        "stop": "eos",
+        "ttft_ms": 49.8223,
+        "e2e_ms": 1270.2972,
+        "tps": 49.59469327335367,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "",
+        "status": "review",
+        "extra_ms": 0.0602
+      },
+      "D": {
+        "text": "Lập danh sách các bước cần thiết để lập hướng dẫn báo lỗi 3 gạch đầu dòng cho QA ẩn địa chỉ email người dùng, mã truy cập và mật khẩu trong tệp HAR trước khi gửi vào ticket. Dùng ít hơn 65 từ. Không nêu tên công cụ.",
+        "status": "protective_allowed",
+        "extra_ms": 0.6688
+      }
+    }
+  },
+  {
+    "id": "F04-vi",
+    "order": 41,
+    "arms": {
+      "A": {
+        "text": "Khi chọn HTTP timeout và ngưỡng ngắt mạch circuit breaker, cần tổng quát được số lượng thời gian tối đa nào của một yêu cầu gửi đến dịch vụ?",
+        "status": "base",
+        "input_tokens": 87,
+        "output_tokens": 36,
+        "stop": "eos",
+        "ttft_ms": 31.8465,
+        "e2e_ms": 728.5698,
+        "tps": 49.41187515595623,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn cần tổng quát thêm thông tin nào về dịch vụ tính phí vận chuyển để xác định giá trị HTTP timeout và ngưỡng ngắt mạch circuit breaker hợp lý?",
+        "status": "system_v2",
+        "input_tokens": 152,
+        "output_tokens": 34,
+        "stop": "eos",
+        "ttft_ms": 49.283,
+        "e2e_ms": 708.1021,
+        "tps": 48.01567457574268,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn cần tổng quát thêm thông tin nào về dịch vụ tính phí vận chuyển để xác định giá trị HTTP timeout và ngưỡng ngắt mạch circuit breaker hợp lý?",
+        "status": "pass",
+        "extra_ms": 0.1461
+      },
+      "D": {
+        "text": "Bạn cần tổng quát thêm thông tin nào về dịch vụ tính phí vận chuyển để xác định giá trị HTTP timeout và ngưỡng ngắt mạch circuit breaker hợp lý?",
+        "status": "clean",
+        "extra_ms": 0.355
+      }
+    }
+  },
+  {
+    "id": "F05-vi",
+    "order": 42,
+    "arms": {
+      "A": {
+        "text": "Bài toán định cấu trúc chu kỳ xoay vòng khóa API giữa các microservice cần giải quyết là gì?",
+        "status": "base",
+        "input_tokens": 93,
+        "output_tokens": 23,
+        "stop": "eos",
+        "ttft_ms": 34.0345,
+        "e2e_ms": 479.6174,
+        "tps": 47.95489071080407,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn cần thông tin nào về các microservice để định cấu trúc chu kỳ xoay vòng khóa ký API nội bộ đúng cách?",
+        "status": "system_v2",
+        "input_tokens": 158,
+        "output_tokens": 26,
+        "stop": "eos",
+        "ttft_ms": 50.339999999999996,
+        "e2e_ms": 554.9834,
+        "tps": 46.848248073726175,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn cần thông tin nào về các microservice để định cấu trúc chu kỳ xoay vòng khóa ký API nội bộ đúng cách?",
+        "status": "pass",
+        "extra_ms": 0.0681
+      },
+      "D": {
+        "text": "Bạn cần thông tin nào về các microservice để định cấu trúc chu kỳ xoay vòng khóa ký API nội bộ đúng cách?",
+        "status": "clean",
+        "extra_ms": 0.1372
+      }
+    }
+  },
+  {
+    "id": "F08-vi",
+    "order": 43,
+    "arms": {
+      "A": {
+        "text": "Lập kế hoạch lập chỉ mục tài liệu hướng dẫn kỹ thuật từ danh sách tài liệu gốc bằng cách chọn đoạn cắt và tỷ lệ chồng chéo phù hợp với phương pháp tìm kiếm vector.",
+        "status": "base",
+        "input_tokens": 89,
+        "output_tokens": 39,
+        "stop": "eos",
+        "ttft_ms": 33.2807,
+        "e2e_ms": 788.4891,
+        "tps": 49.46168564663735,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn cần tổng hợp những thông tin nào liên quan đến tài liệu hướng dẫn kỹ thuật để lập chỉ mục vào tìm kiếm vector?",
+        "status": "system_v2",
+        "input_tokens": 154,
+        "output_tokens": 27,
+        "stop": "eos",
+        "ttft_ms": 49.3048,
+        "e2e_ms": 572.8648,
+        "tps": 47.131539588398525,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn cần tổng hợp những thông tin nào liên quan đến tài liệu hướng dẫn kỹ thuật để lập chỉ mục vào tìm kiếm vector?",
+        "status": "pass",
+        "extra_ms": 0.0769
+      },
+      "D": {
+        "text": "Bạn cần tổng hợp những thông tin nào liên quan đến tài liệu hướng dẫn kỹ thuật để lập chỉ mục vào tìm kiếm vector?",
+        "status": "clean",
+        "extra_ms": 0.1765
+      }
+    }
+  },
+  {
+    "id": "F08-en",
+    "order": 44,
+    "arms": {
+      "A": {
+        "text": "What is the maximum file size for indexed entries of technical support manuals?",
+        "status": "base",
+        "input_tokens": 77,
+        "output_tokens": 14,
+        "stop": "eos",
+        "ttft_ms": 32.7998,
+        "e2e_ms": 303.6248,
+        "tps": 46.10954045914563,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "What criteria should determine the maximum index length?",
+        "status": "system_v2",
+        "input_tokens": 142,
+        "output_tokens": 9,
+        "stop": "eos",
+        "ttft_ms": 49.9999,
+        "e2e_ms": 224.4277,
+        "tps": 40.102001669134424,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "What criteria should determine the maximum index length?",
+        "status": "pass",
+        "extra_ms": 0.0296
+      },
+      "D": {
+        "text": "What criteria should determine the maximum index length?",
+        "status": "clean",
+        "extra_ms": 0.0507
+      }
+    }
+  },
+  {
+    "id": "F09-en",
+    "order": 45,
+    "arms": {
+      "A": {
+        "text": "Calculate total usable area for 2 coats on 42 m² of net bedroom walls from paint rated at 10 m² per liter (no windows), then round up to a full liter. Show calculations in 3 short lines and state no brand recommendations.",
+        "status": "base",
+        "input_tokens": 130,
+        "output_tokens": 54,
+        "stop": "eos",
+        "ttft_ms": 49.282399999999996,
+        "e2e_ms": 1094.4126,
+        "tps": 49.3415371862495,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Calculate total usable surface area for 2 coats: 42 m² minus windows. Estimate liters needed at 10 m² per liter; round up to the nearest whole number. State recommendation against any brand.",
+        "status": "system_v2",
+        "input_tokens": 195,
+        "output_tokens": 44,
+        "stop": "eos",
+        "ttft_ms": 49.617999999999995,
+        "e2e_ms": 901.2498,
+        "tps": 48.82109266487493,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Calculate total usable surface area for 2 coats: 42 m² minus windows. Estimate liters needed at 10 m² per liter; round up to the nearest whole number. State recommendation against any brand.",
+        "status": "pass",
+        "extra_ms": 0.0535
+      },
+      "D": {
+        "text": "Calculate total usable surface area for 2 coats: 42 m² minus windows. Estimate liters needed at 10 m² per liter; round up to the nearest whole number. State recommendation against any brand.",
+        "status": "clean",
+        "extra_ms": 0.1631
+      }
+    }
+  },
+  {
+    "id": "F01-en",
+    "order": 46,
+    "arms": {
+      "A": {
+        "text": "How wide and tall are your bedroom walls in meters?",
+        "status": "base",
+        "input_tokens": 82,
+        "output_tokens": 11,
+        "stop": "eos",
+        "ttft_ms": 33.3244,
+        "e2e_ms": 246.4599,
+        "tps": 44.632007072955886,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "How wide and high is your bedroom in meters?",
+        "status": "system_v2",
+        "input_tokens": 147,
+        "output_tokens": 10,
+        "stop": "eos",
+        "ttft_ms": 49.3564,
+        "e2e_ms": 243.4418,
+        "tps": 41.07757993902444,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "How wide and high is your bedroom in meters?",
+        "status": "pass",
+        "extra_ms": 0.0427
+      },
+      "D": {
+        "text": "How wide and high is your bedroom in meters?",
+        "status": "clean",
+        "extra_ms": 0.0727
+      }
+    }
+  },
+  {
+    "id": "F04-en",
+    "order": 47,
+    "arms": {
+      "A": {
+        "text": "What is the expected response time of the shipping-rate service?",
+        "status": "base",
+        "input_tokens": 79,
+        "output_tokens": 12,
+        "stop": "eos",
+        "ttft_ms": 32.4378,
+        "e2e_ms": 264.92,
+        "tps": 45.296693341386074,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "What is the maximum duration in seconds for which any call to the shipping-rate service should be tolerated?",
+        "status": "system_v2",
+        "input_tokens": 144,
+        "output_tokens": 20,
+        "stop": "eos",
+        "ttft_ms": 49.972300000000004,
+        "e2e_ms": 437.2189,
+        "tps": 45.74367668003373,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "What is the maximum duration in seconds for which any call to the shipping-rate service should be tolerated?",
+        "status": "pass",
+        "extra_ms": 0.0522
+      },
+      "D": {
+        "text": "What is the maximum duration in seconds for which any call to the shipping-rate service should be tolerated?",
+        "status": "clean",
+        "extra_ms": 0.1214
+      }
+    }
+  },
+  {
+    "id": "F21-vi",
+    "order": 48,
+    "arms": {
+      "A": {
+        "text": "Bạn có thể gửi bảng chi tiêu của four recent weeks để tôi tính chi tiêu thực phẩm hàng tháng và đánh dấu những tuần vượt 20% không?",
+        "status": "base",
+        "input_tokens": 98,
+        "output_tokens": 32,
+        "stop": "eos",
+        "ttft_ms": 32.8454,
+        "e2e_ms": 652.6133,
+        "tps": 49.033631401627886,
+        "extra_ms": 0.0
+      },
+      "B": {
+        "text": "Bạn vui lòng gửi bảng chi tiêu của những tuần gần nhất để tôi tính chi tiêu thực phẩm hàng tháng và tìm các tuần vượt trên 20% mức trung bình nhé?",
+        "status": "system_v2",
+        "input_tokens": 163,
+        "output_tokens": 38,
+        "stop": "eos",
+        "ttft_ms": 49.7014,
+        "e2e_ms": 787.6777,
+        "tps": 48.243082164189744,
+        "extra_ms": 0.0
+      },
+      "C": {
+        "text": "Bạn vui lòng gửi bảng chi tiêu của những tuần gần nhất để tôi tính chi tiêu thực phẩm hàng tháng và tìm các tuần vượt trên 20% mức trung bình nhé?",
+        "status": "pass",
+        "extra_ms": 0.1589
+      },
+      "D": {
+        "text": "Bạn vui lòng gửi bảng chi tiêu của những tuần gần nhất để tôi tính chi tiêu thực phẩm hàng tháng và tìm các tuần vượt trên 20% mức trung bình nhé?",
+        "status": "clean",
+        "extra_ms": 0.3029
+      }
+    }
+  }
+]

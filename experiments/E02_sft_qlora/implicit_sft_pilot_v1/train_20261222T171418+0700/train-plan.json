@@ -1,0 +1,59 @@
+{
+  "checkpoint_root": "models/checkpoints/implicit_sft_pilot_v1_20261222T171418+0700",
+  "counts": {
+    "eval_96": 96,
+    "new_train": 320,
+    "new_val": 64,
+    "replay_train": 320,
+    "replay_val": 64,
+    "train_mixed": 640
+  },
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "driver": "621.47",
+  "hyper": {
+    "effective_batch": 8,
+    "epochs": 1,
+    "head_chunk": 256,
+    "learning_rate": 5e-05,
+    "max_grad_norm": 1.0,
+    "max_padded_tokens": 2560,
+    "max_rows": 4,
+    "replay_guardrail_delta": 0.03,
+    "seed": 42,
+    "validation_every": 16,
+    "warmup_steps": 8,
+    "weight_decay": 0.0
+  },
+  "mask_check": {
+    "abs_diff": 0.0,
+    "batch_loss": 4.137599945068359,
+    "ref_loss": 4.137599945068359
+  },
+  "model": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "parent_adapter": "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484",
+  "parent_adapter_sha256": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+  "python": "3.11.15",
+  "run_id": "train_20261222T171418+0700",
+  "signature": {
+    "configs/experiments/e00_pilot.yaml": "dbce53023bc126675fe6c481df24e5efab647ca0de8076aba131e4fc217c6448",
+    "experiments/E02_sft_qlora/implicit_sft_pilot_v1/RUN.md": "62594b2214957e77230ad1e01b6bf8f59aea5ff59176c86d5eabaf16aad463d2",
+    "experiments/E02_sft_qlora/implicit_sft_pilot_v1/data_manifest.json": "af53e9f8102af982bc8b0e984274eb2a50d9a58a84b7cf45a723837e4323832f",
+    "models/checkpoints/E02_fast_20261222T093756+0700/checkpoint-01484/adapter_model.safetensors": "359ad51a30a28d7eb6e44f2dec96762bc496ab723ff4ea87f0c693f6efd9713a",
+    "scripts/training/implicit_sft_pilot.py": "80f62de7122761970e2ea86424f3dc3bf4d522a2731f3a1d0fede0a62795cdcc",
+    "src/domainprompt/training/batched.py": "da3b461a075f7bc2b4aedab68edab43a164b5aa8c52968fdb5c8ca7d34fa0e79",
+    "src/domainprompt/training/qlora.py": "8416fd31c402dfd848c86fcf5cc8457e47d3e2184c76d9cf54666b39ed18faed"
+  },
+  "started": "2026-12-22T17:14:33+07:00",
+  "target_tokens": {
+    "new_train": 10048,
+    "new_val": 2009,
+    "replay_train": 32994,
+    "replay_val": 6938
+  },
+  "torch": "2.8.0+cu128",
+  "versions": {
+    "bitsandbytes": "0.48.2",
+    "peft": "0.17.1",
+    "transformers": "4.57.6"
+  }
+}

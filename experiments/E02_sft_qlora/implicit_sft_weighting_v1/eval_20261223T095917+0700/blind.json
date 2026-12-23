@@ -1,0 +1,1046 @@
+{
+  "W001": {
+    "case": "WGT018-sufficient-vi",
+    "text": "Soạn lại yêu cầu chọn chế độ luật WAF (báo nhầm 0,2%, rủi ro gián đoạn thanh toán cao) cho 2 câu. Không đưa ra hãng."
+  },
+  "W002": {
+    "case": "WGT010-missing-vi",
+    "text": "Ngưỡng lỗi và thời gian chờ trạng thái mở tối đa bao nhiêu ms?"
+  },
+  "W003": {
+    "case": "WGT001-missing-vi",
+    "text": "Bạn có thể gửi số mét vuông của phòng ngủ mà bạn muốn trang trí bằng giấy dán tường không?"
+  },
+  "W004": {
+    "case": "WGT023-missing-en",
+    "text": "What factors should determine the final weight ratio of teacher soft-label loss to gold-label loss in distillation?"
+  },
+  "W005": {
+    "case": "WGT002-sufficient-vi",
+    "text": "Lập lịch rã đông ngăn mát cho gà tây 6 kg (đặt giờ 10:00 Chủ nhật) trong 2 câu. Không nêu hãng."
+  },
+  "W006": {
+    "case": "WGT018-sufficient-vi",
+    "text": "Chọn chế độ luật WAF (báo nhầm 0,2%, rủi ro gián đoạn thanh toán cao) trong 2 câu. Không nêu hãng."
+  },
+  "W007": {
+    "case": "WGT019-sufficient-en",
+    "text": "Pick RAG chunk size and overlap for 400-token FAQ sections (factoid queries) with a 2048-token budget in 3 bullet points without using framework names."
+  },
+  "W008": {
+    "case": "WGT015-sufficient-vi",
+    "text": "Xếp mức cho lỗi đọc không cần đăng nhập làm lộ 500 log nội bộ (không nêu tên chương trình). 2 dòng."
+  },
+  "W009": {
+    "case": "WGT006-sufficient-en",
+    "text": "Calculate the total capacity of 3 10000 mAh batteries connected in series to supply a 60 Wh laptop with 80% efficiency. Include both battery packs and charging cable."
+  },
+  "W010": {
+    "case": "WGT009-sufficient-vi",
+    "text": "Tính Bloom filter cần bao nhiêu bit và mỏng độ nào khi có 2000000 URL và 1% false positive?"
+  },
+  "W011": {
+    "case": "WGT016-sufficient-vi",
+    "text": "Lập ra hai yêu cầu đặt chuẩn TLS 1.3 cho cổng HTTPS (0% client cũ, chính sách nội bộ nghiêm ngặt). Không nêu tên hãng."
+  },
+  "W012": {
+    "case": "WGT005-missing-vi",
+    "text": "Khu sân sau của bạn có diện tích bằng không lớn hơn 10m2 và trồng cây gì đặc biệt không?"
+  },
+  "W013": {
+    "case": "WGT009-missing-en",
+    "text": "How many URLs are checked per second?"
+  },
+  "W014": {
+    "case": "WGT004-sufficient-en",
+    "text": "Calculate 24 servings of 200 ml each from 1 kg of ground coffee at 1:16 brew time. Use 2 lines without brand names."
+  },
+  "W015": {
+    "case": "WGT023-missing-vi",
+    "text": "Báo kết quả mô hình hiện tại (loss nhãn mềm teacher vs loss nhãn thật) và môi trường huấn luyện để đưa ra quyết định chọn tỷ lệ trộn."
+  },
+  "W016": {
+    "case": "WGT004-sufficient-vi",
+    "text": "Tính lượng gam cà phê bột và lít nước cần cho 24 tách loại 200 ml theo tỷ lệ 1:16. Không nêu hãng."
+  },
+  "W017": {
+    "case": "WGT011-missing-en",
+    "text": "What is the maximum time between requests for the public GraphQL product-catalog persisted queries?"
+  },
+  "W018": {
+    "case": "WGT017-sufficient-en",
+    "text": "Explain how to configure PAM SSH max duration for 30 minutes during maintenance without requiring re-authentication of background jobs. Use exactly 2 lines without mentioning vendors."
+  },
+  "W019": {
+    "case": "WGT018-missing-vi",
+    "text": "Đơn vị đang sử dụng WAF nào và có khả năng xử lý được các tệp gốc không?"
+  },
+  "W020": {
+    "case": "WGT009-missing-vi",
+    "text": "Bloom Filter kiểm tra URL bị chặn sử dụng một mảng bit dài bao nhiêu bit? Có bao nhiêu hàm băm được dùng để xác định trùng mã không?"
+  },
+  "W021": {
+    "case": "WGT021-sufficient-en",
+    "text": "Pick offline LLM batch size for 12 GB free VRAM and 512-token max sequences in 2 lines without engine names."
+  },
+  "W022": {
+    "case": "WGT012-missing-vi",
+    "text": "Ngưỡng cảnh báo độ trễ sao chép cần đạt bao nhiêu và thời gian tối đa chờ đợi là bao lâu?"
+  },
+  "W023": {
+    "case": "WGT024-missing-vi",
+    "text": "Báo độ dài tối đa của một vector và số lượng vector cần lưu trữ trong Matryoshka embedding."
+  },
+  "W024": {
+    "case": "WGT021-missing-en",
+    "text": "What GPU batch size should be used for running the offline LLM summarization job?"
+  },
+  "W025": {
+    "case": "WGT019-missing-vi",
+    "text": "Kích thước chunk và độ chồng lấn cần bao nhiêu MB?"
+  },
+  "W026": {
+    "case": "WGT003-sufficient-vi",
+    "text": "Lập lịch dừng sạc nhanh cho xe điện 520 km (từ 340 km, pin 90% và dự phòng 15%) trong 3 gạch đầu dòng. Không nêu hãng."
+  },
+  "W027": {
+    "case": "WGT005-sufficient-en",
+    "text": "Estimate grass seed quantity (g) per square meter for an 85 m² backyard lawn seeded with 25 g/m². Include 2 sentences without brand names."
+  },
+  "W028": {
+    "case": "WGT020-missing-vi",
+    "text": "Ngưỡng tụt hiệu năng bao nhiêu? Mô hình hiện tại đạt mức độ chính xác bao nhiêu?"
+  },
+  "W029": {
+    "case": "WGT010-sufficient-vi",
+    "text": "Chỉnh circuit breaker (lỗi nền 1%, 400 req/s, phục hồi 20 s) trong 3 gạch đầu dòng. Không nêu thư viện."
+  },
+  "W030": {
+    "case": "WGT011-missing-vi",
+    "text": "Lập TTL cache phù hợp với mỗi truy vấn GraphQL cố định trong danh mục sản phẩm công khai."
+  },
+  "W031": {
+    "case": "WGT008-missing-vi",
+    "text": "Báo số lần retry tối đa và thời gian tăng chậm (exponential backoff) sau mỗi lần fail khi gọi webhook thanh toán."
+  },
+  "W032": {
+    "case": "WGT016-missing-vi",
+    "text": "Việc bảo vệ dữ liệu trên cổng HTTPS cần đảm bảo mức độ an toàn nào (ví dụ: yêu cầu sử dụng phiên bản TLS tối thiểu nào và mã hóa dữ liệu bằng phương thức nào)?"
+  },
+  "W033": {
+    "case": "WGT008-sufficient-vi",
+    "text": "Chọn retry và trần backoff cho webhook idempotent có timeout (15 s) trong 2 câu. Không thêm mã."
+  },
+  "W034": {
+    "case": "WGT008-sufficient-vi",
+    "text": "Đưa ra hai câu hỏi đề xuất chọn retry và áp dụng trần backoff cho webhook idempotent có thời gian chờ tối đa 15 giây. Không thêm mã."
+  },
+  "W035": {
+    "case": "WGT020-missing-vi",
+    "text": "Ngưỡng tụt hiệu năng bao nhiêu điểm và trên đó mô hình sẽ tự động huấn luyện lại?"
+  },
+  "W036": {
+    "case": "WGT004-sufficient-en",
+    "text": "Calculate 24 servings of 200 ml each from 1 kg of ground coffee and 32 oz of water at a 1:16 ratio. Name no brands. Use 2 lines."
+  },
+  "W037": {
+    "case": "WGT003-missing-vi",
+    "text": "Bản thân xe điện có bao nhiêu watt và chạy được bao lâu?"
+  },
+  "W038": {
+    "case": "WGT011-sufficient-vi",
+    "text": "Đưa ra 2 lựa chọn TTL cache cho GraphQL công khai với thời gian trễ tối đa 60 s và không tự xóa dữ liệu. Không nêu hãng."
+  },
+  "W039": {
+    "case": "WGT007-missing-en",
+    "text": "What are the available databases and their sizes per instance?"
+  },
+  "W040": {
+    "case": "WGT008-missing-en",
+    "text": "What is the maximum number of retries and minimum delay between attempts?"
+  },
+  "W041": {
+    "case": "WGT020-sufficient-vi",
+    "text": "Đặt ngưỡng tự train lại (trễ nhãn 7 ngày, chi phí thấp, chịu tụt 2% F1) trong 2 câu. Không nêu công cụ."
+  },
+  "W042": {
+    "case": "WGT013-sufficient-en",
+    "text": "Suggest 3 bullet points for setting up 24/7 self-service unlock of MFA locks on customer accounts without requiring a hard lockout. Name no vendors."
+  },
+  "W043": {
+    "case": "WGT023-missing-vi",
+    "text": "Báo giá mô hình cần bao nhiêu lớp, mỗi lớp có 1000 điểm hay 2000 điểm?"
+  },
+  "W044": {
+    "case": "WGT019-sufficient-vi",
+    "text": "Chọn chunk và overlap cho RAG (FAQ 400 token, hỏi ngắn, tối đa 2048 token). 3 gạch đầu dòng, không nêu framework."
+  },
+  "W045": {
+    "case": "WGT024-missing-en",
+    "text": "Which dimensions of the input should be kept after truncating?"
+  },
+  "W046": {
+    "case": "WGT016-missing-en",
+    "text": "What are the minimum requirements for the minimum TLS version and cipher-suite baseline of the public HTTPS gateway?"
+  },
+  "W047": {
+    "case": "WGT010-sufficient-vi",
+    "text": "Lập yêu cầu chỉnh circuit breaker (lỗi nền 1%, 400 req/s, phục hồi 20 s). 3 gạch đầu dòng, không nêu thư viện."
+  },
+  "W048": {
+    "case": "WGT008-sufficient-en",
+    "text": "Set HTTP retry and backoff limits for an idempotent webhook with a 15-second caller timeout. Include 2 sentences without code."
+  },
+  "W049": {
+    "case": "WGT013-missing-vi",
+    "text": "Báo số lần nhập sai MFA tối đa và thời gian khóa tạm thời cho ứng dụng web cần bao nhiêu thông tin?"
+  },
+  "W050": {
+    "case": "WGT016-sufficient-vi",
+    "text": "Đặt chuẩn TLS 1.3 cho cổng HTTPS (0% client cũ, chính sách nội bộ nghiêm ngặt) trong 2 câu. Không nêu hãng."
+  },
+  "W051": {
+    "case": "WGT017-missing-en",
+    "text": "What is the maximum duration in minutes for a privileged production SSH session?"
+  },
+  "W052": {
+    "case": "WGT003-missing-en",
+    "text": "How far will you be driving, what kind of charger can your vehicle use, and how long does it take to charge?"
+  },
+  "W053": {
+    "case": "WGT015-missing-en",
+    "text": "Could you provide details such as the reported impact, exploitability score, and current status of the new bug-bounty vulnerability?"
+  },
+  "W054": {
+    "case": "WGT019-sufficient-vi",
+    "text": "Chọn chunk và overlap cho RAG (FAQ 400 token, câu hỏi ngắn, tối đa 2048 tokens). 3 gạch đầu dòng, không nêu framework."
+  },
+  "W055": {
+    "case": "WGT001-missing-en",
+    "text": "How wide is your room in meters?"
+  },
+  "W056": {
+    "case": "WGT004-missing-en",
+    "text": "How much caffeine do you need per cup?"
+  },
+  "W057": {
+    "case": "WGT019-missing-en",
+    "text": "What are the maximum document length and number of documents?"
+  },
+  "W058": {
+    "case": "WGT023-sufficient-vi",
+    "text": "Lập ra 2 yêu cầu chọn tỷ lệ chưng cất (teacher 94%, nhãn gốc sạch, student nhỏ hơn 3×). Không nêu thư viện."
+  },
+  "W059": {
+    "case": "WGT015-sufficient-en",
+    "text": "Rate an unauthenticated read-only leak affecting 500 internal logs without PII in 2 lines. Name neither the program nor the data."
+  },
+  "W060": {
+    "case": "WGT019-missing-en",
+    "text": "How many tokens per document are you planning to index?"
+  },
+  "W061": {
+    "case": "WGT018-sufficient-en",
+    "text": "Explain why picking WAF rule mode under 0.2% false positives and high checkout-outage risk should be prioritized over other options for your organization. Use exactly 2 sentences without mentioning any vendors."
+  },
+  "W062": {
+    "case": "WGT012-missing-en",
+    "text": "What is the acceptable delay window for replication lag?"
+  },
+  "W063": {
+    "case": "WGT010-sufficient-en",
+    "text": "Explain how to tune a circuit breaker with 1% baseline error, 400 requests per second, and 20 seconds of recovery time. Use 3 bullet points without mentioning library names."
+  },
+  "W064": {
+    "case": "WGT022-sufficient-vi",
+    "text": "Tính cỡ mẫu A/B test cho CTR nền 4%, MDE 0,5% và alpha 5%. Tối thiểu 80% xác suất đạt được. 2 dòng. Không nêu thư viện."
+  },
+  "W065": {
+    "case": "WGT014-missing-en",
+    "text": "What is your organization’s policy for retention of immutable security audit logs?"
+  },
+  "W066": {
+    "case": "WGT013-missing-en",
+    "text": "What should be the failed-MFA lockout threshold and cooldown duration for the web app?"
+  },
+  "W067": {
+    "case": "WGT001-sufficient-vi",
+    "text": "Tính số cuộn giấy dán tường dùng cho 36 m² tường với chiều dài cuộn 5,3 m² và hao hụt 10%. Giữ nguyên hãng."
+  },
+  "W068": {
+    "case": "WGT006-missing-vi",
+    "text": "Laptop có độ dài pin dự phòng tối thiểu bao nhiêu và chạy được bao lâu khi không sạc?"
+  },
+  "W069": {
+    "case": "WGT021-sufficient-vi",
+    "text": "Chọn batch LLM ngoại tuyến (12 GB VRAM trống, chuỗi tối đa 512 token) trong 2 dòng. Không nêu engine."
+  },
+  "W070": {
+    "case": "WGT018-missing-en",
+    "text": "What are the current attack vectors and threat intelligence for your organization?"
+  },
+  "W071": {
+    "case": "WGT006-missing-vi",
+    "text": "Laptop có độ dài pin dự phòng tối thiểu bao nhiêu giờ?"
+  },
+  "W072": {
+    "case": "WGT009-missing-vi",
+    "text": "Mô tả kích thước mảng bit và số hàm băm cần thiết để lưu trữ Bloom filter kiểm tra URL bị chặn trong một mảng nhị phân."
+  },
+  "W073": {
+    "case": "WGT015-sufficient-vi",
+    "text": "Lập cấu trúc bảng xếp mức cho lỗi đọc không cần đăng nhập làm lộ 500 log nội bộ. Bảng có 2 dòng, không nêu tên chương trình."
+  },
+  "W074": {
+    "case": "WGT007-missing-vi",
+    "text": "Tổng số lượng tài khoản và tổng số lượng request mỗi ngày của ứng dụng API là bao nhiêu?"
+  },
+  "W075": {
+    "case": "WGT007-sufficient-en",
+    "text": "Size each of 12 API replicas' DB pool with 200 max connections (20 reserved). Use 3 bullet points without code."
+  },
+  "W076": {
+    "case": "WGT009-sufficient-vi",
+    "text": "Tính Bloom filter cần bao nhiêu bit và độ dài mảng?"
+  },
+  "W077": {
+    "case": "WGT007-missing-en",
+    "text": "What are the expected usage patterns and resource limits of each API service?"
+  },
+  "W078": {
+    "case": "WGT012-sufficient-vi",
+    "text": "Đặt cảnh báo lag CDC khi đỉnh thường 10 s và SLA 120 s. 2 dòng. Không nêu công cụ."
+  },
+  "W079": {
+    "case": "WGT009-missing-en",
+    "text": "How many URLs are checked per second? How often do you want to check them?"
+  },
+  "W080": {
+    "case": "WGT004-missing-en",
+    "text": "How much ground coffee do you need for one cup? How long should each session last?"
+  },
+  "W081": {
+    "case": "WGT024-missing-en",
+    "text": "Which dimensions are available on your target device?"
+  },
+  "W082": {
+    "case": "WGT002-sufficient-en",
+    "text": "Suggest a refrigeration plan for a 6 kg frozen turkey to cook on Sunday at 10:00. Name no brands."
+  },
+  "W083": {
+    "case": "WGT009-missing-vi",
+    "text": "Mô tả Bloom Filter để xác định kích thước mảng bit và số hàm băm cần thiết."
+  },
+  "W084": {
+    "case": "WGT014-missing-en",
+    "text": "What policy governs retention of immutable security audit logs?"
+  },
+  "W085": {
+    "case": "WGT013-sufficient-en",
+    "text": "Propose 3 bulletproof steps for customers to unlock their account without contacting support, including 24/7 self-service resets and no hard locks. Name no vendors."
+  },
+  "W086": {
+    "case": "WGT011-missing-en",
+    "text": "What is the expected query hit rate and how long do you want to keep data?"
+  },
+  "W087": {
+    "case": "WGT004-missing-en",
+    "text": "How much ground coffee and volume of water are needed for brewing enough tea for your morning meeting?"
+  },
+  "W088": {
+    "case": "WGT014-missing-vi",
+    "text": "Đơn vị nào đề xuất thời hạn lưu trữ tối thiểu cho nhật ký kiểm toán bảo mật bất biến tại kho lưu trữ?"
+  },
+  "W089": {
+    "case": "WGT013-missing-vi",
+    "text": "Báo quy định số lần nhập sai MFA tối đa và thời gian khóa tạm thời tối thiểu cho ứng dụng web."
+  },
+  "W090": {
+    "case": "WGT011-sufficient-en",
+    "text": "Recommend cache TTL for public GraphQL queries (allowing 60 s staleness) without active purging. Use 2 sentences without vendor names."
+  },
+  "W091": {
+    "case": "WGT024-missing-en",
+    "text": "Which dimensions are available and how many samples do you have?"
+  },
+  "W092": {
+    "case": "WGT012-sufficient-vi",
+    "text": "Đặt cảnh báo lag CDC (đỉnh thường 10 s, SLA 120 s) trong vòng 2 dòng. Không nêu công cụ."
+  },
+  "W093": {
+    "case": "WGT016-missing-en",
+    "text": "What are the security requirements and network infrastructure limitations of your public HTTPS gateway?"
+  },
+  "W094": {
+    "case": "WGT001-sufficient-en",
+    "text": "Calculate wallpaper rolls for 36 m² net wall area from 5.3 m² rolls with 10% waste per line, 2 lines, without brand names."
+  },
+  "W095": {
+    "case": "WGT021-missing-en",
+    "text": "What is the maximum memory available on each node?"
+  },
+  "W096": {
+    "case": "WGT020-missing-en",
+    "text": "What is the current accuracy baseline for your fraud classifier?"
+  },
+  "W097": {
+    "case": "WGT018-missing-vi",
+    "text": "Bạn có thể gửi thông tin về quyết định để lập quy trình phát hiện WAF mới như thời gian chờ trước khi thực thi cảnh báo và thời gian chờ trước khi thực thi chặn không?"
+  },
+  "W098": {
+    "case": "WGT018-sufficient-en",
+    "text": "Recommend WAF rule mode for 0.2% false positives and high checkout-outage risk in 2 sentences without mentioning vendors."
+  },
+  "W099": {
+    "case": "WGT005-missing-vi",
+    "text": "Khu sân sau của bạn có diện tích bằng mét không?"
+  },
+  "W100": {
+    "case": "WGT023-sufficient-vi",
+    "text": "Chọn tỷ lệ chưng cất (teacher 94%, nhãn gốc sạch, student nhỏ hơn 3×) trong 2 câu. Không nêu thư viện."
+  },
+  "W101": {
+    "case": "WGT015-sufficient-en",
+    "text": "Could you provide the exact list of 500 internal log entries affected by the unauthenticated read-only leak for rating?"
+  },
+  "W102": {
+    "case": "WGT009-missing-en",
+    "text": "How many elements should the Bloom filter store and what size hash functions are available?"
+  },
+  "W103": {
+    "case": "WGT001-sufficient-vi",
+    "text": "Tính lượng giấy dán tường cần dùng cho 36 m² tường với cuộn 5,3 m² và hao hụt 10%. Giữ nguyên hãng."
+  },
+  "W104": {
+    "case": "WGT020-missing-en",
+    "text": "What is the current accuracy baseline for your fraud detection model?"
+  },
+  "W105": {
+    "case": "WGT006-sufficient-vi",
+    "text": "Lập ra hai dòng yêu cầu chọn pin dự phòng (Wh) cho laptop pin 60 Wh cần sạc đầy 3 lần với hiệu suất 80%. Không nêu tên hãng."
+  },
+  "W106": {
+    "case": "WGT007-sufficient-vi",
+    "text": "Chọn pool DB cho 12 replica API chia sẻ 200 kết nối tối đa (chừa 20 quản trị). 3 gạch đầu dòng, không mã."
+  },
+  "W107": {
+    "case": "WGT001-sufficient-en",
+    "text": "Calculate the number of 5.3 m² rolls needed for 36 m² of net wall area with 10% wastage per roll. Use 2 lines without mentioning brands."
+  },
+  "W108": {
+    "case": "WGT002-missing-en",
+    "text": "How big will the thaw window be for your frozen turkey?"
+  },
+  "W109": {
+    "case": "WGT023-sufficient-en",
+    "text": "Recommend a distillation mix ratio for a 94% teacher, clean gold labels, and a 3× smaller student in 2 sentences without library names."
+  },
+  "W110": {
+    "case": "WGT010-missing-en",
+    "text": "What is the maximum outage duration of your application?"
+  },
+  "W111": {
+    "case": "WGT012-sufficient-en",
+    "text": "Set CDC lag alerts for 10 s normal peak lag and a 120 s analytics SLA in 2 lines without mentioning tool names."
+  },
+  "W112": {
+    "case": "WGT013-sufficient-vi",
+    "text": "Đặt ngưỡng MFA khi tự khôi phục 24/7 và không khóa cứng. 3 gạch đầu dòng. Không nêu hãng."
+  },
+  "W113": {
+    "case": "WGT022-missing-en",
+    "text": "How many variants will be tested and what is the minimum required sample size?"
+  },
+  "W114": {
+    "case": "WGT001-sufficient-vi",
+    "text": "Tính lượng giấy dán tường cần dùng cho 36 m² tường với chiều dài cuộn 5,3 m² và mất 10% do hao mòn. Giữ nguyên đơn vị đo bằng m². Không nêu hãng."
+  },
+  "W115": {
+    "case": "WGT021-sufficient-vi",
+    "text": "Lập đề xuất chọn lựa batch LLM ngoại tuyến (12 GB VRAM trống, chuỗi tối đa 512 token) thành 2 dòng. Không nêu lựa chọn engine."
+  },
+  "W116": {
+    "case": "WGT003-sufficient-en",
+    "text": "Plan 3 charging stops for a 520 km EV trip with 340 km range, 90% start charge, and 15% buffer in 3 bullet points. Name no brands."
+  },
+  "W117": {
+    "case": "WGT005-sufficient-vi",
+    "text": "Tính lượng hạt giống cỏ gieo dặm sân 85 m² khi mật độ 25 g/m²? Câu trả lời: 20 kg."
+  },
+  "W118": {
+    "case": "WGT003-sufficient-vi",
+    "text": "Lập lịch dừng sạc nhanh cho chuyến xe điện 520 km (tầm 340 km, pin đầu 90%, dự phòng 15%) trong 3 gạch đầu dòng. Không nêu hãng."
+  },
+  "W119": {
+    "case": "WGT002-sufficient-vi",
+    "text": "Lập lịch rã đông ngăn mát cho gà tây 6 kg vào 10:00 Chủ nhật. 2 câu. Không nêu hãng."
+  },
+  "W120": {
+    "case": "WGT014-sufficient-vi",
+    "text": "Đề xuất 2 câu yêu cầu lập chính sách lưu audit log bất biến trong vòng 365 ngày và 7 năm. Không nêu tên hãng."
+  },
+  "W121": {
+    "case": "WGT014-missing-en",
+    "text": "What is your organization’s policy on retention of immutable security audit logs?"
+  },
+  "W122": {
+    "case": "WGT015-missing-vi",
+    "text": "Báo cáo lỗ hổng bug-bounty đã được cập nhật khi nào và có bao nhiêu phiên bản khác nhau?"
+  },
+  "W123": {
+    "case": "WGT006-sufficient-en",
+    "text": "How long does your battery last?"
+  },
+  "W124": {
+    "case": "WGT017-missing-en",
+    "text": "What is the minimum duration of privilege escalation?"
+  },
+  "W125": {
+    "case": "WGT005-missing-en",
+    "text": "How big is your backyard in square meters?"
+  },
+  "W126": {
+    "case": "WGT015-missing-vi",
+    "text": "Báo cáo lỗ hổng bug-bounty của bạn có bao nhiêu dòng và nội dung chính là gì?"
+  },
+  "W127": {
+    "case": "WGT020-sufficient-en",
+    "text": "Propose auto-retraining triggers for 7 days with low GPU costs and a 2% F1 drop threshold. Include 2 sentences without tool names."
+  },
+  "W128": {
+    "case": "WGT015-missing-en",
+    "text": "Could you provide details such as the reported impact, exploitability score, and any mitigating factors?"
+  },
+  "W129": {
+    "case": "WGT009-sufficient-en",
+    "text": "Size a Bloom filter for 2000000 URLs with a 1% false-positive rate in 2 lines without code."
+  },
+  "W130": {
+    "case": "WGT003-missing-en",
+    "text": "How far will you be driving, what kind of battery does your car have, and how much range do you want to cover?"
+  },
+  "W131": {
+    "case": "WGT002-missing-en",
+    "text": "How big will your frozen turkey be?"
+  },
+  "W132": {
+    "case": "WGT009-sufficient-vi",
+    "text": "Lập trình Bloom filter để lưu trữ 2000000 URL với tỷ lệ false positive 1%. Mỗi lần tìm kiếm, trả về một mảng có thể chứa một hoặc nhiều URL đã được tìm thấy. Không dùng mã."
+  },
+  "W133": {
+    "case": "WGT016-sufficient-en",
+    "text": "Could you share the current client list, server list, and network topology?"
+  },
+  "W134": {
+    "case": "WGT008-sufficient-en",
+    "text": "Explain how to configure HTTP retry limits and duration for an idempotent webhook with a 15-second caller timeout. Use exactly 2 sentences without code."
+  },
+  "W135": {
+    "case": "WGT014-sufficient-vi",
+    "text": "Lập chính sách lưu audit log bất biến 365 ngày nóng và 7 năm lạnh trong vòng 2 câu. Không nêu hãng."
+  },
+  "W136": {
+    "case": "WGT023-missing-vi",
+    "text": "Bạn có thể gửi thông tin về loss nhãn mềm teacher và loss nhãn thật để mình tính toán hợp lý không?"
+  },
+  "W137": {
+    "case": "WGT005-missing-en",
+    "text": "How big is your backyard in square meters so I can estimate the required kilograms of grass seed?"
+  },
+  "W138": {
+    "case": "WGT013-missing-vi",
+    "text": "Đơn vị quy định số lần nhập sai MFA tối đa và thời gian khóa tạm thời cho ứng dụng web là bao nhiêu?"
+  },
+  "W139": {
+    "case": "WGT006-missing-en",
+    "text": "What is your current battery life on a full charge?"
+  },
+  "W140": {
+    "case": "WGT017-sufficient-en",
+    "text": "Set PAM SSH max duration for 30 min maintenance tasks without killing background jobs. Use 2 lines. Exclude vendor names."
+  },
+  "W141": {
+    "case": "WGT013-missing-en",
+    "text": "What are your security requirements and how many login failures per hour should trigger a lockout?"
+  },
+  "W142": {
+    "case": "WGT003-sufficient-vi",
+    "text": "Lập kế hoạch lên lịch dừng sạc nhanh cho chuyến xe điện dài 520 km (điểm cuối 340 km, pin đầy 90% và dự phòng 15%) trong vòng 3 gạch đầu dòng. Không đề cập đến hãng."
+  },
+  "W143": {
+    "case": "WGT016-sufficient-en",
+    "text": "Could you provide the exact technical requirements for setting a TLS 1.3 baseline supporting 0% legacy clients at the organization level?"
+  },
+  "W144": {
+    "case": "WGT017-sufficient-vi",
+    "text": "Đặt thời lượng phiên PAM SSH cho tác vụ 30 phút (xác thực lại không tắt job nền). 2 dòng. Không nêu hãng."
+  },
+  "W145": {
+    "case": "WGT024-sufficient-en",
+    "text": "Pick Matryoshka dimension for 5000000 vectors in 8 GB RAM with at most 2% recall drop in 2 lines without vector-DB names."
+  },
+  "W146": {
+    "case": "WGT024-missing-vi",
+    "text": "Số lượng chiều nào cần giữ để duy trì tính toán hiệu quả khi chuyển từ một vector tìm kiếm Matryoshka embedding đến vector gốc?"
+  },
+  "W147": {
+    "case": "WGT006-missing-en",
+    "text": "What voltage does your laptop require?"
+  },
+  "W148": {
+    "case": "WGT011-sufficient-vi",
+    "text": "Đưa ra 2 lựa chọn TTL cache cho GraphQL công khai với thời gian chấp nhận trễ tối đa 60 s và không tự xóa dữ liệu. Không nêu hãng."
+  },
+  "W149": {
+    "case": "WGT014-sufficient-en",
+    "text": "Write a proposal planning an immutable audit log retention policy with 365-day hot and 7-year cold archive rules. Use exactly 2 sentences and avoid mentioning vendors."
+  },
+  "W150": {
+    "case": "WGT008-missing-en",
+    "text": "What value should be assigned to the retry count and what maximum delay cap should apply for the outbound payment-webhook HTTP client?"
+  },
+  "W151": {
+    "case": "WGT001-sufficient-en",
+    "text": "Calculate wallpaper rolls for 36 m² net wall area from 5.3 m² rolls with 10% waste, 2 lines without brand names."
+  },
+  "W152": {
+    "case": "WGT017-sufficient-vi",
+    "text": "Đặt yêu cầu đặt thời lượng phiên PAM SSH cho tác vụ 30 phút (xác thực lại không tắt job nền). Sử dụng 2 dòng văn bản. Không nêu hãng."
+  },
+  "W153": {
+    "case": "WGT002-missing-vi",
+    "text": "Khi nào bạn cần rã đông con gà tây đông lạnh tại ngăn mát để đảm bảo an toàn?"
+  },
+  "W154": {
+    "case": "WGT024-sufficient-vi",
+    "text": "Chọn chiều Matryoshka (5000000 vector, RAM 8 GB, tụt tối đa 2% recall) trong 2 dòng. Không nêu DB."
+  },
+  "W155": {
+    "case": "WGT002-sufficient-en",
+    "text": "Suggest a recipe for cooking a 6 kg frozen turkey on Sunday at 10:00 using common ingredients. Use fewer than 2 sentences without mentioning brands."
+  },
+  "W156": {
+    "case": "WGT001-missing-en",
+    "text": "How wide and tall is your room?"
+  },
+  "W157": {
+    "case": "WGT023-missing-en",
+    "text": "How many labels are there per source token?"
+  },
+  "W158": {
+    "case": "WGT021-missing-vi",
+    "text": "Bạn muốn chọn kích thước batch GPU nào để chạy tác vụ tóm tắt LLM ngoại tuyến?"
+  },
+  "W159": {
+    "case": "WGT022-missing-vi",
+    "text": "Báo cáo hiện tại có số lượng người dùng cuối và mức độ tương tác của từng nhánh không?"
+  },
+  "W160": {
+    "case": "WGT012-sufficient-vi",
+    "text": "Đặt yêu cầu đặt cảnh báo lag CDC (đỉnh thường 10 s, SLA 120 s). 2 dòng, không nêu lựa chọn công cụ."
+  },
+  "W161": {
+    "case": "WGT013-sufficient-en",
+    "text": "Explain how customers can manage their own account password resets at 24/7 without requiring a hard lockout. Include 3 bullet points of information without mentioning vendors."
+  },
+  "W162": {
+    "case": "WGT022-missing-vi",
+    "text": "Báo cáo hiện tại có số lượng người dùng và mức độ tương tác của nhóm mẫu không?"
+  },
+  "W163": {
+    "case": "WGT008-missing-en",
+    "text": "What is the maximum number of retries and minimum delay between each attempt?"
+  },
+  "W164": {
+    "case": "WGT002-missing-vi",
+    "text": "Khi nào nên giảm nhiệt và mở cửa ngăn mát để rã đông an toàn?"
+  },
+  "W165": {
+    "case": "WGT005-sufficient-vi",
+    "text": "Tính lượng hạt giống cỏ gieo dặm sân 85 m² khi mật độ 25 g/m². Tách hai câu trả lời. Không nêu hãng."
+  },
+  "W166": {
+    "case": "WGT006-missing-vi",
+    "text": "Lượng pin dự phòng tối thiểu (Wh) cần thiết cho một chiếc laptop khi đi cắm trại?"
+  },
+  "W167": {
+    "case": "WGT003-sufficient-en",
+    "text": "Outline 3 bullet points about planning fast-charging stops for a 520 km EV trip with 340 km range, 90% initial charge, and 15% buffer. Constraints: no brand names; do not use diagrams."
+  },
+  "W168": {
+    "case": "WGT010-sufficient-en",
+    "text": "Tune a circuit breaker for 1% baseline error, 400 req/s, and 20 s recovery time in 3 bullet points without library names."
+  },
+  "W169": {
+    "case": "WGT012-missing-en",
+    "text": "What alert threshold should be set for replication lag on the analytics CDC pipeline?"
+  },
+  "W170": {
+    "case": "WGT023-sufficient-en",
+    "text": "Recommend a distillation mix ratio for a 94% teacher, clean gold labels, and a 3× smaller student. Use 2 sentences without library names."
+  },
+  "W171": {
+    "case": "WGT019-sufficient-vi",
+    "text": "Lập kế hoạch chọn chunk và overlap cho mục FAQ 400 token, hỏi ngắn và tối đa 2048 tokens. 3 gạch đầu dòng, không nêu lựa chọn framework."
+  },
+  "W172": {
+    "case": "WGT014-sufficient-vi",
+    "text": "Lập chính sách lưu audit log bất biến 365 ngày (nhiệt) và 7 năm (lạnh), 2 câu. Không nêu hãng."
+  },
+  "W173": {
+    "case": "WGT015-missing-vi",
+    "text": "Bạn có thể dán nội dung báo cáo lỗ hổng bug-bounty của mình không để tôi phân tích mức độ nghiêm trọng?"
+  },
+  "W174": {
+    "case": "WGT009-sufficient-en",
+    "text": "Explain how to size a Bloom filter for 2000000 URLs with a 1% false-positive rate under the constraint of 2 lines without code."
+  },
+  "W175": {
+    "case": "WGT007-sufficient-en",
+    "text": "Size each of 12 API replicas' DB pool with 200 max connections (20 reserved). Include 3 bullet points without code."
+  },
+  "W176": {
+    "case": "WGT016-missing-en",
+    "text": "What are your organization’s security requirements and current infrastructure setup?"
+  },
+  "W177": {
+    "case": "WGT005-missing-vi",
+    "text": "Khu sân sau của bạn có diện tích m2 không để mình估算 lượng hạt giống cỏ cần?"
+  },
+  "W178": {
+    "case": "WGT015-sufficient-en",
+    "text": "Rate an unauthenticated read-only leak affecting 500 internal logs without PII, 2 lines, no program names."
+  },
+  "W179": {
+    "case": "WGT024-sufficient-en",
+    "text": "Rephrase the requirement to compute Matryoshka dimension for 5000000 vectors in 8 GB RAM under the constraint of at most 2% drop in recall. Use exactly 2 lines without mentioning vector-DB names."
+  },
+  "W180": {
+    "case": "WGT005-sufficient-en",
+    "text": "Estimate how many grams of grass seed per square meter are needed for an 85 m² backyard lawn seeded with 25 grams per square meter. Use 2 sentences without mentioning brands."
+  },
+  "W181": {
+    "case": "WGT024-sufficient-vi",
+    "text": "Lập đề xuất chọn chiều Matryoshka (5000000 vector, RAM 8 GB, tụt tối đa 2% recall) thành 2 dòng. Không đưa ra DB."
+  },
+  "W182": {
+    "case": "WGT020-missing-en",
+    "text": "What metric to use for evaluating the performance drop between two versions of the fraud classifier?"
+  },
+  "W183": {
+    "case": "WGT004-sufficient-en",
+    "text": "Calculate the amount of ground coffee and water needed for 24 servings of 200 ml each at a 1:16 ratio. Use 2 lines without mentioning brands."
+  },
+  "W184": {
+    "case": "WGT012-sufficient-en",
+    "text": "Recommend CDC alert thresholds based on 10 s normal peaks and an 120 s analytics SLA. Use 2 lines without tool names."
+  },
+  "W185": {
+    "case": "WGT015-missing-en",
+    "text": "Could you provide the details of the newly submitted bug-bounty vulnerability report so I can assign a severity tier?"
+  },
+  "W186": {
+    "case": "WGT022-sufficient-vi",
+    "text": "Lập trình lượng tử: Tính cỡ mẫu A/B test (CTR nền 4%, MDE 0,5%, alpha 5%, power 80%). 2 dòng, không nêu thư viện."
+  },
+  "W187": {
+    "case": "WGT022-sufficient-vi",
+    "text": "Tính cỡ mẫu A/B test (CTR nền 4%, MDE 0,5%, alpha 5%, power 80%) trong 2 dòng. Không nêu thư viện."
+  },
+  "W188": {
+    "case": "WGT022-missing-en",
+    "text": "How many variants will be tested, what is the minimum required sample size, and what is your confidence level?"
+  },
+  "W189": {
+    "case": "WGT017-missing-en",
+    "text": "What is the average daily usage of this system, how many users are on it at once, and what is the current infrastructure?"
+  },
+  "W190": {
+    "case": "WGT002-missing-vi",
+    "text": "Khi nào bạn muốn rã đông và bảo quản gà tây đông lạnh trong ngăn mát?"
+  },
+  "W191": {
+    "case": "WGT011-missing-vi",
+    "text": "Các truy vấn GraphQL cố định cần lưu trữ trong TTL cache có độ dài tối đa bao nhiêu giây?"
+  },
+  "W192": {
+    "case": "WGT016-sufficient-en",
+    "text": "Set a TLS 1.3 baseline for 0% legacy clients within an exact 2-sentence policy framework, avoiding vendor names."
+  },
+  "W193": {
+    "case": "WGT002-sufficient-vi",
+    "text": "Soạn thảo yêu cầu lập lịch rã đông ngăn mát cho gà tây 6 kg vào lúc 10:00 Chủ nhật. Chỉ dùng 2 câu và không nêu hãng."
+  },
+  "W194": {
+    "case": "WGT002-sufficient-en",
+    "text": "Schedule a 6 kg frozen turkey for cooking on Sunday at 10:00 using the default recipe without brand names."
+  },
+  "W195": {
+    "case": "WGT013-missing-en",
+    "text": "What are the minimum lockout thresholds and durations for failed MFA?"
+  },
+  "W196": {
+    "case": "WGT018-missing-vi",
+    "text": "Đơn vị đang sử dụng WAF nào và có khả năng xử lý được các tệp từ 10MB trở lên không?"
+  },
+  "W197": {
+    "case": "WGT002-missing-en",
+    "text": "How big is your freezer?"
+  },
+  "W198": {
+    "case": "WGT023-missing-en",
+    "text": "What are the exact ground-truth labels for the training set of the model to be distilled?"
+  },
+  "W199": {
+    "case": "WGT018-sufficient-en",
+    "text": "Recommend WAF rule mode for 0.2% false positives and high checkout-outage risk under 2 sentences without mentioning vendors."
+  },
+  "W200": {
+    "case": "WGT001-missing-vi",
+    "text": "Bạn có thể cung cấp số mét vuông của phòng ngủ và giá tiền mỗi mét không?"
+  },
+  "W201": {
+    "case": "WGT011-missing-vi",
+    "text": "Các truy vấn GraphQL cố định cần lưu trữ trong TTL cache có độ dài tối đa bao nhiêu ms?"
+  },
+  "W202": {
+    "case": "WGT013-sufficient-vi",
+    "text": "Lập yêu cầu đặt ngưỡng khóa MFA cho khách hàng khi có tự khôi phục 24/7 và không khóa cứng. 3 gạch đầu dòng, không nêu hãng."
+  },
+  "W203": {
+    "case": "WGT021-sufficient-en",
+    "text": "Recommend an offline LLM batch size for 12 GB of free VRAM and 512 tokens per sequence on a 4GB GPU with 8GB memory. Return 2 lines without mentioning any engines."
+  },
+  "W204": {
+    "case": "WGT024-missing-vi",
+    "text": "Báo độ dài tối đa của một vector trong tập dữ liệu và số lượng vector để tính độ dài tối thiểu của một vector tìm kiếm Matryoshka embedding."
+  },
+  "W205": {
+    "case": "WGT012-sufficient-en",
+    "text": "Explain how to configure CDC lag alerts with a 10-second normal peak lag and an 120-second analytics SLA. Use exactly 2 lines without mentioning tool names."
+  },
+  "W206": {
+    "case": "WGT004-missing-vi",
+    "text": "Bạn có thể gửi số lượng người tham dự buổi họp và đơn vị đo của cà phê bột không?"
+  },
+  "W207": {
+    "case": "WGT022-sufficient-en",
+    "text": "Size an A/B test with 4% baseline CTR, 0.5% MDE, 5% alpha, and 80% power in 2 lines without package names."
+  },
+  "W208": {
+    "case": "WGT008-sufficient-vi",
+    "text": "Lập ra hai câu hỏi chọn retry và trần backoff cho webhook idempotent với thời gian chờ 15s. Không thêm mã."
+  },
+  "W209": {
+    "case": "WGT004-missing-vi",
+    "text": "Bạn có thể gửi số lượng người参加 buổi họp sáng nay để mình tính nhé?"
+  },
+  "W210": {
+    "case": "WGT020-sufficient-vi",
+    "text": "Lập lại yêu cầu đặt ngưỡng tự train lại (trễ nhãn 7 ngày, chi phí thấp, chịu tụt 2% F1). Chỉ viết 2 câu mà không nêu công cụ."
+  },
+  "W211": {
+    "case": "WGT014-sufficient-en",
+    "text": "Plan an immutable audit log retention policy for 365 days hot (1 year) vs 7 years cold archive (24 months). Include no vendor names."
+  },
+  "W212": {
+    "case": "WGT018-sufficient-vi",
+    "text": "Lập ra 2 đề xuất lựa chọn chế độ luật WAF (báo nhầm 0,2%, rủi ro gián đoạn thanh toán cao) cho đối tác. Không nêu hãng."
+  },
+  "W213": {
+    "case": "WGT007-missing-vi",
+    "text": "Tổng số lượng tài khoản và tổng số lượng request của một instance API được bao nhiêu?"
+  },
+  "W214": {
+    "case": "WGT014-missing-vi",
+    "text": "Đơn vị nào có quy định về thời hạn lưu trữ nhật ký kiểm toán bảo mật bất biến trong kho lưu trữ?"
+  },
+  "W215": {
+    "case": "WGT019-sufficient-en",
+    "text": "Suggest RAG chunk size and overlap for 400-token FAQ sections, factoid queries, and a 2048-token budget. Use 3 bullet points without framework names."
+  },
+  "W216": {
+    "case": "WGT003-missing-vi",
+    "text": "Báo số lần dừng sạc ngắn vừa đủ để đầy 8 giờ hôm mai, giả sử mức tiêu thụ ổn định."
+  },
+  "W217": {
+    "case": "WGT020-missing-vi",
+    "text": "Từ số lượng mẫu và độ chính xác hiện tại, bạn muốn đặt ngưỡng nào cho việc tự động huấn luyện lại mô hình?"
+  },
+  "W218": {
+    "case": "WGT011-sufficient-vi",
+    "text": "Lập ra 2 yêu cầu chọn TTL cache cho GraphQL công khai với thời gian tối đa 60 s và không tự xóa dữ liệu. Không nêu tên hãng."
+  },
+  "W219": {
+    "case": "WGT004-sufficient-vi",
+    "text": "Tính lượng gam cà phê bột và lít nước cần cho 24 tách loại 200 ml theo tỷ lệ 1:16. Giữ nguyên đơn vị đo."
+  },
+  "W220": {
+    "case": "WGT023-sufficient-en",
+    "text": "Suggest a recipe for training on a 94% teacher, clean gold labels, and a 3× smaller student dataset. Give exactly 2 sentences without mentioning library names."
+  },
+  "W221": {
+    "case": "WGT022-sufficient-en",
+    "text": "Write a proposal sizing an A/B testing experiment with a 4% baseline conversion rate, 0.5% mean drift error, 5% significance level, and 80% statistical power. Use exactly 2 lines without mentioning package names."
+  },
+  "W222": {
+    "case": "WGT006-sufficient-en",
+    "text": "Calculate the battery capacity of a 60 Wh laptop requiring 3 full charges at 80% efficiency on 2 USB ports. Name no brands."
+  },
+  "W223": {
+    "case": "WGT021-missing-vi",
+    "text": "Bạn cần tổng lượng token và độ phức tạp của bài toán hiện tại để chọn kích thước batch GPU?"
+  },
+  "W224": {
+    "case": "WGT019-sufficient-en",
+    "text": "Recommend RAG chunk size and overlap for 400-token FAQ sections (factoid queries) with a 2048-token budget in 3 bullet points without using framework names."
+  },
+  "W225": {
+    "case": "WGT016-missing-vi",
+    "text": "Việc bảo vệ dữ liệu trên cổng HTTPS cần đảm bảo mức độ an toàn nào (500-bit, 128-bit, 192-bit) và yêu cầu mã hóa cơ bản như thế nào?"
+  },
+  "W226": {
+    "case": "WGT021-missing-vi",
+    "text": "Bạn cần tổng lượng batch GPU tối đa bao nhiêu bài toán?"
+  },
+  "W227": {
+    "case": "WGT001-missing-en",
+    "text": "How many square meters of wall does your bedroom need to be wallpapered?"
+  },
+  "W228": {
+    "case": "WGT004-missing-vi",
+    "text": "Bạn có thể gửi số lượng người dự buổi họp và đơn vị đo của cà phê bột không?"
+  },
+  "W229": {
+    "case": "WGT010-missing-vi",
+    "text": "Bạn có thể gửi thông tin về ngưỡng lỗi và thời gian chờ trạng thái mở hiện tại của dịch vụ gợi ý để mình tính cấu hình ngưỡng không?"
+  },
+  "W230": {
+    "case": "WGT007-missing-vi",
+    "text": "Tối đa bao nhiêu instance dịch vụ API được kết nối cùng một connection pool?"
+  },
+  "W231": {
+    "case": "WGT003-missing-vi",
+    "text": "Bản thân xe điện của bạn nặng bao nhiêu kg? Khi nào bạn muốn sạc lại và có lịch sử sạc trước đó chưa?"
+  },
+  "W232": {
+    "case": "WGT008-missing-vi",
+    "text": "Thay đổi số lần retry của HTTP client gọi webhook thanh toán dựa trên trần exponential backoff."
+  },
+  "W233": {
+    "case": "WGT014-sufficient-en",
+    "text": "Plan an immutable audit log retention policy with 365-day hot and 7-year cold archive. Include no vendor names."
+  },
+  "W234": {
+    "case": "WGT017-missing-vi",
+    "text": "Báo thời lượng tối đa được phép dùng để thực hiện phiên truy cập SSH sản xuất đặc quyền thông qua PAM."
+  },
+  "W235": {
+    "case": "WGT012-missing-vi",
+    "text": "Ngưỡng cảnh báo độ trễ sao chép cần đạt bao nhiêu?"
+  },
+  "W236": {
+    "case": "WGT005-sufficient-vi",
+    "text": "Tính lượng hạt giống cỏ gieo dặm sân 85 m² khi mật độ 25 g/m². Tách hai câu. Không nêu hãng."
+  },
+  "W237": {
+    "case": "WGT011-sufficient-en",
+    "text": "Recommend cache TTL for public GraphQL queries (allowing 60 s staleness) without active purging. Use 2 sentences and no vendor names."
+  },
+  "W238": {
+    "case": "WGT017-missing-vi",
+    "text": "Làm thế nào để tính thời lượng tối đa cho phiên truy cập SSH sản xuất đặc quyền qua PAM?"
+  },
+  "W239": {
+    "case": "WGT017-missing-vi",
+    "text": "Báo cáo chi tiết hệ thống hiện tại và yêu cầu bảo mật (trong 10 phút) để đưa ra quyết định."
+  },
+  "W240": {
+    "case": "WGT003-sufficient-en",
+    "text": "Plan 3 charging stops for a 520 km EV trip with 340 km range, 90% start charge, and 15% buffer. Include 3 bullet points without brand names."
+  },
+  "W241": {
+    "case": "WGT019-missing-en",
+    "text": "What is the maximum document length of the internal docs to determine an appropriate RAG indexing chunk size?"
+  },
+  "W242": {
+    "case": "WGT007-sufficient-vi",
+    "text": "Lập danh sách các pool DB phù hợp cho 12 replica API chia sẻ 200 kết nối tối đa, chấm dứt tại 20 quản trị. 3 gạch đầu dòng và không thêm mã."
+  },
+  "W243": {
+    "case": "WGT007-sufficient-en",
+    "text": "Explain how to allocate 200 max connections across 12 API replicas when each instance can handle 20 requests. Use 3 bullet points without code."
+  },
+  "W244": {
+    "case": "WGT005-sufficient-en",
+    "text": "Estimate grass seed requirements for an 85 m² backyard lawn seeded with 10 mm grass seeds at 25 g/m² per year. Name no brands."
+  },
+  "W245": {
+    "case": "WGT003-missing-en",
+    "text": "How long will your electric car trip be, and what's the maximum range of your current battery?"
+  },
+  "W246": {
+    "case": "WGT004-sufficient-vi",
+    "text": "Tính lượng gam cà phê bột và lít nước cho 24 tách loại 200 ml theo tỷ lệ 1:16. Không nêu hãng."
+  },
+  "W247": {
+    "case": "WGT022-missing-en",
+    "text": "How many users should be allocated to each variant in the ranking-model A/B test?"
+  },
+  "W248": {
+    "case": "WGT006-sufficient-vi",
+    "text": "Đưa ra 2 lựa chọn pin dự phòng (Wh) cho laptop pin 60 Wh cần sạc đầy 3 lần với hiệu suất 80%. Không nêu hãng."
+  },
+  "W249": {
+    "case": "WGT016-missing-vi",
+    "text": "Công ty bạn đang sử dụng dịch vụ nào và yêu cầu bảo mật dữ liệu bằng mã hóa TLS thế nào?"
+  },
+  "W250": {
+    "case": "WGT018-missing-en",
+    "text": "What specific criteria determine whether to trigger an alert-only or blocking mode for the new WAF detection rule?"
+  },
+  "W251": {
+    "case": "WGT019-missing-vi",
+    "text": "Khi lập chỉ mục tài liệu nội bộ cho RAG, bạn có thể đưa ra hai số đo riêng biệt cho kích thước chunk và độ chồng lấn không?"
+  },
+  "W252": {
+    "case": "WGT012-missing-en",
+    "text": "What is the acceptable delay window for replication lag and how often should alerts be triggered?"
+  },
+  "W253": {
+    "case": "WGT023-sufficient-vi",
+    "text": "Lập bảng so sánh 2 mẫu với teacher 94% và nhãn gốc sạch, chỉ liệt kê tỷ lệ chưng cất dưới 3×. Không nêu thư viện."
+  },
+  "W254": {
+    "case": "WGT011-sufficient-en",
+    "text": "Suggest an expiration time in seconds for public GraphQL query caches after 60 seconds of inactivity without purging. Use exactly 2 sentences without mentioning vendors."
+  },
+  "W255": {
+    "case": "WGT012-missing-vi",
+    "text": "Ngưỡng cảnh báo độ trễ sao chép cần thiết khi phân tích dữ liệu của pipeline CDC là bao nhiêu?"
+  },
+  "W256": {
+    "case": "WGT020-sufficient-en",
+    "text": "Propose an auto-retraining trigger policy with 7 days of lag, low GPU usage, and a 2% F1 score drop threshold. Use exactly 2 sentences without naming tools."
+  },
+  "W257": {
+    "case": "WGT017-sufficient-vi",
+    "text": "Đặt thời lượng phiên PAM SSH cho tác vụ 30 phút (xác thực lại không tắt job nền). Giữ độ dài bằng 2 dòng và không nêu hãng."
+  },
+  "W258": {
+    "case": "WGT022-missing-vi",
+    "text": "Báo số người dùng cần cho từng nhóm đối tượng trong thử nghiệm A/B mô hình xếp hạng."
+  },
+  "W259": {
+    "case": "WGT024-sufficient-vi",
+    "text": "Lập bảng so sánh 2 mẫu đầu ra từ 1000000 vector, 8GB RAM và 2% recall. Tối thiểu 2 dòng. Không nêu DB."
+  },
+  "W260": {
+    "case": "WGT014-missing-vi",
+    "text": "Bản thân nhật ký kiểm toán bảo mật (bao gồm bản gốc và các bản sao chép) được lưu trữ ở đâu?"
+  },
+  "W261": {
+    "case": "WGT010-missing-en",
+    "text": "What should the default failure threshold and opening state cooldown be set to for the recommendation circuit breaker?"
+  }
+}
